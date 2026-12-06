@@ -1,136 +1,137 @@
 {
- "title": "Ravan's Boon and the Fire Ritual",
- "episode": 2,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Ravan's": "Raavan's",
-  "Ravan": "Raavan",
-  "Lakshman": "Lakshmun",
-  "Ayodhya": "Ayodhyaa",
-  "Vishnu": "Vishnu",
-  "Brahma": "Brahmaa",
-  "Dasharatha": "Dusharuth",
-  "Rishyashringa": "Rishyashring",
-  "Shesha": "Sheshaa"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sargas 8-14 (childless Dasharatha, the horse sacrifice, sage Rishyashringa)",
-  "Bala Kanda, sarga 15 (the gods complain about Ravana; his boon from Brahma left out humans; Vishnu agrees to be born as Dasharatha's sons)",
-  "Bala Kanda, sarga 16 (a radiant being rises from the fire with a golden vessel of payasa for the queens)",
-  "Vishnu resting on the serpent Shesha is the standard iconography, used here as the setting"
- ],
- "lines": [
-  {
-   "text": "No god in heaven could kill Ravan.",
-   "caps": "NO *GOD | COULD KILL *RAVAN"
+  "title": "Ravan's Boon and the Fire Ritual",
+  "episode": 2,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "After years of fierce prayer, Brahma granted his wish.",
-   "caps": "FIERCE *PRAYER | WISH *GRANTED"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brahmaa",
+    "Dasharatha": "Dusharuth",
+    "Rishyashringa": "Rishyashring",
+    "Shesha": "Sheshaa"
   },
-  {
-   "text": "No god, no demon, no spirit could ever destroy him.",
-   "caps": "NO GOD | NO *DEMON | NO *SPIRIT"
-  },
-  {
-   "text": "But in his pride, he left out one word.",
-   "caps": "HE LEFT OUT | ONE *WORD"
-  },
-  {
-   "text": "Humans.",
-   "caps": "*HUMANS.",
-   "gap": 0.4
-  },
-  {
-   "text": "To him, humans were too weak to matter.",
-   "caps": "TOO *WEAK | TO *MATTER"
-  },
-  {
-   "text": "Now he terrorized heaven and earth, and the gods were desperate.",
-   "caps": "HEAVEN AND *EARTH | GODS *DESPERATE"
-  },
-  {
-   "text": "They went to Vishnu, the protector, resting on the serpent Shesha.",
-   "caps": "*VISHNU | THE *PROTECTOR"
-  },
-  {
-   "text": "Vishnu said, then I will be born as a man.",
-   "caps": "\"I WILL BE BORN | AS A *MAN\""
-  },
-  {
-   "text": "Far below, in the golden city of Ayodhya,",
-   "caps": "THE GOLDEN CITY | *AYODHYA"
-  },
-  {
-   "text": "King Dasharatha had wealth, armies and fame, but no son.",
-   "caps": "*DASHARATHA | BUT NO *SON"
-  },
-  {
-   "text": "So the sage Rishyashringa lit a great sacred fire for him.",
-   "caps": "A GREAT SACRED *FIRE"
-  },
-  {
-   "text": "The chants rose. The flames roared.",
-   "caps": "THE FLAMES *ROARED"
-  },
-  {
-   "text": "And out of the fire stepped a blazing figure,",
-   "caps": "OUT OF THE *FIRE | A BLAZING *FIGURE"
-  },
-  {
-   "text": "holding a golden pot.",
-   "caps": "A GOLDEN *POT"
-  },
-  {
-   "text": "Give this to your queens, it said.",
-   "caps": "\"GIVE THIS | TO YOUR *QUEENS\""
-  },
-  {
-   "text": "What was inside, and why one queen got it twice, is part three.",
-   "caps": "WHY ONE QUEEN | GOT IT *TWICE | PART *THREE"
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sargas 8-14 (childless Dasharatha, the horse sacrifice, sage Rishyashringa)",
+    "Bala Kanda, sarga 15 (the gods complain about Ravana; his boon from Brahma left out humans; Vishnu agrees to be born as Dasharatha's sons)",
+    "Bala Kanda, sarga 16 (a radiant being rises from the fire with a golden vessel of payasa for the queens)",
+    "Vishnu resting on the serpent Shesha is the standard iconography, used here as the setting"
+  ],
+  "lines": [
+    {
+      "text": "No god in heaven could kill Ravan.",
+      "caps": "NO *GOD | COULD KILL *RAVAN"
+    },
+    {
+      "text": "After years of fierce prayer, Brahma granted his wish.",
+      "caps": "FIERCE *PRAYER | WISH *GRANTED"
+    },
+    {
+      "text": "No god, no demon, no spirit could ever destroy him.",
+      "caps": "NO GOD | NO *DEMON | NO *SPIRIT"
+    },
+    {
+      "text": "But in his pride, he left out one word.",
+      "caps": "HE LEFT OUT | ONE *WORD"
+    },
+    {
+      "text": "Humans.",
+      "caps": "*HUMANS.",
+      "gap": 0.4
+    },
+    {
+      "text": "To him, humans were too weak to matter.",
+      "caps": "TOO *WEAK | TO *MATTER"
+    },
+    {
+      "text": "Now he terrorized heaven and earth, and the gods were desperate.",
+      "caps": "HEAVEN AND *EARTH | GODS *DESPERATE"
+    },
+    {
+      "text": "They went to Vishnu, the protector, resting on the serpent Shesha.",
+      "caps": "*VISHNU | THE *PROTECTOR"
+    },
+    {
+      "text": "Vishnu said, then I will be born as a man.",
+      "caps": "\"I WILL BE BORN | AS A *MAN\""
+    },
+    {
+      "text": "Far below, in the golden city of Ayodhya,",
+      "caps": "THE GOLDEN CITY | *AYODHYA"
+    },
+    {
+      "text": "King Dasharatha had wealth, armies and fame, but no son.",
+      "caps": "*DASHARATHA | BUT NO *SON"
+    },
+    {
+      "text": "So the sage Rishyashringa lit a great sacred fire for him.",
+      "caps": "A GREAT SACRED *FIRE"
+    },
+    {
+      "text": "The chants rose. The flames roared.",
+      "caps": "THE FLAMES *ROARED"
+    },
+    {
+      "text": "And out of the fire stepped a blazing figure,",
+      "caps": "OUT OF THE *FIRE | A BLAZING *FIGURE"
+    },
+    {
+      "text": "holding a golden pot.",
+      "caps": "A GOLDEN *POT"
+    },
+    {
+      "text": "Give this to your queens, it said.",
+      "caps": "\"GIVE THIS | TO YOUR *QUEENS\""
+    },
+    {
+      "text": "What was inside, and why one queen got it twice, is part three.",
+      "caps": "WHY ONE QUEEN | GOT IT *TWICE | PART *THREE"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 12,
+    "tempo": 0.9
   }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "epic"
-  },
-  {
-   "line": 3,
-   "mood": "tense"
-  },
-  {
-   "line": 7,
-   "mood": "calm"
-  },
-  {
-   "line": 9,
-   "mood": "calm"
-  },
-  {
-   "line": 12,
-   "mood": "epic"
-  },
-  {
-   "line": 16,
-   "mood": "tense"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.35,
-  "temperature": 0.8,
-  "seed": 12
- }
 }

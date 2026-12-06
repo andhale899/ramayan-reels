@@ -57,7 +57,12 @@ def voice():
     parts.append(np.zeros(int(S.get('outro', 1.2) * sr)))
     y = np.concatenate(parts); y = y / (np.abs(y).max() + 1e-9) * 0.9
     import scipy.io.wavfile as wf
-    wf.write(str(OUT / 'narration_raw.wav'), sr, (y * 32767).astype(np.int16))
+    tempo = float(V.get('tempo', 1.0))  # <1 = slower narration (pitch kept), Pankaj asked for a calmer pace
+    if abs(tempo - 1) > 1e-3:
+        wf.write('/tmp/nr_fast.wav', sr, (y * 32767).astype(np.int16))
+        sh(f'ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo={tempo} {OUT / "narration_raw.wav"}')
+    else:
+        wf.write(str(OUT / 'narration_raw.wav'), sr, (y * 32767).astype(np.int16))
     del model; torch.cuda.empty_cache()
     # word timing with Whisper (rebuilds lines.json from what was actually said)
     rc = sh(f'cd /kaggle/working && {sys.executable} words.py {PROJ} --audio {OUT / "narration_raw.wav"}')

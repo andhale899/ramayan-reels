@@ -13,3 +13,11 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-06 | ep00 Sita Haran test v1 | 31 s | - | - | - | - | - | - | Better character sizing and motion, period Indian clothes, bigger asset library, better audio, smaller subtitles and Part 2 text, camera moves per scene |
 | 2026-12-06 | ep00 test v2 | 29 s | - | - | - | - | - | - | (waiting for review) |
+
+## 2026-12-06 · ep00 test v4 (Chatterbox voice + ACE-Step music)
+- Pankaj: "correct the pronunciations, Indian English. Ravan is pronounced wrongly. Pace is a little high."
+- Done: Indian spellings in every script's pron map (Ravan->Raavun, Lakshman->Lukshmun, Sita->Seeta, Ram->Raam);
+  chatterbox tempo 0.9 (ffmpeg atempo, pitch kept) + cfg_weight 0.3 for a calmer pace.
+- Offered Indian-accent narrators (Kokoro hm_omega / hm_psi as Chatterbox reference, assets/voice/narrator_ref_hm_*.wav;
+  pick via script.json chatterbox.ref). Sampler: /mnt/project-files/reels/voice-samples-indian-english.mp4.
+- Rule learned: narration must sound Indian English, names said the Indian way, unhurried pace.

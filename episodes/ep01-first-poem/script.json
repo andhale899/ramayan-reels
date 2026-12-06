@@ -1,138 +1,139 @@
 {
- "title": "How the Ramayan Began: The First Poem",
- "episode": 1,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Ravan's": "Raavan's",
-  "Ravan": "Raavan",
-  "Lakshman": "Lakshmun",
-  "Ayodhya": "Ayodhyaa",
-  "Vishnu": "Vishnu",
-  "Brahma": "Brahmaa",
-  "Valmiki": "Vaalmeeki",
-  "Narada": "Naarud",
-  "Tamasa": "Tumusaa",
-  "shloka": "shlokaa",
-  "shoka": "shokaa"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sarga 1 (Valmiki asks Narada about the ideal man; Narada names Rama)",
-  "Bala Kanda, sarga 2 (the pair of krauncha birds at the Tamasa, the hunter, the first shloka 'ma nishada', 'shoka became shloka', Brahma tells Valmiki to tell Rama's story)",
-  "Bala Kanda, sarga 2 and 4 (the poem will endure as long as mountains and rivers last; 24,000 verses)",
-  "Bala Kanda, sarga 15 (Ravana's boon: no god could kill him) sets up the cliffhanger"
- ],
- "lines": [
-  {
-   "text": "The first poem on Earth was born from a single arrow.",
-   "caps": "THE FIRST *POEM | ON *EARTH | FROM ONE *ARROW"
+  "title": "How the Ramayan Began: The First Poem",
+  "episode": 1,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "Long ago, the sage Valmiki asked the wandering sage Narada,",
-   "caps": "THE SAGE *VALMIKI | ASKED *NARADA"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brahmaa",
+    "Valmiki": "Vaalmeeki",
+    "Narada": "Naarud",
+    "Tamasa": "Tumusaa",
+    "shloka": "shlokaa",
+    "shoka": "shokaa"
   },
-  {
-   "text": "is there a man alive who is perfect in every way?",
-   "caps": "A *PERFECT MAN | IN EVERY *WAY?"
-  },
-  {
-   "text": "Narada smiled. Yes. His name is Ram.",
-   "caps": "NARADA *SMILED | HIS NAME IS *RAM"
-  },
-  {
-   "text": "Later, by the Tamasa river, Valmiki watched two cranes dancing in love.",
-   "caps": "BY THE *RIVER | TWO *CRANES | IN *LOVE"
-  },
-  {
-   "text": "Then a hunter's arrow struck the male.",
-   "caps": "A HUNTER'S *ARROW | STRUCK THE *MALE"
-  },
-  {
-   "text": "His mate circled his body, crying.",
-   "caps": "HIS MATE *CRIED"
-  },
-  {
-   "text": "Valmiki's grief burst out as a curse, in perfect rhythm.",
-   "caps": "GRIEF *BURST OUT | IN PERFECT *RHYTHM"
-  },
-  {
-   "text": "Hunter, you killed a bird in love. May you never find peace.",
-   "caps": "\"MAY YOU NEVER | FIND *PEACE\""
-  },
-  {
-   "text": "He froze. His sorrow had become verse.",
-   "caps": "SORROW BECAME *VERSE"
-  },
-  {
-   "text": "Shoka became shloka. Grief became poetry.",
-   "caps": "*SHOKA | BECAME *SHLOKA"
-  },
-  {
-   "text": "Then Brahma, the creator, appeared.",
-   "caps": "*BRAHMA | THE *CREATOR"
-  },
-  {
-   "text": "That rhythm was my gift, he said. Use it to tell Ram's story.",
-   "caps": "MY *GIFT | TELL RAM'S *STORY"
-  },
-  {
-   "text": "As long as mountains stand and rivers flow, it will be told.",
-   "caps": "AS LONG AS *MOUNTAINS | AND *RIVERS"
-  },
-  {
-   "text": "So Valmiki began. Twenty four thousand verses.",
-   "caps": "*24,000 | *VERSES"
-  },
-  {
-   "text": "And his story starts with a demon no god could kill.",
-   "caps": "A *DEMON | NO GOD COULD *KILL"
-  },
-  {
-   "text": "Who was he? Part two.",
-   "caps": "WHO WAS *HE? | PART *TWO",
-   "gap": 0.4
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 1 (Valmiki asks Narada about the ideal man; Narada names Rama)",
+    "Bala Kanda, sarga 2 (the pair of krauncha birds at the Tamasa, the hunter, the first shloka 'ma nishada', 'shoka became shloka', Brahma tells Valmiki to tell Rama's story)",
+    "Bala Kanda, sarga 2 and 4 (the poem will endure as long as mountains and rivers last; 24,000 verses)",
+    "Bala Kanda, sarga 15 (Ravana's boon: no god could kill him) sets up the cliffhanger"
+  ],
+  "lines": [
+    {
+      "text": "The first poem on Earth was born from a single arrow.",
+      "caps": "THE FIRST *POEM | ON *EARTH | FROM ONE *ARROW"
+    },
+    {
+      "text": "Long ago, the sage Valmiki asked the wandering sage Narada,",
+      "caps": "THE SAGE *VALMIKI | ASKED *NARADA"
+    },
+    {
+      "text": "is there a man alive who is perfect in every way?",
+      "caps": "A *PERFECT MAN | IN EVERY *WAY?"
+    },
+    {
+      "text": "Narada smiled. Yes. His name is Ram.",
+      "caps": "NARADA *SMILED | HIS NAME IS *RAM"
+    },
+    {
+      "text": "Later, by the Tamasa river, Valmiki watched two cranes dancing in love.",
+      "caps": "BY THE *RIVER | TWO *CRANES | IN *LOVE"
+    },
+    {
+      "text": "Then a hunter's arrow struck the male.",
+      "caps": "A HUNTER'S *ARROW | STRUCK THE *MALE"
+    },
+    {
+      "text": "His mate circled his body, crying.",
+      "caps": "HIS MATE *CRIED"
+    },
+    {
+      "text": "Valmiki's grief burst out as a curse, in perfect rhythm.",
+      "caps": "GRIEF *BURST OUT | IN PERFECT *RHYTHM"
+    },
+    {
+      "text": "Hunter, you killed a bird in love. May you never find peace.",
+      "caps": "\"MAY YOU NEVER | FIND *PEACE\""
+    },
+    {
+      "text": "He froze. His sorrow had become verse.",
+      "caps": "SORROW BECAME *VERSE"
+    },
+    {
+      "text": "Shoka became shloka. Grief became poetry.",
+      "caps": "*SHOKA | BECAME *SHLOKA"
+    },
+    {
+      "text": "Then Brahma, the creator, appeared.",
+      "caps": "*BRAHMA | THE *CREATOR"
+    },
+    {
+      "text": "That rhythm was my gift, he said. Use it to tell Ram's story.",
+      "caps": "MY *GIFT | TELL RAM'S *STORY"
+    },
+    {
+      "text": "As long as mountains stand and rivers flow, it will be told.",
+      "caps": "AS LONG AS *MOUNTAINS | AND *RIVERS"
+    },
+    {
+      "text": "So Valmiki began. Twenty four thousand verses.",
+      "caps": "*24,000 | *VERSES"
+    },
+    {
+      "text": "And his story starts with a demon no god could kill.",
+      "caps": "A *DEMON | NO GOD COULD *KILL"
+    },
+    {
+      "text": "Who was he? Part two.",
+      "caps": "WHO WAS *HE? | PART *TWO",
+      "gap": 0.4
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 11,
+    "tempo": 0.9
   }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "tense"
-  },
-  {
-   "line": 1,
-   "mood": "calm"
-  },
-  {
-   "line": 5,
-   "mood": "tense"
-  },
-  {
-   "line": 9,
-   "mood": "calm"
-  },
-  {
-   "line": 11,
-   "mood": "epic"
-  },
-  {
-   "line": 15,
-   "mood": "tense"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.35,
-  "temperature": 0.8,
-  "seed": 11
- }
 }
