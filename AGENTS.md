@@ -60,6 +60,9 @@ Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uplo
 - No AI images/video for characters (they must stay identical); backgrounds are code-drawn.
 - Everything lives in this repo: code, assets, decisions, feedback, renders. Never commit secrets.
 
+## Pankaj's PC
+Project folder on his Windows laptop: `C:\Users\andha\Videos\ramayan-reels` (a clone of this repo; use it for renders and files to upload). Claude can write there through the linked-device folder tools. On that PC, computer use can only *view* Chrome, so the Windows file picker needs Pankaj's click; Claude in Chrome can't upload real files (only its own screenshots).
+
 ## Channels
 - Instagram: `docs/INSTAGRAM.md`
 - YouTube Shorts: `docs/YOUTUBE.md`
