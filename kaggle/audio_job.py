@@ -62,18 +62,18 @@ def voice():
 
 def music():
     dur = json.loads((OUT / 'lines.json').read_text())['duration'] + 1 if (OUT / 'lines.json').exists() else S.get('music_duration', 40)
-    if not Path('/kaggle/working/ACE-Step-1.5').exists():
-        sh('cd /kaggle/working && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git')
-    sh('cd /kaggle/working/ACE-Step-1.5 && pip install -q -e .')
-    sys.path.insert(0, '/kaggle/working/ACE-Step-1.5')
+    if not Path('/tmp/ACE-Step-1.5').exists():
+        sh('cd /tmp && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git')
+    sh('cd /tmp/ACE-Step-1.5 && pip install -q -e .')
+    sys.path.insert(0, '/tmp/ACE-Step-1.5')
     from acestep.handler import AceStepHandler
     from acestep.inference import GenerationParams, GenerationConfig, generate_music
     dit = AceStepHandler()
-    dit.initialize_service(project_root='/kaggle/working/ACE-Step-1.5', config_path='acestep-v15-turbo', device='cuda')
+    dit.initialize_service(project_root='/tmp/ACE-Step-1.5', config_path='acestep-v15-turbo', device='cuda')
     llm = None
     try:
         from acestep.llm_inference import LLMHandler
-        llm = LLMHandler(); llm.initialize(checkpoint_dir='/kaggle/working/ACE-Step-1.5/checkpoints', lm_model_path='acestep-5Hz-lm-0.6B', backend='pt', device='cuda')
+        llm = LLMHandler(); llm.initialize(checkpoint_dir='/tmp/ACE-Step-1.5/checkpoints', lm_model_path='acestep-5Hz-lm-0.6B', backend='pt', device='cuda')
     except Exception as e:
         log('LM not available, continuing without it:', e); llm = None
     moods = S.get('music_prompts') or {
@@ -85,7 +85,7 @@ def music():
         try:
             params = GenerationParams(task_type='text2music', caption=cap, lyrics='[Instrumental]', instrumental=True, duration=float(dur), bpm={'calm': 76, 'tense': 84, 'epic': 120}.get(name), shift=3.0, seed=11)
             cfg = GenerationConfig(batch_size=1, audio_format='wav', use_random_seed=False, seeds=[11])
-            res = generate_music(dit, llm, params, cfg, save_dir=f'/kaggle/working/music_{name}')
+            res = generate_music(dit, llm, params, cfg, save_dir=f'/tmp/music_{name}')
             if not res.success: log('music', name, 'failed:', res.error); continue
             p = res.audios[0]['path']
             sh(f'ffmpeg -v error -y -i "{p}" -ac 2 -ar 44100 -b:a 192k {OUT / ("music_" + name + ".mp3")}')

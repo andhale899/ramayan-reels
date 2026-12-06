@@ -7,6 +7,7 @@ on:
       episode: { description: 'episode folder, e.g. ep00-test', required: true, default: 'ep00-test' }
       voice: { description: 'make narration (1/0)', default: '1' }
       music: { description: 'make music (1/0)', default: '1' }
+      download_only: { description: 'skip the run, just fetch the last outputs (1/0)', default: '0' }
 permissions:
   contents: write
 jobs:
@@ -45,7 +46,7 @@ jobs:
         run: |
           REF=$(python kaggle/build_kernel.py "${{ inputs.episode }}" "${{ steps.who.outputs.user }}" --voice "${{ inputs.voice }}" --music "${{ inputs.music }}")
           echo "ref=$REF" >> "$GITHUB_OUTPUT"
-          kaggle kernels push -p build/kernel
+          if [ "${{ inputs.download_only }}" != "1" ]; then kaggle kernels push -p build/kernel; fi
       - name: Wait for the kernel
         run: |
           for i in $(seq 1 160); do
@@ -57,11 +58,11 @@ jobs:
       - name: Download outputs and commit
         run: |
           mkdir -p kout && kaggle kernels output "${{ steps.push.outputs.ref }}" -p kout || true
-          find kout -maxdepth 3 -type f | head -50
+          echo '----- kaggle log -----'; cat kout/out/log.txt 2>/dev/null | tail -150; echo '----------------------'
           D="episodes/${{ inputs.episode }}/data"; mkdir -p "$D"
           for f in narration.wav lines.json words.json music_calm.mp3 music_tense.mp3 music_epic.mp3 log.txt; do
             P=$(find kout -name "$f" | head -1); [ -n "$P" ] && cp "$P" "$D/$( [ "$f" = log.txt ] && echo kaggle_log.txt || echo $f )"
           done
           git config user.name "kaggle-audio bot"; git config user.email "actions@users.noreply.github.com"
           git add "$D"; git commit -m "Kaggle audio for ${{ inputs.episode }}" || echo "nothing new"
-          git push
+          git pull --rebase origin main && git push
