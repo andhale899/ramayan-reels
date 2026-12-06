@@ -1,0 +1,137 @@
+{
+ "title": "The Four Princes and the Sage's Demand",
+ "episode": 3,
+ "voice": "am_onyx",
+ "speed": 0.95,
+ "lead": 0.35,
+ "outro": 1.2,
+ "gap": 0.25,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Ravan's": "Raavan's",
+  "Ravan": "Raavan",
+  "Lakshman": "Lakshmun",
+  "Ayodhya": "Ayodhyaa",
+  "Vishnu": "Vishnu",
+  "Brahma": "Brahmaa",
+  "Dasharatha": "Dusharuth",
+  "Kausalya's": "Kowshulyaa's",
+  "Kausalya": "Kowshulyaa",
+  "Sumitra": "Sumitraa",
+  "Kaikeyi's": "Kaikayee's",
+  "Kaikeyi": "Kaikayee",
+  "Bharat": "Bhurut",
+  "Shatrughna": "Shutrughun",
+  "Vishwamitra": "Vishvaamitra"
+ },
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda, sarga 16 (payasa shared: half to Kausalya, half the rest to Sumitra, then Kaikeyi, the last share again to Sumitra)",
+  "Bala Kanda, sarga 18 (birth of Rama, Bharata, and the twins Lakshmana and Shatrughna; Lakshmana would not sleep or eat without Rama; Vishvamitra arrives and Dasharatha promises to grant his wish)",
+  "Bala Kanda, sargas 19-20 (Vishvamitra asks for Rama to stop demons spoiling his sacrifice; Dasharatha says Rama is not yet sixteen)"
+ ],
+ "lines": [
+  {
+   "text": "One queen drank this twice, and that is why she had twins.",
+   "caps": "ONE QUEEN DRANK *TWICE | THAT'S WHY | *TWINS"
+  },
+  {
+   "text": "King Dasharatha gave half the sacred sweet rice to Queen Kausalya.",
+   "caps": "*HALF | TO *KAUSALYA"
+  },
+  {
+   "text": "Half of what was left went to Queen Sumitra,",
+   "caps": "HALF THE REST | TO *SUMITRA"
+  },
+  {
+   "text": "a share to Queen Kaikeyi,",
+   "caps": "A SHARE | TO *KAIKEYI"
+  },
+  {
+   "text": "and the last bit, again to Sumitra.",
+   "caps": "THE LAST BIT | *AGAIN | TO *SUMITRA"
+  },
+  {
+   "text": "Months later, four princes were born.",
+   "caps": "FOUR *PRINCES | WERE *BORN"
+  },
+  {
+   "text": "Kausalya's son was Ram.",
+   "caps": "KAUSALYA'S SON | *RAM"
+  },
+  {
+   "text": "Kaikeyi's son was Bharat.",
+   "caps": "KAIKEYI'S SON | *BHARAT"
+  },
+  {
+   "text": "And Sumitra had twins, Lakshman and Shatrughna.",
+   "caps": "*TWINS | *LAKSHMAN | AND *SHATRUGHNA"
+  },
+  {
+   "text": "Lakshman followed Ram like a shadow. He would not even eat without him.",
+   "caps": "LIKE A *SHADOW | WOULD NOT *EAT | WITHOUT HIM"
+  },
+  {
+   "text": "The four grew into fearless archers, wise and kind.",
+   "caps": "FEARLESS *ARCHERS | WISE AND *KIND"
+  },
+  {
+   "text": "Ram was not yet sixteen when the palace doors flew open.",
+   "caps": "NOT YET *SIXTEEN | DOORS FLEW *OPEN"
+  },
+  {
+   "text": "The fierce sage Vishwamitra had arrived.",
+   "caps": "THE FIERCE SAGE | *VISHWAMITRA"
+  },
+  {
+   "text": "Dasharatha bowed. Ask for anything, and it is yours.",
+   "caps": "\"ASK FOR | *ANYTHING\""
+  },
+  {
+   "text": "The sage said, I want Ram.",
+   "caps": "\"I WANT *RAM\"",
+   "gap": 0.4
+  },
+  {
+   "text": "Demons are ruining my sacred fire, and only he can stop them.",
+   "caps": "*DEMONS | ONLY HE | CAN *STOP THEM"
+  },
+  {
+   "text": "The king went pale. Break his word, or send his son? Part four.",
+   "caps": "BREAK HIS *WORD | OR SEND HIS *SON? | PART *FOUR"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 5,
+   "mood": "calm"
+  },
+  {
+   "line": 11,
+   "mood": "tense"
+  },
+  {
+   "line": 14,
+   "mood": "epic"
+  },
+  {
+   "line": 16,
+   "mood": "tense"
+  }
+ ],
+ "chatterbox": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.35,
+  "temperature": 0.8,
+  "seed": 13
+ }
+}

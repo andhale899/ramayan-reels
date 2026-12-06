@@ -43,7 +43,7 @@ Kaggle AI model credits $10/day and $100/month.
 - `kaggle/`: Kaggle job source + kernel builder. Kaggle token: GitHub secret `KAGGLE_API_TOKEN` (never print or commit it).
 
 ## Episode order
-Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uploads follow the actual story in order from the very beginning (Episode 1 = start of the Ramayan), as numbered episodes with cliffhangers. Posting to Instagram @ramayan.retold and a YouTube channel (being set up).
+Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uploads follow the actual story in order from the very beginning (Episode 1 = start of the Ramayan), as numbered episodes with cliffhangers. Scripts written so far (2026-12-06, not yet voiced or rendered): `episodes/ep01-first-poem` (Valmiki and the first verse), `ep02-ravan-boon` (Ravan's boon, Vishnu agrees, Dasharatha's fire ritual), `ep03-four-princes` (payasam split, four princes born, Vishwamitra asks for Ram). Each has `post.md` with captions, hashtags and YouTube title. Kit gaps: `episodes/NEW_ASSETS.md`. Next is Episode 4: Ram and Lakshman leave with Vishwamitra (Tataka). Posting to Instagram @ramayan.retold and a YouTube channel (being set up).
 
 ## Next episode recipe
 1. Read FEEDBACK.md and DECISIONS.md. 2. Copy `episodes/ep00-test` to `episodes/epNN-<name>`. 3. Write script.json:
