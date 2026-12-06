@@ -11,3 +11,4 @@
 - 2026-12-06: Keep everything in the repo so agents can be switched later.
 - 2026-12-06: Instagram: old account renamed to @ramayan.retold / Ramayan Retold, public Creator, old posts deleted, bow-and-arrow badge as profile picture, "Grandma told it at bedtime" bio. Details in docs/INSTAGRAM.md.
 - 2026-12-06: Sita Haran is only the test. Real uploads go in story order from the beginning (Episode 1 = start of the Ramayan). Also a YouTube channel (rebranding his old account) alongside Instagram.
+- 2026-12-06: Hindi versions from month 2: same visuals with a Hindi voice, posted on separate Hindi Instagram and YouTube accounts (English channel stays English). See docs/GROWTH_PLAYBOOK.md.
