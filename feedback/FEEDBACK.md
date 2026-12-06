@@ -1,0 +1,13 @@
+# Feedback log (read this FIRST before writing any new episode script)
+
+How to use: after each reel, add one entry. Pankaj's comments + Instagram numbers. Then update "Rules learned".
+
+## Rules learned (the script writer must follow these)
+- Hook in the first 2 s: a surprising claim about what is on screen ("This golden deer was not a deer at all").
+- One cut every 1.5 to 3.5 s; end on a cliffhanger + "part N" card.
+- (add rules here as data comes in: which hooks, lengths and pacing get the best watch time and shares)
+
+## Entries
+| date | reel | length | views | avg watch time | % watched full | shares | saves | follows | Pankaj's comments |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-06 | ep00 Sita Haran test | 31 s | - | - | - | - | - | - | (waiting for review) |
