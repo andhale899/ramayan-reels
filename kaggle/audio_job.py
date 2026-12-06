@@ -26,6 +26,12 @@ def sh(cmd):
 def voice():
     import numpy as np, torch, torchaudio
     from chatterbox.tts import ChatterboxTTS
+    import perth  # resemble-perth's native watermarker is missing on Kaggle -> None; use a no-op
+    if getattr(perth, 'PerthImplicitWatermarker', None) is None:
+        class _NoWM:
+            def apply_watermark(self, wav, sample_rate=None, **k): return wav
+            def get_watermark(self, *a, **k): return 0.0
+        perth.PerthImplicitWatermarker = getattr(perth, 'DummyWatermarker', None) or _NoWM
     model = ChatterboxTTS.from_pretrained(device='cuda')
     sr = model.sr
     V = S.get('chatterbox', {}); ex = V.get('exaggeration', 0.6); cfg = V.get('cfg_weight', 0.4); temp = V.get('temperature', 0.8)
