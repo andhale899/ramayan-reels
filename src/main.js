@@ -15,11 +15,14 @@ function draw(t) {
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
   const S = OP._shots; let i = S.length - 1; while (i > 0 && S[i].at > t) i--;
   const sh = S[i], end = i < S.length - 1 ? S[i + 1].at : T.dur, d = end - sh.at, lt = t - sh.at;
-  // camera: punch-in on the cut + a slow push across the shot ("camera always moving")
-  const punch = 1 + 0.13 * (1 - eo(clamp(lt / 0.32)));
-  const drift = 1 + (sh.zoom ?? 0.06) * eio(clamp(lt / d));
+  // camera per shot: punch (cut punch-in, default 0.13) · zoom (push over the shot) · pan [dx0, dy0, dx1, dy1] (px, eased)
+  // · shake(lt) -> px amplitude. Presets in shots via cam types: calm = small punch + slow pan, reveal = big punch + shake.
+  const punch = 1 + (sh.punch ?? 0.13) * (1 - eo(clamp(lt / 0.32)));
+  const e = eio(clamp(lt / d)), drift = 1 + (sh.zoom ?? 0.06) * e;
   const [cx, cy] = sh.cam || [540, 900];
-  ctx.save(); ctx.translate(cx, cy); ctx.scale(punch * drift, punch * drift); ctx.translate(-cx, -cy);
+  const pn = sh.pan || [0, 0, 0, 0], px = pn[0] + (pn[2] - pn[0]) * e, py = pn[1] + (pn[3] - pn[1]) * e;
+  const sa = sh.shake ? sh.shake(lt) : 0, sx = sa * Math.sin(t * 53) * Math.cos(t * 31), sy = sa * Math.sin(t * 47 + 1);
+  ctx.save(); ctx.translate(cx - px + sx, cy - py + sy); ctx.scale(punch * drift, punch * drift); ctx.translate(-cx, -cy);
   sh.draw(lt, d, t);
   ctx.restore();
   ctx.globalAlpha = 1; ctx.letterSpacing = '0px';

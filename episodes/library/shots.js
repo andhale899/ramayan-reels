@@ -24,6 +24,8 @@ export function buildShots() {
     { id: 'lanka', at: 5, zoom: 0, draw(lt) { PL.lanka(lt); } },
     { id: 'dusk', at: 6, zoom: 0, draw(lt) { PL.panchavati(lt, { mood: 'dusk' }); } },
     { id: 'red', at: 7, zoom: 0, draw(lt) { PL.redSky(lt); } },
+    { id: 'ayodhya', at: 8, zoom: 0, draw(lt) { PL.ayodhya(lt); } },
+    { id: 'vatika', at: 9, zoom: 0, draw(lt) { PL.ashokVatika(lt); C.hero(C.SITA, { x: 380, y: 1260 - C.FEET * 0.7, s: 0.7, eyes: 'sad', mouth: 'frown' }); } },
   ];
   return { shots: S, cues: [] };
 }

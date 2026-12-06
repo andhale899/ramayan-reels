@@ -1,30 +1,101 @@
 {
-  "title": "Sita Haran: The Golden Deer Trap",
-  "episode": 0,
-  "voice": "am_michael",
-  "speed": 1.05,
-  "lead": 0.35,
-  "outro": 1.2,
-  "gap": 0.25,
-  "music": "raga",
-  "brand": { "name": "RAMAYAN REELS", "handle": "@ramayan.reels" },
-  "pron": { "Ram's": "Raam's", "Ram": "Raam", "Ravan": "Raavun", "Lakshman": "Lukshmun" },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 42-51 (Maricha as the golden deer, the cry in Rama's voice, Ravana as an ascetic, the abduction, Jatayu)",
-    "Lakshman's line (Lakshman Rekha) follows the popular retelling, not Valmiki's text"
-  ],
-  "lines": [
-    { "text": "This golden deer was not a deer at all.", "caps": "THIS GOLDEN *DEER | WAS *NOT | A DEER AT *ALL" },
-    { "text": "It was a demon in disguise, sent to trap Sita.", "caps": "A *DEMON | IN *DISGUISE | TO TRAP *SITA" },
-    { "text": "Ram chased it deep into the forest,", "caps": "RAM *CHASED IT | DEEP INTO THE *FOREST" },
-    { "text": "and when it cried out in Ram's voice,", "caps": "IT CRIED *OUT | IN RAM'S *VOICE" },
-    { "text": "Lakshman rushed to help, but first drew a line Sita must not cross.", "caps": "LAKSHMAN *RUSHED | DREW A *LINE | MUST NOT *CROSS" },
-    { "text": "Then a holy man came begging for food.", "caps": "A HOLY *MAN | BEGGING FOR *FOOD" },
-    { "text": "Sita stepped over the line,", "caps": "SITA *STEPPED | OVER THE *LINE" },
-    { "text": "and he showed his true face.", "caps": "HIS TRUE *FACE" },
-    { "text": "Ravan!", "caps": "*RAVAN!", "gap": 0.4 },
-    { "text": "He carried her off in his flying chariot,", "caps": "CARRIED HER *OFF | FLYING *CHARIOT" },
-    { "text": "and only one old bird saw it happen.", "caps": "ONLY ONE *BIRD | SAW IT *HAPPEN" },
-    { "text": "What that bird did next, is part two.", "caps": "WHAT IT DID *NEXT | PART *TWO" }
-  ]
+ "title": "Sita Haran: The Golden Deer Trap",
+ "episode": 0,
+ "voice": "am_onyx",
+ "speed": 0.95,
+ "lead": 0.35,
+ "outro": 1.2,
+ "gap": 0.25,
+ "music": "score",
+ "brand": {
+  "name": "RAMAYAN REELS",
+  "handle": "@ramayan.reels"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Ravan": "Raavun",
+  "Lakshman": "Lukshmun"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 42-51 (Maricha as the golden deer, the cry in Rama's voice, Ravana as an ascetic, the abduction, Jatayu)",
+  "Lakshman's line (Lakshman Rekha) follows the popular retelling, not Valmiki's text"
+ ],
+ "lines": [
+  {
+   "text": "This golden deer was not a deer at all.",
+   "caps": "THIS GOLDEN *DEER | WAS *NOT | A DEER AT *ALL"
+  },
+  {
+   "text": "It was a demon in disguise, sent to trap Sita.",
+   "caps": "A *DEMON | IN *DISGUISE | TO TRAP *SITA"
+  },
+  {
+   "text": "Ram chased it deep into the forest,",
+   "caps": "RAM *CHASED IT | DEEP INTO THE *FOREST"
+  },
+  {
+   "text": "and when it cried out in Ram's voice,",
+   "caps": "IT CRIED *OUT | IN RAM'S *VOICE"
+  },
+  {
+   "text": "Lakshman rushed to help, but first drew a line Sita must not cross.",
+   "caps": "LAKSHMAN *RUSHED | DREW A *LINE | MUST NOT *CROSS"
+  },
+  {
+   "text": "Then a holy man came begging for food.",
+   "caps": "A HOLY *MAN | BEGGING FOR *FOOD"
+  },
+  {
+   "text": "Sita stepped over the line,",
+   "caps": "SITA *STEPPED | OVER THE *LINE"
+  },
+  {
+   "text": "and he showed his true face.",
+   "caps": "HIS TRUE *FACE"
+  },
+  {
+   "text": "Ravan!",
+   "caps": "*RAVAN!",
+   "gap": 0.4
+  },
+  {
+   "text": "He carried her off in his flying chariot,",
+   "caps": "CARRIED HER *OFF | FLYING *CHARIOT"
+  },
+  {
+   "text": "and only one old bird saw it happen.",
+   "caps": "ONLY ONE *BIRD | SAW IT *HAPPEN"
+  },
+  {
+   "text": "What that bird did next, is part two.",
+   "caps": "WHAT IT DID *NEXT | PART *TWO"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 1,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "calm"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 8,
+   "mood": "epic"
+  },
+  {
+   "line": 11,
+   "mood": "tense"
+  }
+ ]
 }

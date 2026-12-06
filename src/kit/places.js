@@ -132,3 +132,28 @@ export function redSky(t) {
   for (let i = 0; i < 16; i++) { ctx.rotate(TAU / 16); poly([[0, 0], [-90, -1600], [90, -1600]], i % 2 ? '#5A1428' : '#4A1022'); }
   ctx.restore();
 }
+
+/** Ayodhya: royal palace courtyard with domes, pillars and banners (day). Floor line at y 1250. */
+export function ayodhya(t, o = {}) {
+  band(Y0, 600, '#8FD0EE'); band(600, 900, '#B5E0F0'); clouds(t, 120, 0, '#FFFFFF', 0.9, 4);
+  const domes = [[180, 640, 120], [540, 520, 190], [900, 640, 120]];
+  domes.forEach(([x, y, r]) => { poly([[x - r * 1.1, y + 260], [x + r * 1.1, y + 260], [x + r, y + 40], [x - r, y + 40]], '#F4E3C3'); ctx.beginPath(); ctx.arc(x, y + 40, r, Math.PI, 0); ctx.fillStyle = '#F2B632'; ctx.fill(); poly([[x - 10, y - r + 40], [x + 10, y - r + 40], [x, y - r - 40]], '#C98E1B'); });
+  band(880, 1250, '#F4E3C3'); band(880, 920, '#E2C48E');
+  for (let k = 0; k < 7; k++) { const x = 60 + k * 160; ctx.fillStyle = '#E8D1A6'; ctx.fillRect(x - 22, 920, 44, 330); ctx.fillStyle = '#C98E1B'; ctx.fillRect(x - 32, 905, 64, 22); ctx.fillRect(x - 32, 1230, 64, 22); }
+  for (let k = 0; k < 6; k++) { const x = 140 + k * 160, sw = Math.sin(t * 2 + k) * 10; poly([[x - 40, 930], [x + 40, 930], [x + 40 + sw, 1080], [x + sw, 1050], [x - 40 + sw, 1080]], k % 2 ? '#C8283C' : '#E8742C'); }
+  band(1250, Y1, '#D9B98A'); for (let k = 0; k < 8; k++) { ctx.fillStyle = 'rgba(255,255,255,0.18)'; ctx.fillRect(k * 160 - 60, 1250, 80, 900); }
+}
+
+/** Ashoka Vatika: Ravan's garden in Lanka where Sita is held. Night, ashoka tree, lamps. Ground at y 1260. */
+export function ashokVatika(t, o = {}) {
+  band(Y0, 700, '#1E1838'); band(700, 1050, '#2E2450'); circ(820, 300, 80, '#FFF1C8');
+  for (let i = 0; i < 25; i++) circ(rnd(i) * 1080, rnd(i + 3) * 650, 2 + rnd(i + 6) * 3, '#FFF1DE');
+  poly([[X0, 1050], [200, 900], [420, 980], [700, 860], [X1, 980], [X1, 1260], [X0, 1260]], '#2A3A3A');
+  ctx.save(); ctx.translate(540, 1260);   // big ashoka tree
+  poly([[-50, 0], [50, 0], [30, -420], [-30, -420]], '#4A2E22');
+  [[-160, -480, 170], [150, -500, 180], [0, -640, 200], [-60, -560, 120]].forEach(([x, y, r], i) => { ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.fillStyle = i % 2 ? '#2F5A3A' : '#264A30'; ctx.fill(); });
+  for (let i = 0; i < 26; i++) circ(rnd(i) * 520 - 260, -420 - rnd(i + 2) * 380, 10, '#E8742C');
+  ctx.restore();
+  band(1260, Y1, '#1F2C26');
+  for (const x of [140, 940]) { ctx.fillStyle = '#6B4A2A'; ctx.fillRect(x - 8, 1000, 16, 260); const f = 1 + Math.sin(t * 9 + x) * 0.12; ctx.save(); ctx.globalAlpha = 0.3; circ(x, 990, 70 * f, '#FFB84D'); ctx.restore(); poly([[x - 12, 1000], [x + 12, 1000], [x, 960 - 10 * f]], '#FFD36B', false); }
+}

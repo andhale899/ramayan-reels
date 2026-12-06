@@ -176,6 +176,63 @@ def music_raga():
     x = lp(x, 6000); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.3 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+
+def music_score(moods):
+    """Score that follows the story: script.json "moods": [{"line": 0, "mood": "calm"}, {"line": 2, "mood": "tense"}, ...]
+    calm = tanpura + bansuri-like flute · tense = low drone, komal (minor) pulses, slow heartbeat drum · epic = dhol-style drums,
+    bright drone, fast tabla. Layers crossfade at each line start. All synthesized here (no licence issues)."""
+    t = np.arange(N) / SR; sa = 146.83
+    def pluck(f, d, dec):
+        tt_ = tt(d); return sum(np.sin(2 * np.pi * f * h * tt_ + h) / h ** 1.1 for h in range(1, 8)) * np.exp(-tt_ * dec) * np.minimum(1, tt_ / 0.01)
+    def place(x, y, at, g=1.0):
+        i = int(at * SR); n = min(len(y), N - i)
+        if n > 0 and i >= 0: x[i:i + n] += y[:n] * g
+    # calm
+    calm = np.zeros(N)
+    for k in range(int(DUR / 0.62) + 1): place(calm, pluck([sa * 1.5, sa * 2, sa * 2, sa][k % 4], 2.4, 1.3), k * 0.62, 0.16)
+    scale = [1, 9/8, 5/4, 3/2, 5/3, 2]; cur = 0.6; prev = None
+    phrase = [(3, 1.2), (4, 0.6), (5, 1.6), (4, 0.6), (3, 0.6), (2, 1.8), (1, 0.6), (2, 0.6), (3, 2.4)]
+    while cur < DUR - 1:
+        for deg, d in phrase:
+            if cur >= DUR - 1: break
+            f = sa * 2 * scale[deg]; i = int(cur * SR); n = min(int(d * SR), N - i); tt_ = np.arange(n) / SR
+            ff = f * (1 + 0.006 * np.sin(2 * np.pi * 5.2 * tt_) * np.minimum(1, tt_ / 0.4))
+            if prev: ff = ff * (1 + (prev / f - 1) * np.exp(-tt_ / 0.05))
+            ph = 2 * np.pi * np.cumsum(ff) / SR; e = np.minimum(1, tt_ / 0.08) * np.minimum(1, (d - tt_) / 0.12)
+            calm[i:i + n] += (np.sin(ph) + 0.18 * np.sin(2 * ph)) * e * 0.2; cur += d; prev = f
+        cur += 0.8
+    # tense
+    tense = sum(np.sin(2 * np.pi * f * t + np.sin(t * 0.4) * 0.6) * g for f, g in [(sa / 2, 0.45), (sa / 2 * 1.5, 0.22), (sa * 16 / 15, 0.08)])
+    tense *= 0.6 + 0.4 * np.sin(2 * np.pi * t / 3) ** 2
+    beat = 60 / 72
+    for k in range(int(DUR / beat) + 1):
+        tt_ = tt(0.45); thump = np.sin(2 * np.pi * np.cumsum(55 + 40 * np.exp(-tt_ * 20)) / SR) * np.exp(-tt_ * 9)
+        place(tense, thump, k * beat, 0.6); place(tense, thump * 0.6, k * beat + 0.22, 0.4)
+        if k % 2 == 0: place(tense, pluck(sa * (16 / 15 if k % 4 == 0 else 6 / 5), 1.4, 2.5), k * beat, 0.12)
+    # epic
+    epic = sum(np.sign(np.sin(2 * np.pi * f * t)) * g for f, g in [(sa / 2, 0.08), (sa * 0.75, 0.05), (sa, 0.04)])
+    epic = lp(epic, 900) + sum(np.sin(2 * np.pi * f * t) * g for f, g in [(sa / 4, 0.4), (sa / 2, 0.25)])
+    beat = 60 / 120
+    for k in range(int(DUR / (beat / 2)) + 1):
+        tt_ = tt(0.6); dhol = np.sin(2 * np.pi * np.cumsum(60 + 70 * np.exp(-tt_ * 25)) / SR) * np.exp(-tt_ * 6)
+        tt2 = tt(0.15); na = (np.sin(2 * np.pi * 700 * tt2) + 0.4 * np.sin(2 * np.pi * 1400 * tt2)) * np.exp(-tt2 * 28)
+        if k % 4 in (0, 3): place(epic, dhol, k * beat / 2, 0.9)
+        else: place(epic, na, k * beat / 2, 0.3)
+    layers = {'calm': calm / (np.abs(calm).max() + 1e-9), 'tense': tense / (np.abs(tense).max() + 1e-9), 'epic': epic / (np.abs(epic).max() + 1e-9)}
+    LJ = json.loads((P / 'data/lines.json').read_text())['lines']
+    starts = [(max(0.0, LJ[m['line']]['start'] - 0.1), m['mood']) for m in moods]
+    out = np.zeros(N); xf = int(0.35 * SR)
+    for k, (st, md) in enumerate(starts):
+        a = int(st * SR); b = int(starts[k + 1][0] * SR) if k + 1 < len(starts) else N
+        g = np.zeros(N); g[a:b] = 1
+        if k > 0: g[a:a + xf] = np.linspace(0, 1, min(xf, N - a))[:len(g[a:a + xf])]
+        if k + 1 < len(starts): e = min(N, b + xf); g[b:e] = np.linspace(1, 0, e - b)
+        out += layers[md] * g * {'calm': 0.8, 'tense': 0.9, 'epic': 1.0}[md]
+        if md == 'epic' and k > 0:   # big boom on arrival
+            tt_ = tt(1.6); boom = np.sin(2 * np.pi * np.cumsum(40 + 50 * np.exp(-tt_ * 8)) / SR) * np.exp(-tt_ * 2.5); place(out, boom, st + 0.1, 1.2)
+    out = lp(out, 7000); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.2 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return out / (np.abs(out).max() + 1e-9) * fade
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
@@ -192,10 +249,10 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_raga() if mus == 'raga' else None
+    m = music_score(script['moods']) if mus == 'score' else music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_raga() if mus == 'raga' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
-    m = np.stack([m, m], 1) * db(-24 if voice is not None else -20)
+    m = np.stack([m, m], 1) * db(-22 if voice is not None else -18)
     if voice is not None:                                                        # duck under the voice
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
         m *= (1 - 0.55 * np.clip(lev * 3, 0, 1))[:, None]
