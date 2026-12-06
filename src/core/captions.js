@@ -5,7 +5,7 @@
 import { ctx, C, clamp, lerp, seg, eob } from './lib.js';
 import { T, lineWords } from './timing.js';
 
-export const CAP = { y: 1400, size: 150, maxW: 900 };
+export const CAP = { y: 1380, size: 92, maxW: 860 };
 let caps = [];
 
 function autoChunks(text) {

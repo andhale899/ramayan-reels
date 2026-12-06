@@ -191,7 +191,7 @@ export function buildShots() {
         PL.sky(t, { mood: 'storm', scroll: 700 + lt * 900 });
         K.jatayu(lerp(380, 640, eo(seg(lt, 0, d))), 820 - lt * 30, 1.1, 0.5 + 0.5 * Math.sin(lt * 9), t, false, 'angry');
         const k = eob(seg(lt, two - 0.05, two + 0.2));
-        if (k > 0) { bigText('PART 2', 540, 420, 190, '#FFD43B', -0.04, k); FX.pill('FOLLOW FOR MORE', 540, 1180, 50, '#E8742C', '#FFFFFF', eob(seg(lt, two + 0.4, two + 0.6))); }
+        if (k > 0) { bigText('PART 2', 540, 380, 120, '#FFD43B', -0.04, k); FX.pill('FOLLOW FOR MORE', 540, 1150, 40, '#E8742C', '#FFFFFF', eob(seg(lt, two + 0.4, two + 0.6))); }
       } });
     cue(st, 'whoosh'); cue(st + 0.2, 'slide', { dur: 1.2 }); cue(st + two, 'slam');
   }
