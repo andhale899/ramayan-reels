@@ -1,6 +1,6 @@
 # Feedback log (read this FIRST before writing any new episode script)
 
-How to use: after each reel, add one entry. Pankaj's comments + Instagram numbers. Then update "Rules learned".
+How to use: after each reel, add one entry. Pankaj's comments + Instagram numbers. Then update "Rules learned". Weekly, also log the per-platform metrics listed in `docs/GROWTH_PLAYBOOK.md` (viewed-vs-swiped %, avg % viewed, IG skip rate, sends, saves, follows per 1k views, top countries).
 
 ## Rules learned (the script writer must follow these)
 - Hook in the first 2 s: a surprising claim about what is on screen ("This golden deer was not a deer at all").
