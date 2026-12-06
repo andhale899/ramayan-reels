@@ -21,3 +21,7 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 - Offered Indian-accent narrators (Kokoro hm_omega / hm_psi as Chatterbox reference, assets/voice/narrator_ref_hm_*.wav;
   pick via script.json chatterbox.ref). Sampler: /mnt/project-files/reels/voice-samples-indian-english.mp4.
 - Rule learned: narration must sound Indian English, names said the Indian way, unhurried pace.
+
+## 2026-12-06 · ep01 v1 (69 s)
+- Pankaj: "Make it shorter". Trimmed to 117 words (~50 s at tempo 0.9).
+- Rule learned: at the slower Indian-English pace (~2.3 words/s incl. gaps), keep scripts at ~110-120 words for ~50 s.
