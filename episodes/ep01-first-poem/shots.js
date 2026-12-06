@@ -126,7 +126,7 @@ export function buildShots() {
       draw(lt, d, t) {
         PL.hermitage(t, { mood: 'day', hutX: 120, hutS: 0.5 });
         K.hero(K.NARADA, { x: 560, y: 1480, s: 1.5, t, flip: true, armR: ARM.chest, armL: [-0.4, -0.4], eyes: lt < yes ? 'closed' : 'n', mouth: 'smile', look: 0.2 });
-        FX.glowText('YES.', 220, 520, 120, '#FFE08A', eob(seg(lt, yes, yes + 0.2)), -0.08);
+        FX.glowText('YES.', 330, 520, 120, '#FFE08A', eob(seg(lt, yes, yes + 0.2)), -0.08);
       } });
     cue(st, 'whoosh'); cue(st + yes, 'pop', { gain: 0.8 });
   }
