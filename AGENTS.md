@@ -30,6 +30,8 @@ Kaggle AI model credits $10/day and $100/month.
 - Cache installed packages and model weights (Chatterbox, ACE-Step, Whisper) as a private Kaggle dataset; attach it instead of re-downloading.
 - Batch several episodes per GPU run; reuse music when only the voice changes.
 - Offload bulk text work (script drafts, captions, hashtags, descriptions) to Kaggle's AI models where quality allows.
+- Kaggle allows one GPU session at a time: a stuck "Starting..." version blocks every later run. Cancel old versions on the kernel's Versions page (Browser 1 is signed in) before re-pushing.
+- Kaggle's image is Python 3.13 / CUDA 13 (Dec 2026); the audio job runs Chatterbox and ACE-Step in their own uv Python 3.11 envs.
 - Confirm jobs actually run on the GPU (log torch.cuda.is_available()); the Kaggle panel should show GPU hours used.
 
 ## Code map
