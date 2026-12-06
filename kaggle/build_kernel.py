@@ -22,6 +22,6 @@ out = R / 'build/kernel'; out.mkdir(parents=True, exist_ok=True)
 slug = 'ramayan-audio-' + a.episode.lower().replace('_', '-')
 (out / 'kernel-metadata.json').write_text(json.dumps({
     'id': f'{a.user}/{slug}', 'title': slug, 'code_file': 'audio_job.py', 'language': 'python', 'kernel_type': 'script',
-    'is_private': True, 'enable_gpu': True, 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': [],
+    'is_private': True, 'enable_gpu': True, 'machine_shape': 'NvidiaTeslaT4', 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': [],
 }, indent=1))
 print(f'{a.user}/{slug}')
