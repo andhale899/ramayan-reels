@@ -22,6 +22,14 @@ Owner: Pankaj. He wants low token use, questions asked as short multiple-choice 
 Needs: Node 22+, ffmpeg, Google Chrome, Python 3.11 with numpy, scipy, kokoro-onnx, faster-whisper.
 Kokoro model files are downloaded by `tools/voice.py --download`.
 
+## Free Kaggle resources (use them to cut Claude token cost)
+Pankaj's Kaggle account (2026-12-06): ~211 GB private datasets + 211 GB private models storage, 30 GPU h/week, 20 TPU h/week,
+Kaggle AI model credits $10/day and $100/month.
+- Cache installed packages and model weights (Chatterbox, ACE-Step, Whisper) as a private Kaggle dataset; attach it instead of re-downloading.
+- Batch several episodes per GPU run; reuse music when only the voice changes.
+- Offload bulk text work (script drafts, captions, hashtags, descriptions) to Kaggle's AI models where quality allows.
+- Confirm jobs actually run on the GPU (log torch.cuda.is_available()); the Kaggle panel should show GPU hours used.
+
 ## Code map
 - `src/kit/characters.js`: the cast in classic Indian comic style (realistic proportions, ink outlines, period clothes):
   RAM, LAKSHMAN, SITA, RAVAN (ten heads), SAGE (Ravan disguised), HANUMAN via `hero(K.X, {x, y, s, walk, run, armR, armL, eyes, mouth, look, holdR...})`.

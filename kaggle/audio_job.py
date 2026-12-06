@@ -94,6 +94,9 @@ def music():
             log('music', name, 'error', traceback.format_exc())
 
 t0 = time.time()
+try:
+    import torch; log('GPU:', torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'none')
+except Exception as e: log('torch check failed', e)
 for step, on in [(voice, DO_VOICE), (music, DO_MUSIC)]:
     if not on: continue
     try: step()
