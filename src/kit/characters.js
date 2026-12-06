@@ -8,6 +8,7 @@
 //         back: () => drawn behind the body, wind: 0..1 cloth flutter, t: time (cloth sway) }
 // Named characters: RAM, LAKSHMAN, SITA, RAVAN (ten heads), SAGE (Ravan disguised), HANUMAN -> hero(K.RAM, {...})
 import { ctx, clamp, lerp, TAU } from '../core/lib.js';
+import { flames, glow } from './fx.js';
 
 export const FEET = 470;   // local y of the soles: a person stands on ground line g at y = g - FEET * s
 export const P = {
@@ -104,7 +105,7 @@ function face(o, c, hx, hy, r) {
 
 function head(o, c, hx, hy, r) {
   // hair falling behind the head
-  if (c.hair === 'braid') poly([[hx - r * 0.95, hy - r * 0.3], [hx - r * 1.0, hy + r * 1.0], [hx + r * 0.9, hy + r * 1.0], [hx + r * 0.95, hy - r * 0.3]], P.hair);
+  if (c.hair === 'braid' || c.hair === 'tiara') poly([[hx - r * 0.95, hy - r * 0.3], [hx - r * 1.0, hy + r * 1.0], [hx + r * 0.9, hy + r * 1.0], [hx + r * 0.95, hy - r * 0.3]], P.hair);
   if (c.hair === 'jata' || c.hair === 'crown') poly([[hx - r * 0.95, hy - r * 0.3], [hx - r * 1.15, hy + r * 1.35], [hx - r * 0.3, hy + r * 1.1], [hx + r * 0.6, hy + r * 1.3], [hx + r * 0.95, hy - r * 0.3]], c.hairCol || P.hair);
   // ear + kundala earring
   const ex = hx - r * 0.78 + (o.look || 0) * r * 0.1;
@@ -121,6 +122,9 @@ function head(o, c, hx, hy, r) {
   if (c.hair === 'jata') jata(hx, hy - r * 0.9, r, hc, c.beads);
   if (c.hair === 'crown') crown(hx, hy - r * 0.78, r * 0.72);
   if (c.hair === 'hcrown') crown(hx, hy - r * 0.85, r * 0.55);
+  if (c.hair === 'tiara') { crown(hx, hy - r * 0.8, r * 0.5); circ(hx - r * 0.7, hy - r * 0.5, r * 0.1, P.gold, true); }
+  if (c.horn) { poly([[hx - r * 0.1, hy - r * 1.0], [hx - r * 0.02, hy - r * 1.7], [hx + r * 0.2, hy - r * 2.05], [hx + r * 0.12, hy - r * 1.55], [hx + r * 0.16, hy - r * 1.0]], '#E8D8B0'); }
+  if (c.band) { poly([[hx - r * 0.86, hy - r * 0.58], [hx + r * 0.88, hy - r * 0.62], [hx + r * 0.88, hy - r * 0.45], [hx - r * 0.86, hy - r * 0.42]], c.band); poly([[hx - r * 0.45, hy - r * 0.6], [hx - r * 0.7, hy - r * 1.5], [hx - r * 0.35, hy - r * 1.25]], '#E8742C'); }
   if (c.hair === 'braid') { seg2(hx, hy - r * 1.06, hx + r * 0.05, hy - r * 0.62, r * 0.06, P.red); poly([[hx - r * 0.08, hy - r * 0.62], [hx + r * 0.12, hy - r * 0.62], [hx + r * 0.02, hy - r * 0.45]], P.gold); circ(hx - r * 0.7, hy - r * 0.55, r * 0.14, '#F4EDE0'); circ(hx - r * 0.78, hy - r * 0.38, r * 0.11, '#F4EDE0'); }
   face(o, c, hx, hy, r);
 }
@@ -147,6 +151,12 @@ export function person(o, c) {
   if (o.back) o.back();
   if (c.cape) { poly([[-95, -330], [95, -330], [150 + sway, 380], [-150 + sway, 400]], c.cape); }
   if (c.tail) { curve([[-30, 40], [-220, 80], [-300, -150], [-200 + Math.sin(t * 2) * 30, -360]], 34, P.ink); curve([[-30, 40], [-220, 80], [-300, -150], [-200 + Math.sin(t * 2) * 30, -360]], 24, c.skin); }
+  if (c.fourArms) for (const sd of [-1, 1]) {   // Vishnu's second pair of arms, raised, holding conch (left) and discus (right)
+    const e = limb(sd * 88, -318, sd * (2.4 + Math.sin(t * 2) * 0.05), -sd * 0.7, 130, 115);
+    taper(e[0], e[1], 44, 36, c.skin); taper(e[1], e[2], 36, 28, c.skin); circ(e[2][0], e[2][1], 22, c.skin, true);
+    if (c.bangles) seg2(lerp(e[1][0], e[2][0], 0.8) - 12, lerp(e[1][1], e[2][1], 0.8), lerp(e[1][0], e[2][0], 0.8) + 12, lerp(e[1][1], e[2][1], 0.8), 10, P.gold);
+    if (sd < 0) conch(e[2][0] - 10, e[2][1] - 30, -0.5, 0.75); else discus(e[2][0] + 6, e[2][1] - 70, 0.7, t);
+  }
   // walking arm swing (opposite to legs) unless a pose is given
   const swing = walking ? Math.sin(ph) * (run ? 0.8 : 0.4) : 0;
   const armR = o.armR || [ARM.down[0] - swing, ARM.down[1] + (walking ? 0.3 : 0)], armL = o.armL || [-ARM.down[0] + swing, -ARM.down[1] - (walking ? 0.3 : 0)];
@@ -198,12 +208,15 @@ export function person(o, c) {
   if (c.stole) { poly([[-100, -335], [-50, -338], [70, -90], [30, -70]], c.stole); seg2(-75, -336, 50, -80, 6, P.gold); }
   if (c.rudraksha) { arcS(0, -330, 80, 0.18 * Math.PI, 0.82 * Math.PI, 10, '#5A2A18'); arcS(0, -330, 95, 0.2 * Math.PI, 0.8 * Math.PI, 10, '#5A2A18'); }
   poly([[-66, -80], [66, -80], [70, -50], [-70, -50]], c.belt || P.gold);   // kamarband
-  if (c.belt !== false) for (let k = -2; k <= 2; k++) circ(k * 26, -65, 6, k % 2 ? P.red : '#2F8FC0');
+  if (c.belt !== false && !c.plainBelt) for (let k = -2; k <= 2; k++) circ(k * 26, -65, 6, k % 2 ? P.red : '#2F8FC0');
   if (c.necklace) { arcS(0, -350, 62, 0.15 * Math.PI, 0.85 * Math.PI, 10, P.gold); arcS(0, -350, 84, 0.2 * Math.PI, 0.8 * Math.PI, 8, P.goldDark); circ(0, -268, 12, P.red, true); }
   if (c.hair === 'braid') for (let k = 0; k < 9; k++) { ellp(48 + k * 3, -350 + k * 24, 15 - k * 0.6, 15, k % 2 ? P.hairHi : P.hair, 0.3, true); }
   // neck + head
   poly([[-26, -380], [26, -380], [30, -330], [-30, -330]], c.shade);
-  head(o, c, 0, -428, 64);
+  const kid = o.kid || 0;
+  if (o.headTilt) { ctx.save(); ctx.translate(0, -340); ctx.rotate(o.headTilt); ctx.translate(0, 340); }
+  head(o, c, 0, -428 - 22 * kid, 64 * (1 + 0.3 * kid));
+  if (o.headTilt) ctx.restore();
   if (o.extraHeads) o.extraHeads();
   // front arm
   taper(ar[0], ar[1], 54, 42, c.skin); taper(ar[1], ar[2], 42, 31, c.skin);
@@ -227,6 +240,7 @@ export const HANUMAN = { skin: P.hanSkin, shade: P.hanShade, muzzle: P.hanFace, 
 export function hero(c, o) {
   const opts = { brow: c.brow === -1 ? -1 : 0, ...o };
   if (c.quiver && !o.noQuiver) { const prev = o.back; opts.back = () => { quiver(-70, -320, -0.35); prev && prev(); }; }
+  if (c.faces3) opts.extraHeads = () => sideFaces(o.t || 0, o.heads ?? 1, opts, c);
   if (c.tenHeads) opts.extraHeads = () => tenHeads(o.t || 0, o.heads ?? 1, opts);
   person(opts, c);
 }
@@ -372,5 +386,234 @@ export function chariotFront(x, y, s = 1, t = 0) {
   for (let k = -2; k <= 2; k++) circ(k * 110, 60, 26, k % 2 ? P.red : '#3FA7D6');
   poly([[330, -40], [420, -110], [440, -80], [360, 20]], P.goldDark);   // swan prow
   circ(430, -120, 30, P.gold); poly([[455, -125], [500, -112], [455, -105]], P.red);
+  ctx.restore();
+}
+
+// =====================================================================================================
+// EPISODES 1-3 CAST: sages, gods, kings, queens, princes, devas, fire being (all via hero(K.X, {...}))
+// =====================================================================================================
+const WHITE = '#F1EADB', WHITE_D = '#D6CBB2';
+// Elderly sage of the first poem: white robe, ochre stole, long white beard (SAGE is saffron and dark-skinned)
+export const VALMIKI = { skin: '#C98F66', shade: '#AB7350', lower: WHITE, lowerDark: WHITE_D, robe: true, top: WHITE, stole: '#D9A441', stoleDark: '#B3802A', hair: 'jata', hairCol: '#D8D3C8', beads: '#8A5A2B', beard: '#F2EFE8', brow: '#F2EFE8', tilak: true, rudraksha: true, belt: '#B3802A', plainBelt: true };
+// Narada: pale blue-white robe, yellow stole, black jata and short dark beard, white tilak; carries a veena
+export const NARADA = { skin: '#E2B48C', shade: '#C5946B', lower: '#E4EEF4', lowerDark: '#B3C4D0', robe: true, top: '#E4EEF4', stole: P.yellow, stoleDark: P.yellowDark, hair: 'jata', hairCol: '#2A1E1C', beads: '#8A5A2B', beard: '#3A2E2A', brow: '#2A1E1C', tilak: true, rudraksha: true, belt: P.yellowDark, plainBelt: true, bangles: true };
+// Hunter (nishada): bare chest, brown dhoti, red head-band with feather, quiver, thick moustache
+export const HUNTER = { skin: '#8A5A3C', shade: '#6E4630', lower: '#6B4A2A', lowerDark: '#4E3420', border: '#3A2A1C', hair: 'short', hairCol: '#1E1416', mustache: '#1E1416', band: '#B8323E', belt: '#4A3220', plainBelt: true, armband: true, quiver: true };
+// Brahma the creator: red-gold skin, white beard, small crown, three extra faces fanned out (not four), rudraksha
+export const BRAHMA = { skin: '#E0894A', shade: '#C26F36', lower: WHITE, lowerDark: WHITE_D, border: P.gold, stole: '#E8742C', stoleDark: '#BF5A1C', hair: 'hcrown', hairCol: '#EDEAE4', beard: '#F2EFE8', brow: '#EDEAE4', earring: true, necklace: true, armband: true, bangles: true, rudraksha: true, faces3: true };
+// Vishnu: deep blue, tall crown, yellow lower cloth, vaishnava tilak, four arms (conch + discus raised)
+export const VISHNU = { skin: '#3567C9', shade: '#2A52A4', lower: '#F2C230', lowerDark: '#C9961A', border: P.red, stole: '#F2C230', stoleDark: '#C9961A', hair: 'crown', tilak: true, earring: true, necklace: true, armband: true, bangles: true, anklet: true, fourArms: true };
+// King Dasharatha: older, crown, grey beard and moustache, deep red dhoti with gold border, gold stole
+export const DASHARATHA = { skin: '#D49C74', shade: '#B8805C', lower: '#9E2A2B', lowerDark: '#751C1F', border: P.gold, stole: P.gold, stoleDark: P.goldDark, hair: 'crown', hairCol: '#B8B4AC', beard: '#CFCBC3', mustache: '#CFCBC3', brow: '#CFCBC3', tilak: true, earring: true, necklace: true, armband: true, bangles: true, anklet: true };
+// Three queens (SITA body, tiara, own saree colours)
+const QUEEN = { ...SITA, hair: 'tiara', tilak: false, bindi: true };
+export const KAUSALYA = { ...QUEEN, skin: '#EBBE96', shade: '#D0A07A', saree: '#E8A12E', sareeDark: '#B87A1C', blouse: '#8E2230' };
+export const SUMITRA = { ...QUEEN, skin: '#E6B48A', shade: '#C99670', saree: '#2B7BA8', sareeDark: '#1E5A80', blouse: '#F2D28A' };
+export const KAIKEYI = { ...QUEEN, skin: '#E9BB92', shade: '#CD9C74', saree: '#9B2C6E', sareeDark: '#701E50', blouse: '#2F6E5A' };
+// Vishwamitra: fierce sage, dark beard and brows, burnt-saffron robe
+export const VISHWAMITRA = { skin: '#A9744C', shade: '#8C5D3B', lower: '#C9561C', lowerDark: '#9C3E10', robe: true, top: '#C9561C', stole: '#7A2A10', stoleDark: '#5A1E0C', hair: 'jata', hairCol: '#1E1416', beads: '#5A2A18', beard: '#2A2020', brow: '#1E1416', tripundra: true, rudraksha: true, belt: '#5A1E0C', plainBelt: true };
+// Rishyashringa: young sage, no beard, cream robe, green stole, small deer-horn on his head
+export const RISHYASHRINGA = { skin: '#E4B48C', shade: '#C99870', lower: '#F1E6C8', lowerDark: '#D2C49A', robe: true, top: '#F1E6C8', stole: '#4E9A6A', stoleDark: '#35774E', hair: 'jata', hairCol: '#1E1416', beads: '#5A2A18', horn: true, tripundra: true, rudraksha: true, bangles: true, belt: '#35774E', plainBelt: true };
+// The four princes (drawn with {kid: 1} at s ~0.55): small crowns instead of exile jata
+export const PRINCE_RAM = { ...RAM, hair: 'hcrown', quiver: false };
+export const PRINCE_LAKSHMAN = { ...LAKSHMAN, hair: 'hcrown', quiver: false };
+export const BHARAT = { skin: '#DCA97E', shade: '#BF8C62', lower: '#2F8A5A', lowerDark: '#1F6A42', border: P.gold, stole: P.red, stoleDark: '#931E2C', hair: 'hcrown', tilak: true, earring: true, necklace: true, armband: true, bangles: true, anklet: true };
+export const SHATRUGHNA = { skin: '#E8BC92', shade: '#CB9E74', lower: '#7A3A9A', lowerDark: '#582A70', border: P.gold, stole: P.yellow, stoleDark: P.yellowDark, hair: 'hcrown', tilak: true, earring: true, necklace: true, armband: true, bangles: true, anklet: true };
+// Devas: generic crowned gods in varied colours (Indra, Agni, Varuna, Vayu, Kubera)
+const DEVA = { hair: 'crown', earring: true, necklace: true, armband: true, bangles: true, border: P.gold, tilak: true };
+export const INDRA = { ...DEVA, skin: '#E3B08A', shade: '#C7926C', lower: '#7A3A9A', lowerDark: '#582A70', stole: '#2F8FC0', stoleDark: '#206890' };
+export const AGNI = { ...DEVA, skin: '#E4663A', shade: '#C24A22', lower: '#F2B632', lowerDark: '#C9961A', stole: P.red, stoleDark: '#931E2C' };
+export const VARUNA = { ...DEVA, skin: '#4FA8B8', shade: '#3A8898', lower: '#2B6A9A', lowerDark: '#1E4E74', stole: '#F4EDE0', stoleDark: '#C9C2B5' };
+export const VAYU = { ...DEVA, skin: '#9FB4C8', shade: '#8097AE', lower: '#E9F0F4', lowerDark: '#B3C4D0', stole: '#6FBF9A', stoleDark: '#4A9A78' };
+export const KUBERA = { ...DEVA, skin: '#D8B060', shade: '#BA9244', lower: '#2F8A5A', lowerDark: '#1F6A42', stole: P.gold, stoleDark: P.goldDark };
+export const DEVAS = [INDRA, AGNI, VARUNA, VAYU, KUBERA];
+// Fire being (Agni's blazing messenger from the sacrificial fire): glowing orange body, flame crown; use fireBeing()
+export const FIRE_BEING = { skin: '#FF9A2E', shade: '#E8691A', lower: '#FF6A22', lowerDark: '#D9480F', border: '#FFE08A', stole: '#FFD43B', stoleDark: '#FF9A2E', hair: 'crown', earring: true, necklace: true, armband: true, bangles: true, anklet: true, mustache: '#B83A10' };
+
+/** Brahma's three extra faces: two on the left, one on the right, slightly smaller, behind the main face */
+function sideFaces(t, k, o, c) {
+  ctx.save(); ctx.globalAlpha = clamp(k * 1.5);
+  const spec = [[-1, 112, 0.92], [1, 112, 0.92], [-1, 205, 0.78]];
+  for (const [sd, dx, sc] of spec) {
+    const r = 62 * sc;
+    head({ eyes: 'n', mouth: 'flat', brow: 0, look: sd * 0.8 }, c, sd * dx * k, -428 + 14 + Math.sin(t * 2 + dx) * 2, r);
+  }
+  ctx.restore();
+  head({ eyes: o.eyes || 'n', mouth: o.mouth || 'smile', brow: o.brow || 0, look: o.look || 0 }, c, 0, -428, 64);
+}
+
+/** Group of devas (gods) in a row, hands folded or raised; k scales the gaps. x = centre, y = ground line. */
+export function devaRow(x, y, s, t, o = {}) {
+  const n = o.n ?? 5, gap = o.gap ?? 210 * s;
+  for (let i = 0; i < n; i++) {
+    const c = DEVAS[i % DEVAS.length], dx = (i - (n - 1) / 2) * gap, up = o.raise ? armMix(ARM.up, [2.1, 0.7], 0.5 + 0.5 * Math.sin(t * 3 + i)) : ARM.chest;
+    hero(c, { x: x + dx, y: y - FEET * s - (i % 2 ? 24 : 0), s: s * (i % 2 ? 0.94 : 1), t: t + i, armR: up, armL: mirror(up), eyes: o.eyes || 'sad', mouth: o.mouth || 'frown', look: o.look ?? (dx < 0 ? 0.5 : -0.5), brow: o.brow ?? 0.6 });
+  }
+}
+
+// ---------- new props ----------
+export function veena(x, y, rot = 0, s = 1) {   // x, y = where the left hand grips the neck; held upright
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  seg2(0, -300, 0, 230, 22, P.ink); seg2(0, -300, 0, 230, 14, '#8A5A2B');
+  ellp(0, 230, 78, 64, '#B8742F', 0, true); ellp(0, 230, 30, 24, '#6B3E1A'); ellp(0, -250, 56, 46, '#B8742F', 0, true);
+  poly([[-16, -300], [16, -300], [10, -350], [-16, -370], [-34, -350], [-18, -330]], P.goldDark);   // scroll end
+  for (const px of [-10, 10]) seg2(px, -230, px, 150, 2.5, '#F4EDE0');
+  seg2(0, -230, 0, 150, 2.5, '#F4EDE0');
+  for (let k = 0; k < 5; k++) seg2(-14, -230 + k * 60, 14, -230 + k * 60, 5, P.gold);   // frets
+  circ(0, 150, 10, P.gold);
+  ctx.restore();
+}
+export function lotus(x, y, s = 1, rot = 0, open = 1) {   // base of the flower at x, y
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  const petal = (a, len, col) => { ctx.save(); ctx.rotate(a * open); poly([[0, 0], [-30, -len * 0.45], [0, -len], [30, -len * 0.45]], col); seg2(0, -8, 0, -len * 0.7, 3, '#F9B5C8'); ctx.restore(); };
+  for (const a of [-1.15, 1.15]) petal(a, 120, '#E8789C');
+  for (const a of [-0.7, 0.7]) petal(a, 140, '#F08FAE');
+  for (const a of [-0.3, 0.3]) petal(a, 150, '#F6A6BF');
+  petal(0, 160, '#FBC3D3');
+  poly([[-26, 4], [26, 4], [14, 22], [-14, 22]], '#4E9A6A');
+  ctx.restore();
+}
+export function conch(x, y, rot = 0, s = 1) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  poly([[-70, 20], [-30, -50], [40, -70], [90, -20], [60, 50], [-10, 62]], '#F7EFE0');
+  poly([[40, -70], [100, -110], [92, -40], [90, -20]], '#EBDDC4');   // spire
+  poly([[-70, 20], [-100, 36], [-92, 8]], '#EBDDC4');
+  ctx.beginPath(); ctx.moveTo(-20, 52); ctx.quadraticCurveTo(10, 10, -30, -34); ctx.moveTo(10, 48); ctx.quadraticCurveTo(40, 0, 10, -52); ctx.moveTo(44, 38); ctx.quadraticCurveTo(66, -4, 52, -44); ctx.lineWidth = 4; ctx.strokeStyle = '#C9B48A'; ctx.stroke();
+  ellp(-76, 16, 14, 22, '#E8789C', -0.3, true);
+  ctx.restore();
+}
+export function discus(x, y, s = 1, t = 0, aura = 1) {   // Sudarshana chakra, spinning
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  if (aura) glow(0, 0, 150, '#FFE08A', 0.45 * aura);
+  ctx.rotate(t * 5);
+  circ(0, 0, 92, P.gold, true); circ(0, 0, 70, P.goldDark); circ(0, 0, 58, '#FFF1B8');
+  for (let k = 0; k < 12; k++) { ctx.save(); ctx.rotate(k * TAU / 12); poly([[-9, -88], [9, -88], [0, -122]], P.gold); ctx.restore(); }
+  for (let k = 0; k < 6; k++) { ctx.save(); ctx.rotate(k * TAU / 6); seg2(0, 0, 0, -58, 5, P.goldDark); ctx.restore(); }
+  circ(0, 0, 16, P.red, true);
+  ctx.restore();
+}
+/** golden pot of payasam (sacred sweet rice), with a lid; glow 0..1 adds a halo and steam */
+export function pot(x, y, s = 1, glowA = 0, t = 0) {   // base centre at x, y
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  if (glowA > 0) glow(0, -90, 230, '#FFE08A', 0.55 * glowA);
+  ellp(0, -92, 98, 90, P.gold, 0, true);
+  ellp(-34, -118, 22, 44, P.goldLight, 0.3);
+  poly([[-58, -2], [58, -2], [46, 12], [-46, 12]], P.goldDark);
+  poly([[-48, -168], [48, -168], [40, -196], [-40, -196]], P.goldDark);
+  ellp(0, -204, 62, 18, P.gold, 0, true);
+  circ(0, -232, 16, P.goldLight, true);
+  seg2(-70, -120, 70, -120, 6, P.goldDark);
+  for (let k = -2; k <= 2; k++) circ(k * 28, -120, 7, k % 2 ? P.red : '#2F8FC0');
+  if (glowA > 0.2) for (let k = 0; k < 3; k++) { const ph = (t * 0.7 + k / 3) % 1; ctx.globalAlpha = (1 - ph) * 0.5 * glowA; ellp((k - 1) * 40 + Math.sin(t * 3 + k) * 10, -250 - ph * 180, 20 + ph * 24, 28 + ph * 20, '#FFF8E0'); ctx.globalAlpha = 1; }
+  ctx.restore();
+}
+/** one swaddled baby: bundle (cloth colour col) with a small face and tuft; base centre at x, y */
+export function baby(x, y, s = 1, col = '#E8742C', skin = '#E8BC92', t = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(Math.sin(t * 2) * 0.02);
+  ellp(0, -50, 62, 84, col, 0, true);
+  poly([[-58, -70], [58, -70], [54, -50], [-54, -50]], P.gold);
+  for (let k = 0; k < 3; k++) seg2(-40, -30 + k * 18, 40, -42 + k * 18, 4, 'rgba(0,0,0,0.18)');
+  circ(0, -150, 44, skin, true);
+  ctx.beginPath(); ctx.arc(0, -158, 44, Math.PI * 1.1, Math.PI * 1.9); ctx.lineWidth = 12; ctx.strokeStyle = P.hair; ctx.stroke();
+  arcS(-16, -148, 8, 0.15 * Math.PI, 0.85 * Math.PI, 4, P.ink); arcS(16, -148, 8, 0.15 * Math.PI, 0.85 * Math.PI, 4, P.ink);
+  arcS(0, -128, 9, 0.2 * Math.PI, 0.8 * Math.PI, 3, P.lip);
+  circ(-26, -134, 7, 'rgba(229,90,110,0.35)'); circ(26, -134, 7, 'rgba(229,90,110,0.35)');
+  ctx.restore();
+}
+/** wooden cradle (palna) with up to four swaddled babies; rock = angle (rad) */
+export function cradle(x, y, s = 1, t = 0, kids = null) {   // base centre at x, y
+  const babies = kids || [['#2F6EC4', '#4E7FC0'], ['#E8742C', '#E6B48A'], ['#2F8A5A', '#DCA97E'], ['#7A3A9A', '#E8BC92']];
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(Math.sin(t * 2.2) * 0.04);
+  for (const sd of [-1, 1]) { poly([[sd * 330 - 14, -300], [sd * 330 + 14, -300], [sd * 370 + 10, 0], [sd * 370 - 10, 0]], '#8A5A2B'); circ(sd * 330, -310, 16, P.gold, true); }
+  seg2(-330, -304, 330, -304, 16, '#8A5A2B');
+  babies.forEach(([col, skin], i) => baby(-225 + i * 150, -100, 0.82, col, skin, t + i));
+  poly([[-340, -170], [340, -170], [290, -40], [-290, -40]], '#B8742F');
+  poly([[-340, -170], [340, -170], [336, -140], [-336, -140]], P.goldDark);
+  for (let k = -5; k <= 5; k++) circ(k * 58, -155, 8, k % 2 ? P.red : P.goldLight);
+  poly([[-290, -40], [290, -40], [260, 24], [-260, 24]], '#8A5A2B');
+  ctx.restore();
+}
+
+// ---------- new creatures ----------
+/** krauncha (crane) in side view facing right. o: { flip, pose:'stand'|'fly', flap:0..1, fall:0..1, t, call } */
+export function crane(x, y, s = 1, o = {}) {   // x, y = centre of the body
+  const { flip = false, pose = 'stand', flap = 0, fall = 0, t = 0 } = o;
+  const white = '#FBF8F2', shade = '#DAD4C8', dark = '#2A2A30';
+  ctx.save(); ctx.translate(x, y); ctx.scale(flip ? -s : s, s); ctx.rotate(fall * 1.35);
+  const fly = pose === 'fly', bob = pose === 'stand' ? Math.sin(t * 5) * 4 * (flap + 0.2) : 0;
+  ctx.translate(0, bob);
+  // legs
+  if (fly) { seg2(-20, 50, -150, 80, 9, dark); seg2(-30, 56, -165, 100, 9, dark); }
+  else for (const [lx, d] of [[-14, 0], [22, 1]]) { const kx = lx + (d ? 12 : -8), spread = fall * 90; path3([lx, 50], [kx, 120], [lx + (d ? 20 + spread : -18 - spread), 190 - fall * 40], 9, dark); seg2(lx + (d ? 20 + spread : -18 - spread), 190 - fall * 40, lx + (d ? 42 + spread : -40 - spread), 194 - fall * 40, 8, dark); }
+  // far wing
+  const wing = (a, col) => { ctx.save(); ctx.translate(-8, -26); ctx.rotate(a); poly([[0, 0], [-50, -50], [-220, -60], [-330, -20], [-250, 10], [-285, 36], [-180, 38], [-60, 28]], col); poly([[-250, -4], [-330, -20], [-285, 36], [-250, 20]], dark, false); ctx.restore(); };
+  const spread = fly ? 1 : flap;
+  const wa = fall > 0 ? lerp(-0.6, 1.5, fall) : lerp(-1.35, 0.55, flap) * (fly ? 1 : 1);
+  if (spread > 0.04 || fall > 0) wing(wa * 0.9, shade);
+  // tail + body
+  poly([[-100, -10], [-190, 10], [-176, 46], [-90, 40]], dark);
+  ellp(0, 6, 112, 58, white, 0, true);
+  if (spread <= 0.04 && fall === 0) { poly([[-70, -4], [40, -8], [-10, 30], [-110, 24]], shade); poly([[-110, 24], [-170, 14], [-80, 40]], dark, false); }
+  // neck + head
+  ctx.beginPath(); ctx.moveTo(70, -20); ctx.bezierCurveTo(130, -60, 70, -130, 96, -190); ctx.lineWidth = 34; ctx.strokeStyle = P.ink; ctx.lineCap = 'round'; ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(70, -20); ctx.bezierCurveTo(130, -60, 70, -130, 96, -190); ctx.lineWidth = 26; ctx.strokeStyle = white; ctx.stroke();
+  ellp(104, -204, 34, 27, white, 0, true); ellp(96, -226, 22, 9, P.red, 0.1);
+  poly([[128, -214], [232, -196], [128, -190]], '#E8A33A');
+  circ(112, -208, 6, P.ink); circ(114, -210, 2, P.white);
+  if (o.call) { seg2(128, -200, 232, -196, 3, '#B8742F'); }
+  if (spread > 0.04 || fall > 0) wing(wa, white);
+  ctx.restore();
+}
+
+/** Shesha, the serpent bed: stacked silver coils with a five-hooded cobra rising on the left. width ~940 at s=1, base at y */
+export function shesha(x, y, s = 1, t = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  const cols = ['#E8EEF4', '#C8D4E4'];
+  for (let i = 0; i < 3; i++) { const w = 960 - i * 60, yy = -i * 62; rrp(-w / 2, yy - 70, w, 70, 35, cols[i % 2]); for (let k = 0; k < 14; k++) arcS(-w / 2 + 50 + k * ((w - 100) / 13), yy - 35, 20, 0.1 * Math.PI, 0.9 * Math.PI, 3, '#9FB0C8'); }
+  // five cobra hoods fanned out on the left: flared hood, spectacle mark, small face with red eyes
+  const hx = -420, hy = -150;
+  for (let i = 0; i < 5; i++) {
+    const a = (i - 2) * 0.46, sw = Math.sin(t * 1.6 + i) * 0.03, col = i % 2 ? '#C8D4E4' : '#E8EEF4';
+    ctx.save(); ctx.translate(hx, hy); ctx.rotate(a + sw);
+    poly([[-22, 40], [22, 40], [18, -120], [-18, -120]], col);
+    ctx.beginPath(); ctx.moveTo(0, -110); ctx.bezierCurveTo(-110, -150, -90, -300, 0, -300); ctx.bezierCurveTo(90, -300, 110, -150, 0, -110); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); ink();
+    arcS(-20, -215, 20, Math.PI * 0.9, Math.PI * 2.1, 5, '#7F93B3'); arcS(20, -215, 20, Math.PI * 0.9, Math.PI * 2.1, 5, '#7F93B3');
+    ellp(0, -150, 32, 38, col, 0, true); circ(-13, -156, 6, P.red); circ(13, -156, 6, P.red); circ(-13, -156, 2.4, P.ink); circ(13, -156, 2.4, P.ink);
+    ctx.restore();
+  }
+  ctx.restore();
+}
+function rrp(x, y, w, h, r, fill) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); ctx.fillStyle = fill; ctx.fill(); ink(); }
+
+/** Vishnu reclining on Shesha in the milky ocean (composite). x, y = middle of the coil's base. */
+export function vishnuOnShesha(x, y, s = 1, t = 0, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  shesha(0, 0, 1, t);
+  ctx.save(); ctx.translate(40, -215 + Math.sin(t * 1.4) * 4); ctx.rotate(-Math.PI / 2);
+  hero({ ...VISHNU, fourArms: false }, { x: 0, y: 0, s: 0.82, t, headTilt: Math.PI / 2 * 0.92, armR: [0.15, 0.1], armL: [-0.2, -0.1], eyes: o.eyes || 'closed', mouth: o.mouth || 'smile', look: 0, noQuiver: true });
+  ctx.restore();
+  conch(-300, -150, 0.3, 0.55); discus(-120, -135, 0.35, t);   // his conch and discus resting on the coil
+  ctx.restore();
+}
+
+/** a fiery messenger rising from the sacrificial fire: glow + flame tongues around a body (hero FIRE_BEING). */
+export function fireBeing(x, y, s = 1, t = 0, o = {}) {   // y = feet ground line
+  const k = o.k ?? 1;
+  glow(x, y - 260 * s, 420 * s * k, '#FF9A2E', 0.55);
+  glow(x, y - 300 * s, 240 * s * k, '#FFE08A', 0.5);
+  flames(x, y - 40 * s, 360 * s, 520 * s * k, t, 0.8);
+  hero(FIRE_BEING, { x, y: y - FEET * s, s, t, armR: o.armR || [1.2, 0.5], armL: o.armL || [-0.4, -0.3], holdR: o.pot === false ? null : (hx, hy) => pot(hx, hy + 90, 0.55, 1, t), eyes: 'n', mouth: 'smile', look: 0.2, ...(o.hero || {}) });
+  flames(x, y - 30 * s, 300 * s, 240 * s * k, t + 1.3, 0.55);
+}
+/** havan kund: stepped brick fire altar with logs and roaring flames. k 0..1 = fire strength. Base centre at x, y. */
+export function havan(x, y, s = 1, t = 0, k = 1) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  glow(0, -150, 420 * (0.5 + k * 0.6), '#FF8A2A', 0.4 * k);
+  poly([[-300, 0], [300, 0], [250, -70], [-250, -70]], '#B5553A');
+  poly([[-250, -70], [250, -70], [210, -130], [-210, -130]], '#C9694A');
+  for (let i = 0; i < 6; i++) seg2(-270 + i * 108, -2, -222 + i * 90, -68, 3, '#8E3E28');
+  poly([[-210, -130], [210, -130], [190, -150], [-190, -150]], '#3A1E14');
+  for (const a of [-0.35, 0.35, 0]) { ctx.save(); ctx.translate(0, -146); ctx.rotate(a); seg2(-150, 0, 150, 0, 26, '#4A2A18'); seg2(-150, 0, 150, 0, 14, '#6B4226'); ctx.restore(); }
+  if (k > 0) { flames(0, -140, 330, 520 * k, t, 1); flames(-60, -140, 200, 300 * k, t + 2, 0.8); flames(70, -140, 200, 340 * k, t + 4, 0.8); }
   ctx.restore();
 }

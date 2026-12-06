@@ -4,7 +4,14 @@
 //   sky(t, o)         open sky above the land, clouds drift (o.scroll, o.mood: 'sunset'|'storm')
 //   lanka(t, o)       golden city across the sea at dusk
 //   redSky(t)         the villain's reveal backdrop (rays)
+//   hermitage(t, o)   Tamasa riverbank + Valmiki's ashram (o.mood 'day'|'dawn'|'dusk', o.hut false hides the hut)
+//   heaven(t, o)      golden clouds and a shining palace; cloud floor at y 1250
+//   milkOcean(t, o)   ocean of milk under a starry cosmic sky (Vishnu on Shesha goes here)
+//   ayodhyaCourt(t, o) throne hall interior (o.throne false hides the throne). Floor at y 1130+
+//   yajnaShala(t, o)  sacred fire ritual hall (o.glow 0..1 warm firelight). Floor at y 1150+
+//   palaceChamber(t, o) queens' chamber (o.night true = moonlit)
 import { ctx, W, H, TAU, lerp, clamp, rnd } from '../core/lib.js';
+import { glow } from './fx.js';
 
 const X0 = -320, X1 = W + 320, Y0 = -320, Y1 = H + 320;
 function band(y0, y1, c) { ctx.fillStyle = c; ctx.fillRect(X0, y0, X1 - X0, y1 - y0); }
@@ -15,6 +22,7 @@ function ellp(x, y, rx, ry, fill) { ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0
 const MOODS = {
   day: { sky: ['#9ED8F0', '#BCE5F2', '#DCF1EC'], hill: '#7FBF8A', hill2: '#5FA672', ground: '#6DB36A', ground2: '#5A9E58', river: '#4FA9D9', tree: ['#3E8E5A', '#2F7A4B', '#4FA36A'], trunk: '#7A4E2C', sun: '#FFE08A' },
   dusk: { sky: ['#F49A62', '#F7B877', '#FAD7A0'], hill: '#9A7FA6', hill2: '#7A6290', ground: '#6E8F55', ground2: '#5B7A46', river: '#D98A6A', tree: ['#3D6B4A', '#2E5A3E', '#4A7A55'], trunk: '#5E3A22', sun: '#FFD36B' },
+  dawn: { sky: ['#F2A6A0', '#F8C8A8', '#FDE9C4'], hill: '#B49AB8', hill2: '#9680A8', ground: '#7DB56E', ground2: '#68A05C', river: '#E6A8A0', tree: ['#4A8E5A', '#3A7A4B', '#5AA36A'], trunk: '#6A4428', sun: '#FFF0B0' },
   dark: { sky: ['#2A1B3D', '#3D2450', '#5A2E5A'], hill: '#3A2A4A', hill2: '#2E2140', ground: '#2F3B33', ground2: '#26302A', river: '#3A4C78', tree: ['#1F3A2C', '#183024', '#264634'], trunk: '#2E1F18', sun: '#E64F6A' },
 };
 
@@ -156,4 +164,137 @@ export function ashokVatika(t, o = {}) {
   ctx.restore();
   band(1260, Y1, '#1F2C26');
   for (const x of [140, 940]) { ctx.fillStyle = '#6B4A2A'; ctx.fillRect(x - 8, 1000, 16, 260); const f = 1 + Math.sin(t * 9 + x) * 0.12; ctx.save(); ctx.globalAlpha = 0.3; circ(x, 990, 70 * f, '#FFB84D'); ctx.restore(); poly([[x - 12, 1000], [x + 12, 1000], [x, 960 - 10 * f]], '#FFD36B', false); }
+}
+
+/** Hermitage on the Tamasa riverbank (Valmiki's ashram): river across the middle, reeds, trees, leaf hut. Bank at y 1120+. */
+export function hermitage(t, o = {}) {
+  const m = MOODS[o.mood || 'day'], hz = 860;
+  skyBands(m, hz);
+  circ(o.sunX ?? 240, o.sunY ?? 380, 100, m.sun); circ(o.sunX ?? 240, o.sunY ?? 380, 150, m.sun + '33');
+  clouds(t, 170, 0, '#FFFFFF', 0.8, 4);
+  poly([[X0, hz], [140, 700], [420, 800], [700, 690], [1000, 790], [X1, 730], [X1, hz + 40], [X0, hz + 40]], m.hill);
+  poly([[X0, hz + 30], [260, 800], [620, 860], [900, 800], [X1, 850], [X1, hz + 70], [X0, hz + 70]], m.hill2);
+  band(hz + 40, 1130, m.ground2);
+  tree(930, hz + 70, 0.55, m.tree, m.trunk); tree(780, hz + 60, 0.4, m.tree, m.trunk, 1);
+  band(hz + 90, 1140, m.river);   // the Tamasa
+  ctx.fillStyle = 'rgba(255,255,255,0.4)';
+  for (let i = 0; i < 12; i++) { const x = ((i * 190 + t * (30 + (i % 3) * 14)) % 1500) - 200; ctx.fillRect(x, hz + 125 + (i % 5) * 38, 110 + (i % 3) * 40, 6); }
+  band(1130, Y1, m.ground); band(1330, Y1, m.ground2);
+  poly([[X0, 1130], [300, 1100], [620, 1125], [X1, 1105], [X1, 1140], [X0, 1140]], m.ground);
+  if (o.hut !== false) {
+    hut(o.hutX ?? 800, 1180, o.hutS ?? 0.62, m);
+  }
+  tree(-30, 1170, 1.25, m.tree, m.trunk); tree(o.hut === false ? 1100 : 1120, 1160, 1.1, m.tree, m.trunk, 1);
+  // reeds and a few lotuses on the river
+  for (let i = 0; i < 16; i++) { const x = rnd(i + 20) * 1500 - 200, y = 1100 + rnd(i + 3) * 60, sw = Math.sin(t * 1.8 + i) * 8; ctx.strokeStyle = '#3E7A48'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + sw, y - 60, x + sw * 2 + 6, y - 120 - rnd(i) * 50); ctx.stroke(); if (i % 3 === 0) { ctx.fillStyle = '#7A4E2C'; ctx.fillRect(x + sw * 2 + 2, y - 150 - rnd(i) * 50, 9, 40); } }
+  for (let i = 0; i < 5; i++) { const x = 120 + i * 220 + Math.sin(t + i) * 10, y = 980 + (i % 3) * 36; ellp(x, y, 46, 12, '#4E9A6A'); ellp(x + 6, y - 10, 12, 16, '#F08FAE'); }
+  for (let i = 0; i < 14; i++) { const x = rnd(i + 40) * 1300 - 100, y = 1210 + rnd(i + 2) * 500; poly([[x - 20, y], [x - 6, y - 40], [x, y], [x + 8, y - 46], [x + 20, y]], m.ground2); if (i % 4 === 0) circ(x, y - 46, 8, '#FFFFFF'); }
+}
+
+/** Heaven (Devaloka): deep-blue to gold sky, rays, a shining golden palace on clouds. Cloud floor at y 1250. */
+export function heaven(t, o = {}) {
+  const g = ctx.createLinearGradient(0, Y0, 0, 1300); g.addColorStop(0, '#3A3C94'); g.addColorStop(0.45, '#8A6AC8'); g.addColorStop(0.8, '#F6B66B'); g.addColorStop(1, '#FFE2A0');
+  ctx.fillStyle = g; ctx.fillRect(X0, Y0, X1 - X0, 1300 - Y0);
+  ctx.save(); ctx.translate(540, 760); ctx.rotate(t * 0.04); ctx.globalAlpha = 0.14;
+  for (let i = 0; i < 14; i++) { ctx.rotate(TAU / 14); poly([[0, 0], [-60, -1600], [60, -1600]], '#FFF1B8'); }
+  ctx.restore();
+  for (let i = 0; i < 40; i++) circ(rnd(i) * 1080, rnd(i + 3) * 700, 2 + rnd(i + 6) * 3, '#FFF8E0');
+  // golden palace
+  const px = o.palaceX ?? 540;
+  ctx.save(); ctx.translate(px, 1060);
+  const tw = (x, h, w, c) => { poly([[x - w, 0], [x + w, 0], [x + w * 0.85, -h], [x - w * 0.85, -h]], c); ctx.beginPath(); ctx.arc(x, -h, w * 0.85, Math.PI, 0); ctx.fillStyle = '#FFD25A'; ctx.fill(); poly([[x - 6, -h - w * 0.85], [x + 6, -h - w * 0.85], [x, -h - w * 0.85 - 50]], '#FFE08A'); };
+  tw(-300, 300, 70, '#F2B632'); tw(300, 300, 70, '#F2B632'); tw(-160, 420, 80, '#E8A524'); tw(160, 420, 80, '#E8A524'); tw(0, 560, 110, '#F7C54A');
+  poly([[-420, 0], [420, 0], [420, -120], [-420, -120]], '#E0A12A');
+  for (let k = -3; k <= 3; k++) { ctx.fillStyle = '#FFF1B8'; ctx.fillRect(k * 110 - 20, -110, 40, 110); ctx.beginPath(); ctx.arc(k * 110, -110, 20, Math.PI, 0); ctx.fill(); }
+  glow(0, -300, 520, '#FFF1B8', 0.35);
+  ctx.restore();
+  clouds(t, 880, 0, '#FFE8B0', 0.9, 6); clouds(t * 1.3, 1040, 200, '#FFFFFF', 0.95, 6);
+  // cloud floor
+  band(1250, Y1, '#FFF4DC');
+  for (let i = 0; i < 9; i++) { const x = i * 160 - 120 + Math.sin(t * 0.6 + i) * 14; ellp(x, 1250, 130, 46, '#FFFFFF'); ellp(x + 70, 1236, 90, 38, '#FFF8E8'); }
+  band(1290, Y1, '#F6E4BE'); band(1420, Y1, '#EBCF98');
+  ctx.save(); ctx.globalAlpha = 0.18; for (let i = 0; i < 10; i++) { const x = ((i * 170 + t * 30) % 1500) - 200; ctx.fillStyle = '#FFFFFF'; ctx.fillRect(x, 1330 + (i % 4) * 70, 160, 10); } ctx.restore();
+}
+
+/** Ocean of milk (Kshira Sagara): starry cosmic sky, pale milky sea, mist. Horizon at y 900. */
+export function milkOcean(t, o = {}) {
+  const g = ctx.createLinearGradient(0, Y0, 0, 900); g.addColorStop(0, '#120F3A'); g.addColorStop(0.6, '#2E2C86'); g.addColorStop(1, '#7B86DC');
+  ctx.fillStyle = g; ctx.fillRect(X0, Y0, X1 - X0, 900 - Y0);
+  for (let i = 0; i < 60; i++) circ(rnd(i) * 1100 - 10, rnd(i + 3) * 880, 1.5 + rnd(i + 6) * 3 * (0.7 + 0.3 * Math.sin(t * 3 + i)), '#FFF8E8');
+  circ(o.moonX ?? 800, 330, 120, '#F4F1FF'); circ((o.moonX ?? 800) - 30, 300, 100, '#FFFFFF'); circ(o.moonX ?? 800, 330, 220, 'rgba(244,241,255,0.12)');
+  const sea = ctx.createLinearGradient(0, 900, 0, Y1); sea.addColorStop(0, '#E6EEFF'); sea.addColorStop(0.5, '#C4D6F6'); sea.addColorStop(1, '#9DB6E8');
+  ctx.fillStyle = sea; ctx.fillRect(X0, 900, X1 - X0, Y1 - 900);
+  ctx.strokeStyle = 'rgba(255,255,255,0.75)'; ctx.lineWidth = 6; ctx.lineCap = 'round';
+  for (let i = 0; i < 18; i++) { const y = 940 + i * 46, x = ((i * 230 + t * (24 + i * 2)) % 1500) - 200, w = 90 + (i % 4) * 40; ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + w / 2, y - 14, x + w, y); ctx.stroke(); }
+  ctx.save(); ctx.globalAlpha = 0.35; for (let i = 0; i < 6; i++) { const x = ((i * 260 - t * 16) % 1500 + 1500) % 1500 - 200; ellp(x, 900, 240, 50, '#FFFFFF'); } ctx.restore();
+}
+
+/** Ayodhya's throne hall (interior): arched back wall, pillars, red carpet, golden throne. Floor from y 1130. */
+export function ayodhyaCourt(t, o = {}) {
+  band(Y0, 1130, '#E9D2A4'); band(Y0, 160, '#7A1E2A');
+  // arches showing sky
+  for (let k = 0; k < 3; k++) { const x = 180 + k * 360; ctx.beginPath(); ctx.moveTo(x - 130, 1000); ctx.lineTo(x - 130, 560); ctx.arc(x, 560, 130, Math.PI, 0); ctx.lineTo(x + 130, 1000); ctx.closePath(); ctx.fillStyle = '#9ED8F0'; ctx.fill(); ctx.lineWidth = 16; ctx.strokeStyle = '#C98E1B'; ctx.stroke(); poly([[x - 130, 1000], [x + 130, 1000], [x + 130, 1130], [x - 130, 1130]], '#D9B98A'); }
+  clouds(t, 450, 0, '#FFFFFF', 0.7, 3);
+  band(1130, Y1, '#F2E4C8');
+  for (let r = 0; r < 4; r++) for (let c = -2; c < 12; c++) { const y0 = 1130 + r * r * 28 + r * 36, hh = 56 + r * 24; if ((c + r) % 2) { ctx.fillStyle = '#D9C29A'; ctx.fillRect(c * 120 - r * 20, y0, 120 + r * 20, hh); } }
+  poly([[330, 1130], [750, 1130], [940, Y1], [140, Y1]], '#B01E32'); poly([[330, 1130], [350, 1130], [170, Y1], [140, Y1]], '#E8B84A'); poly([[750, 1130], [730, 1130], [910, Y1], [940, Y1]], '#E8B84A');
+  // pillars with gold capitals
+  for (const x of [40, 1040]) { ctx.fillStyle = '#F4E3C3'; ctx.fillRect(x - 46, 170, 92, 1000); ctx.fillStyle = '#C98E1B'; ctx.fillRect(x - 64, 150, 128, 44); ctx.fillRect(x - 64, 1140, 128, 44); for (let k = 0; k < 4; k++) ctx.fillRect(x - 46, 360 + k * 220, 92, 14); }
+  // curtains + hanging lamps
+  for (const sd of [0, 1]) { const x = sd ? 1080 : 0; poly([[x, 160], [x + (sd ? -150 : 150), 160], [x + (sd ? -110 : 110) + Math.sin(t * 1.4) * 8, 640], [x, 760]], '#B01E32'); }
+  for (const x of [270, 540, 810]) { seg2l(x, 160, x, 300, '#C98E1B'); const f = 1 + Math.sin(t * 8 + x) * 0.1; circ(x, 330, 70 * f, 'rgba(255,200,90,0.3)'); circ(x, 330, 30, '#F2B632'); poly([[x - 12, 300], [x + 12, 300], [x, 270 - 6 * f]], '#FFD43B'); }
+  if (o.throne !== false) {
+    ctx.save(); ctx.translate(o.throneX ?? 540, 1140);
+    poly([[-210, 0], [210, 0], [180, -60], [-180, -60]], '#C98E1B'); poly([[-170, -60], [170, -60], [140, -120], [-140, -120]], '#E8B84A');
+    poly([[-120, -120], [120, -120], [120, -300], [-120, -300]], '#B01E32'); poly([[-150, -300], [150, -300], [110, -520], [0, -600], [-110, -520]], '#F2B632'); poly([[-120, -300], [120, -300], [90, -500], [0, -570], [-90, -500]], '#B01E32');
+    circ(0, -480, 26, '#FFD43B'); for (const sd of [-1, 1]) { circ(sd * 150, -310, 20, '#E8742C'); poly([[sd * 160, -120], [sd * 210, -120], [sd * 210, -300], [sd * 160, -300]], '#C98E1B'); }
+    ctx.restore();
+  }
+}
+function seg2l(x1, y1, x2, y2, col) { ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.lineWidth = 5; ctx.strokeStyle = col; ctx.stroke(); }
+
+/** Yajna shala: sacred fire hall. Banana-leaf pillars, marigold garlands, saffron canopy, rangoli floor. o.glow 0..1 firelight. Floor from y 1150. */
+export function yajnaShala(t, o = {}) {
+  const gl = o.glow ?? 0.5;
+  band(Y0, 1150, '#4A2A22');
+  const g = ctx.createLinearGradient(0, 300, 0, 1150); g.addColorStop(0, '#5A2E24'); g.addColorStop(1, '#9A5430'); ctx.fillStyle = g; ctx.fillRect(X0, 300, X1 - X0, 850);
+  // far trees seen between pillars
+  for (let i = 0; i < 6; i++) tree(80 + i * 190, 1060, 0.7 + (i % 2) * 0.2, ['#2E5A3E', '#244A32', '#3A6A48'], '#2E1F18', i % 3 === 0 ? 1 : 0);
+  // canopy
+  poly([[X0, -320], [X1, -320], [X1, 250], [X0, 250]], '#E8742C');
+  for (let k = 0; k < 11; k++) poly([[k * 110 - 40, 250], [k * 110 + 70, 250], [k * 110 + 15, 420 + Math.sin(t * 2 + k) * 6]], k % 2 ? '#F2B632' : '#C8283C');
+  band(240, 262, '#C98E1B');
+  // pillars with banana-leaf wrap and garlands
+  for (const x of [70, 330, 750, 1010]) {
+    ctx.fillStyle = '#8A5A2B'; ctx.fillRect(x - 30, 262, 60, 900);
+    for (let k = 0; k < 6; k++) { poly([[x, 330 + k * 130], [x - 80, 400 + k * 130 + Math.sin(t * 2 + k) * 6], [x - 30, 360 + k * 130]], '#3E8E5A'); poly([[x, 330 + k * 130], [x + 80, 400 + k * 130 + Math.sin(t * 2 + k + 1) * 6], [x + 30, 360 + k * 130]], '#4FA36A'); }
+    ctx.fillStyle = '#C98E1B'; ctx.fillRect(x - 44, 1130, 88, 30);
+  }
+  for (let a = 0; a < 3; a++) { const xs = [70, 330, 750, 1010]; if (a === 1) continue; const x0 = xs[a === 0 ? 0 : 2], x1 = xs[a === 0 ? 1 : 3]; ctx.beginPath(); ctx.moveTo(x0, 440); ctx.quadraticCurveTo((x0 + x1) / 2, 560, x1, 440); ctx.lineWidth = 22; ctx.strokeStyle = '#F7A21B'; ctx.setLineDash([22, 6]); ctx.stroke(); ctx.setLineDash([]); }
+  // sand floor + rangoli
+  band(1150, Y1, '#D9B98A'); band(1150, 1180, '#B8924E');
+  ctx.save(); ctx.translate(540, 1330); ctx.scale(1, 0.32);
+  for (const [r, c] of [[430, '#B8924E'], [380, '#F4E3C3'], [300, '#C8283C'], [250, '#F4E3C3'], [190, '#F2B632']]) circ(0, 0, r, c);
+  for (let i = 0; i < 8; i++) { ctx.rotate(TAU / 8); poly([[0, -190], [40, -300], [-40, -300]], '#4E9A6A'); }
+  ctx.restore();
+  // firelight on everything
+  if (gl > 0) { glow(540, 1150, 900, '#FF8A2A', 0.35 * gl * (1 + Math.sin(t * 11) * 0.06)); }
+}
+
+/** Queens' chamber: patterned rose walls, moonlit arched window, curtains, lamps, rug. Floor from y 1160. */
+export function palaceChamber(t, o = {}) {
+  const night = !!o.night;
+  band(Y0, 1160, night ? '#5A2A46' : '#E8B8A8');
+  ctx.save(); ctx.globalAlpha = 0.22; ctx.fillStyle = night ? '#F2B632' : '#B8503A';
+  for (let r = 0; r < 14; r++) for (let c = 0; c < 9; c++) { const x = c * 130 + (r % 2) * 65 - 40, y = r * 90 - 20; poly([[x, y - 28], [x + 22, y], [x, y + 28], [x - 22, y]], ctx.fillStyle); } ctx.restore();
+  band(Y0, 150, '#7A1E2A'); for (let k = 0; k < 12; k++) poly([[k * 100 - 50, 150], [k * 100 + 50, 150], [k * 100, 210]], '#E8B84A');
+  const wx = o.windowX ?? 540;
+  ctx.beginPath(); ctx.moveTo(wx - 190, 900); ctx.lineTo(wx - 190, 430); ctx.arc(wx, 430, 190, Math.PI, 0); ctx.lineTo(wx + 190, 900); ctx.closePath(); ctx.fillStyle = night ? '#1E1B4A' : '#9ED8F0'; ctx.fill(); ctx.lineWidth = 20; ctx.strokeStyle = '#C98E1B'; ctx.stroke();
+  ctx.save(); ctx.clip(); if (night) { circ(wx + 40, 360, 70, '#FFF6D0'); for (let i = 0; i < 20; i++) circ(wx - 180 + rnd(i) * 360, 280 + rnd(i + 3) * 500, 2.5, '#FFFFFF'); } else clouds(t, 430, 0, '#FFFFFF', 0.9, 3); ctx.restore();
+  for (let k = -1; k <= 1; k++) seg2l(wx + k * 95, 250, wx + k * 95, 900, '#C98E1B');
+  poly([[wx - 215, 900], [wx + 215, 900], [wx + 215, 940], [wx - 215, 940]], '#C98E1B');
+  for (const sd of [0, 1]) { const x = sd ? 1080 : 0; poly([[x, 150], [x + (sd ? -230 : 230), 150], [x + (sd ? -190 : 190) + Math.sin(t * 1.3 + sd) * 10, 900], [x, 1000]], '#C8283C'); poly([[x, 150], [x + (sd ? -60 : 60), 150], [x + (sd ? -50 : 50), 960], [x, 1000]], '#9C1C2E'); }
+  band(1160, Y1, '#8A4A32'); band(1160, 1190, '#6E3A28');
+  poly([[200, 1190], [880, 1190], [980, Y1], [100, Y1]], '#B8323E'); poly([[260, 1210], [820, 1210], [900, Y1], [180, Y1]], '#F2D28A'); poly([[300, 1230], [780, 1230], [840, Y1], [240, Y1]], '#B8323E');
+  for (const x of [250, 830]) { seg2l(x, 940, x, 1160, '#C98E1B'); const f = 1 + Math.sin(t * 9 + x) * 0.1; glow(x, 920, 110 * f, '#FFB84D', 0.5); poly([[x - 14, 940], [x + 14, 940], [x + 6, 880 - 8 * f], [x - 6, 880 - 8 * f]], '#FFD43B'); }
 }
