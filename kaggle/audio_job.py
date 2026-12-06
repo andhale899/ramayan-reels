@@ -8,8 +8,8 @@ from pathlib import Path
 SCRIPT_B64 = "__SCRIPT_B64__"
 REF_B64 = "__REF_B64__"
 WORDS_PY_B64 = "__WORDS_PY_B64__"
-DO_VOICE = "__DO_VOICE__" == "1"
-DO_MUSIC = "__DO_MUSIC__" == "1"
+DO_VOICE = "__DO_VOICE__".lower() in ("1", "true", "yes")
+DO_MUSIC = "__DO_MUSIC__".lower() in ("1", "true", "yes")
 
 OUT = Path('/kaggle/working/out'); OUT.mkdir(parents=True, exist_ok=True)
 PROJ = Path('/kaggle/working/proj'); (PROJ / 'data').mkdir(parents=True, exist_ok=True)
