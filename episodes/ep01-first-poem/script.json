@@ -135,5 +135,22 @@
     "temperature": 0.8,
     "seed": 11,
     "tempo": 0.9
+  },
+  "music_styles": {
+    "devotional": {
+      "calm": "serene Indian devotional instrumental, bansuri flute melody, sitar, soft tanpura drone, temple bells, gentle tabla, spiritual, warm, cinematic",
+      "tense": "mysterious Indian devotional underscore, low tanpura drone, slow tabla, sarangi lament, temple bell hits, suspense, instrumental",
+      "epic": "grand Indian temple music, conch shell, big dhol and mridangam, shehnai melody, bells, joyous divine, cinematic, instrumental"
+    },
+    "epic": {
+      "calm": "cinematic Indian trailer intro, soft strings, bansuri, deep pads, building anticipation, instrumental",
+      "tense": "dark cinematic trailer music, heavy taiko and dhol pulse, low brass, rising strings, Indian percussion, intense, instrumental",
+      "epic": "massive epic Indian trailer music, huge drums, choir chants, brass and shehnai, heroic, powerful, instrumental"
+    },
+    "soft": {
+      "calm": "minimal ambient Indian drone, soft tanpura, faint bansuri, calm, sparse, gentle, instrumental, background",
+      "tense": "minimal dark ambient drone, soft low tabla heartbeat, faint sarangi, quiet tension, background, instrumental",
+      "epic": "gentle uplifting Indian ambient, soft santoor and flute, warm pads, hopeful, quiet, background, instrumental"
+    }
   }
 }

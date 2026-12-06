@@ -10,7 +10,7 @@ track, any format ffmpeg reads). The music ducks under the voice.
 Sound rules (STYLE.md): every effect is soft and rounded, nothing above ~5 kHz, no ticks / hats / glitches / beeps.
 Cue types: whoosh slide pop plop gulp boing bubbles sizzle sparkle thud slam tock zip alarm  (+ gain, dur)
 """
-import json, subprocess, sys
+import json, os, subprocess, sys
 from pathlib import Path
 import numpy as np
 from scipy import signal
@@ -220,7 +220,8 @@ def music_score(moods):
         else: place(epic, na, k * beat / 2, 0.3)
     layers = {'calm': calm / (np.abs(calm).max() + 1e-9), 'tense': tense / (np.abs(tense).max() + 1e-9), 'epic': epic / (np.abs(epic).max() + 1e-9)}
     for md in layers:   # real recorded-sounding tracks from the Kaggle job (ACE-Step) replace the synth layers when present
-        f = P / f'data/music_{md}.mp3'
+        sty = os.environ.get('MUSIC_STYLE') or script.get('music_style')   # e.g. devotional -> data/music_devotional_calm.mp3
+        f = P / (f'data/music_{sty}_{md}.mp3' if sty else f'data/music_{md}.mp3')
         if script.get('music') == 'kaggle' and f.exists():
             a = load_audio(f).mean(1); y = np.zeros(N); y[:min(N, len(a))] = a[:N]; layers[md] = y / (np.abs(y).max() + 1e-9)
     LJ = json.loads((P / 'data/lines.json').read_text())['lines']

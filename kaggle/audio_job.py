@@ -88,9 +88,12 @@ def music():
         'tense': 'suspenseful Indian cinematic underscore, low drones, deep tabla pulse, sarangi, ominous, building tension, mythological thriller, instrumental',
         'epic': 'epic Indian mythological battle music, huge dhol and taiko drums, shehnai and brass, choir chants, powerful, heroic, cinematic trailer, instrumental',
     }
+    # music_styles: {style: {calm, tense, epic}} makes one full mood set per style (for A/B picks) -> music_<style>_<mood>.mp3
+    styles = S.get('music_styles')
+    if styles: moods = {f'{st}_{md}': cap for st, ms in styles.items() for md, cap in ms.items()}
     for name, cap in moods.items():
         try:
-            params = GenerationParams(task_type='text2music', caption=cap, lyrics='[Instrumental]', instrumental=True, duration=float(dur), bpm={'calm': 76, 'tense': 84, 'epic': 120}.get(name), shift=3.0, seed=11)
+            params = GenerationParams(task_type='text2music', caption=cap, lyrics='[Instrumental]', instrumental=True, duration=float(dur), bpm={'calm': 76, 'tense': 84, 'epic': 120}.get(name.split('_')[-1]), shift=3.0, seed=11)
             cfg = GenerationConfig(batch_size=1, audio_format='wav', use_random_seed=False, seeds=[11])
             res = generate_music(dit, llm, params, cfg, save_dir=f'/tmp/music_{name}')
             if not res.success: log('music', name, 'failed:', res.error); continue

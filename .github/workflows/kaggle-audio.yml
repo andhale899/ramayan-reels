@@ -70,9 +70,10 @@ jobs:
           mkdir -p kout && kaggle kernels output "${{ steps.push.outputs.ref }}" -p kout || true
           echo '----- kaggle log -----'; cat kout/out/log.txt 2>/dev/null | tail -150; echo '----------------------'
           D="episodes/${{ inputs.episode }}/data"; mkdir -p "$D"
-          for f in narration.wav narration_raw.wav lines.json words.json music_calm.mp3 music_tense.mp3 music_epic.mp3 log.txt; do
+          for f in narration.wav narration_raw.wav lines.json words.json log.txt; do
             P=$(find kout -name "$f" | head -1); [ -n "$P" ] && cp "$P" "$D/$( [ "$f" = log.txt ] && echo kaggle_log.txt || echo $f )"
           done
+          find kout -name 'music_*.mp3' -exec cp {} "$D/" \;
           git config user.name "kaggle-audio bot"; git config user.email "actions@users.noreply.github.com"
           git add "$D"; git commit -m "Kaggle audio for ${{ inputs.episode }}" || echo "nothing new"
           git pull --rebase origin main && git push
