@@ -33,6 +33,9 @@ Kokoro model files are downloaded by `tools/voice.py --download`.
 - `episodes/library/`: preview sheet of every asset (`EP=library node tools/capture.mjs frames review/lib "0.5,1.5,..."`).
 - `kaggle/`: Kaggle job source + kernel builder. Kaggle token: GitHub secret `KAGGLE_API_TOKEN` (never print or commit it).
 
+## Episode order
+Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uploads follow the actual story in order from the very beginning (Episode 1 = start of the Ramayan), as numbered episodes with cliffhangers. Posting to Instagram @ramayan.retold and a YouTube channel (being set up).
+
 ## Next episode recipe
 1. Read FEEDBACK.md and DECISIONS.md. 2. Copy `episodes/ep00-test` to `episodes/epNN-<name>`. 3. Write script.json:
    hook in the first 2 s, cuts every 1.5-3.5 s, cliffhanger + "Part N" end, facts from Valmiki Ramayana (list sources).
