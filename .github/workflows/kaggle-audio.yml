@@ -47,11 +47,21 @@ jobs:
           REF=$(python kaggle/build_kernel.py "${{ inputs.episode }}" "${{ steps.who.outputs.user }}" --voice "${{ inputs.voice }}" --music "${{ inputs.music }}")
           echo "ref=$REF" >> "$GITHUB_OUTPUT"
           if [ "${{ inputs.download_only }}" != "1" ]; then kaggle kernels push -p build/kernel; fi
-      - name: Wait for the kernel
+      - name: Wait for the kernel (watchdog re-pushes if stuck queued)
         run: |
-          for i in $(seq 1 160); do
+          # Kaggle sometimes leaves a new version on "Starting..." (API status QUEUED) forever.
+          # Watchdog: if it stays queued for 5 min, push a fresh version (up to 3 retries).
+          # A stuck version does not hold the GPU, so the new one can start; cancel leftovers on the Versions page later.
+          Q=0; RETRY=0
+          for i in $(seq 1 200); do
             S=$(kaggle kernels status "${{ steps.push.outputs.ref }}" 2>&1 | tail -1); echo "$(date +%T) $S"
             case "$S" in *COMPLETE*|*complete*) exit 0;; *ERROR*|*error*|*CANCEL*) exit 0;; esac
+            case "$S" in *QUEUED*|*queued*) Q=$((Q+1));; *) Q=0;; esac
+            if [ "$Q" -ge 10 ] && [ "${{ inputs.download_only }}" != "1" ]; then
+              if [ "$RETRY" -ge 3 ]; then echo "still queued after 3 re-pushes"; exit 1; fi
+              RETRY=$((RETRY+1)); Q=0; echo "watchdog: queued 5 min, re-push #$RETRY"
+              kaggle kernels push -p build/kernel
+            fi
             sleep 30
           done
           echo "timed out"; exit 1
