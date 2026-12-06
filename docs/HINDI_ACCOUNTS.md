@@ -22,9 +22,14 @@ Switch channels at https://www.youtube.com/channel_switcher. After working on th
 
 | setting | value | set |
 |---|---|---|
-| Handle | `@ramayan.retold.hindi` (free on 2026-12-06) | pending: Pankaj creates it in the phone app |
-| How | Instagram app, signed in as @ramayan.retold: Profile → ☰ → Add account → Create new account. Shares the same login info. The website can't do this (it only offers "Log in to an existing account"). | |
-| Name, bio, picture | Name above; badge `assets/brand/profile-picture.png`; short Hindi bio like the YouTube description | pending |
+| Handle | `@ramayan.retold.hindi` (Instagram id 17841437058880569) | 2026-12-06 |
+| How | Pankaj created it in the Instagram app (signed in as @ramayan.retold: Profile → ☰ → Add account → Create new account). Same Meta account as the English one (andhale998 Google email), so it appears in the web account switcher. The website alone can't create it. | 2026-12-06 |
+| Name | रामायण \| Ramayan Retold (set in Accounts Center; 2 changes per 14 days) | 2026-12-06 |
+| Bio | दादी-नानी ने सोते समय सुनाई थी। हम 60 सेकंड में सुनाते हैं 🏹 / पूरी रामायण, एपिसोड दर एपिसोड। / English: @ramayan.retold | 2026-12-06 |
+| Picture | badge from `assets/brand/profile-picture.js` | 2026-12-06 |
+| Account type | left as created (not switched to Creator yet). Switch to Creator before the first post in month 2. | |
+
+After working on the Hindi account in Chrome, switch back to @ramayan.retold (top right "Switch").
 
 ## Notes for agents
 - Free as of 2026-12-06 on Instagram: ramayan.retold.hindi, ramayanretold.hindi, ramayan.retold.hi, ramayan_retold_hindi. Taken: @ramayan.hindi.
