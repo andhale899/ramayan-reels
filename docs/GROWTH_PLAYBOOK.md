@@ -1,5 +1,7 @@
 # Growth and monetization playbook (Ramayan Retold)
 
+**Start here for the short-term plan: [`PLAN_NEXT_3_DAYS.md`](PLAN_NEXT_3_DAYS.md).** Best Claude model plans; cheaper models and Kaggle execute.
+
 Researched 2026-12-06. Sources at the bottom. Claims marked **(unverified)** came from a single secondary source or from memory and were not confirmed against an official page. Re-check the numbers every quarter, because platform rules change often.
 
 ## The 5 things that matter most
