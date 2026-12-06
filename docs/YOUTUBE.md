@@ -10,8 +10,8 @@ Same reels as Instagram, posted as YouTube Shorts. No passwords or tokens are ke
 | Name | Ramayan Retold | 2026-12-06 |
 | Handle | @ramayan.retold (matches Instagram) | 2026-12-06 |
 | Description | see below | 2026-12-06 |
-| Profile picture | `assets/brand/profile-picture.png` (same badge as Instagram) | Pankaj uploads by hand |
-| Banner | `assets/brand/youtube-banner.png`, drawn by `assets/brand/youtube-banner.js` (2560x1440, logo and text inside the 1546x423 centre safe area) | Pankaj uploads by hand |
+| Profile picture | `assets/brand/profile-picture.png` (same badge as Instagram) | 2026-12-06 |
+| Banner | `assets/brand/youtube-banner.png`, drawn by `assets/brand/youtube-banner.js` (2560x1440, logo and text inside the 1546x423 centre safe area) | Pankaj uploads by hand (needs 2048x1152+, a browser screenshot is too small) |
 
 Description:
 
@@ -25,7 +25,7 @@ Also on Instagram: @ramayan.retold
 ## Notes for agents
 - YouTube allows 2 name changes and 2 handle changes per 14 days (the old handle is held for 14 days). Both were used once on 2026-12-06.
 - Managed in Chrome "Browser 1" (Windows) at studio.youtube.com, signed in to andhale998. Pankaj types passwords and codes himself.
-- Claude in Chrome can only upload screenshots, not files, so images (and videos) are uploaded by Pankaj, or by a future upload script (YouTube Data API) once he approves one.
+- Claude in Chrome can only upload screenshots, not files, so the profile picture went up as a screenshot of the raw GitHub image; the banner (min 2048x1152) and videos are uploaded by Pankaj, or by a future upload script (YouTube Data API) once he approves one.
 - Upload in story order from Episode 1. The Sita Haran clip (ep00) was only a test.
 - Shorts: vertical 9:16, up to 3 minutes. Reuse the Instagram caption; add #Shorts #Ramayan.
 - Re-render the banner: draw with `drawYoutubeBanner(canvas, drawProfilePicture)` in a page that loads `fonts/Inter-Black.otf` as font family Inter.
