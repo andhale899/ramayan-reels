@@ -2,6 +2,16 @@
 // Every drawing function in the kit uses the shared `ctx` exported here (set once by main.js).
 export const W = 1080, H = 1920, FPS = 30;
 export let ctx = null;
+// Faces drawn this frame, in screen pixels: {x, y, r}. Characters register their heads; captions and pills
+// move out of the way so text never covers a face (Pankaj, 2026-12-06). main.js clears it every frame.
+export const FACES = [];
+export function addFace(x, y, r) {
+  const m = ctx.getTransform(), p = m.transformPoint(new DOMPoint(x, y));
+  FACES.push({ x: p.x, y: p.y, r: r * Math.hypot(m.a, m.b) });
+}
+export function hitsFace(x0, y0, x1, y1, pad = 10) {
+  return FACES.some((f) => f.x + f.r + pad > x0 && f.x - f.r - pad < x1 && f.y + f.r + pad > y0 && f.y - f.r - pad < y1);
+}
 export function setCtx(c) { ctx = c; }
 
 // The style sheet palette. Only these (plus the derived shades) appear on screen.

@@ -7,7 +7,7 @@
 //         walk: phase (rad) or null, run: bool (lean + longer stride), holdR/holdL: (x, y, angle) => prop at the hand,
 //         back: () => drawn behind the body, wind: 0..1 cloth flutter, t: time (cloth sway) }
 // Named characters: RAM, LAKSHMAN, SITA, RAVAN (ten heads), SAGE (Ravan disguised), HANUMAN -> hero(K.RAM, {...})
-import { ctx, clamp, lerp, TAU } from '../core/lib.js';
+import { ctx, clamp, lerp, TAU, addFace } from '../core/lib.js';
 import { flames, glow } from './fx.js';
 
 export const FEET = 470;   // local y of the soles: a person stands on ground line g at y = g - FEET * s
@@ -104,6 +104,7 @@ function face(o, c, hx, hy, r) {
 }
 
 function head(o, c, hx, hy, r) {
+  addFace(hx, hy + r * 0.1, r * 1.05);
   // hair falling behind the head
   if (c.hair === 'braid' || c.hair === 'tiara') poly([[hx - r * 0.95, hy - r * 0.3], [hx - r * 1.0, hy + r * 1.0], [hx + r * 0.9, hy + r * 1.0], [hx + r * 0.95, hy - r * 0.3]], P.hair);
   if (c.hair === 'jata' || c.hair === 'crown') poly([[hx - r * 0.95, hy - r * 0.3], [hx - r * 1.15, hy + r * 1.35], [hx - r * 0.3, hy + r * 1.1], [hx + r * 0.6, hy + r * 1.3], [hx + r * 0.95, hy - r * 0.3]], c.hairCol || P.hair);

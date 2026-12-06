@@ -25,3 +25,12 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 ## 2026-12-06 · ep01 v1 (69 s)
 - Pankaj: "Make it shorter". Trimmed to 117 words (~50 s at tempo 0.9).
 - Rule learned: at the slower Indian-English pace (~2.3 words/s incl. gaps), keep scripts at ~110-120 words for ~50 s.
+
+## 2026-12-06 · ep01 v1, more notes
+- Pankaj: "Ram subtitle hides his face at 16-17 s" (the RAM name pill sat on his face). Fixed for every episode:
+  heads register in lib.js FACES each frame; FX.pill lifts above any face it would cover; captions move to the first
+  face-free band (1380, 1640, 1140, 1760).
+- Pankaj: "stories should be interesting with hook, not boring." ep01 rewritten with a sharper hook ("One arrow killed a bird,
+  and the first poem was born"), "Suddenly" beats, rage/curse tension, slow lines cut.
+- Pankaj: "music needs to be improved." Asked him which direction (card).
+- Rules learned: no text over faces; hook in the first sentence; a turn or surprise every 2-3 lines; no reflective filler lines.

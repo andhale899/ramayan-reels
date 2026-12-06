@@ -1,5 +1,5 @@
 // Reusable effects and graphics: sparkles, smoke, sound rings, pills, shock lines, end card.
-import { ctx, setCtx, C, TAU, clamp, lerp, rnd, eob, bigText } from '../core/lib.js';
+import { ctx, setCtx, C, TAU, clamp, lerp, rnd, eob, bigText, FACES } from '../core/lib.js';
 
 export function sparkles(x, y, r, t, n = 14, col = '#FFE08A', a = 1) {
   ctx.save(); ctx.globalAlpha = a;
@@ -25,8 +25,14 @@ export function rings(x, y, t, col = '#FFFFFF', n = 3, dir = 0) {   // sound wav
 }
 export function pill(text, x, y, size = 54, bg = '#D62839', fg = '#FFFFFF', sc = 1) {
   if (sc <= 0) return;
-  ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc); ctx.font = `900 ${size}px Inter`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.save(); ctx.font = `900 ${size}px Inter`;
   const w = ctx.measureText(text).width + size * 1.2, h = size * 1.6;
+  { // never cover a face: if the pill would sit on one, lift it just above that head
+    const m = ctx.getTransform(), k = Math.hypot(m.a, m.b), p = m.transformPoint(new DOMPoint(x, y));
+    const hit = FACES.find((f) => Math.abs(f.x - p.x) < f.r + w * k / 2 && Math.abs(f.y - p.y) < f.r + h * k / 2);
+    if (hit) y += (hit.y - hit.r - h * k * 0.6 - p.y) / k;
+  }
+  ctx.translate(x, y); ctx.scale(sc, sc); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.fillStyle = '#22171A'; ctx.beginPath(); ctx.roundRect(-w / 2 + 6, -h / 2 + 8, w, h, h / 2); ctx.fill();
   ctx.fillStyle = bg; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, h / 2); ctx.fill();
   ctx.fillStyle = fg; ctx.fillText(text, 0, 4); ctx.restore();

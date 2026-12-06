@@ -1,6 +1,6 @@
 // Boot: fonts → script + timing → captions → shots. Then draw(t) renders film time t (pure function of t).
 // window.OP is the API tools/capture.mjs drives: ready, bootError, duration(), draw(t), frame(t, q), cues(), shots().
-import { W, H, setCtx, ctx, clamp, eo, eio } from './core/lib.js';
+import { W, H, setCtx, ctx, clamp, eo, eio, FACES } from './core/lib.js';
 import { T, loadTiming } from './core/timing.js';
 import { buildCaptions, drawCaption, captionList } from './core/captions.js';
 import { drawBrand } from './kit/brand.js';
@@ -11,7 +11,7 @@ const OP = (window.OP = { ready: false });
 
 function draw(t) {
   t = clamp(t, 0, T.dur - 1e-4);
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.letterSpacing = '0px'; FACES.length = 0;
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
   const S = OP._shots; let i = S.length - 1; while (i > 0 && S[i].at > t) i--;
   const sh = S[i], end = i < S.length - 1 ? S[i + 1].at : T.dur, d = end - sh.at, lt = t - sh.at;

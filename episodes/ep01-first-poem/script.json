@@ -34,8 +34,8 @@
   ],
   "lines": [
     {
-      "text": "The first poem was born from one arrow.",
-      "caps": "THE FIRST *POEM | FROM ONE *ARROW"
+      "text": "One arrow killed a bird, and the first poem was born.",
+      "caps": "ONE *ARROW | KILLED A *BIRD | THE FIRST *POEM"
     },
     {
       "text": "The sage Valmiki asked Narada,",
@@ -54,39 +54,39 @@
       "caps": "BY THE *RIVER | TWO *CRANES | IN *LOVE"
     },
     {
-      "text": "A hunter's arrow struck the male.",
+      "text": "Suddenly, a hunter's arrow struck the male.",
       "caps": "A HUNTER'S *ARROW | STRUCK THE *MALE"
     },
     {
-      "text": "His mate cried.",
-      "caps": "HIS MATE *CRIED"
+      "text": "His mate screamed.",
+      "caps": "HIS MATE *SCREAMED"
     },
     {
-      "text": "Grief burst out as a curse, in perfect rhythm.",
-      "caps": "GRIEF *BURST OUT | IN PERFECT *RHYTHM"
+      "text": "Rage burst out of Valmiki as a curse, in perfect rhythm.",
+      "caps": "RAGE *BURST OUT | IN PERFECT *RHYTHM"
     },
     {
-      "text": "May you never find peace, hunter.",
+      "text": "May you never find peace!",
       "caps": "\"MAY YOU NEVER | FIND *PEACE\""
     },
     {
-      "text": "His sorrow became verse.",
-      "caps": "SORROW BECAME *VERSE"
+      "text": "Then he froze. His curse was a perfect verse.",
+      "caps": "A PERFECT *VERSE"
     },
     {
       "text": "Shoka became shloka. Grief became poetry.",
       "caps": "*SHOKA | BECAME *SHLOKA"
     },
     {
-      "text": "Then Brahma, the creator, appeared.",
+      "text": "Suddenly, Brahma, the creator, appeared.",
       "caps": "*BRAHMA | THE *CREATOR"
     },
     {
-      "text": "This rhythm is my gift. Use it to tell Ram's story.",
+      "text": "That rhythm is my gift. Use it to tell Ram's story.",
       "caps": "MY *GIFT | TELL RAM'S *STORY"
     },
     {
-      "text": "As long as mountains and rivers last, it will live.",
+      "text": "As long as mountains and rivers last.",
       "caps": "AS LONG AS *MOUNTAINS | AND *RIVERS"
     },
     {
@@ -94,7 +94,7 @@
       "caps": "*24,000 | *VERSES"
     },
     {
-      "text": "It starts with a demon no god could kill.",
+      "text": "And it begins with a demon no god could kill.",
       "caps": "A *DEMON | NO GOD COULD *KILL"
     },
     {

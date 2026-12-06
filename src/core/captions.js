@@ -2,7 +2,7 @@
 // Each script line has "caps": "WHAT IF *YOU | SWALLOW *GUM?"  ("|" = next caption, "*" = the yellow word).
 // Without "caps", the line is chunked automatically (2-3 words, the longest word goes yellow).
 // A chunk appears 0.05 s before its first word and stays until the next chunk (or shortly after the line ends).
-import { ctx, C, clamp, lerp, seg, eob } from './lib.js';
+import { ctx, C, clamp, lerp, seg, eob, hitsFace } from './lib.js';
 import { T, lineWords } from './timing.js';
 
 export const CAP = { y: 1380, size: 92, maxW: 860 };
@@ -54,7 +54,10 @@ export function drawCaption(t) {
   }
   const fit = Math.min(1, CAP.maxW / Math.max(...lines.map(width)));
   const sc = (lt < 0.2 ? lerp(0.65, 1, eob(seg(lt, 0, 0.2))) : 1) * fit;
-  ctx.save(); ctx.translate(540, CAP.y); ctx.scale(sc, sc);
+  // keep faces clear: if the caption band would cover a face, use the first free spot (low, then high)
+  const bw = Math.max(...lines.map(width)) * fit, bh = lines.length * size * fit;
+  if (c.y == null) c.y = [CAP.y, 1640, 1140, 1760].find((y) => !hitsFace(540 - bw / 2, y - bh / 2, 540 + bw / 2, y + bh / 2)) ?? CAP.y;
+  ctx.save(); ctx.translate(540, c.y); ctx.scale(sc, sc);
   ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.lineJoin = 'round';
   const lh = size, y0 = -(lines.length - 1) * lh / 2;
   lines.forEach((ln, li) => {
