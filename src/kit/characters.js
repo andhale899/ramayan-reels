@@ -433,10 +433,12 @@ export const FIRE_BEING = { skin: '#FF9A2E', shade: '#E8691A', lower: '#FF6A22',
 /** Brahma's three extra faces: two on the left, one on the right, slightly smaller, behind the main face */
 function sideFaces(t, k, o, c) {
   ctx.save(); ctx.globalAlpha = clamp(k * 1.5);
-  const spec = [[-1, 112, 0.92], [1, 112, 0.92], [-1, 205, 0.78]];
+  // Brahma: four faces, three seen from the front; side faces turn outward and overlap the main head (shared neck)
+  poly([[-70, -380], [70, -380], [56, -330], [-56, -330]], c.shade);
+  const spec = [[-1, 74, 0.9], [1, 74, 0.9]];
   for (const [sd, dx, sc] of spec) {
     const r = 62 * sc;
-    head({ eyes: 'n', mouth: 'flat', brow: 0, look: sd * 0.8 }, c, sd * dx * k, -428 + 14 + Math.sin(t * 2 + dx) * 2, r);
+    head({ eyes: 'n', mouth: 'flat', brow: 0, look: sd * 0.9 }, c, sd * dx * k, -428 + 8 + Math.sin(t * 2 + dx) * 2, r);
   }
   ctx.restore();
   head({ eyes: o.eyes || 'n', mouth: o.mouth || 'smile', brow: o.brow || 0, look: o.look || 0 }, c, 0, -428, 64);
@@ -546,7 +548,14 @@ export function crane(x, y, s = 1, o = {}) {   // x, y = centre of the body
   if (fly) { seg2(-20, 50, -150, 80, 9, dark); seg2(-30, 56, -165, 100, 9, dark); }
   else for (const [lx, d] of [[-14, 0], [22, 1]]) { const kx = lx + (d ? 12 : -8), spread = fall * 90; path3([lx, 50], [kx, 120], [lx + (d ? 20 + spread : -18 - spread), 190 - fall * 40], 9, dark); seg2(lx + (d ? 20 + spread : -18 - spread), 190 - fall * 40, lx + (d ? 42 + spread : -40 - spread), 194 - fall * 40, 8, dark); }
   // far wing
-  const wing = (a, col) => { ctx.save(); ctx.translate(-8, -26); ctx.rotate(a); poly([[0, 0], [-50, -50], [-220, -60], [-330, -20], [-250, 10], [-285, 36], [-180, 38], [-60, 28]], col); poly([[-250, -4], [-330, -20], [-285, 36], [-250, 20]], dark, false); ctx.restore(); };
+  const wing = (a, col) => {   // curved leading edge, layered coverts, separated black primaries that spread with the flap
+    ctx.save(); ctx.translate(-8, -26); ctx.rotate(a);
+    const fan = 0.06 + Math.abs(Math.sin(a)) * 0.08;
+    for (let k = 0; k < 5; k++) { ctx.save(); ctx.translate(-215 - k * 14, 6 + k * 6); ctx.rotate(-0.25 + k * fan); ctx.beginPath(); ctx.ellipse(-60, 0, 70, 13, 0, 0, TAU); ctx.fillStyle = dark; ctx.fill(); ink(3); ctx.restore(); }
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.bezierCurveTo(-60, -60, -170, -70, -250, -30); ctx.bezierCurveTo(-230, 10, -200, 34, -150, 40); ctx.bezierCurveTo(-100, 44, -40, 34, 0, 20); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); ink();
+    for (let k = 0; k < 3; k++) { ctx.beginPath(); ctx.moveTo(-40 - k * 50, 26 - k * 2); ctx.quadraticCurveTo(-70 - k * 50, 10, -60 - k * 50, -20 - k * 6); ctx.lineWidth = 3; ctx.strokeStyle = shade; ctx.stroke(); }
+    ctx.restore();
+  };
   const spread = fly ? 1 : flap;
   const wa = fall > 0 ? lerp(-0.6, 1.5, fall) : lerp(-1.35, 0.55, flap) * (fly ? 1 : 1);
   if (spread > 0.04 || fall > 0) wing(wa * 0.9, shade);

@@ -296,7 +296,7 @@ export function buildShots() {
         K.hero(K.BRAHMA, { x: 540, y: lerp(feet(0.95, 1180), feet(0.95, 1280), eo(seg(lt, ap, ap + 0.6))), s: 0.95 * (0.6 + 0.4 * k), t, heads: k, armR: ARM.bless, holdL: (x, y) => K.lotus(x, y + 30, 0.6), mouth: 'smile', look: 0 });
         FX.shockLines(540, 700, 480, clamp((lt - ap) * 4) * (1 - clamp((lt - 0.8) * 2)), '#FFE08A');
         FX.sparkles(540, 760, 400, lt, 20);
-        FX.pill('BRAHMA, THE CREATOR', 540, 330, 46, '#E8742C', '#FFFFFF', eob(seg(lt, 1.0, 1.25)));
+        FX.pill('BRAHMA, THE CREATOR', 540, 1180, 42, '#E8742C', '#FFFFFF', eob(seg(lt, 1.0, 1.25)));
         FX.flash('#FFFFFF', 0.7 * (1 - clamp(lt * 5)));
       } });
     cue(st, 'slam', { gain: 0.8 }); cue(st + 0.15, 'sparkle', { dur: 2 });
