@@ -1,0 +1,11 @@
+# Decisions made by Pankaj (newest last)
+
+- 2026-12-06: English reels, Instagram growth goal, code-to-video explainer style, Kaggle for heavy processing, minimal tokens.
+- 2026-12-06: Flat 2D illustrated; free AI voice; story told in order as numbered episodes with cliffhangers.
+- 2026-12-06: Order of work: reusable character avatars + place backgrounds, then one small test (Sita Haran), then full episode; viral hooks, music, logo; self-improving from a feedback log.
+- 2026-12-06: Built-in royalty-free music; hybrid assets considered (code characters stay identical).
+- 2026-12-06 (test v1 review): improve character sizing and motion, period Indian clothes, bigger asset library, better audio, smaller subtitles and Part 2 text, camera moves per scene.
+- 2026-12-06: Narrator: deep male storyteller. Look: classic Indian comic style (realistic proportions, dhoti, angavastram, jewellery, crowns). Music: changes with the scene (calm, tense, epic).
+- 2026-12-06: Channel name: Ramayan Retold, handle @ramayan.retold (logo uses RAMAYAN RETOLD).
+- 2026-12-06: Audio rework: voice = Chatterbox on Kaggle (free, MIT); music = ACE-Step 1.5 AI score on Kaggle (free, MIT).
+- 2026-12-06: Keep everything in the repo so agents can be switched later.

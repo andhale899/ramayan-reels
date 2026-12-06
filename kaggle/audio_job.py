@@ -1,0 +1,101 @@
+# Kaggle GPU job: narration with Chatterbox (MIT) in the narrator's voice, Whisper word timing, and three
+# instrumental mood tracks (calm / tense / epic) with ACE-Step 1.5 (MIT). Built by kaggle/build_kernel.py, which
+# inlines the episode's script.json, the narrator reference clip and tools/words.py below the markers.
+# Output: /kaggle/working/out/{narration.wav, lines.json, words.json, music_calm.mp3, music_tense.mp3, music_epic.mp3, log.txt}
+import base64, json, os, re, subprocess, sys, time, traceback
+from pathlib import Path
+
+SCRIPT_B64 = "__SCRIPT_B64__"
+REF_B64 = "__REF_B64__"
+WORDS_PY_B64 = "__WORDS_PY_B64__"
+DO_VOICE = "__DO_VOICE__" == "1"
+DO_MUSIC = "__DO_MUSIC__" == "1"
+
+OUT = Path('/kaggle/working/out'); OUT.mkdir(parents=True, exist_ok=True)
+PROJ = Path('/kaggle/working/proj'); (PROJ / 'data').mkdir(parents=True, exist_ok=True)
+S = json.loads(base64.b64decode(SCRIPT_B64))
+(PROJ / 'script.json').write_text(json.dumps(S))
+REF = Path('/kaggle/working/ref.wav'); REF.write_bytes(base64.b64decode(REF_B64))
+Path('/kaggle/working/words.py').write_bytes(base64.b64decode(WORDS_PY_B64))
+LOG = open(OUT / 'log.txt', 'a')
+def log(*a):
+    s = ' '.join(str(x) for x in a); print(s, flush=True); LOG.write(s + '\n'); LOG.flush()
+def sh(cmd):
+    log('$', cmd); r = subprocess.run(cmd, shell=True, capture_output=True, text=True); log(r.stdout[-3000:], r.stderr[-3000:]); return r.returncode
+
+def voice():
+    sh('pip install -q chatterbox-tts faster-whisper')
+    import numpy as np, torch, torchaudio
+    from chatterbox.tts import ChatterboxTTS
+    model = ChatterboxTTS.from_pretrained(device='cuda')
+    sr = model.sr
+    V = S.get('chatterbox', {}); ex = V.get('exaggeration', 0.6); cfg = V.get('cfg_weight', 0.4); temp = V.get('temperature', 0.8)
+    pron = S.get('pron', {})
+    def fix(t):
+        for a, b in pron.items(): t = re.sub(r'\b' + re.escape(a) + r'\b', b, t)
+        return t
+    def trim(x, thr=0.01):
+        idx = np.where(np.abs(x) > thr)[0]
+        return x[max(0, idx[0] - int(0.03 * sr)): idx[-1] + int(0.08 * sr)] if len(idx) else x
+    groups, cur = [], []
+    for i, ln in enumerate(S['lines']):
+        cur.append(i)
+        if re.search(r'[.?!]["\')]*$', ln['text'].strip()) or ln.get('break') or i == len(S['lines']) - 1: groups.append(cur); cur = []
+    parts = [np.zeros(int(S.get('lead', 0.35) * sr))]
+    for g in groups:
+        text = fix(' '.join(S['lines'][i]['text'] for i in g))
+        torch.manual_seed(V.get('seed', 7))
+        wav = model.generate(text, audio_prompt_path=str(REF), exaggeration=ex, cfg_weight=cfg, temperature=temp)
+        x = trim(wav.squeeze(0).cpu().numpy().astype(np.float64))
+        parts.append(x); parts.append(np.zeros(int(S['lines'][g[-1]].get('gap', S.get('gap', 0.25)) * sr)))
+        log('voiced', round(len(x) / sr, 2), 's:', text)
+    parts.append(np.zeros(int(S.get('outro', 1.2) * sr)))
+    y = np.concatenate(parts); y = y / (np.abs(y).max() + 1e-9) * 0.9
+    import scipy.io.wavfile as wf
+    wf.write(str(OUT / 'narration_raw.wav'), sr, (y * 32767).astype(np.int16))
+    del model; torch.cuda.empty_cache()
+    # word timing with Whisper (rebuilds lines.json from what was actually said)
+    rc = sh(f'cd /kaggle/working && python words.py {PROJ} --audio {OUT / "narration_raw.wav"}')
+    for f in ['narration.wav', 'lines.json', 'words.json']:
+        if (PROJ / 'data' / f).exists(): (OUT / f).write_bytes((PROJ / 'data' / f).read_bytes())
+    log('voice done, words.py rc', rc)
+
+def music():
+    dur = json.loads((OUT / 'lines.json').read_text())['duration'] + 1 if (OUT / 'lines.json').exists() else S.get('music_duration', 40)
+    if not Path('/kaggle/working/ACE-Step-1.5').exists():
+        sh('cd /kaggle/working && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git')
+    sh('cd /kaggle/working/ACE-Step-1.5 && pip install -q -e .')
+    sys.path.insert(0, '/kaggle/working/ACE-Step-1.5')
+    from acestep.handler import AceStepHandler
+    from acestep.inference import GenerationParams, GenerationConfig, generate_music
+    dit = AceStepHandler()
+    dit.initialize_service(project_root='/kaggle/working/ACE-Step-1.5', config_path='acestep-v15-turbo', device='cuda')
+    llm = None
+    try:
+        from acestep.llm_inference import LLMHandler
+        llm = LLMHandler(); llm.initialize(checkpoint_dir='/kaggle/working/ACE-Step-1.5/checkpoints', lm_model_path='acestep-5Hz-lm-0.6B', backend='pt', device='cuda')
+    except Exception as e:
+        log('LM not available, continuing without it:', e); llm = None
+    moods = S.get('music_prompts') or {
+        'calm': 'peaceful ancient Indian forest morning, bansuri flute melody, soft tanpura drone, gentle santoor, light tabla, devotional, cinematic, instrumental',
+        'tense': 'suspenseful Indian cinematic underscore, low drones, deep tabla pulse, sarangi, ominous, building tension, mythological thriller, instrumental',
+        'epic': 'epic Indian mythological battle music, huge dhol and taiko drums, shehnai and brass, choir chants, powerful, heroic, cinematic trailer, instrumental',
+    }
+    for name, cap in moods.items():
+        try:
+            params = GenerationParams(task_type='text2music', caption=cap, lyrics='[Instrumental]', instrumental=True, duration=float(dur), bpm={'calm': 76, 'tense': 84, 'epic': 120}.get(name), shift=3.0, seed=11)
+            cfg = GenerationConfig(batch_size=1, audio_format='wav', use_random_seed=False, seeds=[11])
+            res = generate_music(dit, llm, params, cfg, save_dir=f'/kaggle/working/music_{name}')
+            if not res.success: log('music', name, 'failed:', res.error); continue
+            p = res.audios[0]['path']
+            sh(f'ffmpeg -v error -y -i "{p}" -ac 2 -ar 44100 -b:a 192k {OUT / ("music_" + name + ".mp3")}')
+            log('music', name, 'ok', p)
+        except Exception:
+            log('music', name, 'error', traceback.format_exc())
+
+t0 = time.time()
+for step, on in [(voice, DO_VOICE), (music, DO_MUSIC)]:
+    if not on: continue
+    try: step()
+    except Exception: log(step.__name__, 'FAILED', traceback.format_exc())
+log('done in', round(time.time() - t0), 's; outputs:', sorted(p.name for p in OUT.iterdir()))

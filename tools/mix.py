@@ -219,6 +219,10 @@ def music_score(moods):
         if k % 4 in (0, 3): place(epic, dhol, k * beat / 2, 0.9)
         else: place(epic, na, k * beat / 2, 0.3)
     layers = {'calm': calm / (np.abs(calm).max() + 1e-9), 'tense': tense / (np.abs(tense).max() + 1e-9), 'epic': epic / (np.abs(epic).max() + 1e-9)}
+    for md in layers:   # real recorded-sounding tracks from the Kaggle job (ACE-Step) replace the synth layers when present
+        f = P / f'data/music_{md}.mp3'
+        if script.get('music') == 'kaggle' and f.exists():
+            a = load_audio(f).mean(1); y = np.zeros(N); y[:min(N, len(a))] = a[:N]; layers[md] = y / (np.abs(y).max() + 1e-9)
     LJ = json.loads((P / 'data/lines.json').read_text())['lines']
     starts = [(max(0.0, LJ[m['line']]['start'] - 0.1), m['mood']) for m in moods]
     out = np.zeros(N); xf = int(0.35 * SR)
@@ -249,7 +253,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_score(script['moods']) if mus == 'score' else music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_raga() if mus == 'raga' else None
+    m = music_score(script['moods']) if mus in ('score', 'kaggle') else music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_raga() if mus == 'raga' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     m = np.stack([m, m], 1) * db(-22 if voice is not None else -18)

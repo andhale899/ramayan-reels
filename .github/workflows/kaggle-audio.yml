@@ -1,0 +1,67 @@
+# Runs an episode's audio job on Kaggle's free GPU (Chatterbox voice + Whisper timing + ACE-Step music)
+# and commits the results to episodes/<id>/data/. Start it from the Actions tab or the API (workflow_dispatch).
+name: kaggle-audio
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: 'episode folder, e.g. ep00-test', required: true, default: 'ep00-test' }
+      voice: { description: 'make narration (1/0)', default: '1' }
+      music: { description: 'make music (1/0)', default: '1' }
+permissions:
+  contents: write
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Install Kaggle CLI
+        run: pip install -q "kaggle>=1.8.0"
+      - name: Find Kaggle username
+        id: who
+        run: |
+          U=$(python - <<'P'
+          from kaggle.api.kaggle_api_extended import KaggleApi
+          a = KaggleApi(); a.authenticate()
+          u = ''
+          for get in (lambda: a.get_config_value('username'), lambda: getattr(a, 'config_values', {}).get('username'), lambda: a.get_current_user().user_name if hasattr(a, 'get_current_user') else ''):
+              try:
+                  u = u or (get() or '')
+              except Exception as e:
+                  pass
+          print(u)
+          P
+          )
+          if [ -z "$U" ]; then U="${{ vars.KAGGLE_USERNAME }}"; fi
+          echo "username: ${U:-<none>}"
+          test -n "$U"
+          echo "user=$U" >> "$GITHUB_OUTPUT"
+      - name: Build and push kernel
+        id: push
+        run: |
+          REF=$(python kaggle/build_kernel.py "${{ inputs.episode }}" "${{ steps.who.outputs.user }}" --voice "${{ inputs.voice }}" --music "${{ inputs.music }}")
+          echo "ref=$REF" >> "$GITHUB_OUTPUT"
+          kaggle kernels push -p build/kernel
+      - name: Wait for the kernel
+        run: |
+          for i in $(seq 1 160); do
+            S=$(kaggle kernels status "${{ steps.push.outputs.ref }}" 2>&1 | tail -1); echo "$(date +%T) $S"
+            case "$S" in *COMPLETE*|*complete*) exit 0;; *ERROR*|*error*|*CANCEL*) exit 0;; esac
+            sleep 30
+          done
+          echo "timed out"; exit 1
+      - name: Download outputs and commit
+        run: |
+          mkdir -p kout && kaggle kernels output "${{ steps.push.outputs.ref }}" -p kout || true
+          find kout -maxdepth 3 -type f | head -50
+          D="episodes/${{ inputs.episode }}/data"; mkdir -p "$D"
+          for f in narration.wav lines.json words.json music_calm.mp3 music_tense.mp3 music_epic.mp3 log.txt; do
+            P=$(find kout -name "$f" | head -1); [ -n "$P" ] && cp "$P" "$D/$( [ "$f" = log.txt ] && echo kaggle_log.txt || echo $f )"
+          done
+          git config user.name "kaggle-audio bot"; git config user.email "actions@users.noreply.github.com"
+          git add "$D"; git commit -m "Kaggle audio for ${{ inputs.episode }}" || echo "nothing new"
+          git push

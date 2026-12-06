@@ -6,7 +6,7 @@
  "lead": 0.35,
  "outro": 1.2,
  "gap": 0.25,
- "music": "score",
+ "music": "kaggle",
  "brand": {
   "name": "RAMAYAN RETOLD",
   "handle": "@ramayan.retold"
@@ -14,8 +14,9 @@
  "pron": {
   "Ram's": "Raam's",
   "Ram": "Raam",
-  "Ravan": "Raavun",
-  "Lakshman": "Lukshmun"
+  "Ravan": "Raavan",
+  "Lakshman": "Lakshmun",
+  "Sita": "Seetaa"
  },
  "sources": [
   "Valmiki Ramayana, Aranya Kanda, sargas 42-51 (Maricha as the golden deer, the cry in Rama's voice, Ravana as an ascetic, the abduction, Jatayu)",
@@ -97,5 +98,11 @@
    "line": 11,
    "mood": "tense"
   }
- ]
+ ],
+ "chatterbox": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.35,
+  "temperature": 0.8,
+  "seed": 7
+ }
 }

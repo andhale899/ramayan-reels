@@ -1,0 +1,45 @@
+# AGENTS.md: handoff for any agent working on Ramayan Retold
+
+Goal: grow the Instagram account **@ramayan.retold** ("Ramayan Retold") with short animated Ramayan reels in English,
+made fully in code (code-to-video), posted as numbered episodes that tell the story in order and end on cliffhangers.
+Owner: Pankaj. He wants low token use, questions asked as short multiple-choice picks, and a warning before large work.
+
+## Read first, every time
+1. `feedback/FEEDBACK.md`: his comments and Instagram numbers, plus the "Rules learned". Every new script must follow them.
+2. `docs/DECISIONS.md`: every pick he has made so far (style, voice, music, brand). Don't re-ask these.
+
+## Pipeline
+| step | where | command |
+|---|---|---|
+| write the episode | `episodes/<id>/script.json` (narration lines, caption chunks, pron map, music moods) + `shots.js` (one shot per cut) | by hand / agent |
+| voice + word timing + music (best quality) | Kaggle free GPU via GitHub Action `kaggle-audio` (Chatterbox voice cloned from `assets/voice/narrator_ref.wav`, Whisper timing, ACE-Step mood tracks) | Actions tab → kaggle-audio → episode id. Results are committed to `episodes/<id>/data/` |
+| voice (quick local fallback) | Kokoro on CPU | `python tools/voice.py episodes/<id> && python tools/words.py episodes/<id>` |
+| check + sound cues | headless Chrome | `EP=<id> node tools/capture.mjs check` then `EP=<id> node tools/capture.mjs cues` |
+| mix | numpy | `python tools/mix.py episodes/<id>` (music "kaggle" = ACE-Step tracks crossfaded by `moods`; "score" = built-in synth) |
+| QA | contact sheet, look at every frame | `EP=<id> node tools/capture.mjs sheet review/all.jpg 0.5 10` |
+| render | 1080x1920 30 fps MP4 | `EP=<id> node tools/capture.mjs video episodes/<id>/renders/<name>.mp4` |
+
+Needs: Node 22+, ffmpeg, Google Chrome, Python 3.11 with numpy, scipy, kokoro-onnx, faster-whisper.
+Kokoro model files are downloaded by `tools/voice.py --download`.
+
+## Code map
+- `src/kit/characters.js`: the cast in classic Indian comic style (realistic proportions, ink outlines, period clothes):
+  RAM, LAKSHMAN, SITA, RAVAN (ten heads), SAGE (Ravan disguised), HANUMAN via `hero(K.X, {x, y, s, walk, run, armR, armL, eyes, mouth, look, holdR...})`.
+  Creatures and props: deer (golden deer / Maricha), demonShadow, jatayu, chariotBack/Front (Pushpak), bow, arrow, bowl, staff, mace, kamandal.
+  A person stands on ground line g at `y = g - K.FEET * s`.
+- `src/kit/places.js`: panchavati (day/dusk/dark + Lakshman Rekha), forest (parallax scroll), sky (sunset/storm), lanka, redSky, ayodhya, ashokVatika.
+- `src/kit/fx.js`: sparkles, smoke, sound rings, pills, shock lines, flash, vignette. `src/kit/brand.js`: logo badge (name from script.json "brand").
+- `src/main.js`: per-shot camera: `punch`, `zoom`, `pan: [dx0,dy0,dx1,dy1]`, `shake: (lt) => px`.
+- `episodes/library/`: preview sheet of every asset (`EP=library node tools/capture.mjs frames review/lib "0.5,1.5,..."`).
+- `kaggle/`: Kaggle job source + kernel builder. Kaggle token: GitHub secret `KAGGLE_API_TOKEN` (never print or commit it).
+
+## Next episode recipe
+1. Read FEEDBACK.md and DECISIONS.md. 2. Copy `episodes/ep00-test` to `episodes/epNN-<name>`. 3. Write script.json:
+   hook in the first 2 s, cuts every 1.5-3.5 s, cliffhanger + "Part N" end, facts from Valmiki Ramayana (list sources).
+4. Write shots.js reusing the kit; add new characters/places to the kit (not to the episode) so they're reusable.
+5. Run the kaggle-audio Action, pull, then cues → mix → sheet QA → render. 6. Show Pankaj, log his feedback in FEEDBACK.md.
+
+## Rules
+- Depict revered figures respectfully. No gore. Popular-retelling details (e.g. Lakshman Rekha) are labelled in sources.
+- No AI images/video for characters (they must stay identical); backgrounds are code-drawn.
+- Everything lives in this repo: code, assets, decisions, feedback, renders. Never commit secrets.

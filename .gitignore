@@ -1,3 +1,5 @@
 review/
-episodes/*/renders/
-episodes/*/data/*.wav
+build/
+kout/
+__pycache__/
+*.part
