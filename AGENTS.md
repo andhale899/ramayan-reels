@@ -41,6 +41,7 @@ Kaggle AI model credits $10/day and $100/month.
 - `src/kit/fx.js`: sparkles, smoke, sound rings, pills, shock lines, flash, vignette. `src/kit/brand.js`: logo badge (name from script.json "brand").
 - `src/main.js`: per-shot camera: `punch`, `zoom`, `pan: [dx0,dy0,dx1,dy1]`, `shake: (lt) => px`.
 - `episodes/library/`: preview sheet of every asset (`EP=library node tools/capture.mjs frames review/lib "0.5,1.5,..."`).
+- `promo/<id>/`: teaser posts and short promo clips (`teaser.js` draws every format, `post.md` captions); render with `node tools/promo.mjs <id> stills|video`.
 - `kaggle/`: Kaggle job source + kernel builder. Kaggle token: GitHub secret `KAGGLE_API_TOKEN` (never print or commit it).
 
 ## Episode order
