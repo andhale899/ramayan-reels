@@ -1,55 +1,94 @@
-GPU: True Tesla T4
-$ pip install -q chatterbox-tts faster-whisper
- ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
-dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
-torchvision 0.26.0+cu130 requires torch==2.11.0, but you have torch 2.6.0 which is incompatible.
-python-fasthtml 0.14.14 requires starlette>=1.0.1, but you have starlette 0.52.1 which is incompatible.
-google-adk 2.7.1 requires starlette<2,>=1.3.1, but you have starlette 0.52.1 which is incompatible.
-
-voice FAILED Traceback (most recent call last):
-  File "/usr/local/lib/python3.13/dist-packages/torch/_ops.py", line 1503, in load_library
-  File "/usr/lib/python3.13/ctypes/__init__.py", line 361, in __init__
-    self._handle = self._load_library(name, mode, handle, winmode)
-                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.13/ctypes/__init__.py", line 403, in _load_library
-    return _dlopen(name, mode)
-OSError: libcudart.so.12: cannot open shared object file: No such file or directory
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/kaggle/src/script.py", line 102, in <module>
-    try: step()
-         ~~~~^^
-  File "/kaggle/src/script.py", line 28, in voice
-    import numpy as np, torch, torchaudio
-  File "/usr/local/lib/python3.13/dist-packages/torchaudio/__init__.py", line 2, in <module>
-    from . import _extension  # noqa  # usort: skip
-    ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/torchaudio/_extension/__init__.py", line 38, in <module>
-    _load_lib("libtorchaudio")
-    ~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/torchaudio/_extension/utils.py", line 60, in _load_lib
-    torch.ops.load_library(path)
-    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
-  File "/usr/local/lib/python3.13/dist-packages/torch/_ops.py", line 1505, in load_library
-OSError: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchaudio/lib/libtorchaudio.so
-
-$ cd /kaggle/working && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git
+$ pip install -q uv
  
-$ cd /kaggle/working/ACE-Step-1.5 && pip install -q -e .
- ERROR: Package 'ace-step' requires a different Python: 3.13.16 not in '<3.13,>=3.11'
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ cd /tmp && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git && cd /tmp/ACE-Step-1.5 && uv sync -q -p 3.11 && uv pip install -q --python /tmp/ACE-Step-1.5/.venv/bin/python scipy
+ 
+$ /tmp/v_voice/bin/python /kaggle/src/script.py voice
+voice env GPU: True 2.6.0+cu124
+voice FAILED Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 106, in <module>
+    step()
+  File "/kaggle/src/script.py", line 29, in voice
+    model = ChatterboxTTS.from_pretrained(device='cuda')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/v_voice/lib/python3.11/site-packages/chatterbox/tts.py", line 180, in from_pretrained
+    return cls.from_local(Path(local_path).parent, device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/v_voice/lib/python3.11/site-packages/chatterbox/tts.py", line 165, in from_local
+    return cls(t3, s3gen, ve, tokenizer, device, conds=conds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/v_voice/lib/python3.11/site-packages/chatterbox/tts.py", line 126, in __init__
+    self.watermarker = perth.PerthImplicitWatermarker()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not callable
 
-music FAILED Traceback (most recent call last):
-  File "/kaggle/src/script.py", line 102, in <module>
-    try: step()
-         ~~~~^^
-  File "/kaggle/src/script.py", line 69, in music
-    from acestep.handler import AceStepHandler
-  File "/kaggle/working/ACE-Step-1.5/acestep/handler.py", line 17, in <module>
-    from acestep.gpu_config import get_global_gpu_config as _get_gpu_cfg
-  File "/kaggle/working/ACE-Step-1.5/acestep/gpu_config.py", line 20, in <module>
-    from loguru import logger
-ModuleNotFoundError: No module named 'loguru'
+voice env GPU: True 2.6.0+cu124
+voice FAILED Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 106, in <module>
+    step()
+  File "/kaggle/src/script.py", line 29, in voice
+    model = ChatterboxTTS.from_pretrained(device='cuda')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/v_voice/lib/python3.11/site-packages/chatterbox/tts.py", line 180, in from_pretrained
+    return cls.from_local(Path(local_path).parent, device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/v_voice/lib/python3.11/site-packages/chatterbox/tts.py", line 165, in from_local
+    return cls(t3, s3gen, ve, tokenizer, device, conds=conds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/v_voice/lib/python3.11/site-packages/chatterbox/tts.py", line 126, in __init__
+    self.watermarker = perth.PerthImplicitWatermarker()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not callable
 
-done in 237 s; outputs: ['log.txt']
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/tmp/v_voice/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+
+$ /tmp/ACE-Step-1.5/.venv/bin/python /kaggle/src/script.py music
+music env GPU: True 2.10.0+cu128
+$ ffmpeg -v error -y -i "/tmp/music_calm/100e8953-bcf9-f9d2-f0ec-aceaf8b0f811.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_calm.mp3
+ 
+music calm ok /tmp/music_calm/100e8953-bcf9-f9d2-f0ec-aceaf8b0f811.wav
+$ ffmpeg -v error -y -i "/tmp/music_tense/361de963-135e-3f50-8321-f40da73f8a55.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_tense.mp3
+ 
+music tense ok /tmp/music_tense/361de963-135e-3f50-8321-f40da73f8a55.wav
+$ ffmpeg -v error -y -i "/tmp/music_epic/088a618f-22dd-ce96-f2d9-74245d5e0544.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_epic.mp3
+ 
+music epic ok /tmp/music_epic/088a618f-22dd-ce96-f2d9-74245d5e0544.wav
+music env GPU: True 2.10.0+cu128
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /tmp/ACE-Step-1.5/checkpoints
+This may take a while depending on your internet connection...
+$ ffmpeg -v error -y -i "/tmp/music_calm/100e8953-bcf9-f9d2-f0ec-aceaf8b0f811.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_calm.mp3
+ 
+music calm ok /tmp/music_calm/100e8953-bcf9-f9d2-f0ec-aceaf8b0f811.wav
+$ ffmpeg -v error -y -i "/tmp/music_tense/361de963-135e-3f50-8321-f40da73f8a55.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_tense.mp3
+ 
+music tense ok /tmp/music_tense/361de963-135e-3f50-8321-f40da73f8a55.wav
+$ ffmpeg -v error -y -i "/tmp/music_epic/088a618f-22dd-ce96-f2d9-74245d5e0544.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_epic.mp3
+ 
+music epic ok /tmp/music_epic/088a618f-22dd-ce96-f2d9-74245d5e0544.wav
+ _music_decode:_prepare_generate_music_decode_state:64 - [generate_music] pred_latents: torch.Size([1, 1000, 64]), dtype=torch.float16
+2026-12-06 20:24:14.092 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:65 - [generate_music] time_costs: {'encoder_time_cost': 0.0806739330291748, 'diffusion_time_cost': 0.9994070529937744, 'diffusion_per_step_time_cost': 0.1249258816242218, 'total_time_cost': 1.0800809860229492, 'offload_time_cost': 0.0}
+2026-12-06 20:24:14.137 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:127 - [generate_music] Decoding latents with VAE...
+2026-12-06 20:24:14.140 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:136 - [generate_music] Before VAE decode: allocated=6.07GB, max=7.29GB
+2026-12-06 20:24:14.140 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:154 - [generate_music] Effective free VRAM before VAE decode: 8.36 GB
+2026-12-06 20:24:14.140 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:172 - [generate_music] Using tiled VAE decode to reduce VRAM usage...
+2026-12-06 20:24:14.141 | DEBUG    | acestep.core.generation.handler.memory_utils:_get_auto_decode_chunk_size:108 - [_get_auto_decode_chunk_size] Effective free VRAM: 8.36 GB
+2026-12-06 20:24:14.141 | DEBUG    | acestep.core.generation.handler.memory_utils:_should_offload_wav_to_cpu:131 - [_should_offload_wav_to_cpu] Effective free VRAM: 8.36 GB
+2026-12-06 20:24:14.141 | INFO     | acestep.core.generation.handler.vae_decode:tiled_decode:56 - [tiled_decode] chunk_size=128, offload_wav_to_cpu=True, latents_shape=torch.Size([1, 64, 1000])
+2026-12-06 20:24:14.141 | WARNING  | acestep.core.generation.handler.vae_decode_chunks:_tiled_decode_inner:39 - [tiled_decode] Reduced overlap from 64 to 32 for chunk_size=128
+2026-12-06 20:24:15.663 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=6.07GB, max=7.29GB
+2026-12-06 20:24:15.924 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
+2026-12-06 20:24:15.924 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
+2026-12-06 20:24:16.151 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB
+2026-12-06 20:24:16.179 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
+2026-12-06 20:24:16.199 | DEBUG    | acestep.audio_utils:save_audio:319 - [AudioSaver] Saved audio to /tmp/music_epic/088a618f-22dd-ce96-f2d9-74245d5e0544.wav (wav, 48000Hz)
+
+done in 514 s; outputs: ['log.txt', 'music_calm.mp3', 'music_epic.mp3', 'music_tense.mp3']
