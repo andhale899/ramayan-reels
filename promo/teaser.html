@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Promo render</title>
+<style>@font-face { font-family: 'Inter'; font-weight: 900; src: url('../fonts/Inter-Black.otf') format('opentype'); } html,body{margin:0;background:#111}</style></head>
+<body><canvas id="cv" width="1080" height="1920"></canvas>
+<script type="module">
+// Usage: promo/teaser.html?p=ep01-teaser   → window.PROMO = { ready, render(fmt, t) → dataURL }
+import { setCtx } from '../src/core/lib.js';
+const cv = document.getElementById('cv'); setCtx(cv.getContext('2d'));
+await document.fonts.load('900 100px Inter');
+const p = new URLSearchParams(location.search).get('p') || 'ep01-teaser';
+const mod = await import(`./${p}/teaser.js`);
+window.PROMO = { meta: mod.META, render(fmt, t, q = 0.95) { const [w, h] = mod.META.formats[fmt]; cv.width = w; cv.height = h; mod.draw(fmt, t, w, h); return fmt === 'reel' ? cv.toDataURL('image/jpeg', 0.92) : cv.toDataURL('image/png'); } };
+window.PROMO.ready = true;
+</script></body></html>

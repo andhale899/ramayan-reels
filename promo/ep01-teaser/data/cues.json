@@ -1,0 +1,1 @@
+{ "duration": 7, "cues": [ { "t": 0.6, "type": "whoosh", "dur": 1.2 }, { "t": 1.9, "type": "thud" }, { "t": 2.0, "type": "sparkle", "dur": 1.5 }, { "t": 2.35, "type": "pop" }, { "t": 2.7, "type": "pop" }, { "t": 3.6, "type": "slam" } ] }
