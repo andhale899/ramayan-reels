@@ -5,13 +5,13 @@ Same reels as Instagram, posted as YouTube Shorts. No passwords or tokens are ke
 | Item | Value | Set |
 |---|---|---|
 | Google account | andhale998 (gmail). Not andhale899, whose channel "Pankaj's Journal" is personal and must not be touched | |
-| Channel | Was "petkingdom" (@petkingdom-k3d), empty: no videos or Shorts | |
+| Channel | Was "petkingdom" (@petkingdom-k3d) with 30 pet Shorts; Pankaj chose to delete them all (deleted forever 2026-12-06) | |
 | Channel ID / URL | UCX6-yo5ABbBrcWcnQAiCSTA, https://www.youtube.com/@ramayan.retold | |
 | Name | Ramayan Retold | 2026-12-06 |
 | Handle | @ramayan.retold (matches Instagram) | 2026-12-06 |
 | Description | see below | 2026-12-06 |
 | Profile picture | `assets/brand/profile-picture.png` (same badge as Instagram) | 2026-12-06 |
-| Banner | `assets/brand/youtube-banner.png`, drawn by `assets/brand/youtube-banner.js` (2560x1440, logo and text inside the 1546x423 centre safe area) | Pankaj uploads by hand (needs 2048x1152+, a browser screenshot is too small) |
+| Banner | `assets/brand/youtube-banner.png`, drawn by `assets/brand/youtube-banner.js` (2560x1440, logo and text inside the 1546x423 centre safe area) | 2026-12-06 (Pankaj uploaded; a browser screenshot is too small for the 2048x1152 minimum) |
 
 Description:
 
