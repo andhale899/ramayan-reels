@@ -1,108 +1,107 @@
 {
- "duration": 67.013,
- "estimated": true,
+ "duration": 60.305,
  "lines": [
   {
    "i": 0,
    "text": "The first poem on Earth was born from a single arrow.",
-   "start": 0.35,
-   "end": 4.485
+   "start": 0.04,
+   "end": 3.36
   },
   {
    "i": 1,
    "text": "Long ago, the sage Valmiki asked the wandering sage Narada,",
-   "start": 4.735,
-   "end": 8.815
+   "start": 4.02,
+   "end": 7.932
   },
   {
    "i": 2,
    "text": "is there a man alive who is perfect in every way?",
-   "start": 9.065,
-   "end": 13.2
+   "start": 8.04,
+   "end": 10.74
   },
   {
    "i": 3,
    "text": "Narada smiled. Yes. His name is Ram.",
-   "start": 13.45,
-   "end": 16.722
+   "start": 10.74,
+   "end": 13.8
   },
   {
    "i": 4,
    "text": "Later, by the Tamasa river, Valmiki watched two cranes dancing in love.",
-   "start": 16.972,
-   "end": 21.803
+   "start": 14.4,
+   "end": 19.14
   },
   {
    "i": 5,
    "text": "Then a hunter's arrow struck the male.",
-   "start": 22.053,
-   "end": 24.685
+   "start": 19.56,
+   "end": 21.44
   },
   {
    "i": 6,
    "text": "His mate circled his body, crying.",
-   "start": 24.935,
-   "end": 27.35
+   "start": 21.94,
+   "end": 23.68
   },
   {
    "i": 7,
    "text": "Valmiki's grief burst out as a curse, in perfect rhythm.",
-   "start": 27.6,
-   "end": 31.52
+   "start": 24.34,
+   "end": 27.6
   },
   {
    "i": 8,
    "text": "Hunter, you killed a bird in love. May you never find peace.",
-   "start": 31.77,
-   "end": 36.761
+   "start": 27.64,
+   "end": 32.2
   },
   {
    "i": 9,
    "text": "He froze. His sorrow had become verse.",
-   "start": 37.011,
-   "end": 39.962
+   "start": 32.78,
+   "end": 35.36
   },
   {
    "i": 10,
    "text": "Shoka became shloka. Grief became poetry.",
-   "start": 40.212,
-   "end": 42.788
+   "start": 36.2,
+   "end": 39.48
   },
   {
    "i": 11,
    "text": "Then Brahma, the creator, appeared.",
-   "start": 43.038,
-   "end": 45.238
+   "start": 39.94,
+   "end": 42.0
   },
   {
    "i": 12,
    "text": "That rhythm was my gift, he said. Use it to tell Ram's story.",
-   "start": 45.488,
-   "end": 50.855
+   "start": 42.46,
+   "end": 46.02
   },
   {
    "i": 13,
    "text": "As long as mountains stand and rivers flow, it will be told.",
-   "start": 51.105,
-   "end": 55.776
+   "start": 46.46,
+   "end": 50.0
   },
   {
    "i": 14,
    "text": "So Valmiki began. Twenty four thousand verses.",
-   "start": 56.026,
-   "end": 58.978
+   "start": 50.5,
+   "end": 53.0
   },
   {
    "i": 15,
    "text": "And his story starts with a demon no god could kill.",
-   "start": 59.228,
-   "end": 63.363
+   "start": 53.6,
+   "end": 56.5
   },
   {
    "i": 16,
    "text": "Who was he? Part two.",
-   "start": 63.613,
-   "end": 65.813
+   "start": 56.54,
+   "end": 60.087
   }
  ]
 }
