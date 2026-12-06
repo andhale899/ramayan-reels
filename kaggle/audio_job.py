@@ -24,7 +24,6 @@ def sh(cmd):
     log('$', cmd); r = subprocess.run(cmd, shell=True, capture_output=True, text=True); log(r.stdout[-3000:], r.stderr[-3000:]); return r.returncode
 
 def voice():
-    sh('pip install -q chatterbox-tts faster-whisper')
     import numpy as np, torch, torchaudio
     from chatterbox.tts import ChatterboxTTS
     model = ChatterboxTTS.from_pretrained(device='cuda')
@@ -55,17 +54,14 @@ def voice():
     wf.write(str(OUT / 'narration_raw.wav'), sr, (y * 32767).astype(np.int16))
     del model; torch.cuda.empty_cache()
     # word timing with Whisper (rebuilds lines.json from what was actually said)
-    rc = sh(f'cd /kaggle/working && python words.py {PROJ} --audio {OUT / "narration_raw.wav"}')
+    rc = sh(f'cd /kaggle/working && {sys.executable} words.py {PROJ} --audio {OUT / "narration_raw.wav"}')
     for f in ['narration.wav', 'lines.json', 'words.json']:
         if (PROJ / 'data' / f).exists(): (OUT / f).write_bytes((PROJ / 'data' / f).read_bytes())
     log('voice done, words.py rc', rc)
 
 def music():
     dur = json.loads((OUT / 'lines.json').read_text())['duration'] + 1 if (OUT / 'lines.json').exists() else S.get('music_duration', 40)
-    if not Path('/tmp/ACE-Step-1.5').exists():
-        sh('cd /tmp && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git')
-    sh('cd /tmp/ACE-Step-1.5 && pip install -q -e .')
-    sys.path.insert(0, '/tmp/ACE-Step-1.5')
+    sys.path.insert(0, ACE)
     from acestep.handler import AceStepHandler
     from acestep.inference import GenerationParams, GenerationConfig, generate_music
     dit = AceStepHandler()
@@ -93,12 +89,26 @@ def music():
         except Exception:
             log('music', name, 'error', traceback.format_exc())
 
-t0 = time.time()
-try:
-    import torch; log('GPU:', torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'none')
-except Exception as e: log('torch check failed', e)
-for step, on in [(voice, DO_VOICE), (music, DO_MUSIC)]:
-    if not on: continue
-    try: step()
-    except Exception: log(step.__name__, 'FAILED', traceback.format_exc())
-log('done in', round(time.time() - t0), 's; outputs:', sorted(p.name for p in OUT.iterdir()))
+# Kaggle's image moves fast (Python 3.13, torch 2.11 / CUDA 13 in Dec 2026) and both models pin older stacks, so each
+# step runs in its own uv-managed Python 3.11 env; this file re-runs itself inside that env with the step name.
+VENV_VOICE = '/tmp/v_voice'; ACE = '/tmp/ACE-Step-1.5'
+def setup_envs():
+    sh('pip install -q uv')
+    if DO_VOICE:
+        sh(f'uv venv -q -p 3.11 {VENV_VOICE} && uv pip install -q --python {VENV_VOICE}/bin/python chatterbox-tts faster-whisper scipy')
+    if DO_MUSIC:
+        sh(f'cd /tmp && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git && cd {ACE} && uv sync -q -p 3.11 && uv pip install -q --python {ACE}/.venv/bin/python scipy')
+
+if len(sys.argv) > 1 and sys.argv[1] in ('voice', 'music'):
+    step = voice if sys.argv[1] == 'voice' else music
+    try:
+        import torch; log(sys.argv[1], 'env GPU:', torch.cuda.is_available(), torch.__version__)
+        step()
+    except Exception: log(sys.argv[1], 'FAILED', traceback.format_exc())
+else:
+    t0 = time.time()
+    me = os.path.abspath(__file__)
+    setup_envs()
+    if DO_VOICE: sh(f'{VENV_VOICE}/bin/python {me} voice')
+    if DO_MUSIC: sh(f'{ACE}/.venv/bin/python {me} music')
+    log('done in', round(time.time() - t0), 's; outputs:', sorted(p.name for p in OUT.iterdir()))
