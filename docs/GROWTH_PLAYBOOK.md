@@ -75,7 +75,7 @@ Scale proof: the AI-animated Indian channel "Bandar Apna Dost" has about 2.76M s
 | Digital products | an audience | months 3 to 6 | Our comic panels make a natural "Illustrated Ramayan" ebook or colouring book for kids; sell on Gumroad or Amazon KDP. Also wallpapers and posters. |
 | Merch | ~50k followers | 6+ months | Print-on-demand posters and kids' tees of the cast. No inventory. |
 | Licensing | a proven series | 9+ months | Pitch the series to kids' learning apps, schools and diaspora Sunday schools. |
-| Hindi and regional versions | same visuals, new voice | from month 2 | Same video with a Hindi voice track. Either use YouTube's multi-language audio on the main channel **(availability unverified)** or run a separate Hindi channel and IG account. Telugu and Tamil later. |
+| Hindi and regional versions | same visuals, new voice | from month 2 | Same video with a Hindi voice track. Decided 2026-12-06: separate Hindi Instagram and YouTube accounts. Telugu and Tamil later. |
 
 ## 90-day plan
 
