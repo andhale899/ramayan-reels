@@ -2,26 +2,26 @@ $ pip install -q uv
  
 $ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
  
-$ cd /tmp && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git && cd /tmp/ACE-Step-1.5 && uv sync -q -p 3.11 && uv pip install -q --python /tmp/ACE-Step-1.5/.venv/bin/python scipy
- 
 $ /tmp/v_voice/bin/python /kaggle/src/script.py voice
 voice env GPU: True 2.6.0+cu124
 voiced 3.19 s: The first poem on Earth was born from a single arrow.
-voiced 7.1 s: Long ago, the sage Vaalmeeki asked the wandering sage Naarud, is there a man alive who is perfect in every way?
-voiced 2.83 s: Naarud smiled. Yes. His name is Raam.
-voiced 5.04 s: Later, by the Tumusaa river, Vaalmeeki watched two cranes dancing in love.
+voiced 7.03 s: Long ago, the sage Vaalmeeki asked the wandering sage Naarud, is there a man alive who is perfect in every way?
+voiced 3.29 s: Naarud smiled. Yes. His name is Raam.
+voiced 5.05 s: Later, by the Tumusaa river, Vaalmeeki watched two cranes dancing in love.
 voiced 2.14 s: Then a hunter's arrow struck the male.
-voiced 2.05 s: His mate circled his body, crying.
-voiced 3.58 s: Vaalmeeki's grief burst out as a curse, in perfect rhythm.
-voiced 4.38 s: Hunter, you killed a bird in love. May you never find peace.
-voiced 3.02 s: He froze. His sorrow had become verse.
-voiced 3.73 s: Shoka became shlokaa. Grief became poetry.
-voiced 2.26 s: Then Brahmaa, the creator, appeared.
-voiced 3.74 s: That rhythm was my gift, he said. Use it to tell Raam's story.
-voiced 3.78 s: As long as mountains stand and rivers flow, it will be told.
+voiced 2.24 s: His mate circled his body, crying.
+voiced 3.72 s: Vaalmeeki's grief burst out as a curse, in perfect rhythm.
+voiced 4.47 s: Hunter, you killed a bird in love. May you never find peace.
+voiced 2.81 s: He froze. His sorrow had become verse.
+voiced 3.78 s: Shoka became shlokaa. Grief became poetry.
+voiced 2.35 s: Then Brahmaa, the creator, appeared.
+voiced 4.38 s: That rhythm was my gift, he said. Use it to tell Raam's story.
+voiced 3.97 s: As long as mountains stand and rivers flow, it will be told.
 voiced 2.95 s: So Vaalmeeki began. Twenty four thousand verses.
 voiced 3.05 s: And his story starts with a demon no god could kill.
 voiced 1.78 s: Who was he? Part two.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /kaggle/working/out/narration_raw.wav
+ 
 $ cd /kaggle/working && /tmp/v_voice/bin/python words.py /kaggle/working/proj --audio /kaggle/working/out/narration_raw.wav
 data/words.json: 152 words (Whisper heard 151)
  Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
@@ -29,125 +29,81 @@ data/words.json: 152 words (Whisper heard 151)
 voice done, words.py rc 0
 voice env GPU: True 2.6.0+cu124
 voiced 3.19 s: The first poem on Earth was born from a single arrow.
-voiced 7.1 s: Long ago, the sage Vaalmeeki asked the wandering sage Naarud, is there a man alive who is perfect in every way?
-voiced 2.83 s: Naarud smiled. Yes. His name is Raam.
-voiced 5.04 s: Later, by the Tumusaa river, Vaalmeeki watched two cranes dancing in love.
+voiced 7.03 s: Long ago, the sage Vaalmeeki asked the wandering sage Naarud, is there a man alive who is perfect in every way?
+voiced 3.29 s: Naarud smiled. Yes. His name is Raam.
+voiced 5.05 s: Later, by the Tumusaa river, Vaalmeeki watched two cranes dancing in love.
 voiced 2.14 s: Then a hunter's arrow struck the male.
-voiced 2.05 s: His mate circled his body, crying.
-voiced 3.58 s: Vaalmeeki's grief burst out as a curse, in perfect rhythm.
-voiced 4.38 s: Hunter, you killed a bird in love. May you never find peace.
-voiced 3.02 s: He froze. His sorrow had become verse.
-voiced 3.73 s: Shoka became shlokaa. Grief became poetry.
-voiced 2.26 s: Then Brahmaa, the creator, appeared.
-voiced 3.74 s: That rhythm was my gift, he said. Use it to tell Raam's story.
-voiced 3.78 s: As long as mountains stand and rivers flow, it will be told.
+voiced 2.24 s: His mate circled his body, crying.
+voiced 3.72 s: Vaalmeeki's grief burst out as a curse, in perfect rhythm.
+voiced 4.47 s: Hunter, you killed a bird in love. May you never find peace.
+voiced 2.81 s: He froze. His sorrow had become verse.
+voiced 3.78 s: Shoka became shlokaa. Grief became poetry.
+voiced 2.35 s: Then Brahmaa, the creator, appeared.
+voiced 4.38 s: That rhythm was my gift, he said. Use it to tell Raam's story.
+voiced 3.97 s: As long as mountains stand and rivers flow, it will be told.
 voiced 2.95 s: So Vaalmeeki began. Twenty four thousand verses.
 voiced 3.05 s: And his story starts with a demon no god could kill.
 voiced 1.78 s: Who was he? Part two.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /kaggle/working/out/narration_raw.wav
+ 
 $ cd /kaggle/working && /tmp/v_voice/bin/python words.py /kaggle/working/proj --audio /kaggle/working/out/narration_raw.wav
 data/words.json: 152 words (Whisper heard 151)
  Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 
 voice done, words.py rc 0
-        | 43/1000 [00:01<00:27, 34.65it/s]
-Sampling:   5%|▍         | 47/1000 [00:01<00:27, 34.69it/s]
-Sampling:   5%|▌         | 51/1000 [00:01<00:27, 34.99it/s]
-Sampling:   6%|▌         | 55/1000 [00:01<00:27, 34.99it/s]
-Sampling:   6%|▌         | 59/1000 [00:01<00:27, 34.83it/s]
-Sampling:   6%|▋         | 63/1000 [00:01<00:27, 34.58it/s]
-Sampling:   7%|▋         | 67/1000 [00:01<00:27, 33.80it/s]
-Sampling:   7%|▋         | 71/1000 [00:02<00:27, 34.06it/s]
-Sampling:   8%|▊         | 75/1000 [00:02<00:26, 34.34it/s]
-Sampling:   8%|▊         | 79/1000 [00:02<00:26, 34.43it/s]
-Sampling:   8%|▊         | 83/1000 [00:02<00:26, 34.61it/s]
-Sampling:   8%|▊         | 83/1000 [00:02<00:26, 34.02it/s]
+        | 43/1000 [00:01<00:25, 37.44it/s]
+Sampling:   5%|▍         | 47/1000 [00:01<00:25, 37.48it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:25, 37.47it/s]
+Sampling:   6%|▌         | 55/1000 [00:01<00:25, 37.53it/s]
+Sampling:   6%|▌         | 59/1000 [00:01<00:25, 37.33it/s]
+Sampling:   6%|▋         | 63/1000 [00:01<00:25, 37.31it/s]
+Sampling:   7%|▋         | 67/1000 [00:01<00:24, 37.46it/s]
+Sampling:   7%|▋         | 71/1000 [00:01<00:24, 37.54it/s]
+Sampling:   8%|▊         | 75/1000 [00:02<00:24, 37.49it/s]
+Sampling:   8%|▊         | 79/1000 [00:02<00:24, 37.55it/s]
+Sampling:   8%|▊         | 83/1000 [00:02<00:24, 37.71it/s]
+Sampling:   8%|▊         | 83/1000 [00:02<00:24, 36.99it/s]
 WARNING:root:Reference mel length is not equal to 2 * reference token length.
 
 
 Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
-Sampling:   0%|          | 3/1000 [00:00<00:36, 27.66it/s]
-Sampling:   1%|          | 7/1000 [00:00<00:30, 32.98it/s]
-Sampling:   1%|          | 11/1000 [00:00<00:28, 34.55it/s]
-Sampling:   2%|▏         | 15/1000 [00:00<00:27, 35.57it/s]
-Sampling:   2%|▏         | 19/1000 [00:00<00:27, 36.09it/s]
-Sampling:   2%|▏         | 23/1000 [00:00<00:27, 36.10it/s]
-Sampling:   3%|▎         | 27/1000 [00:00<00:26, 36.17it/s]
-Sampling:   3%|▎         | 31/1000 [00:00<00:26, 36.45it/s]
-Sampling:   4%|▎         | 35/1000 [00:00<00:26, 36.68it/s]
-Sampling:   4%|▍         | 39/1000 [00:01<00:26, 36.50it/s]
-Sampling:   4%|▍         | 43/1000 [00:01<00:26, 36.55it/s]
-Sampling:   5%|▍         | 47/1000 [00:01<00:26, 36.51it/s]
-Sampling:   5%|▌         | 51/1000 [00:01<00:26, 36.46it/s]
-Sampling:   6%|▌         | 55/1000 [00:01<00:25, 36.60it/s]
-Sampling:   6%|▌         | 59/1000 [00:01<00:25, 36.64it/s]
-Sampling:   6%|▋         | 63/1000 [00:01<00:25, 36.41it/s]
-Sampling:   7%|▋         | 67/1000 [00:01<00:25, 36.54it/s]
-Sampling:   7%|▋         | 71/1000 [00:01<00:25, 36.64it/s]
-Sampling:   8%|▊         | 75/1000 [00:02<00:25, 36.54it/s]
-Sampling:   8%|▊         | 79/1000 [00:02<00:25, 36.63it/s]
-Sampling:   8%|▊         | 80/1000 [00:02<00:25, 36.18it/s]
+Sampling:   0%|          | 3/1000 [00:00<00:38, 25.74it/s]
+Sampling:   1%|          | 7/1000 [00:00<00:32, 30.86it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:30, 32.83it/s]
+Sampling:   2%|▏         | 15/1000 [00:00<00:29, 33.20it/s]
+Sampling:   2%|▏         | 19/1000 [00:00<00:29, 33.80it/s]
+Sampling:   2%|▏         | 23/1000 [00:00<00:28, 33.90it/s]
+Sampling:   3%|▎         | 27/1000 [00:00<00:28, 34.45it/s]
+Sampling:   3%|▎         | 31/1000 [00:00<00:27, 34.64it/s]
+Sampling:   4%|▎         | 35/1000 [00:01<00:28, 34.44it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:27, 34.34it/s]
+Sampling:   4%|▍         | 43/1000 [00:01<00:27, 34.61it/s]
+Sampling:   5%|▍         | 47/1000 [00:01<00:27, 34.74it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:27, 34.83it/s]
+Sampling:   6%|▌         | 55/1000 [00:01<00:27, 34.74it/s]
+Sampling:   6%|▌         | 59/1000 [00:01<00:26, 34.94it/s]
+Sampling:   6%|▋         | 63/1000 [00:01<00:26, 35.26it/s]
+Sampling:   7%|▋         | 67/1000 [00:01<00:26, 35.31it/s]
+Sampling:   7%|▋         | 71/1000 [00:02<00:26, 35.01it/s]
+Sampling:   8%|▊         | 75/1000 [00:02<00:26, 35.37it/s]
+Sampling:   8%|▊         | 79/1000 [00:02<00:25, 35.97it/s]
+Sampling:   8%|▊         | 82/1000 [00:02<00:26, 34.65it/s]
 WARNING:root:Reference mel length is not equal to 2 * reference token length.
 
 
 Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
-Sampling:   0%|          | 3/1000 [00:00<00:38, 26.07it/s]
-Sampling:   1%|          | 7/1000 [00:00<00:31, 31.20it/s]
-Sampling:   1%|          | 11/1000 [00:00<00:29, 33.05it/s]
-Sampling:   2%|▏         | 15/1000 [00:00<00:29, 33.74it/s]
-Sampling:   2%|▏         | 19/1000 [00:00<00:28, 34.51it/s]
-Sampling:   2%|▏         | 23/1000 [00:00<00:28, 34.55it/s]
-Sampling:   3%|▎         | 27/1000 [00:00<00:28, 34.60it/s]
-Sampling:   3%|▎         | 31/1000 [00:00<00:28, 34.33it/s]
-Sampling:   4%|▎         | 35/1000 [00:01<00:28, 34.01it/s]
-Sampling:   4%|▍         | 39/1000 [00:01<00:28, 33.95it/s]
-Sampling:   4%|▍         | 43/1000 [00:01<00:30, 31.59it/s]
-Sampling:   5%|▍         | 47/1000 [00:01<00:29, 32.75it/s]
-Sampling:   5%|▌         | 50/1000 [00:01<00:28, 33.28it/s]
+Sampling:   0%|          | 3/1000 [00:00<00:37, 26.36it/s]
+Sampling:   1%|          | 7/1000 [00:00<00:31, 31.56it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:30, 32.80it/s]
+Sampling:   2%|▏         | 15/1000 [00:00<00:29, 33.41it/s]
+Sampling:   2%|▏         | 19/1000 [00:00<00:29, 32.92it/s]
+Sampling:   2%|▏         | 23/1000 [00:00<00:29, 33.43it/s]
+Sampling:   3%|▎         | 27/1000 [00:00<00:28, 33.65it/s]
+Sampling:   3%|▎         | 31/1000 [00:00<00:28, 34.02it/s]
+Sampling:   4%|▎         | 35/1000 [00:01<00:27, 34.89it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:27, 35.50it/s]
+Sampling:   4%|▍         | 43/1000 [00:01<00:26, 35.92it/s]
+Sampling:   5%|▍         | 47/1000 [00:01<00:26, 36.34it/s]
+Sampling:   5%|▌         | 50/1000 [00:01<00:27, 34.54it/s]
 
-$ /tmp/ACE-Step-1.5/.venv/bin/python /kaggle/src/script.py music
-music env GPU: True 2.10.0+cu128
-$ ffmpeg -v error -y -i "/tmp/music_calm/f9013ea7-94cf-2d50-a467-ebaf20e145ca.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_calm.mp3
- 
-music calm ok /tmp/music_calm/f9013ea7-94cf-2d50-a467-ebaf20e145ca.wav
-$ ffmpeg -v error -y -i "/tmp/music_tense/098e082b-03aa-f483-92cc-9c49c1264ae1.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_tense.mp3
- 
-music tense ok /tmp/music_tense/098e082b-03aa-f483-92cc-9c49c1264ae1.wav
-$ ffmpeg -v error -y -i "/tmp/music_epic/002a3637-baa8-57b5-2354-efcea00e66b0.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_epic.mp3
- 
-music epic ok /tmp/music_epic/002a3637-baa8-57b5-2354-efcea00e66b0.wav
-music env GPU: True 2.10.0+cu128
-
-============================================================
-Main model not found. Starting automatic download...
-============================================================
-
-Downloading main model from ACE-Step/Ace-Step1.5...
-Destination: /tmp/ACE-Step-1.5/checkpoints
-This may take a while depending on your internet connection...
-$ ffmpeg -v error -y -i "/tmp/music_calm/f9013ea7-94cf-2d50-a467-ebaf20e145ca.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_calm.mp3
- 
-music calm ok /tmp/music_calm/f9013ea7-94cf-2d50-a467-ebaf20e145ca.wav
-$ ffmpeg -v error -y -i "/tmp/music_tense/098e082b-03aa-f483-92cc-9c49c1264ae1.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_tense.mp3
- 
-music tense ok /tmp/music_tense/098e082b-03aa-f483-92cc-9c49c1264ae1.wav
-$ ffmpeg -v error -y -i "/tmp/music_epic/002a3637-baa8-57b5-2354-efcea00e66b0.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_epic.mp3
- 
-music epic ok /tmp/music_epic/002a3637-baa8-57b5-2354-efcea00e66b0.wav
- usic_decode:_prepare_generate_music_decode_state:64 - [generate_music] pred_latents: torch.Size([1, 1532, 64]), dtype=torch.float16
-2026-12-06 21:40:48.798 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:65 - [generate_music] time_costs: {'encoder_time_cost': 0.10036706924438477, 'diffusion_time_cost': 1.6448445320129395, 'diffusion_per_step_time_cost': 0.20560556650161743, 'total_time_cost': 1.7452116012573242, 'offload_time_cost': 0.0}
-2026-12-06 21:40:48.875 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:127 - [generate_music] Decoding latents with VAE...
-2026-12-06 21:40:48.877 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:136 - [generate_music] Before VAE decode: allocated=6.07GB, max=7.29GB
-2026-12-06 21:40:48.878 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:154 - [generate_music] Effective free VRAM before VAE decode: 8.36 GB
-2026-12-06 21:40:48.878 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:172 - [generate_music] Using tiled VAE decode to reduce VRAM usage...
-2026-12-06 21:40:48.878 | DEBUG    | acestep.core.generation.handler.memory_utils:_get_auto_decode_chunk_size:108 - [_get_auto_decode_chunk_size] Effective free VRAM: 8.36 GB
-2026-12-06 21:40:48.879 | DEBUG    | acestep.core.generation.handler.memory_utils:_should_offload_wav_to_cpu:131 - [_should_offload_wav_to_cpu] Effective free VRAM: 8.36 GB
-2026-12-06 21:40:48.879 | INFO     | acestep.core.generation.handler.vae_decode:tiled_decode:56 - [tiled_decode] chunk_size=128, offload_wav_to_cpu=True, latents_shape=torch.Size([1, 64, 1532])
-2026-12-06 21:40:48.879 | WARNING  | acestep.core.generation.handler.vae_decode_chunks:_tiled_decode_inner:39 - [tiled_decode] Reduced overlap from 64 to 32 for chunk_size=128
-2026-12-06 21:40:51.325 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=6.07GB, max=7.29GB
-2026-12-06 21:40:51.582 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
-2026-12-06 21:40:51.582 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
-2026-12-06 21:40:51.800 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB
-2026-12-06 21:40:51.839 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
-2026-12-06 21:40:51.862 | DEBUG    | acestep.audio_utils:save_audio:319 - [AudioSaver] Saved audio to /tmp/music_epic/002a3637-baa8-57b5-2354-efcea00e66b0.wav (wav, 48000Hz)
-
-done in 384 s; outputs: ['lines.json', 'log.txt', 'music_calm.mp3', 'music_epic.mp3', 'music_tense.mp3', 'narration.wav', 'narration_raw.wav', 'words.json']
+done in 231 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
