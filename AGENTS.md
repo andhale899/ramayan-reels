@@ -61,3 +61,4 @@ Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uplo
 - Instagram: `docs/INSTAGRAM.md`
 - YouTube Shorts: `docs/YOUTUBE.md`
 - Growth and monetization: `docs/GROWTH_PLAYBOOK.md`
+- Hindi accounts (reserved, empty until month 2): `docs/HINDI_ACCOUNTS.md`
