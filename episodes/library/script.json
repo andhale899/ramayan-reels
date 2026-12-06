@@ -1,1 +1,8 @@
-{ "title": "Asset library", "brand": { "name": "RAMAYAN REELS" }, "lines": [] }
+{
+ "title": "Asset library",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "lines": []
+}

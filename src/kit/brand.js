@@ -14,7 +14,7 @@ export function logo(x, y, s = 1) {   // round badge: saffron disc, gold ring, b
 }
 
 export function drawBrand(t, dur, script) {
-  const b = (script && script.brand) || { name: 'RAMAYAN REELS' };
+  const b = (script && script.brand) || { name: 'RAMAYAN RETOLD' };
   ctx.save(); ctx.globalAlpha = Math.min(1, t / 0.6) * 0.95;
   ctx.font = '900 34px Inter'; ctx.letterSpacing = '2px';
   const w = ctx.measureText(b.name).width + 110;
