@@ -8,6 +8,7 @@ Owner: Pankaj. He wants low token use, questions asked as short multiple-choice 
 1. `feedback/FEEDBACK.md`: his comments and Instagram numbers, plus the "Rules learned". Every new script must follow them.
 2. `docs/DECISIONS.md`: every pick he has made so far (style, voice, music, brand). Don't re-ask these.
 3. `docs/GROWTH_PLAYBOOK.md`: what makes reels grow and earn (hooks, cadence, policy risks, monetization, 90-day plan, metrics).
+4. `docs/PLAN_NEXT_3_DAYS.md`: the current short-term launch plan (who does what, what to post when).
 
 ## Pipeline
 | step | where | command |
