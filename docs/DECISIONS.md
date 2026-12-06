@@ -9,3 +9,4 @@
 - 2026-12-06: Channel name: Ramayan Retold, handle @ramayan.retold (logo uses RAMAYAN RETOLD).
 - 2026-12-06: Audio rework: voice = Chatterbox on Kaggle (free, MIT); music = ACE-Step 1.5 AI score on Kaggle (free, MIT).
 - 2026-12-06: Keep everything in the repo so agents can be switched later.
+- 2026-12-06: Instagram: old account renamed to @ramayan.retold / Ramayan Retold, public Creator, old posts deleted, bow-and-arrow badge as profile picture, "Grandma told it at bedtime" bio. Details in docs/INSTAGRAM.md.
