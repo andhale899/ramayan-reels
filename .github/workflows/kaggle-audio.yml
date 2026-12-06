@@ -46,7 +46,11 @@ jobs:
         run: |
           REF=$(python kaggle/build_kernel.py "${{ inputs.episode }}" "${{ steps.who.outputs.user }}" --voice "${{ inputs.voice }}" --music "${{ inputs.music }}")
           echo "ref=$REF" >> "$GITHUB_OUTPUT"
-          if [ "${{ inputs.download_only }}" != "1" ]; then kaggle kernels push -p build/kernel; fi
+          if [ "${{ inputs.download_only }}" != "1" ]; then
+            kaggle kernels push -p build/kernel 2>&1 | tee push.log
+            # e.g. "Maximum batch GPU session count of 2 reached": stuck "Starting..." versions count; cancel them on the Versions page
+            if grep -qi "error" push.log; then echo "::error::Kaggle refused the push: $(cat push.log)"; exit 1; fi
+          fi
       - name: Wait for the kernel (watchdog re-pushes if stuck queued)
         run: |
           # Kaggle sometimes leaves a new version on "Starting..." (API status QUEUED) forever.
@@ -55,12 +59,13 @@ jobs:
           Q=0; RETRY=0
           for i in $(seq 1 200); do
             S=$(kaggle kernels status "${{ steps.push.outputs.ref }}" 2>&1 | tail -1); echo "$(date +%T) $S"
-            case "$S" in *COMPLETE*|*complete*) exit 0;; *ERROR*|*error*|*CANCEL*) exit 0;; esac
+            case "$S" in *COMPLETE*|*complete*) exit 0;; *ERROR*|*error*) exit 0;; *CANCEL*) echo "::error::kernel was cancelled"; exit 1;; esac
             case "$S" in *QUEUED*|*queued*) Q=$((Q+1));; *) Q=0;; esac
             if [ "$Q" -ge 10 ] && [ "${{ inputs.download_only }}" != "1" ]; then
               if [ "$RETRY" -ge 3 ]; then echo "still queued after 3 re-pushes"; exit 1; fi
               RETRY=$((RETRY+1)); Q=0; echo "watchdog: queued 5 min, re-push #$RETRY"
-              kaggle kernels push -p build/kernel
+              kaggle kernels push -p build/kernel 2>&1 | tee push.log
+              if grep -qi "error" push.log; then echo "::error::re-push refused: $(cat push.log)"; exit 1; fi
             fi
             sleep 30
           done
