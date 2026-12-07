@@ -42,7 +42,7 @@ export function buildShots() {
     add({ id: 'S01', at: 0, punch: 0.1, zoom: 0.1, cam: [540, 800], shake: (lt) => (lt > th ? 10 * Math.max(0, 1 - (lt - th) * 3) : 3), note: 'HOOK: huge Tataka behind, tiny Ram and Lakshman in front; "x1000" slams in',
       draw(lt, d, t) {
         dustForest(t); dustHaze(lt, 0.5);
-        K.hero(K.TATAKA, { x: 540, y: feet(1.2, 1180), s: 1.2, t, armR: ARM.hip, armL: [-0.6, -0.2], eyes: 'angry', mouth: 'grin', brow: -1 });
+        K.hero(K.TATAKA, { x: 540, y: feet(1.15, 1330), s: 1.15, t, armR: ARM.hip, armL: [-0.6, -0.2], eyes: 'angry', mouth: 'grin', brow: -1 });
         FX.vignette(0.5);
         prince(K.PRINCE_RAM, { x: 330, y: feet(0.5, 1320), s: 0.5, t, armR: ARM.bowHold, holdR: (x, y) => K.bow(x, y, 0, 0.5), mouth: 'flat', look: 0.4 });
         prince(K.PRINCE_LAKSHMAN, { x: 750, y: feet(0.5, 1320), s: 0.5, t, flip: true, armR: ARM.down, mouth: 'flat', look: -0.4 });
@@ -152,7 +152,7 @@ export function buildShots() {
     add({ id: 'S10', at: st, punch: 0.3, zoom: 0.2, cam: [540, 800], shake: (lt) => 8 + (lt > rs ? 10 : 0), note: 'Tataka roars with both arms raised, giant rocks fly at the camera',
       draw(lt, d, t) {
         dustForest(t, { dark: 1, green: 0.4 }); dustHaze(lt, 0.5);
-        K.hero(K.TATAKA, { x: 540, y: feet(1.15, 1250), s: 1.15, t, armR: ARM.up, armL: [-2.7, -0.2], eyes: 'angry', mouth: 'o', brow: -1 });
+        K.hero(K.TATAKA, { x: 540, y: feet(0.95, 1400), s: 0.95, t, armR: ARM.up, armL: [-2.7, -0.2], eyes: 'angry', mouth: 'o', brow: -1 });
         const k = eo(seg(lt, rs - 0.3, d));
         for (let i = 0; i < 6; i++) { const sx = 540 + (i - 2.5) * 40, ex = 100 + i * 170; rock(lerp(sx, ex, k), lerp(480, 1000 + (i % 2) * 150, k * k), lerp(20, 110 + (i % 3) * 25, k), lt * 4 + i); }
       } });
@@ -181,7 +181,7 @@ export function buildShots() {
       draw(lt, d, t) {
         dustForest(t, { dark: 1 });
         const a = 1 - eio(seg(lt, vn - 0.2, vn + 0.9));
-        ctx.save(); ctx.globalAlpha = a; K.hero(K.TATAKA, { x: 540, y: feet(1.15, 1250), s: 1.15, t, armR: ARM.up, armL: [-2.7, -0.2], eyes: 'angry', mouth: 'grin', brow: -1 }); ctx.restore();
+        ctx.save(); ctx.globalAlpha = a; K.hero(K.TATAKA, { x: 540, y: feet(0.95, 1400), s: 0.95, t, armR: ARM.up, armL: [-2.7, -0.2], eyes: 'angry', mouth: 'grin', brow: -1 }); ctx.restore();
         FX.smoke(540, 800, 520, seg(lt, vn - 0.3, vn + 0.8), '#8A6A3A', 0.9); dustHaze(lt, 0.7);
         const ey = clamp((lt - vn) / 0.5) * (1 - clamp((lt - vn - 1) / 0.4)); if (ey > 0) { FX.glow(490, 640, 50, '#E0302A', ey); FX.glow(590, 640, 50, '#E0302A', ey); }
       } });

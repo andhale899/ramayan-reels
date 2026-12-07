@@ -1,0 +1,171 @@
+{
+ "duration": 58.789,
+ "cues": [
+  {
+   "t": 0,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 1.87,
+   "type": "slam"
+  },
+  {
+   "t": 3.72,
+   "type": "heartbeat"
+  },
+  {
+   "t": 5.58,
+   "type": "sparkle",
+   "dur": 2
+  },
+  {
+   "t": 10.22,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 10.32,
+   "type": "alarm",
+   "dur": 1.2,
+   "gain": 0.5
+  },
+  {
+   "t": 13.08,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 16.56,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 17.06,
+   "type": "thud"
+  },
+  {
+   "t": 17.56,
+   "type": "thud"
+  },
+  {
+   "t": 19.2,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 22.92,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 23.76,
+   "type": "heartbeat"
+  },
+  {
+   "t": 25.86,
+   "type": "tock"
+  },
+  {
+   "t": 26.08,
+   "type": "alarm",
+   "dur": 1.4,
+   "gain": 0.6
+  },
+  {
+   "t": 29.22,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 30.86,
+   "type": "zip"
+  },
+  {
+   "t": 31.11,
+   "type": "pop"
+  },
+  {
+   "t": 31.36,
+   "type": "zip"
+  },
+  {
+   "t": 31.61,
+   "type": "pop"
+  },
+  {
+   "t": 33.12,
+   "type": "whoosh"
+  },
+  {
+   "t": 33.22,
+   "type": "sizzle"
+  },
+  {
+   "t": 35.16,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 37.24,
+   "type": "tock"
+  },
+  {
+   "t": 38.24,
+   "type": "zip",
+   "gain": 0.3
+  },
+  {
+   "t": 41.32,
+   "type": "zip"
+  },
+  {
+   "t": 41.82,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 42.62,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 42.82,
+   "type": "sparkle",
+   "dur": 1.5
+  },
+  {
+   "t": 43.84,
+   "type": "sparkle",
+   "dur": 1.8
+  },
+  {
+   "t": 47.04,
+   "type": "sparkle",
+   "dur": 2
+  },
+  {
+   "t": 51.74,
+   "type": "sparkle",
+   "dur": 1.5
+  },
+  {
+   "t": 52.92,
+   "type": "alarm",
+   "dur": 1.4,
+   "gain": 0.5
+  },
+  {
+   "t": 55.36,
+   "type": "slam"
+  },
+  {
+   "t": 56.3,
+   "type": "heartbeat"
+  },
+  {
+   "t": 56.38,
+   "type": "slam"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "duration": 60.275,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "sparkle",
+   "dur": 2,
+   "gain": 0.7
+  },
+  {
+   "t": 0.67,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 3.98,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 4.72,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 6.8,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 7.94,
+   "type": "thud"
+  },
+  {
+   "t": 9.98,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.48,
+   "type": "pop"
+  },
+  {
+   "t": 10.78,
+   "type": "thud",
+   "gain": 0.7
+  },
+  {
+   "t": 11.52,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 11.84,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 14.76,
+   "type": "thud"
+  },
+  {
+   "t": 15.66,
+   "type": "heartbeat"
+  },
+  {
+   "t": 18.18,
+   "type": "sparkle",
+   "dur": 1.5,
+   "gain": 0.5
+  },
+  {
+   "t": 21.46,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 25.3,
+   "type": "pop"
+  },
+  {
+   "t": 27.3,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 28.68,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 28.98,
+   "type": "pop"
+  },
+  {
+   "t": 32.34,
+   "type": "sparkle",
+   "dur": 1.5,
+   "gain": 0.5
+  },
+  {
+   "t": 34.2,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 34.84,
+   "type": "pop"
+  },
+  {
+   "t": 35.6,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 37.72,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 39.7,
+   "type": "sparkle",
+   "dur": 3,
+   "gain": 0.8
+  },
+  {
+   "t": 41.12,
+   "type": "pop"
+  },
+  {
+   "t": 43.9,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 44.9,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 46.74,
+   "type": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 50.58,
+   "type": "heartbeat"
+  },
+  {
+   "t": 53.42,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 55.92,
+   "type": "alarm",
+   "dur": 1.2,
+   "gain": 0.5
+  },
+  {
+   "t": 57.38,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 57.94,
+   "type": "heartbeat"
+  },
+  {
+   "t": 58.02,
+   "type": "slam"
+  },
+  {
+   "t": 58.02,
+   "type": "thud"
+  }
+ ]
+}
