@@ -19,3 +19,22 @@ All in `src/kit`, previewed in `episodes/library` (shots at t = 10.5 to 21.5; `d
 - Brahma's side faces float without necks; Fire being is orange recolour plus flame layers.
 - No seated pose exists (Dasharatha on throne, Valmiki writing are standing).
 - Timing uses placeholder estimates; re-check cuts (esp. ep03 S03b, ep02 S17) after real audio.
+
+# Episodes 4 to 12 (scripts 2026-12-07)
+
+Cast colour configs are already in `src/kit/characters.js`: VASHISHTHA, TATAKA, MARICHA, SUBAHU, SHIVA, GANGA, BHAGIRATHA,
+GAUTAMA, AHALYA, JANAKA, BRIDE_SITA, URMILA, MANDAVI, SHRUTAKIRTI, PARASHURAMA, MANTHARA. The places and props below are
+drawn as local functions inside each episode's shots.js; move them into the kit when they are reused or need polish.
+
+## ep04-two-mantras
+- `ribbons` (glowing glyph ribbons from A to B), `cross` (red "no" sign), `bird` (still bird with "..."), places `sarayu` (teal dawn river from PL.hermitage), `silentForest` (dark trunks, red eyes).
+- QA: "take my army" soldiers are small; "NOT MY BOY" glow text near 11.5 s may not show.
+## ep05-tataka
+- Dust-storm place and rock prop (local). Wanted: elephant prop for the hook; a giant-figure framing helper (hero at s > 1.3 crops the head).
+- QA: Tataka's head crops in the hook shot; PART 6 card sits close to the caption.
+## ep06-divine-weapons
+- Weapon spirits with faces and folded hands (`astra`, `ring`: chakra, vajra, brahmastra, trident, mace), `nightSky` (violet, red variant), `tally` (six diyas).
+- QA: Ram is large next to the weapon ring in the opening shots.
+## ep07-maricha-spared
+- `ashRain`, `shield` (golden dome), `sea` (dusk ocean), `splash`, `astra` (arrow with light trail), `fireArrow`.
+- QA: kings in the bow shot are small; the bow string reads as a stick. Needed for ep10-11: a proper iron Shiva bow on an eight-wheeled cart, and a seated pose.

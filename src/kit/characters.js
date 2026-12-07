@@ -627,3 +627,29 @@ export function havan(x, y, s = 1, t = 0, k = 1) {
   if (k > 0) { flames(0, -140, 330, 520 * k, t, 1); flames(-60, -140, 200, 300 * k, t + 2, 0.8); flames(70, -140, 200, 340 * k, t + 4, 0.8); }
   ctx.restore();
 }
+
+// ── Episodes 4 to 14 cast (colour configs only; drawn by person()/hero(). Kit gaps are listed in episodes/NEW_ASSETS.md) ──
+// Vashishtha: royal guru, white robe, long white beard
+export const VASHISHTHA = { ...VALMIKI, skin: '#D7A47C', shade: '#BA8862', stole: '#E8742C', stoleDark: '#BF5A1C', belt: '#BF5A1C' };
+// Demons (rakshasas): dark skin, horns, red eyes, fierce brows
+const RAKSHASA = { lower: '#3A1E2E', lowerDark: '#26121E', border: '#B8323E', hair: 'short', hairCol: '#140A10', horn: true, armband: true, bangles: true, earring: true, brow: -1, eyeCol: '#E0302A', belt: '#26121E', plainBelt: true };
+export const TATAKA = { ...RAKSHASA, skin: '#4A3A5A', shade: '#352844', lower: '#5A1A2A', lowerDark: '#3E1020', hairCol: '#2A1A20', necklace: true, anklet: true };   // giant demoness: draw at s 1.6-2.2 next to the princes
+export const MARICHA = { ...RAKSHASA, skin: '#5A4A3A', shade: '#43352A', lower: '#7A5A1A', lowerDark: '#5A4010', mustache: '#140A10' };   // later the golden deer
+export const SUBAHU = { ...RAKSHASA, skin: '#3A4A5A', shade: '#2A3644', lower: '#1E3A4A', lowerDark: '#122A36', mustache: '#140A10', armor: true };
+// Shiva: blue-grey ash skin, matted hair holding the river, tiger-skin lower, snake necklace (drawn), third-eye tilak
+export const SHIVA = { skin: '#8FA8C0', shade: '#7088A2', lower: '#C9862A', lowerDark: '#9A6418', border: '#3A2A1C', hair: 'jata', hairCol: '#2A1E1C', tripundra: true, rudraksha: true, armband: true, earring: true, beads: '#5A2A18', plainBelt: true, belt: '#3A2A1C' };
+export const GANGA = { ...SITA, skin: '#E8D4C0', shade: '#CBB6A2', saree: '#E8F4FA', sareeDark: '#A8CCE0', blouse: '#2F8FC0', hair: 'tiara' };
+export const BHAGIRATHA = { ...DASHARATHA, hairCol: '#1E1416', beard: '#2A2020', mustache: '#2A2020', brow: '#1E1416', lower: '#F1EADB', lowerDark: '#D6CBB2', stole: '#E8742C', stoleDark: '#BF5A1C' };   // king turned ascetic
+export const GAUTAMA = { ...SAGE, skin: '#C8966E', shade: '#AA7A54', lower: WHITE, lowerDark: WHITE_D, top: WHITE, stole: '#6A8A4A', stoleDark: '#4E6A34' };
+export const AHALYA = { ...SITA, skin: '#EAC6A2', shade: '#CDA884', saree: '#F1EADB', sareeDark: '#D6CBB2', blouse: '#6A8A4A', bindi: false, necklace: false };   // ascetic white saree
+export const JANAKA = { ...DASHARATHA, skin: '#DCA680', shade: '#BF8A64', lower: '#F1EADB', lowerDark: '#D6CBB2', stole: '#2F8A5A', stoleDark: '#1F6A42', hairCol: '#2A2020', beard: '#3A2E2A', mustache: '#3A2E2A', brow: '#2A2020' };   // philosopher king, white and green
+export const BRIDE_SITA = { ...SITA, saree: '#C8202E', sareeDark: '#961620', blouse: '#F2B632', hair: 'tiara' };
+export const URMILA = { ...QUEEN, skin: '#E8BC92', shade: '#CB9E74', saree: '#E8742C', sareeDark: '#BF5A1C', blouse: '#2F6E5A' };
+export const MANDAVI = { ...QUEEN, skin: '#E4B48C', shade: '#C79870', saree: '#2F8A5A', sareeDark: '#1F6A42', blouse: '#F2B632' };
+export const SHRUTAKIRTI = { ...QUEEN, skin: '#EBC09A', shade: '#CEA27C', saree: '#7A3A9A', sareeDark: '#582A70', blouse: '#F2D28A' };
+// Parashurama: towering warrior-sage, axe (parashu, drawn), saffron, fierce
+export const PARASHURAMA = { ...SAGE, skin: '#C8865A', shade: '#AA6A40', lower: '#C9561C', lowerDark: '#9C3E10', top: '#C9561C', stole: '#7A2A10', stoleDark: '#5A1E0C', hairCol: '#1E1416', beard: '#2A2020', brow: '#1E1416', armband: true, bangles: true, quiver: true };
+// Manthara: Kaikeyi's old maid, hunched (draw with headTilt and a bent pose), plain brown saree
+export const MANTHARA = { ...SITA, skin: '#C9966E', shade: '#AC7A54', saree: '#6B4A2A', sareeDark: '#4E3420', blouse: '#3A2A1C', hair: 'braid', hairCol: '#9A948A', bindi: false, necklace: false, anklet: false };
+// The princes as young men (ep10 onward): Ram/Lakshman keep their configs; brides above
+export const KING_DASHARATHA_OLD = { ...DASHARATHA, skin: '#D0A07C', shade: '#B48462' };
