@@ -18,7 +18,7 @@ for (const e of s.episodes) {
   const post = parsePost(`episodes/${e.id}/post.md`);
   // YouTube: upload in slot order (private + publishAt = slot); stop for the day when the API quota runs out
   if (!e.yt && !ytStop && slot > now + 20 * 60e3) {
-    try { e.yt = await ytUpload({ file, title: post.ytTitle, description: post.ytDescription, publishAt: new Date(slot).toISOString() }); console.log(e.id, 'YT scheduled', e.yt); } catch (x) { console.error(e.id, 'YT', x.message); if (/quota/i.test(x.message)) ytStop = true; else failed++; }
+    try { e.yt = await ytUpload({ file, title: post.ytTitle, description: post.ytDescription, publishAt: new Date(slot).toISOString() }); console.log(e.id, 'YT scheduled', e.yt); } catch (x) { console.error(e.id, 'YT', x.message); if (/quota|uploadLimitExceeded/i.test(x.message)) ytStop = true; else failed++; }
   }
   // Instagram: publish when the slot arrives (up to 6 h late, otherwise leave for a human)
   if (!e.ig && now >= slot && now - slot < 6 * 3600e3) {

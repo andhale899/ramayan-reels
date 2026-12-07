@@ -16,3 +16,6 @@ Status 2026-12-07: **YouTube works end to end** (test upload from the Action suc
 
 ## Instagram later (not done)
 Use "Instagram API with Instagram Login" (no Facebook Page needed): Meta developer app > Instagram product > add @ramayan.retold as tester > token with `instagram_business_content_publish`. Secrets `IG_USER_ID`, `IG_ACCESS_TOKEN` (60-day token, renew). Code is ready in `tools/autopost/instagram.mjs` (resumable upload so no public video URL is needed; if Meta rejects that, a public video URL is required instead). Untested.
+
+## Daily upload limit (seen 2026-12-07)
+YouTube also caps uploads per channel per day ("uploadLimitExceeded", 400), separate from API quota. On 2026-12-07 EP2-10 went through (9 uploads) and EP11-12 hit the limit. The Action treats this like quota: stops for that run and the 15-minute cron retries later, in slot order.
