@@ -1,4 +1,4 @@
 {
-  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = asset name on the GitHub release tagged 'videos'. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here.",
+  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here.",
   "episodes": []
 }

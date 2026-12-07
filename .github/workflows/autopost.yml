@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       test: { description: 'test-yt (private YouTube upload) or test-ig (REAL Instagram post) or empty', default: '' }
-      file: { description: 'release asset name for the test', default: 'test.mp4' }
+      file: { description: 'file in videos/ for the test', default: 'test.mp4' }
 permissions: { contents: write }
 concurrency: autopost
 jobs:
@@ -15,12 +15,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Download videos from release "videos"
-        env: { GH_TOKEN: '${{ github.token }}' }
-        run: |
-          mkdir -p videos
-          if [ -n "${{ inputs.test }}" ]; then gh release download videos -p "${{ inputs.file }}" -D videos --clobber
-          else gh release download videos -D videos --clobber || echo "no release yet"; fi
       - name: Run
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
