@@ -22,4 +22,4 @@ Upload files live in C:\Users\andha\Videos\ramayan-reels\upload\ (Pankaj picks t
 | 11 | ep11-bow-breaks | Sat Dec 12, 06:00 PM IST | Sat Dec 12, 09:30 AM | IG v2 re-cut scheduled; YT v2 upload pending |
 | 12 | ep12-parashurama | Sun Dec 13, 06:00 AM IST | Sat Dec 12, 09:30 PM | IG v2 re-cut scheduled; YT v2 upload pending |
 
-Re-cut v2 (2026-12-07): EP2-12 openings re-cut (tools/recut.py, `recut` in script.json; render with tools/recut_render.sh). Upload copies: upload\EPNN-name-v2.mp4. Old IG posts for EP2-6 and EP8 deleted; EP7, EP9-12 old IG posts awaiting Pankaj's OK to delete.
+Re-cut v2 (2026-12-07): EP2-12 openings re-cut (tools/recut.py, `recut` in script.json; render with tools/recut_render.sh). Upload copies: upload\EPNN-name-v2.mp4. All old IG posts deleted; IG calendar has exactly one v2 post per episode (verified 2026-12-07).
