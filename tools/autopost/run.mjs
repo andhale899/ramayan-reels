@@ -2,7 +2,7 @@
 //   node tools/autopost/run.mjs                 -> process due items from schedule/autopost.json
 //   node tools/autopost/run.mjs test-yt <file>  -> one PRIVATE test upload to YouTube (no schedule)
 //   node tools/autopost/run.mjs test-ig <file>  -> publish a test Reel to Instagram (it goes public!)
-// Videos are downloaded by the workflow into ./videos/<file> from the GitHub release tagged "videos".
+// Videos are committed in the repo under videos/ (the GitHub API blocks release uploads for agents).
 import fs from 'node:fs';
 import { load, save, parsePost } from './lib.mjs';
 import { ytUpload } from './youtube.mjs';
