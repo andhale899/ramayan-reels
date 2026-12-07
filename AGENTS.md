@@ -37,6 +37,12 @@ Kaggle AI model credits $10/day and $100/month.
 - Kaggle's image is Python 3.13 / CUDA 13 (Dec 2026); the audio job runs Chatterbox and ACE-Step in their own uv Python 3.11 envs.
 - Confirm jobs actually run on the GPU (log torch.cuda.is_available()); the Kaggle panel should show GPU hours used.
 
+## Posting and browser rules (Pankaj, 2026-12-07)
+- Posting times: EP1 went out Dec 7 at 5 PM IST; every later episode goes out at 6 AM and 6 PM IST, in order, on both Instagram and YouTube (BA = IST minus 8 h 30 min). Status per episode: docs/SCHEDULE.md.
+- Always close unneeded Chrome tabs once a browser job is done.
+- Claude in Chrome caveat: closing tabs down to one (or moving them) can drop the whole tab group, losing any files picked in those tabs. Keep at least 2 tabs in the group while working; close the extra ones only at the very end. Recreate a lost group with tabs_context_mcp createIfEmpty.
+- YouTube upload dialog: don't press Escape inside it (it closes the dialog); click a heading to dismiss hashtag suggestions.
+
 ## Code map
 - `src/kit/characters.js`: the cast in classic Indian comic style (realistic proportions, ink outlines, period clothes):
   RAM, LAKSHMAN, SITA, RAVAN (ten heads), SAGE (Ravan disguised), HANUMAN via `hero(K.X, {x, y, s, walk, run, armR, armL, eyes, mouth, look, holdR...})`.
