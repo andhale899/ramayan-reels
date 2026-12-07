@@ -185,7 +185,7 @@ export function buildShots() {
         FX.smoke(540, 800, 520, seg(lt, vn - 0.3, vn + 0.8), '#8A6A3A', 0.9); dustHaze(lt, 0.7);
         const ey = clamp((lt - vn) / 0.5) * (1 - clamp((lt - vn - 1) / 0.4)); if (ey > 0) { FX.glow(490, 640, 50, '#E0302A', ey); FX.glow(590, 640, 50, '#E0302A', ey); }
       } });
-    cue(st + vn - 0.1, 'whoosh'); cue(st + vn, 'smoke');
+    cue(st + vn - 0.1, 'whoosh'); cue(st + vn, 'sizzle');
   }
   // 13 · cannot see her, but could hear her
   {

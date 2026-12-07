@@ -1,0 +1,131 @@
+{
+  "title": "She Did Not Turn to Stone",
+  "episode": 9,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Lakshman": "Lukshmun",
+    "Ahalya": "Uhulyaa",
+    "Ahalya's": "Uhulyaa's",
+    "Gautama": "Gowtumu",
+    "Gautama's": "Gowtumu's",
+    "Indra": "Indra",
+    "Valmiki": "Vaalmeeki",
+    "Vishwamitra": "Vishvaamitra",
+    "Mithila": "Mithilaa"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 48 (Indra comes in Gautama's form; Gautama's curse: she will live unseen, fasting, on air and ash, until Rama comes and purifies her)",
+    "Bala Kanda, sarga 49 (Rama and Lakshmana touch her feet, she welcomes them with hospitality, flowers fall, Gautama returns and takes her back)",
+    "Popular retelling, not Valmiki: in many later versions (and TV serials) she is turned to stone and Ram's foot awakens her. Valmiki says unseen, not stone."
+  ],
+  "lines": [
+    {
+      "text": "Most people think Ahalya turned to stone. Valmiki says something stranger.",
+      "caps": "MOST THINK *STONE | VALMIKI SAYS | SOMETHING *STRANGER"
+    },
+    {
+      "text": "Ram found an empty hermitage, silent and grey.",
+      "caps": "AN *EMPTY HERMITAGE | SILENT AND *GREY"
+    },
+    {
+      "text": "Here lived Ahalya, wife of sage Gautama.",
+      "caps": "*AHALYA | WIFE OF SAGE *GAUTAMA"
+    },
+    {
+      "text": "Indra came disguised as her husband and tricked her.",
+      "caps": "INDRA CAME *DISGUISED | AND *TRICKED HER"
+    },
+    {
+      "text": "Gautama returned and raged.",
+      "caps": "GAUTAMA *RETURNED | AND *RAGED"
+    },
+    {
+      "text": "His curse: live unseen, on air and ash.",
+      "caps": "THE *CURSE | LIVE *UNSEEN | ON *AIR AND ASH"
+    },
+    {
+      "text": "No one will see you, until Ram comes.",
+      "caps": "NO ONE WILL *SEE YOU | UNTIL *RAM COMES"
+    },
+    {
+      "text": "So she waited, thousands of years.",
+      "caps": "SHE *WAITED | *THOUSANDS OF YEARS"
+    },
+    {
+      "text": "Then Ram stepped inside.",
+      "caps": "THEN *RAM | STEPPED INSIDE"
+    },
+    {
+      "text": "Suddenly, the grey ash glowed.",
+      "caps": "*SUDDENLY | THE GREY ASH *GLOWED"
+    },
+    {
+      "text": "Ahalya appeared, shining like moonlight.",
+      "caps": "AHALYA *APPEARED | SHINING LIKE *MOONLIGHT"
+    },
+    {
+      "text": "Ram and Lakshman bent and touched her feet.",
+      "caps": "RAM AND LAKSHMAN | *TOUCHED | HER *FEET"
+    },
+    {
+      "text": "She welcomed them with water and fruit.",
+      "caps": "SHE *WELCOMED THEM | WATER AND *FRUIT"
+    },
+    {
+      "text": "Flowers rained from the sky.",
+      "caps": "*FLOWERS | RAINED FROM THE *SKY"
+    },
+    {
+      "text": "Gautama returned, and the family was whole again.",
+      "caps": "*GAUTAMA RETURNED | *WHOLE AGAIN"
+    },
+    {
+      "text": "Next, a box that five thousand men pulled. Part ten.",
+      "caps": "A BOX | *5,000 MEN PULLED | PART *TEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 91,
+    "tempo": 0.9
+  }
+}

@@ -280,7 +280,7 @@ export function buildShots() {
         if (lt < sp) { ctx.save(); ctx.translate(540, y); ctx.rotate(0.6); marichaHero({ x: 0, y: -K.FEET * 0.4 * 0.4, s: 0.9, t, armR: ARM.up, armL: [-2.6, -0.2], eyes: 'wide', mouth: 'o' }); ctx.restore(); }
         splash(540, 1180, seg(lt, sp, sp + 1.0));
       } });
-    cue(st, 'whoosh', { gain: 0.5 }); cue(st + sp, 'thud'); cue(st + sp, 'splash', { gain: 0.8 });
+    cue(st, 'whoosh', { gain: 0.5 }); cue(st + sp, 'thud'); cue(st + sp, 'plop', { gain: 0.8 });
   }
   // 18 · ...alive: head pops up, coughing, floating in the waves
   {
