@@ -1,0 +1,105 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 4.82 s: Raam let this demon live, and years later it came back as a golden deer.
+voiced 3.89 s: Six days and nights, Raam and Lukshmun guarded the sacred fire.
+voiced 3.17 s: They never slept.
+voiced 2.49 s: On the sixth night, the sky turned red.
+voiced 3.71 s: Maareecha and Subaahu came, with a demon army.
+voiced 2.19 s: Dark smoke and ash poured down.
+voiced 3.31 s: Raam drew his bow. One arrow made a shield of light.
+voiced 3.34 s: Then the Maanuvaa ustra, aimed at Maareecha.
+voiced 3.2 s: It threw him a hundred yojunas, over the ocean.
+voiced 2.63 s: Maareecha fell into the sea, alive.
+voiced 1.24 s: Raam showed mercy.
+voiced 2.88 s: Next, a fire arrow for Subaahu.
+voiced 1.27 s: He vanished in flame.
+voiced 2.78 s: The demons fled. The fire burned on.
+voiced 3.5 s: Vishvaamitra smiled. Now, to Mithilaa.
+voiced 4.0 s: There is a bow no king can even lift. Part eight.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 120 words (Whisper heard 127)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 4.82 s: Raam let this demon live, and years later it came back as a golden deer.
+voiced 3.89 s: Six days and nights, Raam and Lukshmun guarded the sacred fire.
+voiced 3.17 s: They never slept.
+voiced 2.49 s: On the sixth night, the sky turned red.
+voiced 3.71 s: Maareecha and Subaahu came, with a demon army.
+voiced 2.19 s: Dark smoke and ash poured down.
+voiced 3.31 s: Raam drew his bow. One arrow made a shield of light.
+voiced 3.34 s: Then the Maanuvaa ustra, aimed at Maareecha.
+voiced 3.2 s: It threw him a hundred yojunas, over the ocean.
+voiced 2.63 s: Maareecha fell into the sea, alive.
+voiced 1.24 s: Raam showed mercy.
+voiced 2.88 s: Next, a fire arrow for Subaahu.
+voiced 1.27 s: He vanished in flame.
+voiced 2.78 s: The demons fled. The fire burned on.
+voiced 3.5 s: Vishvaamitra smiled. Now, to Mithilaa.
+voiced 4.0 s: There is a bow no king can even lift. Part eight.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 120 words (Whisper heard 127)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ 6%|▌         | 62/1000 [00:15<04:03,  3.86it/s]
+Sampling:   6%|▋         | 63/1000 [00:16<04:07,  3.79it/s]
+Sampling:   6%|▋         | 64/1000 [00:16<04:04,  3.82it/s]
+Sampling:   6%|▋         | 65/1000 [00:16<04:03,  3.85it/s]
+Sampling:   7%|▋         | 66/1000 [00:16<04:01,  3.87it/s]
+Sampling:   7%|▋         | 67/1000 [00:17<04:01,  3.87it/s]
+Sampling:   7%|▋         | 68/1000 [00:17<04:02,  3.84it/s]
+Sampling:   7%|▋         | 69/1000 [00:17<04:00,  3.87it/s]
+Sampling:   7%|▋         | 70/1000 [00:17<03:58,  3.91it/s]
+Sampling:   7%|▋         | 71/1000 [00:18<03:57,  3.91it/s]
+Sampling:   7%|▋         | 72/1000 [00:18<04:02,  3.82it/s]
+Sampling:   7%|▋         | 73/1000 [00:18<04:01,  3.84it/s]
+Sampling:   7%|▋         | 74/1000 [00:18<04:00,  3.85it/s]
+Sampling:   8%|▊         | 75/1000 [00:19<03:59,  3.86it/s]
+Sampling:   8%|▊         | 76/1000 [00:19<04:03,  3.80it/s]
+Sampling:   8%|▊         | 77/1000 [00:19<04:01,  3.83it/s]
+Sampling:   8%|▊         | 78/1000 [00:20<03:59,  3.84it/s]
+Sampling:   8%|▊         | 79/1000 [00:20<03:58,  3.86it/s]
+Sampling:   8%|▊         | 80/1000 [00:20<04:00,  3.82it/s]
+Sampling:   8%|▊         | 81/1000 [00:20<03:58,  3.86it/s]
+Sampling:   8%|▊         | 82/1000 [00:21<03:56,  3.88it/s]
+Sampling:   8%|▊         | 83/1000 [00:21<03:55,  3.90it/s]
+Sampling:   8%|▊         | 84/1000 [00:21<03:56,  3.87it/s]
+Sampling:   8%|▊         | 85/1000 [00:21<04:00,  3.81it/s]
+Sampling:   9%|▊         | 86/1000 [00:22<03:59,  3.82it/s]
+Sampling:   9%|▊         | 87/1000 [00:22<03:59,  3.82it/s]
+Sampling:   9%|▉         | 88/1000 [00:22<03:58,  3.83it/s]
+Sampling:   9%|▉         | 89/1000 [00:22<04:00,  3.79it/s]
+Sampling:   9%|▉         | 90/1000 [00:23<03:58,  3.82it/s]
+Sampling:   9%|▉         | 91/1000 [00:23<03:57,  3.83it/s]
+Sampling:   9%|▉         | 92/1000 [00:23<03:58,  3.80it/s]
+Sampling:   9%|▉         | 93/1000 [00:23<04:01,  3.75it/s]
+Sampling:   9%|▉         | 94/1000 [00:24<03:57,  3.81it/s]
+Sampling:  10%|▉         | 95/1000 [00:24<03:56,  3.83it/s]
+Sampling:  10%|▉         | 96/1000 [00:24<03:55,  3.84it/s]
+Sampling:  10%|▉         | 97/1000 [00:24<03:57,  3.80it/s]
+Sampling:  10%|▉         | 98/1000 [00:25<03:55,  3.82it/s]
+Sampling:  10%|▉         | 99/1000 [00:25<03:56,  3.81it/s]
+Sampling:  10%|█         | 100/1000 [00:25<03:55,  3.82it/s]
+Sampling:  10%|█         | 101/1000 [00:26<03:57,  3.78it/s]
+Sampling:  10%|█         | 102/1000 [00:26<04:00,  3.73it/s]
+Sampling:  10%|█         | 103/1000 [00:26<03:58,  3.76it/s]
+Sampling:  10%|█         | 104/1000 [00:26<03:56,  3.79it/s]
+Sampling:  10%|█         | 105/1000 [00:27<03:55,  3.81it/s]
+Sampling:  11%|█         | 106/1000 [00:27<03:59,  3.74it/s]
+Sampling:  11%|█         | 107/1000 [00:27<03:55,  3.78it/s]
+Sampling:  11%|█         | 108/1000 [00:27<03:53,  3.82it/s]
+Sampling:  11%|█         | 109/1000 [00:28<03:52,  3.84it/s]
+Sampling:  11%|█         | 110/1000 [00:28<03:54,  3.80it/s]
+Sampling:  11%|█         | 110/1000 [00:28<03:50,  3.87it/s]
+
+done in 1264 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
