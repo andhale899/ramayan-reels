@@ -76,4 +76,5 @@ Project folder on his Windows laptop: `C:\Users\andha\Videos\ramayan-reels` (a c
 - Instagram: `docs/INSTAGRAM.md`
 - YouTube Shorts: `docs/YOUTUBE.md`
 - Growth and monetization: `docs/GROWTH_PLAYBOOK.md`
+- Auto-poster (YouTube automated, Instagram manual): `docs/AUTOPOST.md`
 - Hindi accounts (reserved, empty until month 2): `docs/HINDI_ACCOUNTS.md`
