@@ -19,3 +19,6 @@ Use "Instagram API with Instagram Login" (no Facebook Page needed): Meta develop
 
 ## Daily upload limit (seen 2026-12-07)
 YouTube also caps uploads per channel per day ("uploadLimitExceeded", 400), separate from API quota. On 2026-12-07 EP2-10 went through (9 uploads) and EP11-12 hit the limit. The Action treats this like quota: stops for that run and the 15-minute cron retries later, in slot order.
+
+### Graceful limits
+On a quota or upload-limit error the Action writes `ytBlockedUntil` into `schedule/autopost.json` and makes no YouTube calls until then (API quota: next midnight Pacific + 10 min; channel upload limit: 6 h). Max 6 uploads per run. So at most one failing call per pause instead of one every 15 minutes.
