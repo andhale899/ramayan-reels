@@ -34,3 +34,10 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
   and the first poem was born"), "Suddenly" beats, rage/curse tension, slow lines cut.
 - Pankaj: "music needs to be improved." Asked him which direction (card).
 - Rules learned: no text over faces; hook in the first sentence; a turn or surprise every 2-3 lines; no reflective filler lines.
+
+## 2026-12-07 · EP1 teaser numbers (8 s), checked ~4 h after posting
+- Instagram reel Dgns58appgW: 166 views, 133 viewers, 100% non-followers. Likes 2, comments 0, saves 0, shares 0,
+  profile visits 0, follows 0. Watch time not shown on IG web (check the mobile app).
+- YouTube Short im_LGbR1a6U: 0 views, 0 likes, 0 subs; Studio says "not enough data" for traffic and retention.
+- Read: IG is testing it beyond followers, but the 8 s teaser gets a look, not a follow (only 1 post on the profile,
+  nothing to binge). YT has not pushed it yet, which is common for a new/rebranded channel's first Short. Re-check at 24 h.
