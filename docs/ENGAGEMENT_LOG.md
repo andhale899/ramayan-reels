@@ -21,5 +21,8 @@ Rules: no bots, no follow-for-follow, no buying, no comment spam. Ask Pankaj (de
 - IG web has no "Pin to profile" option and can't post stories: these are phone-only (Pankaj).
 
 ## Blocked on Pankaj (phone)
-- YouTube advanced-features verification (unlocks pinned comments, Shorts related-video links, custom thumbnails).
-- Pin Ep 1 to the IG profile grid; share each episode to the IG story with a poll sticker.
+- YouTube ADVANCED features (pinned comments, Shorts related-video links). Phone verification is done (2026-12-07, gives intermediate
+  features only). Advanced needs one of: video verification (selfie video on phone), valid ID, or channel history.
+  Studio > Settings > Channel > Feature eligibility > Advanced > Access features.
+- Pin Ep 1 to the IG profile grid; share each episode to the IG story with a poll sticker. Checked 2026-12-07: IG desktop web has
+  no pin-to-profile or story option, and no Instagram app is installed on the Windows PC, so these stay phone-only.
