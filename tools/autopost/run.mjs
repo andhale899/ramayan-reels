@@ -10,14 +10,15 @@ import { igPublish } from './instagram.mjs';
 const [cmd, arg] = process.argv.slice(2);
 if (cmd === 'test-yt') { console.log('YT id', await ytUpload({ file: arg, title: 'Auto-upload test (private)', description: 'test', privacy: 'private' })); process.exit(0); }
 if (cmd === 'test-ig') { console.log('IG id', await igPublish({ file: arg, caption: 'Test post from the auto-uploader #ramayan' })); process.exit(0); }
-const s = load(), now = Date.now(); let failed = 0;
+const s = load(), now = Date.now(); let failed = 0, ytStop = false;
+s.episodes.sort((a, b) => Date.parse(a.slot) - Date.parse(b.slot));
 for (const e of s.episodes) {
   const slot = Date.parse(e.slot); const file = `videos/${e.video}`;
   if (!fs.existsSync(file)) continue;            // video not attached to the release yet
   const post = parsePost(`episodes/${e.id}/post.md`);
-  // YouTube: upload early (private + publishAt = slot) once the slot is under 36 h away
-  if (!e.yt && slot - now < 36 * 3600e3 && slot > now + 20 * 60e3) {
-    try { e.yt = await ytUpload({ file, title: post.ytTitle, description: post.ytDescription, publishAt: new Date(slot).toISOString() }); console.log(e.id, 'YT scheduled', e.yt); } catch (x) { console.error(e.id, 'YT', x.message); failed++; }
+  // YouTube: upload in slot order (private + publishAt = slot); stop for the day when the API quota runs out
+  if (!e.yt && !ytStop && slot > now + 20 * 60e3) {
+    try { e.yt = await ytUpload({ file, title: post.ytTitle, description: post.ytDescription, publishAt: new Date(slot).toISOString() }); console.log(e.id, 'YT scheduled', e.yt); } catch (x) { console.error(e.id, 'YT', x.message); if (/quota/i.test(x.message)) ytStop = true; else failed++; }
   }
   // Instagram: publish when the slot arrives (up to 6 h late, otherwise leave for a human)
   if (!e.ig && now >= slot && now - slot < 6 * 3600e3) {
