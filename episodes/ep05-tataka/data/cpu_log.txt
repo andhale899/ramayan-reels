@@ -1,0 +1,107 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 4.47 s: She had the strength of a thousand elephants, and Raam did not want to fight her.
+voiced 3.15 s: Her name was Taatakaa, once a beautiful yuksha.
+voiced 3.08 s: Then a sage's curse made her a man-eating giant.
+voiced 2.88 s: Now Raam and Lukshmun entered her forest.
+voiced 1.99 s: Suddenly, the ground shook.
+voiced 4.02 s: Vishvaamitra said, Raam, she is evil. Strike her.
+voiced 2.33 s: But Raam hesitated. She was a woman.
+voiced 2.82 s: Taatakaa roared and hurled huge rocks.
+voiced 2.03 s: Raam's arrows turned them to dust.
+voiced 1.74 s: Then she vanished into the dust.
+voiced 2.71 s: Raam could not see her, but he could hear her.
+voiced 1.54 s: He shot by sound.
+voiced 3.05 s: One glowing arrow flew, and Taatakaa fell.
+voiced 2.63 s: The curse was over.
+voiced 1.98 s: The gods showered flowers from the sky.
+voiced 3.31 s: Vishvaamitra said, take my divine weapons.
+voiced 3.26 s: One of them could end the world. Part six.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 124 words (Whisper heard 126)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 4.47 s: She had the strength of a thousand elephants, and Raam did not want to fight her.
+voiced 3.15 s: Her name was Taatakaa, once a beautiful yuksha.
+voiced 3.08 s: Then a sage's curse made her a man-eating giant.
+voiced 2.88 s: Now Raam and Lukshmun entered her forest.
+voiced 1.99 s: Suddenly, the ground shook.
+voiced 4.02 s: Vishvaamitra said, Raam, she is evil. Strike her.
+voiced 2.33 s: But Raam hesitated. She was a woman.
+voiced 2.82 s: Taatakaa roared and hurled huge rocks.
+voiced 2.03 s: Raam's arrows turned them to dust.
+voiced 1.74 s: Then she vanished into the dust.
+voiced 2.71 s: Raam could not see her, but he could hear her.
+voiced 1.54 s: He shot by sound.
+voiced 3.05 s: One glowing arrow flew, and Taatakaa fell.
+voiced 2.63 s: The curse was over.
+voiced 1.98 s: The gods showered flowers from the sky.
+voiced 3.31 s: Vishvaamitra said, take my divine weapons.
+voiced 3.26 s: One of them could end the world. Part six.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 124 words (Whisper heard 126)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   4%|▎         | 35/1000 [00:08<04:00,  4.01it/s]
+Sampling:   4%|▎         | 36/1000 [00:09<04:03,  3.96it/s]
+Sampling:   4%|▎         | 37/1000 [00:09<04:01,  3.99it/s]
+Sampling:   4%|▍         | 38/1000 [00:09<04:00,  4.00it/s]
+Sampling:   4%|▍         | 39/1000 [00:09<03:59,  4.01it/s]
+Sampling:   4%|▍         | 40/1000 [00:10<04:00,  3.99it/s]
+Sampling:   4%|▍         | 41/1000 [00:10<04:01,  3.97it/s]
+Sampling:   4%|▍         | 42/1000 [00:10<04:00,  3.98it/s]
+Sampling:   4%|▍         | 43/1000 [00:10<04:00,  3.98it/s]
+Sampling:   4%|▍         | 44/1000 [00:11<03:59,  3.98it/s]
+Sampling:   4%|▍         | 45/1000 [00:11<04:03,  3.93it/s]
+Sampling:   5%|▍         | 46/1000 [00:11<04:02,  3.93it/s]
+Sampling:   5%|▍         | 47/1000 [00:11<04:01,  3.94it/s]
+Sampling:   5%|▍         | 48/1000 [00:12<04:00,  3.95it/s]
+Sampling:   5%|▍         | 49/1000 [00:12<04:04,  3.89it/s]
+Sampling:   5%|▌         | 50/1000 [00:12<04:02,  3.91it/s]
+Sampling:   5%|▌         | 51/1000 [00:12<04:01,  3.94it/s]
+Sampling:   5%|▌         | 52/1000 [00:13<03:59,  3.96it/s]
+Sampling:   5%|▌         | 53/1000 [00:13<03:58,  3.96it/s]
+Sampling:   5%|▌         | 54/1000 [00:13<03:58,  3.96it/s]
+Sampling:   6%|▌         | 55/1000 [00:13<03:57,  3.99it/s]
+Sampling:   6%|▌         | 56/1000 [00:14<03:56,  3.99it/s]
+Sampling:   6%|▌         | 57/1000 [00:14<03:55,  4.01it/s]
+Sampling:   6%|▌         | 58/1000 [00:14<03:58,  3.95it/s]
+Sampling:   6%|▌         | 59/1000 [00:14<03:57,  3.97it/s]
+Sampling:   6%|▌         | 60/1000 [00:15<03:55,  3.99it/s]
+Sampling:   6%|▌         | 61/1000 [00:15<03:54,  4.01it/s]
+Sampling:   6%|▌         | 62/1000 [00:15<03:57,  3.95it/s]
+Sampling:   6%|▋         | 63/1000 [00:15<03:56,  3.97it/s]
+Sampling:   6%|▋         | 64/1000 [00:16<03:54,  3.99it/s]
+Sampling:   6%|▋         | 65/1000 [00:16<03:53,  4.00it/s]
+Sampling:   7%|▋         | 66/1000 [00:16<03:54,  3.98it/s]
+Sampling:   7%|▋         | 67/1000 [00:16<03:57,  3.93it/s]
+Sampling:   7%|▋         | 68/1000 [00:17<03:54,  3.97it/s]
+Sampling:   7%|▋         | 69/1000 [00:17<03:53,  3.99it/s]
+Sampling:   7%|▋         | 70/1000 [00:17<03:52,  3.99it/s]
+Sampling:   7%|▋         | 71/1000 [00:17<03:55,  3.94it/s]
+Sampling:   7%|▋         | 72/1000 [00:18<03:53,  3.98it/s]
+Sampling:   7%|▋         | 73/1000 [00:18<03:52,  3.99it/s]
+Sampling:   7%|▋         | 74/1000 [00:18<03:51,  4.00it/s]
+Sampling:   8%|▊         | 75/1000 [00:18<03:59,  3.86it/s]
+Sampling:   8%|▊         | 76/1000 [00:19<03:56,  3.91it/s]
+Sampling:   8%|▊         | 77/1000 [00:19<03:55,  3.93it/s]
+Sampling:   8%|▊         | 78/1000 [00:19<03:54,  3.93it/s]
+Sampling:   8%|▊         | 79/1000 [00:19<03:54,  3.93it/s]
+Sampling:   8%|▊         | 80/1000 [00:20<03:56,  3.89it/s]
+Sampling:   8%|▊         | 81/1000 [00:20<03:55,  3.91it/s]
+Sampling:   8%|▊         | 82/1000 [00:20<03:53,  3.93it/s]
+Sampling:   8%|▊         | 83/1000 [00:20<03:52,  3.95it/s]
+Sampling:   8%|▊         | 83/1000 [00:20<03:51,  3.97it/s]
+
+done in 1185 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
