@@ -1,0 +1,18 @@
+# Auto-poster (YouTube automated; Instagram still manual)
+
+Status 2026-12-07: **YouTube works end to end** (test upload from the Action succeeded). **Instagram API is NOT set up**: Meta's developer registration rejected every email Pankaj tried ("This email address can't be used"), so he chose to drop it for now. Instagram posts are still scheduled by hand (docs/INSTAGRAM.md). Retry idea: a brand-new email on Meta for Developers, then follow "Instagram later" below. Pankaj wants no public link between the accounts and his personal Facebook: no Facebook Page, no mention of his Facebook name in the repo.
+
+## How it works
+- `schedule/autopost.json`: queue. Each item: `{ "id": "ep13-manthara", "slot": "2026-12-09T00:30:00Z", "video": "EP13-manthara.mp4" }` (slot in UTC; 6 AM IST = 00:30Z, 6 PM IST = 12:30Z). `yt` / `ig` get filled with the YouTube video id / Instagram media id once done. EP1-12 are scheduled by hand and are NOT in the queue.
+- Video files go in `videos/` in this repo (commit via PR; GitHub releases are blocked for agents). Caption, title and description come from `episodes/<id>/post.md`.
+- `.github/workflows/autopost.yml` runs every 15 min. YouTube: when a slot is under 36 h away, uploads as private with `publishAt = slot`, so YouTube flips it public on time. Instagram: publishes at the slot (up to 6 h late) once the secrets below exist. State is committed back to `schedule/autopost.json`.
+- Manual test: Actions > autopost > Run workflow, test = `test-yt` (private upload, safe) with file `test.mp4`. `test-ig` posts publicly, use with care.
+- YouTube quota 10,000 units/day, an upload is about 1,600: max ~6 per day.
+
+## Accounts and secrets (values only in GitHub Actions secrets, never in the repo)
+- Google Cloud project `ramayan-retold-uploader` (id effective-pipe-517018-c7), owned by the Google account andhale998 (the channel Ramayan Retold). YouTube Data API v3 on; OAuth consent screen External, **In production** (so the refresh token does not expire after 7 days; it shows an "unverified app" warning once at login; fine for own use). Scope: `youtube.upload`. Privacy/home page for the app: https://andhale899.github.io/ramayan-retold/ (public repo andhale899/andhale899.github.io, domain verified in Search Console; keep the `googlef1091d1c89136283.html` file there).
+- Secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (made with Google OAuth Playground using own credentials, scope youtube.upload). If uploads start failing with `invalid_grant`, redo the Playground step and replace `YT_REFRESH_TOKEN`.
+- Open question: Google may lock API uploads from unaudited projects to private. The first real scheduled upload (EP13+) must be checked in YouTube Studio: it should turn public at the slot. If it stays private, fall back to manual publishing and consider Google's API audit form.
+
+## Instagram later (not done)
+Use "Instagram API with Instagram Login" (no Facebook Page needed): Meta developer app > Instagram product > add @ramayan.retold as tester > token with `instagram_business_content_publish`. Secrets `IG_USER_ID`, `IG_ACCESS_TOKEN` (60-day token, renew). Code is ready in `tools/autopost/instagram.mjs` (resumable upload so no public video URL is needed; if Meta rejects that, a public video URL is required instead). Untested.
