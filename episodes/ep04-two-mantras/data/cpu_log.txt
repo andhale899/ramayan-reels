@@ -1,0 +1,107 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 5.52 s: Two secret words, and these boys never felt hunger or tiredness again.
+voiced 2.68 s: But King Dusharuth refused at once.
+voiced 1.85 s: Take my army, not my boy!
+voiced 2.72 s: Vishvaamitra's eyes blazed with fury.
+voiced 2.04 s: The whole court froze.
+voiced 2.69 s: Then wise Vushishtuh spoke softly.
+voiced 2.76 s: Let him go. The sage will protect him.
+voiced 3.2 s: The king gave in. Raam and Lukshmun left at dawn.
+voiced 2.92 s: On the Surayoo riverbank, Vishvaamitra stopped them.
+voiced 3.36 s: Sip the water, he said. I will teach you two secrets.
+voiced 2.7 s: Baalaa and Utibaalaa.
+voiced 2.91 s: Ribbons of sacred light flowed into the boys.
+voiced 2.73 s: From that day, hunger and thirst could not touch them.
+voiced 3.51 s: Tiredness never slowed them again.
+voiced 2.55 s: Deeper in, they found a silent forest.
+voiced 1.65 s: Not one bird sang.
+voiced 2.66 s: This forest belongs to her. Part five.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 118 words (Whisper heard 120)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 5.52 s: Two secret words, and these boys never felt hunger or tiredness again.
+voiced 2.68 s: But King Dusharuth refused at once.
+voiced 1.85 s: Take my army, not my boy!
+voiced 2.72 s: Vishvaamitra's eyes blazed with fury.
+voiced 2.04 s: The whole court froze.
+voiced 2.69 s: Then wise Vushishtuh spoke softly.
+voiced 2.76 s: Let him go. The sage will protect him.
+voiced 3.2 s: The king gave in. Raam and Lukshmun left at dawn.
+voiced 2.92 s: On the Surayoo riverbank, Vishvaamitra stopped them.
+voiced 3.36 s: Sip the water, he said. I will teach you two secrets.
+voiced 2.7 s: Baalaa and Utibaalaa.
+voiced 2.91 s: Ribbons of sacred light flowed into the boys.
+voiced 2.73 s: From that day, hunger and thirst could not touch them.
+voiced 3.51 s: Tiredness never slowed them again.
+voiced 2.55 s: Deeper in, they found a silent forest.
+voiced 1.65 s: Not one bird sang.
+voiced 2.66 s: This forest belongs to her. Part five.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 118 words (Whisper heard 120)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   3%|▎         | 26/1000 [00:06<04:11,  3.87it/s]
+Sampling:   3%|▎         | 27/1000 [00:07<04:10,  3.88it/s]
+Sampling:   3%|▎         | 28/1000 [00:07<04:14,  3.81it/s]
+Sampling:   3%|▎         | 29/1000 [00:07<04:11,  3.85it/s]
+Sampling:   3%|▎         | 30/1000 [00:07<04:10,  3.87it/s]
+Sampling:   3%|▎         | 31/1000 [00:08<04:07,  3.91it/s]
+Sampling:   3%|▎         | 32/1000 [00:08<04:12,  3.84it/s]
+Sampling:   3%|▎         | 33/1000 [00:08<04:10,  3.86it/s]
+Sampling:   3%|▎         | 34/1000 [00:08<04:09,  3.88it/s]
+Sampling:   4%|▎         | 35/1000 [00:09<04:08,  3.88it/s]
+Sampling:   4%|▎         | 36/1000 [00:09<04:10,  3.85it/s]
+Sampling:   4%|▎         | 37/1000 [00:09<04:10,  3.84it/s]
+Sampling:   4%|▍         | 38/1000 [00:09<04:09,  3.85it/s]
+Sampling:   4%|▍         | 39/1000 [00:10<04:07,  3.89it/s]
+Sampling:   4%|▍         | 40/1000 [00:10<04:06,  3.90it/s]
+Sampling:   4%|▍         | 41/1000 [00:10<04:11,  3.82it/s]
+Sampling:   4%|▍         | 42/1000 [00:10<04:09,  3.84it/s]
+Sampling:   4%|▍         | 43/1000 [00:11<04:07,  3.86it/s]
+Sampling:   4%|▍         | 44/1000 [00:11<04:08,  3.85it/s]
+Sampling:   4%|▍         | 45/1000 [00:11<04:13,  3.77it/s]
+Sampling:   5%|▍         | 46/1000 [00:11<04:10,  3.81it/s]
+Sampling:   5%|▍         | 47/1000 [00:12<04:08,  3.84it/s]
+Sampling:   5%|▍         | 48/1000 [00:12<04:07,  3.85it/s]
+Sampling:   5%|▍         | 49/1000 [00:12<04:13,  3.75it/s]
+Sampling:   5%|▌         | 50/1000 [00:13<04:24,  3.59it/s]
+Sampling:   5%|▌         | 51/1000 [00:13<04:17,  3.68it/s]
+Sampling:   5%|▌         | 52/1000 [00:13<04:13,  3.74it/s]
+Sampling:   5%|▌         | 53/1000 [00:13<04:14,  3.72it/s]
+Sampling:   5%|▌         | 54/1000 [00:14<04:15,  3.70it/s]
+Sampling:   6%|▌         | 55/1000 [00:14<04:18,  3.65it/s]
+Sampling:   6%|▌         | 56/1000 [00:14<04:17,  3.67it/s]
+Sampling:   6%|▌         | 57/1000 [00:14<04:14,  3.70it/s]
+Sampling:   6%|▌         | 58/1000 [00:15<04:10,  3.76it/s]
+Sampling:   6%|▌         | 59/1000 [00:15<04:06,  3.82it/s]
+Sampling:   6%|▌         | 60/1000 [00:15<04:04,  3.84it/s]
+Sampling:   6%|▌         | 61/1000 [00:15<04:03,  3.85it/s]
+Sampling:   6%|▌         | 62/1000 [00:16<04:08,  3.78it/s]
+Sampling:   6%|▋         | 63/1000 [00:16<04:05,  3.82it/s]
+Sampling:   6%|▋         | 64/1000 [00:16<04:04,  3.83it/s]
+Sampling:   6%|▋         | 65/1000 [00:17<04:02,  3.85it/s]
+Sampling:   7%|▋         | 66/1000 [00:17<04:06,  3.79it/s]
+Sampling:   7%|▋         | 67/1000 [00:17<04:04,  3.81it/s]
+Sampling:   7%|▋         | 68/1000 [00:17<04:03,  3.82it/s]
+Sampling:   7%|▋         | 69/1000 [00:18<04:02,  3.85it/s]
+Sampling:   7%|▋         | 70/1000 [00:18<04:05,  3.79it/s]
+Sampling:   7%|▋         | 71/1000 [00:18<04:04,  3.80it/s]
+Sampling:   7%|▋         | 72/1000 [00:18<04:04,  3.80it/s]
+Sampling:   7%|▋         | 73/1000 [00:19<04:03,  3.81it/s]
+Sampling:   7%|▋         | 74/1000 [00:19<04:03,  3.80it/s]
+Sampling:   7%|▋         | 74/1000 [00:19<04:02,  3.82it/s]
+
+done in 1286 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
