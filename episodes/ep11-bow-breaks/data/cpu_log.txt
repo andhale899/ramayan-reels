@@ -1,0 +1,103 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 4.45 s: He only tried to string Shiva's bow, and the sound knocked people to the ground.
+voiced 1.84 s: Five thousand men had pulled it in.
+voiced 1.48 s: Raam lifted it like a toy.
+voiced 1.9 s: He strung it. He pulled.
+voiced 3.88 s: Crack! The bow snapped in half, with a roar like thunder.
+voiced 1.9 s: The hall fell flat.
+voiced 3.87 s: Only four stood: Janak, Vishvaamitra, Raam and Lukshmun.
+voiced 4.28 s: Janak wept with joy. My promise is kept. Seeta is yours.
+voiced 3.0 s: Riders raced to Ayodhyaa to bring Dusharuth.
+voiced 2.42 s: He came with his sons Bhurut and Shutrughun.
+voiced 1.88 s: Janak offered his three other daughters too.
+voiced 3.26 s: Seeta for Raam. Urmilaa for Lukshmun.
+voiced 4.02 s: Maandavee for Bhurut. Shrutkeerti for Shutrughun.
+voiced 3.01 s: Four brothers, four sisters, one wedding.
+voiced 5.05 s: The sky turned black. An axe-wielding sage blocked the road home. Part twelve.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 120 words (Whisper heard 125)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 4.45 s: He only tried to string Shiva's bow, and the sound knocked people to the ground.
+voiced 1.84 s: Five thousand men had pulled it in.
+voiced 1.48 s: Raam lifted it like a toy.
+voiced 1.9 s: He strung it. He pulled.
+voiced 3.88 s: Crack! The bow snapped in half, with a roar like thunder.
+voiced 1.9 s: The hall fell flat.
+voiced 3.87 s: Only four stood: Janak, Vishvaamitra, Raam and Lukshmun.
+voiced 4.28 s: Janak wept with joy. My promise is kept. Seeta is yours.
+voiced 3.0 s: Riders raced to Ayodhyaa to bring Dusharuth.
+voiced 2.42 s: He came with his sons Bhurut and Shutrughun.
+voiced 1.88 s: Janak offered his three other daughters too.
+voiced 3.26 s: Seeta for Raam. Urmilaa for Lukshmun.
+voiced 4.02 s: Maandavee for Bhurut. Shrutkeerti for Shutrughun.
+voiced 3.01 s: Four brothers, four sisters, one wedding.
+voiced 5.05 s: The sky turned black. An axe-wielding sage blocked the road home. Part twelve.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 120 words (Whisper heard 125)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ 7<02:56,  5.16it/s]
+Sampling:   9%|▉         | 91/1000 [00:17<02:56,  5.16it/s]
+Sampling:   9%|▉         | 92/1000 [00:17<02:55,  5.18it/s]
+Sampling:   9%|▉         | 93/1000 [00:18<02:53,  5.22it/s]
+Sampling:   9%|▉         | 94/1000 [00:18<02:51,  5.27it/s]
+Sampling:  10%|▉         | 95/1000 [00:18<02:56,  5.12it/s]
+Sampling:  10%|▉         | 96/1000 [00:18<02:55,  5.16it/s]
+Sampling:  10%|▉         | 97/1000 [00:18<02:55,  5.16it/s]
+Sampling:  10%|▉         | 98/1000 [00:18<02:54,  5.18it/s]
+Sampling:  10%|▉         | 99/1000 [00:19<02:54,  5.17it/s]
+Sampling:  10%|█         | 100/1000 [00:19<03:09,  4.75it/s]
+Sampling:  10%|█         | 101/1000 [00:19<03:10,  4.71it/s]
+Sampling:  10%|█         | 102/1000 [00:19<03:05,  4.83it/s]
+Sampling:  10%|█         | 103/1000 [00:20<03:03,  4.88it/s]
+Sampling:  10%|█         | 104/1000 [00:20<02:59,  5.00it/s]
+Sampling:  10%|█         | 105/1000 [00:20<02:56,  5.06it/s]
+Sampling:  11%|█         | 106/1000 [00:20<03:01,  4.91it/s]
+Sampling:  11%|█         | 107/1000 [00:20<03:00,  4.94it/s]
+Sampling:  11%|█         | 108/1000 [00:21<02:59,  4.98it/s]
+Sampling:  11%|█         | 109/1000 [00:21<02:56,  5.05it/s]
+Sampling:  11%|█         | 110/1000 [00:21<02:54,  5.09it/s]
+Sampling:  11%|█         | 111/1000 [00:21<02:53,  5.12it/s]
+Sampling:  11%|█         | 112/1000 [00:21<02:59,  4.95it/s]
+Sampling:  11%|█▏        | 113/1000 [00:22<02:56,  5.01it/s]
+Sampling:  11%|█▏        | 114/1000 [00:22<02:57,  4.98it/s]
+Sampling:  12%|█▏        | 115/1000 [00:22<03:00,  4.91it/s]
+Sampling:  12%|█▏        | 116/1000 [00:22<02:58,  4.95it/s]
+Sampling:  12%|█▏        | 117/1000 [00:22<02:59,  4.92it/s]
+Sampling:  12%|█▏        | 118/1000 [00:23<02:58,  4.94it/s]
+Sampling:  12%|█▏        | 119/1000 [00:23<02:58,  4.94it/s]
+Sampling:  12%|█▏        | 120/1000 [00:23<02:58,  4.94it/s]
+Sampling:  12%|█▏        | 121/1000 [00:23<02:56,  4.97it/s]
+Sampling:  12%|█▏        | 122/1000 [00:23<02:54,  5.03it/s]
+Sampling:  12%|█▏        | 123/1000 [00:24<02:56,  4.96it/s]
+Sampling:  12%|█▏        | 124/1000 [00:24<02:52,  5.08it/s]
+Sampling:  12%|█▎        | 125/1000 [00:24<02:49,  5.16it/s]
+Sampling:  13%|█▎        | 126/1000 [00:24<02:49,  5.14it/s]
+Sampling:  13%|█▎        | 127/1000 [00:24<02:51,  5.10it/s]
+Sampling:  13%|█▎        | 128/1000 [00:25<02:52,  5.05it/s]
+Sampling:  13%|█▎        | 129/1000 [00:25<02:53,  5.02it/s]
+Sampling:  13%|█▎        | 130/1000 [00:25<02:51,  5.06it/s]
+Sampling:  13%|█▎        | 131/1000 [00:25<02:52,  5.04it/s]
+Sampling:  13%|█▎        | 132/1000 [00:25<02:53,  4.99it/s]
+Sampling:  13%|█▎        | 133/1000 [00:26<02:50,  5.08it/s]
+Sampling:  13%|█▎        | 134/1000 [00:26<02:53,  5.00it/s]
+Sampling:  14%|█▎        | 135/1000 [00:26<02:51,  5.03it/s]
+Sampling:  14%|█▎        | 136/1000 [00:26<02:48,  5.13it/s]
+Sampling:  14%|█▎        | 137/1000 [00:26<02:45,  5.21it/s]
+Sampling:  14%|█▍        | 138/1000 [00:26<02:43,  5.26it/s]
+Sampling:  14%|█▍        | 138/1000 [00:26<02:48,  5.12it/s]
+
+done in 926 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
