@@ -36,8 +36,8 @@
       "caps": "NO *GOD | COULD KILL *RAVAN"
     },
     {
-      "text": "After years of fierce prayer, Brahma granted his wish.",
-      "caps": "FIERCE *PRAYER | WISH *GRANTED"
+      "text": "After years of prayer, Brahma granted his wish.",
+      "caps": "YEARS OF *PRAYER | WISH *GRANTED"
     },
     {
       "text": "No god, no demon, no spirit could ever destroy him.",
@@ -57,31 +57,31 @@
       "caps": "TOO *WEAK | TO *MATTER"
     },
     {
-      "text": "Now he terrorized heaven and earth, and the gods were desperate.",
+      "text": "He terrorized heaven and earth, and the gods were desperate.",
       "caps": "HEAVEN AND *EARTH | GODS *DESPERATE"
     },
     {
-      "text": "They went to Vishnu, the protector, resting on the serpent Shesha.",
-      "caps": "*VISHNU | THE *PROTECTOR"
+      "text": "They ran to Vishnu, resting on the serpent Shesha.",
+      "caps": "*VISHNU | RESTING ON *SHESHA"
     },
     {
-      "text": "Vishnu said, then I will be born as a man.",
+      "text": "Vishnu said, I will be born as a man.",
       "caps": "\"I WILL BE BORN | AS A *MAN\""
     },
     {
-      "text": "Far below, in the golden city of Ayodhya,",
-      "caps": "THE GOLDEN CITY | *AYODHYA"
+      "text": "Far below, in golden Ayodhya,",
+      "caps": "GOLDEN *AYODHYA"
     },
     {
       "text": "King Dasharatha had wealth, armies and fame, but no son.",
       "caps": "*DASHARATHA | BUT NO *SON"
     },
     {
-      "text": "So the sage Rishyashringa lit a great sacred fire for him.",
+      "text": "So a sage lit a great sacred fire.",
       "caps": "A GREAT SACRED *FIRE"
     },
     {
-      "text": "The chants rose. The flames roared.",
+      "text": "The flames roared.",
       "caps": "THE FLAMES *ROARED"
     },
     {
@@ -93,7 +93,7 @@
       "caps": "A GOLDEN *POT"
     },
     {
-      "text": "Give this to your queens, it said.",
+      "text": "Give this to your queens.",
       "caps": "\"GIVE THIS | TO YOUR *QUEENS\""
     },
     {

@@ -41,15 +41,15 @@
       "caps": "ONE QUEEN DRANK *TWICE | THAT'S WHY | *TWINS"
     },
     {
-      "text": "King Dasharatha gave half the sacred sweet rice to Queen Kausalya.",
+      "text": "Dasharatha gave half the sweet rice to Queen Kausalya.",
       "caps": "*HALF | TO *KAUSALYA"
     },
     {
-      "text": "Half of what was left went to Queen Sumitra,",
+      "text": "Half of the rest went to Sumitra,",
       "caps": "HALF THE REST | TO *SUMITRA"
     },
     {
-      "text": "a share to Queen Kaikeyi,",
+      "text": "a share to Kaikeyi,",
       "caps": "A SHARE | TO *KAIKEYI"
     },
     {
@@ -73,7 +73,7 @@
       "caps": "*TWINS | *LAKSHMAN | AND *SHATRUGHNA"
     },
     {
-      "text": "Lakshman followed Ram like a shadow. He would not even eat without him.",
+      "text": "Lakshman followed Ram like a shadow, and would not eat without him.",
       "caps": "LIKE A *SHADOW | WOULD NOT *EAT | WITHOUT HIM"
     },
     {
@@ -81,15 +81,15 @@
       "caps": "FEARLESS *ARCHERS | WISE AND *KIND"
     },
     {
-      "text": "Ram was not yet sixteen when the palace doors flew open.",
-      "caps": "NOT YET *SIXTEEN | DOORS FLEW *OPEN"
+      "text": "Ram was barely sixteen when the palace doors flew open.",
+      "caps": "BARELY *SIXTEEN | DOORS FLEW *OPEN"
     },
     {
       "text": "The fierce sage Vishwamitra had arrived.",
       "caps": "THE FIERCE SAGE | *VISHWAMITRA"
     },
     {
-      "text": "Dasharatha bowed. Ask for anything, and it is yours.",
+      "text": "Dasharatha bowed. Ask for anything.",
       "caps": "\"ASK FOR | *ANYTHING\""
     },
     {
@@ -98,7 +98,7 @@
       "gap": 0.4
     },
     {
-      "text": "Demons are ruining my sacred fire, and only he can stop them.",
+      "text": "Demons are ruining my fire, and only he can stop them.",
       "caps": "*DEMONS | ONLY HE | CAN *STOP THEM"
     },
     {
