@@ -1,0 +1,145 @@
+{
+  "title": "Lakshman's Rage",
+  "episode": 16,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brahmaa",
+    "Dasharatha": "Dusharuth",
+    "Kausalya's": "Kowshulyaa's",
+    "Kausalya": "Kowshulyaa",
+    "Sumitra": "Sumitraa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat": "Bhurut",
+    "Shatrughna": "Shutrughun",
+    "Vishwamitra": "Vishvaamitra",
+    "Parashurama": "Parushuraama",
+    "Shiva's": "Shivaa's",
+    "Shiva": "Shivaa",
+    "Mahendra": "Mahendraa",
+    "Vishnu's": "Vishnu's",
+    "Lakshman's": "Lukshmun's",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Sarayu": "Sarayoo",
+    "Trijata": "Trijutaa",
+    "Trijata's": "Trijutaa's",
+    "Vasishtha": "Vushishtha",
+    "Mother": "Mother"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 20-25 (Ram tells Kausalya; Lakshman's fury; Ram calms him; Kausalya's blessing)",
+    "Ayodhya Kanda, sarga 25 onward: Ram goes to Sita"
+  ],
+  "lines": [
+    {
+      "text": "Lakshman was ready to fight his own father.",
+      "caps": "LAKSHMAN WAS READY | TO *FIGHT HIS *FATHER"
+    },
+    {
+      "text": "Ram had just lost the throne.",
+      "caps": "RAM HAD JUST | *LOST THE THRONE"
+    },
+    {
+      "text": "He told his mother, Kausalya. She fell to the floor.",
+      "caps": "HE TOLD *KAUSALYA | SHE *FELL TO THE FLOOR"
+    },
+    {
+      "text": "Lakshman's eyes burned red.",
+      "caps": "LAKSHMAN'S EYES | *BURNED *RED"
+    },
+    {
+      "text": "Brother, the king is old and fooled. I will fight him myself!",
+      "caps": "THE KING IS *FOOLED | I WILL *FIGHT HIM *MYSELF"
+    },
+    {
+      "text": "He gripped his bow.",
+      "caps": "HE GRIPPED | HIS *BOW"
+    },
+    {
+      "text": "Ram raised one hand. Wait.",
+      "caps": "RAM RAISED *ONE HAND | *WAIT"
+    },
+    {
+      "text": "This is not Kaikeyi's fault. It is fate, and father's word.",
+      "caps": "NOT *KAIKEYI'S FAULT | IT IS *FATE | AND *FATHER'S WORD"
+    },
+    {
+      "text": "Lakshman's anger slowly cooled.",
+      "caps": "LAKSHMAN'S ANGER | SLOWLY *COOLED"
+    },
+    {
+      "text": "Kausalya begged Ram to stay.",
+      "caps": "KAUSALYA *BEGGED | RAM TO *STAY"
+    },
+    {
+      "text": "But a promise is a promise, Mother.",
+      "caps": "A *PROMISE | IS A *PROMISE"
+    },
+    {
+      "text": "She wiped her tears and blessed him.",
+      "caps": "SHE *WIPED HER TEARS | AND *BLESSED HIM"
+    },
+    {
+      "text": "May the road be safe, my son.",
+      "caps": "MAY THE *ROAD | BE *SAFE"
+    },
+    {
+      "text": "Then Ram went to say goodbye to Sita,",
+      "caps": "THEN *RAM WENT | TO SAY *GOODBYE"
+    },
+    {
+      "text": "but she had an answer he did not expect. Part seventeen.",
+      "caps": "SHE HAD AN *ANSWER | HE DID NOT *EXPECT | PART *SEVENTEEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "epic"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 34,
+    "tempo": 0.9
+  }
+}

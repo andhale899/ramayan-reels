@@ -1,0 +1,133 @@
+{
+  "title": "Bark Clothes",
+  "episode": 18,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brahmaa",
+    "Dasharatha": "Dusharuth",
+    "Kausalya's": "Kowshulyaa's",
+    "Kausalya": "Kowshulyaa",
+    "Sumitra": "Sumitraa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat": "Bhurut",
+    "Shatrughna": "Shutrughun",
+    "Vishwamitra": "Vishvaamitra",
+    "Parashurama": "Parushuraama",
+    "Shiva's": "Shivaa's",
+    "Shiva": "Shivaa",
+    "Mahendra": "Mahendraa",
+    "Vishnu's": "Vishnu's",
+    "Lakshman's": "Lukshmun's",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Sarayu": "Sarayoo",
+    "Trijata": "Trijutaa",
+    "Trijata's": "Trijutaa's",
+    "Vasishtha": "Vushishtha",
+    "Mother": "Mother"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sarga 32 (Ram gives away his wealth; the poor Trijata throws his staff across the Sarayu and receives cows as far as it flew)",
+    "Ayodhya Kanda, sargas 37-38 (Kaikeyi gives bark garments; Sita unsure how to wear them; the court is shocked)"
+  ],
+  "lines": [
+    {
+      "text": "One throw of a stick won this poor man a herd of cows.",
+      "caps": "ONE *THROW OF A *STICK | WON A *HERD OF COWS"
+    },
+    {
+      "text": "Ram was giving away everything he owned.",
+      "caps": "RAM GAVE AWAY | *EVERYTHING HE OWNED"
+    },
+    {
+      "text": "Old Trijata came with his staff.",
+      "caps": "OLD *TRIJATA | CAME WITH HIS *STAFF"
+    },
+    {
+      "text": "Throw it as far as you can, said Ram.",
+      "caps": "THROW IT *AS FAR | AS YOU CAN"
+    },
+    {
+      "text": "He spun it with all his strength.",
+      "caps": "HE *SPUN IT | WITH ALL HIS *STRENGTH"
+    },
+    {
+      "text": "It flew across the Sarayu river.",
+      "caps": "IT FLEW ACROSS | THE *SARAYU"
+    },
+    {
+      "text": "Ram gave him every cow up to where it fell.",
+      "caps": "*EVERY COW | UP TO WHERE IT *FELL"
+    },
+    {
+      "text": "Then Kaikeyi handed them bark clothes.",
+      "caps": "KAIKEYI HANDED THEM | *BARK CLOTHES"
+    },
+    {
+      "text": "Rough bark, in place of silk.",
+      "caps": "ROUGH *BARK | IN PLACE OF *SILK"
+    },
+    {
+      "text": "Ram and Lakshman put them on at once.",
+      "caps": "RAM AND LAKSHMAN | PUT THEM ON *AT ONCE"
+    },
+    {
+      "text": "Sita had never worn bark. She did not know how.",
+      "caps": "SITA HAD *NEVER | WORN BARK"
+    },
+    {
+      "text": "The whole court gasped.",
+      "caps": "THE WHOLE COURT | *GASPED"
+    },
+    {
+      "text": "Then the chariot rolled out of the palace,",
+      "caps": "THE *CHARIOT | ROLLED OUT"
+    },
+    {
+      "text": "and the whole city ran after it. Part nineteen.",
+      "caps": "THE WHOLE CITY | *RAN AFTER IT | PART *NINETEEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 36,
+    "tempo": 0.9
+  }
+}

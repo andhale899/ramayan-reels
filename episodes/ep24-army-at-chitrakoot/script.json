@@ -1,0 +1,125 @@
+{
+  "title": "The Army at Chitrakoot",
+  "episode": 24,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Dasharatha's": "Dusharuth's",
+    "Dasharatha": "Dusharuth",
+    "Kausalya": "Kowshulyaa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat's": "Bhurut's",
+    "Bharat": "Bhurut",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Ayodhya's": "Ayodhyaa's",
+    "Sarayu": "Sarayoo",
+    "Kekaya": "Kekuya",
+    "Guha": "Guha",
+    "Chitrakoot": "Chitrakoot",
+    "Kovidara": "Kovidaara",
+    "Seeta": "Seeta",
+    "Sita": "Seeta"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 77-97 (Bharat performs the rites and sets out with the army; Guha's fear; Lakshman sees the dust and the Kovidara-flag army from a tree; Ram trusts Bharat; Bharat meets Ram)"
+  ],
+  "lines": [
+    {
+      "text": "Lakshman saw the army and grabbed his bow.",
+      "caps": "LAKSHMAN SAW *AN ARMY | GRABBED HIS *BOW"
+    },
+    {
+      "text": "Dust rose over Chitrakoot.",
+      "caps": "*DUST | ROSE OVER *CHITRAKOOT"
+    },
+    {
+      "text": "From a treetop, he saw flags and a huge army.",
+      "caps": "FROM A *TREETOP | *FLAGS | A HUGE *ARMY"
+    },
+    {
+      "text": "He knew the Kovidara flag. It was Ayodhya's.",
+      "caps": "THE *KOVIDARA FLAG | IT WAS *AYODHYA'S"
+    },
+    {
+      "text": "Bharat has come to kill us, he said.",
+      "caps": "BHARAT HAS COME | TO *KILL US"
+    },
+    {
+      "text": "Brother, get ready to fight!",
+      "caps": "BROTHER | GET READY TO *FIGHT"
+    },
+    {
+      "text": "Ram stayed calm. Bharat is not like that.",
+      "caps": "RAM STAYED *CALM | BHARAT IS *NOT LIKE THAT"
+    },
+    {
+      "text": "Lakshman lowered his bow.",
+      "caps": "LAKSHMAN *LOWERED | HIS BOW"
+    },
+    {
+      "text": "Bharat had left the throne empty, and walked here with the whole city.",
+      "caps": "THE THRONE *EMPTY | WALKED HERE | WITH THE *WHOLE CITY"
+    },
+    {
+      "text": "Even Guha feared a war, until he saw Bharat's tears.",
+      "caps": "EVEN *GUHA FEARED WAR | UNTIL HE SAW *TEARS"
+    },
+    {
+      "text": "Bharat ran ahead of everyone.",
+      "caps": "BHARAT *RAN | AHEAD OF *EVERYONE"
+    },
+    {
+      "text": "He fell at Ram's feet.",
+      "caps": "HE *FELL | AT *RAM'S FEET"
+    },
+    {
+      "text": "Ram lifted him up, and Bharat asked for one thing. Part twenty-five.",
+      "caps": "RAM *LIFTED HIM | HE ASKED FOR *ONE THING | PART *TWENTY-FIVE"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "epic"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 12,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 42,
+    "tempo": 0.9
+  }
+}

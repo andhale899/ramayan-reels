@@ -9,6 +9,7 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 - (2026-12-07, early data, small sample) First frame must show a FACE + a conflict/question in big text, not an abstract graphic. Ep1 opened on an arrow graphic ("THE FIRST POEM") and got 113 views / 0 likes; the teaser opened on Valmiki + "first poem on Earth was born from a single arrow" and got 181 views / 2 likes.
 - Put the comment question ON SCREEN (mid-video or end card), not only in the caption. Add a "Send this to someone who..." line on some episodes (sends drive IG reach).
 - For Episodes 13-24 aim for 40-50 s (about 95-115 words) until watch-time data proves 60 s holds viewers.
+- (2026-12-07, Pankaj, IG app) Ep1 AVERAGE WATCH TIME = 2 s. Viewers leave almost at once, so the first second decides everything: frame 1 is already a dramatic face or action with bold on-screen text, voice starts at 0.0 s (no logo, no intro, no lead silence), a visual change every 1-2 s.
 - (add rules here as data comes in: which hooks, lengths and pacing get the best watch time and shares)
 
 ## Entries

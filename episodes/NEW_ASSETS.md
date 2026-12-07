@@ -56,3 +56,9 @@ drawn as local functions inside each episode's shots.js; move them into the kit 
 Drafts used cue names mix.py doesn't have; they were mapped to existing ones (wind/twang/splash/smoke/drone/draw/crack -> whoosh/zip/plop/sizzle/heartbeat/slide/slam). Real `twang`, `crack` (bow snap) and `wind` cues would help ep07, ep11 and ep12.
 ## Length
 Estimated 59-65 s at 2.3 words/s (113-125 words), about the same as ep01 v2 (61 s real). Trim a line if the real voice runs long.
+## Episodes 13 to 24 (local to each shots.js, candidates for the kit)
+- ep13: lamp, flagString, necklace, shadowCreep; places roofCity, angerRoom. ep14: warChariot, arrowRain, boonOrb; places battleSky, nightHall. ep15: SUMANTRA, crownProp, tear, tealRoom.
+- ep16: aura, dusk wall, fallen pose. ep17: glowPath, coins, staffProp, TRIJATA. ep18: sarayu, cow/herd, cloth, cart, bark outfits RAM_B/LAK_B/SITA_B.
+- ep19: chariot+horse side view, crowd, sleeper, riverBand, dust, SUMANTRA/GUHA. ep20: boat, mat, campfire. ep21: confluence, raft, hut, peacock, BHARADVAJA.
+- ep22: YOUNG_DASHARATHA, BLIND_FATHER/MOTHER, moonRiver, ripples, waterPot. ep23: BHARAT_W, horse+rider (looks like a camel), darkLamps. ep24: GUHA, armyField, kovidaraFlag, branch.
+- Gaps: export QUEEN; kneeling/collapsed pose; endCard with comment-question pill (every episode re-implements it).

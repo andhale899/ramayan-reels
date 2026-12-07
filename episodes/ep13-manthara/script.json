@@ -1,0 +1,121 @@
+{
+  "title": "Manthara Poisons Kaikeyi",
+  "episode": 13,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Dasharatha's": "Dusharuth's",
+    "Dasharatha": "Dusharuth",
+    "Kausalya": "Kowshulyaa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat": "Bhurut",
+    "Lakshman": "Lukshmun",
+    "Sumantra": "Sumuntra",
+    "Manthara": "Muntharaa",
+    "Ayodhya": "Ayodhyaa",
+    "Seeta": "Seeta"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 1-6 (Dasharatha decides to crown Ram; the city is decorated)",
+    "Ayodhya Kanda, sargas 7-9 (Manthara sees the preparations, Kaikeyi gives her a gift, Manthara turns her mind; Kaikeyi goes to the anger room)",
+    "Details of the roof view and the thrown necklace follow the text and popular retellings"
+  ],
+  "lines": [
+    {
+      "text": "One whisper from this maid cost Ram fourteen years.",
+      "caps": "ONE *WHISPER | COST RAM *14 YEARS"
+    },
+    {
+      "text": "It began with good news.",
+      "caps": "IT BEGAN WITH *GOOD NEWS"
+    },
+    {
+      "text": "Dasharatha announced: Ram will be crowned tomorrow.",
+      "caps": "RAM WILL BE *CROWNED | *TOMORROW"
+    },
+    {
+      "text": "Ayodhya lit every lamp and raised every flag.",
+      "caps": "EVERY *LAMP LIT | EVERY *FLAG RAISED"
+    },
+    {
+      "text": "From a rooftop, old Manthara watched it all.",
+      "caps": "OLD *MANTHARA | WATCHED IT ALL"
+    },
+    {
+      "text": "She ran to Queen Kaikeyi.",
+      "caps": "SHE RAN TO *KAIKEYI"
+    },
+    {
+      "text": "Kaikeyi was delighted, and gave her a necklace.",
+      "caps": "KAIKEYI WAS *DELIGHTED | GAVE HER A *NECKLACE"
+    },
+    {
+      "text": "Manthara threw it down.",
+      "caps": "MANTHARA *THREW IT DOWN"
+    },
+    {
+      "text": "Fool! Ram will be king, and your son Bharat will be his servant.",
+      "caps": "*FOOL! | YOUR SON *BHARAT | WILL BE A *SERVANT"
+    },
+    {
+      "text": "And you will serve Kausalya for life.",
+      "caps": "YOU WILL *SERVE KAUSALYA"
+    },
+    {
+      "text": "Kaikeyi's smile slowly died.",
+      "caps": "KAIKEYI'S *SMILE | SLOWLY *DIED"
+    },
+    {
+      "text": "The joy of Ayodhya turned to shadow in her mind.",
+      "caps": "JOY TURNED TO *SHADOW"
+    },
+    {
+      "text": "She tore off her jewels and lay on the floor of the anger room.",
+      "caps": "SHE *TORE OFF HER JEWELS | THE *ANGER ROOM"
+    },
+    {
+      "text": "Tonight, the king will pay. Part fourteen.",
+      "caps": "TONIGHT, THE KING WILL *PAY | PART *FOURTEEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 31,
+    "tempo": 0.9
+  }
+}

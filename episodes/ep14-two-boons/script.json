@@ -1,0 +1,121 @@
+{
+  "title": "Kaikeyi Asks for Two Boons",
+  "episode": 14,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Dasharatha's": "Dusharuth's",
+    "Dasharatha": "Dusharuth",
+    "Kausalya": "Kowshulyaa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat": "Bhurut",
+    "Lakshman": "Lukshmun",
+    "Sumantra": "Sumuntra",
+    "Manthara": "Muntharaa",
+    "Ayodhya": "Ayodhyaa",
+    "Seeta": "Seeta"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 10-12 (Dasharatha finds Kaikeyi, she makes him swear, recalls the war and the two boons, and names them)",
+    "Her driving his chariot in the war of the gods and demons is from the Ayodhya Kanda recollection (sarga 9-10); the exact scenes are shown in the popular-retelling style",
+    "Sarga 13 (dawn, Ram is summoned)"
+  ],
+  "lines": [
+    {
+      "text": "Years ago, she saved the king's life. Tonight, she asked for the price.",
+      "caps": "SHE *SAVED HIS LIFE | TONIGHT SHE ASKED THE *PRICE"
+    },
+    {
+      "text": "Dasharatha found her on the floor.",
+      "caps": "DASHARATHA FOUND HER *ON THE FLOOR"
+    },
+    {
+      "text": "Tell me what is wrong, and it is done.",
+      "caps": "TELL ME | AND IT IS *DONE"
+    },
+    {
+      "text": "Swear it, she said. Swear by Ram.",
+      "caps": "*SWEAR IT | SWEAR BY *RAM"
+    },
+    {
+      "text": "He swore.",
+      "caps": "HE *SWORE"
+    },
+    {
+      "text": "Remember the war of gods and demons?",
+      "caps": "REMEMBER THE *WAR?"
+    },
+    {
+      "text": "I drove your chariot through the arrows. I saved your life.",
+      "caps": "I DROVE YOUR *CHARIOT | I SAVED YOUR *LIFE"
+    },
+    {
+      "text": "You gave me two boons. I want them now.",
+      "caps": "TWO *BOONS | I WANT THEM *NOW"
+    },
+    {
+      "text": "First, crown Bharat tomorrow.",
+      "caps": "FIRST: CROWN *BHARAT"
+    },
+    {
+      "text": "Second, send Ram to the forest for fourteen years.",
+      "caps": "SECOND: *RAM TO THE FOREST | *14 YEARS"
+    },
+    {
+      "text": "The king cried out, and fell senseless.",
+      "caps": "THE KING *CRIED OUT | FELL *SENSELESS"
+    },
+    {
+      "text": "All night, he lay silent.",
+      "caps": "ALL NIGHT | *SILENT"
+    },
+    {
+      "text": "At dawn, Ram was summoned,",
+      "caps": "AT *DAWN | RAM WAS *SUMMONED"
+    },
+    {
+      "text": "and he had no idea why. Part fifteen.",
+      "caps": "HE HAD *NO IDEA WHY | PART *FIFTEEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "epic"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    },
+    {
+      "line": 12,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 32,
+    "tempo": 0.9
+  }
+}

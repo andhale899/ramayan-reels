@@ -1,0 +1,137 @@
+{
+  "title": "Sita Chooses the Forest",
+  "episode": 17,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brahmaa",
+    "Dasharatha": "Dusharuth",
+    "Kausalya's": "Kowshulyaa's",
+    "Kausalya": "Kowshulyaa",
+    "Sumitra": "Sumitraa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat": "Bhurut",
+    "Shatrughna": "Shutrughun",
+    "Vishwamitra": "Vishvaamitra",
+    "Parashurama": "Parushuraama",
+    "Shiva's": "Shivaa's",
+    "Shiva": "Shivaa",
+    "Mahendra": "Mahendraa",
+    "Vishnu's": "Vishnu's",
+    "Lakshman's": "Lukshmun's",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Sarayu": "Sarayoo",
+    "Trijata": "Trijutaa",
+    "Trijata's": "Trijutaa's",
+    "Vasishtha": "Vushishtha",
+    "Mother": "Mother"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 26-31 (Ram tells Sita to stay; Sita's refusal; Lakshman insists; Ram agrees)",
+    "Ayodhya Kanda, sarga 32: the giving away of wealth (set up for next part)"
+  ],
+  "lines": [
+    {
+      "text": "He told her to stay. She said no.",
+      "caps": "HE TOLD HER *TO STAY | SHE SAID *NO"
+    },
+    {
+      "text": "Ram found Sita in the palace. Stay here, he said.",
+      "caps": "RAM FOUND *SITA | *STAY HERE | HE SAID"
+    },
+    {
+      "text": "Serve my mother. The forest is hard.",
+      "caps": "SERVE MY *MOTHER | THE FOREST IS *HARD"
+    },
+    {
+      "text": "Sita's eyes flashed.",
+      "caps": "SITA'S EYES | *FLASHED"
+    },
+    {
+      "text": "A wife's place is beside her husband.",
+      "caps": "A WIFE'S PLACE IS | *BESIDE HER *HUSBAND"
+    },
+    {
+      "text": "A forest with you is better than a palace without you.",
+      "caps": "A *FOREST WITH YOU | BEATS A *PALACE | WITHOUT YOU"
+    },
+    {
+      "text": "Ram still said no.",
+      "caps": "RAM STILL | SAID *NO"
+    },
+    {
+      "text": "So she turned and walked ahead of him.",
+      "caps": "SHE WALKED | *AHEAD OF HIM"
+    },
+    {
+      "text": "Lakshman also begged to come.",
+      "caps": "LAKSHMAN ALSO | *BEGGED TO COME"
+    },
+    {
+      "text": "I will serve you both, day and night.",
+      "caps": "I WILL *SERVE YOU BOTH | DAY AND *NIGHT"
+    },
+    {
+      "text": "Ram agreed.",
+      "caps": "RAM *AGREED"
+    },
+    {
+      "text": "Send this to someone who would follow you anywhere.",
+      "caps": "*SEND THIS TO SOMEONE | WHO WOULD *FOLLOW YOU | *ANYWHERE"
+    },
+    {
+      "text": "Then they began giving away everything they owned,",
+      "caps": "THEY GAVE AWAY | *EVERYTHING"
+    },
+    {
+      "text": "and a poor old man threw his stick. Part eighteen.",
+      "caps": "A POOR OLD MAN | THREW HIS *STICK | PART *EIGHTEEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 35,
+    "tempo": 0.9
+  }
+}

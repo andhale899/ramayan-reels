@@ -1,0 +1,134 @@
+{
+  "title": "Dasharatha's Curse",
+  "episode": 22,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Dasharatha's": "Dusharuth's",
+    "Dasharatha": "Dusharuth",
+    "Kausalya": "Kowshulyaa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat's": "Bhurut's",
+    "Bharat": "Bhurut",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Ayodhya's": "Ayodhyaa's",
+    "Sarayu": "Sarayoo",
+    "Kekaya": "Kekuya",
+    "Guha": "Guha",
+    "Chitrakoot": "Chitrakoot",
+    "Kovidara": "Kovidaara",
+    "Seeta": "Seeta",
+    "Sita": "Seeta"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 63-64 (Dasharatha tells Kausalya of the night hunt by the Sarayu, the hermit couple's curse; Valmiki does not name the young hermit)",
+    "Ram's exile and the king's grief: Ayodhya Kanda, sargas 12-63 (set up)"
+  ],
+  "lines": [
+    {
+      "text": "He shot at a sound in the dark, and it was a boy.",
+      "caps": "HE SHOT AT A *SOUND | IN THE DARK | IT WAS A *BOY"
+    },
+    {
+      "text": "Dying, Dasharatha finally confessed.",
+      "caps": "DYING | DASHARATHA *CONFESSED"
+    },
+    {
+      "text": "Years ago, a young prince went hunting at night.",
+      "caps": "YEARS AGO | A YOUNG PRINCE *HUNTING | AT *NIGHT"
+    },
+    {
+      "text": "He heard a gurgle in the river.",
+      "caps": "HE HEARD A *GURGLE | IN THE *RIVER"
+    },
+    {
+      "text": "He thought it was an elephant, and he shot.",
+      "caps": "HE THOUGHT *ELEPHANT | AND HE *SHOT"
+    },
+    {
+      "text": "Then came a cry. A human cry.",
+      "caps": "THEN CAME A *CRY | A *HUMAN CRY"
+    },
+    {
+      "text": "A young hermit had been filling a water pot.",
+      "caps": "A YOUNG *HERMIT | FILLING A *WATER POT"
+    },
+    {
+      "text": "His blind parents waited under a tree, thirsty.",
+      "caps": "HIS *BLIND PARENTS | WAITED *THIRSTY"
+    },
+    {
+      "text": "The prince ran to them with water.",
+      "caps": "THE PRINCE *RAN | TO THEM"
+    },
+    {
+      "text": "The father wept, then spoke a curse.",
+      "caps": "THE FATHER *WEPT | THEN A *CURSE"
+    },
+    {
+      "text": "You too will die grieving for your son.",
+      "caps": "YOU TOO WILL *DIE | *GRIEVING | FOR YOUR *SON"
+    },
+    {
+      "text": "Now the curse had come true.",
+      "caps": "NOW THE *CURSE | HAD COME *TRUE"
+    },
+    {
+      "text": "That night, the king whispered Ram's name one last time. Part twenty-three.",
+      "caps": "THAT NIGHT | HE WHISPERED *RAM'S NAME | PART *TWENTY-THREE"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "epic"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "tense"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 40,
+    "tempo": 0.9
+  }
+}

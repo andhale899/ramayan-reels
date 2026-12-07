@@ -29,3 +29,10 @@ Story order: Valmiki Ramayana, Ayodhya Kanda (AK = sarga numbers). EP12 ended on
 Characters already in `src/kit/characters.js`: RAM/PRINCE_RAM, LAKSHMAN, SITA/BRIDE_SITA, DASHARATHA/KING_DASHARATHA_OLD, KAUSALYA, KAIKEYI, BHARAT, SHATRUGHNA, MANTHARA, VASHISHTHA, SAGE, VALMIKI, HUNTER, QUEEN.
 New ones (define locally in shots.js as configs spreading an existing one, like ep04-12 did): SUMANTRA (charioteer), GUHA (from HUNTER), BHARADVAJA (from SAGE), TRIJATA (poor old brahmin), blind hermit couple, hermit boy, YOUNG_DASHARATHA.
 Places: ayodhya, ayodhyaCourt, palaceChamber, forest, hermitage, sky. New places/props stay local in shots.js and get listed in `episodes/NEW_ASSETS.md`.
+
+## Status (2026-12-07 16:30 UTC): PAUSED by Pankaj
+All 12 scripts drafted by Sonnet subagents (script.json, shots.js, post.md; CHECK OK). NOT yet reviewed by the planning model, NOT voiced or rendered.
+Before rendering: (1) apply the 2 s watch-time rule in feedback/FEEDBACK.md (voice at 0.0 s, "lead": 0, cut every 1-2 s; current cuts run 2-4 s),
+(2) trim to the 40-48 s target (estimates run 50-58 s), (3) reuse the EP2-12 re-cut learnings (tools/recut.py, src/main.js time map),
+(4) review contact sheets: ep23 riders look like camels, ep24 treetop Lakshman floats, ep21 confluence blocky, ep18 cows late. K.QUEEN is not exported.
+New local assets per episode: see the drafter notes in episodes/NEW_ASSETS.md.
