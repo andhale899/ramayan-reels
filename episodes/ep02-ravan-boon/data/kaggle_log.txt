@@ -1,0 +1,155 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ cd /tmp && git clone -q --depth 1 https://github.com/ace-step/ACE-Step-1.5.git && cd /tmp/ACE-Step-1.5 && uv sync -q -p 3.11 && uv pip install -q --python /tmp/ACE-Step-1.5/.venv/bin/python scipy
+ 
+$ /tmp/v_voice/bin/python /kaggle/src/script.py voice
+voice env GPU: True 2.6.0+cu124
+voiced 2.09 s: No god in heaven could kill Raavun.
+voiced 3.36 s: After years of prayer, Brahmaa granted his wish.
+voiced 3.89 s: No god, no demon, no spirit could ever destroy him.
+voiced 2.9 s: But in his pride, he left out one word.
+voiced 0.94 s: Humans.
+voiced 2.46 s: To him, humans were too weak to matter.
+voiced 3.06 s: He terrorized heaven and earth, and the gods were desperate.
+voiced 3.02 s: They ran to Vishnu, resting on the serpent Sheshaa.
+voiced 3.31 s: Vishnu said, I will be born as a man.
+voiced 6.76 s: Far below, in golden Ayodhyaa, King Dusharuth had wealth, armies and fame, but no son.
+voiced 2.58 s: So a sage lit a great sacred fire.
+voiced 2.24 s: The flames roared.
+voiced 3.72 s: And out of the fire stepped a blazing figure, holding a golden pot.
+voiced 1.43 s: Give this to your queens.
+voiced 4.39 s: What was inside, and why one queen got it twice, is part three.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /kaggle/working/out/narration_raw.wav
+ 
+$ cd /kaggle/working && /tmp/v_voice/bin/python words.py /kaggle/working/proj --audio /kaggle/working/out/narration_raw.wav
+data/words.json: 128 words (Whisper heard 130)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: True 2.6.0+cu124
+voiced 2.09 s: No god in heaven could kill Raavun.
+voiced 3.36 s: After years of prayer, Brahmaa granted his wish.
+voiced 3.89 s: No god, no demon, no spirit could ever destroy him.
+voiced 2.9 s: But in his pride, he left out one word.
+voiced 0.94 s: Humans.
+voiced 2.46 s: To him, humans were too weak to matter.
+voiced 3.06 s: He terrorized heaven and earth, and the gods were desperate.
+voiced 3.02 s: They ran to Vishnu, resting on the serpent Sheshaa.
+voiced 3.31 s: Vishnu said, I will be born as a man.
+voiced 6.76 s: Far below, in golden Ayodhyaa, King Dusharuth had wealth, armies and fame, but no son.
+voiced 2.58 s: So a sage lit a great sacred fire.
+voiced 2.24 s: The flames roared.
+voiced 3.72 s: And out of the fire stepped a blazing figure, holding a golden pot.
+voiced 1.43 s: Give this to your queens.
+voiced 4.39 s: What was inside, and why one queen got it twice, is part three.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /kaggle/working/out/narration_raw.wav
+ 
+$ cd /kaggle/working && /tmp/v_voice/bin/python words.py /kaggle/working/proj --audio /kaggle/working/out/narration_raw.wav
+data/words.json: 128 words (Whisper heard 130)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+   | 83/1000 [00:02<00:31, 28.88it/s]
+Sampling:   9%|▊         | 87/1000 [00:02<00:30, 30.17it/s]
+Sampling:   9%|▉         | 91/1000 [00:02<00:30, 30.02it/s]
+Sampling:  10%|▉         | 95/1000 [00:03<00:30, 30.07it/s]
+Sampling:  10%|▉         | 95/1000 [00:03<00:29, 30.78it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 3/1000 [00:00<00:36, 27.53it/s]
+Sampling:   1%|          | 7/1000 [00:00<00:31, 31.47it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:30, 32.51it/s]
+Sampling:   2%|▏         | 15/1000 [00:00<00:30, 32.64it/s]
+Sampling:   2%|▏         | 19/1000 [00:00<00:30, 32.23it/s]
+Sampling:   2%|▏         | 23/1000 [00:00<00:32, 29.94it/s]
+Sampling:   3%|▎         | 27/1000 [00:00<00:30, 31.69it/s]
+Sampling:   3%|▎         | 31/1000 [00:00<00:29, 32.67it/s]
+Sampling:   4%|▎         | 35/1000 [00:01<00:28, 33.59it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:27, 34.40it/s]
+Sampling:   4%|▍         | 42/1000 [00:01<00:29, 32.90it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 3/1000 [00:00<00:35, 27.75it/s]
+Sampling:   1%|          | 7/1000 [00:00<00:30, 32.84it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:28, 34.51it/s]
+Sampling:   2%|▏         | 15/1000 [00:00<00:28, 34.88it/s]
+Sampling:   2%|▏         | 19/1000 [00:00<00:27, 35.14it/s]
+Sampling:   2%|▏         | 23/1000 [00:00<00:29, 32.76it/s]
+Sampling:   3%|▎         | 27/1000 [00:00<00:28, 33.69it/s]
+Sampling:   3%|▎         | 31/1000 [00:00<00:28, 34.50it/s]
+Sampling:   4%|▎         | 35/1000 [00:01<00:27, 35.06it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:27, 35.16it/s]
+Sampling:   4%|▍         | 43/1000 [00:01<00:27, 35.29it/s]
+Sampling:   5%|▍         | 47/1000 [00:01<00:27, 34.92it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:27, 34.82it/s]
+Sampling:   6%|▌         | 55/1000 [00:01<00:26, 35.04it/s]
+Sampling:   6%|▌         | 59/1000 [00:01<00:29, 32.35it/s]
+Sampling:   6%|▋         | 63/1000 [00:01<00:28, 33.12it/s]
+Sampling:   7%|▋         | 67/1000 [00:01<00:27, 33.91it/s]
+Sampling:   7%|▋         | 71/1000 [00:02<00:27, 34.37it/s]
+Sampling:   8%|▊         | 75/1000 [00:02<00:26, 34.83it/s]
+Sampling:   8%|▊         | 79/1000 [00:02<00:26, 34.92it/s]
+Sampling:   8%|▊         | 83/1000 [00:02<00:26, 34.92it/s]
+Sampling:   9%|▊         | 87/1000 [00:02<00:28, 31.70it/s]
+Sampling:   9%|▉         | 91/1000 [00:02<00:28, 32.08it/s]
+Sampling:  10%|▉         | 95/1000 [00:02<00:29, 30.33it/s]
+Sampling:  10%|▉         | 99/1000 [00:02<00:30, 29.25it/s]
+Sampling:  10%|█         | 103/1000 [00:03<00:28, 31.02it/s]
+Sampling:  11%|█         | 107/1000 [00:03<00:27, 32.32it/s]
+Sampling:  11%|█         | 111/1000 [00:03<00:26, 33.39it/s]
+Sampling:  12%|█▏        | 115/1000 [00:03<00:26, 33.70it/s]
+Sampling:  12%|█▏        | 117/1000 [00:03<00:26, 33.46it/s]
+
+$ /tmp/ACE-Step-1.5/.venv/bin/python /kaggle/src/script.py music
+music env GPU: True 2.10.0+cu128
+$ ffmpeg -v error -y -i "/tmp/music_calm/5a77a330-0116-1e00-19c9-d24199adfe44.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_calm.mp3
+ 
+music calm ok /tmp/music_calm/5a77a330-0116-1e00-19c9-d24199adfe44.wav
+$ ffmpeg -v error -y -i "/tmp/music_tense/ca508f11-87cd-ceb2-4eb9-00d0db8b80b7.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_tense.mp3
+ 
+music tense ok /tmp/music_tense/ca508f11-87cd-ceb2-4eb9-00d0db8b80b7.wav
+$ ffmpeg -v error -y -i "/tmp/music_epic/e30b8295-0732-8439-4263-faa0e47e6d26.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_epic.mp3
+ 
+music epic ok /tmp/music_epic/e30b8295-0732-8439-4263-faa0e47e6d26.wav
+music env GPU: True 2.10.0+cu128
+
+============================================================
+Main model not found. Starting automatic download...
+============================================================
+
+Downloading main model from ACE-Step/Ace-Step1.5...
+Destination: /tmp/ACE-Step-1.5/checkpoints
+This may take a while depending on your internet connection...
+$ ffmpeg -v error -y -i "/tmp/music_calm/5a77a330-0116-1e00-19c9-d24199adfe44.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_calm.mp3
+ 
+music calm ok /tmp/music_calm/5a77a330-0116-1e00-19c9-d24199adfe44.wav
+$ ffmpeg -v error -y -i "/tmp/music_tense/ca508f11-87cd-ceb2-4eb9-00d0db8b80b7.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_tense.mp3
+ 
+music tense ok /tmp/music_tense/ca508f11-87cd-ceb2-4eb9-00d0db8b80b7.wav
+$ ffmpeg -v error -y -i "/tmp/music_epic/e30b8295-0732-8439-4263-faa0e47e6d26.wav" -ac 2 -ar 44100 -b:a 192k /kaggle/working/out/music_epic.mp3
+ 
+music epic ok /tmp/music_epic/e30b8295-0732-8439-4263-faa0e47e6d26.wav
+ music_decode:_prepare_generate_music_decode_state:64 - [generate_music] pred_latents: torch.Size([1, 1457, 64]), dtype=torch.float16
+2026-12-07 00:48:09.879 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:65 - [generate_music] time_costs: {'encoder_time_cost': 0.09927773475646973, 'diffusion_time_cost': 1.796015739440918, 'diffusion_per_step_time_cost': 0.22450196743011475, 'total_time_cost': 1.8952934741973877, 'offload_time_cost': 0.0}
+2026-12-07 00:48:09.969 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:127 - [generate_music] Decoding latents with VAE...
+2026-12-07 00:48:09.971 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:136 - [generate_music] Before VAE decode: allocated=6.07GB, max=7.29GB
+2026-12-07 00:48:09.972 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:154 - [generate_music] Effective free VRAM before VAE decode: 8.36 GB
+2026-12-07 00:48:09.972 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:172 - [generate_music] Using tiled VAE decode to reduce VRAM usage...
+2026-12-07 00:48:09.972 | DEBUG    | acestep.core.generation.handler.memory_utils:_get_auto_decode_chunk_size:108 - [_get_auto_decode_chunk_size] Effective free VRAM: 8.36 GB
+2026-12-07 00:48:09.973 | DEBUG    | acestep.core.generation.handler.memory_utils:_should_offload_wav_to_cpu:131 - [_should_offload_wav_to_cpu] Effective free VRAM: 8.36 GB
+2026-12-07 00:48:09.973 | INFO     | acestep.core.generation.handler.vae_decode:tiled_decode:56 - [tiled_decode] chunk_size=128, offload_wav_to_cpu=True, latents_shape=torch.Size([1, 64, 1457])
+2026-12-07 00:48:09.973 | WARNING  | acestep.core.generation.handler.vae_decode_chunks:_tiled_decode_inner:39 - [tiled_decode] Reduced overlap from 64 to 32 for chunk_size=128
+2026-12-07 00:48:12.190 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=6.07GB, max=7.29GB
+2026-12-07 00:48:12.457 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
+2026-12-07 00:48:12.458 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
+2026-12-07 00:48:12.694 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB
+2026-12-07 00:48:12.735 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
+2026-12-07 00:48:12.763 | DEBUG    | acestep.audio_utils:save_audio:319 - [AudioSaver] Saved audio to /tmp/music_epic/e30b8295-0732-8439-4263-faa0e47e6d26.wav (wav, 48000Hz)
+
+done in 514 s; outputs: ['lines.json', 'log.txt', 'music_calm.mp3', 'music_epic.mp3', 'music_tense.mp3', 'narration.wav', 'narration_raw.wav', 'words.json']
