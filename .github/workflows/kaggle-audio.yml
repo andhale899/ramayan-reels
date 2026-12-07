@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     # batch: one episode at a time, in order, so Kaggle's GPU-session cap is never hit
     strategy: { max-parallel: 1, fail-fast: false, matrix: { episode: "${{ fromJSON(needs.plan.outputs.list) }}" } }
-    timeout-minutes: 90
+    timeout-minutes: 140
     env:
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
     steps:
@@ -59,8 +59,13 @@ jobs:
           REF=$(python kaggle/build_kernel.py "${{ matrix.episode }}" "${{ steps.who.outputs.user }}" --voice "${{ inputs.voice }}" --music "${{ inputs.music }}")
           echo "ref=$REF" >> "$GITHUB_OUTPUT"
           if [ "${{ inputs.download_only }}" != "1" ]; then
-            kaggle kernels push -p build/kernel 2>&1 | tee push.log
-            # e.g. "Maximum batch GPU session count of 2 reached": stuck "Starting..." versions count; cancel them on the Versions page
+            # "Maximum batch GPU session count of 2 reached" = another GPU job (or a stuck "Starting..." version) is busy:
+            # wait and retry for up to 40 min instead of failing.
+            for t in $(seq 1 40); do
+              kaggle kernels push -p build/kernel 2>&1 | tee push.log
+              if grep -qi "session count" push.log; then echo "GPU busy, retry $t/40 in 60 s"; sleep 60; continue; fi
+              break
+            done
             if grep -qi "error" push.log; then echo "::error::Kaggle refused the push: $(cat push.log)"; exit 1; fi
           fi
       - name: Wait for the kernel (watchdog re-pushes if stuck queued)
