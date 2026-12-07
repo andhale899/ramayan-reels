@@ -5,7 +5,7 @@ Status 2026-12-07: **YouTube works end to end** (test upload from the Action suc
 ## How it works
 - `schedule/autopost.json`: queue. Each item: `{ "id": "ep13-manthara", "slot": "2026-12-09T00:30:00Z", "video": "EP13-manthara.mp4" }` (slot in UTC; 6 AM IST = 00:30Z, 6 PM IST = 12:30Z). `yt` / `ig` get filled with the YouTube video id / Instagram media id once done. EP1-12 are scheduled by hand and are NOT in the queue.
 - Video files go in `videos/` in this repo (commit via PR; GitHub releases are blocked for agents). Caption, title and description come from `episodes/<id>/post.md`.
-- `.github/workflows/autopost.yml` runs every 15 min. YouTube: when a slot is under 36 h away, uploads as private with `publishAt = slot`, so YouTube flips it public on time. Instagram: publishes at the slot (up to 6 h late) once the secrets below exist. State is committed back to `schedule/autopost.json`.
+- `.github/workflows/autopost.yml` runs every 15 min. YouTube: uploads (in slot order, stops when the daily quota runs out and resumes after it resets) as private with `publishAt = slot`, so YouTube flips it public on time. Instagram: publishes at the slot (up to 6 h late) once the secrets below exist. State is committed back to `schedule/autopost.json`.
 - Manual test: Actions > autopost > Run workflow, test = `test-yt` (private upload, safe) with file `test.mp4`. `test-ig` posts publicly, use with care.
 - YouTube quota 10,000 units/day, an upload is about 1,600: max ~6 per day.
 

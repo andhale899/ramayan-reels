@@ -1,4 +1,71 @@
 {
-  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here.",
-  "episodes": []
+  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = Instagram is scheduled by hand, the Action skips it.",
+  "episodes": [
+    {
+      "id": "ep02-ravan-boon",
+      "slot": "2026-12-08T00:30:00Z",
+      "video": "EP02-ravan-boon-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep03-four-princes",
+      "slot": "2026-12-08T12:30:00Z",
+      "video": "EP03-four-princes-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep04-two-mantras",
+      "slot": "2026-12-09T00:30:00Z",
+      "video": "EP04-two-mantras-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep05-tataka",
+      "slot": "2026-12-09T12:30:00Z",
+      "video": "EP05-tataka-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep06-divine-weapons",
+      "slot": "2026-12-10T00:30:00Z",
+      "video": "EP06-divine-weapons-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep07-maricha-spared",
+      "slot": "2026-12-10T12:30:00Z",
+      "video": "EP07-maricha-spared-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep08-ganga-falls",
+      "slot": "2026-12-11T00:30:00Z",
+      "video": "EP08-ganga-falls-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep09-ahalya",
+      "slot": "2026-12-11T12:30:00Z",
+      "video": "EP09-ahalya-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep10-shiva-bow",
+      "slot": "2026-12-12T00:30:00Z",
+      "video": "EP10-shiva-bow-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep11-bow-breaks",
+      "slot": "2026-12-12T12:30:00Z",
+      "video": "EP11-bow-breaks-v2.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep12-parashurama",
+      "slot": "2026-12-13T00:30:00Z",
+      "video": "EP12-parashurama-v2.mp4",
+      "ig": "manual"
+    }
+  ]
 }
