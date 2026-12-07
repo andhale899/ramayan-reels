@@ -1,0 +1,42 @@
+name: cpu-voice
+# Fallback when Kaggle's GPU queue is stuck: Chatterbox voice + Whisper timing on a GitHub CPU runner (slow but free).
+# Music is copied from a donor episode (same devotional mood tracks). One job per episode, all in parallel.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: 'episode id(s), comma-separated', required: true }
+      music_from: { description: 'copy music_*.mp3 from this episode', default: 'ep03-four-princes' }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { list: "${{ steps.p.outputs.list }}" }
+    steps:
+      - id: p
+        run: echo "list=$(echo '${{ inputs.episode }}' | python3 -c 'import sys,json;print(json.dumps([e.strip() for e in sys.stdin.read().split(",") if e.strip()]))')" >> "$GITHUB_OUTPUT"
+  voice:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { episode: "${{ fromJSON(needs.plan.outputs.list) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Build job script for CPU
+        run: |
+          python3 kaggle/build_kernel.py "${{ matrix.episode }}" local --voice 1 --music 0
+          W=$PWD/work; mkdir -p $W
+          sed -e "s#/kaggle/working#$W#g" -e "s#device='cuda'#device='cpu'#g" -e "s#torch.cuda.empty_cache()#pass#g" build/kernel/audio_job.py > $W/job.py
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Voice on CPU
+        run: cd work && python3 job.py
+      - name: Commit
+        run: |
+          D="episodes/${{ matrix.episode }}/data"; mkdir -p "$D"
+          for f in narration.wav narration_raw.wav lines.json words.json; do [ -f work/out/$f ] && cp work/out/$f "$D/"; done
+          cp work/out/log.txt "$D/cpu_log.txt" 2>/dev/null || true
+          test -f "$D/narration.wav"
+          ls "$D"/music_*.mp3 >/dev/null 2>&1 || cp episodes/${{ inputs.music_from }}/data/music_*.mp3 "$D/"
+          git config user.name "cpu-voice bot"; git config user.email "actions@users.noreply.github.com"
+          git add "$D"; git commit -m "CPU voice for ${{ matrix.episode }}" || echo "nothing new"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 20 + 5)); done
