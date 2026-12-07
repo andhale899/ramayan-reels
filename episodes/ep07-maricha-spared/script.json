@@ -1,139 +1,151 @@
 {
-  "title": "Ram Spared This Demon",
-  "episode": 7,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0.35,
-  "outro": 1.2,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "Ram Spared This Demon",
+ "episode": 7,
+ "voice": "am_onyx",
+ "speed": 0.95,
+ "lead": 0.35,
+ "outro": 1.2,
+ "gap": 0.25,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Lakshman": "Lukshmun",
+  "Vishwamitra": "Vishvaamitra",
+  "Maricha": "Maareecha",
+  "Subahu": "Subaahu",
+  "Manava": "Maanuvaa",
+  "astra": "ustra",
+  "yojanas": "yojunas",
+  "Mithila": "Mithilaa",
+  "Dasharatha": "Dusharuth"
+ },
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda, sarga 29 (Rama and Lakshmana guard the yajna six days and nights without sleep; on the sixth night the sky roars and Maricha, Subahu and their army attack, raining down streams of impurity; here shown as dark smoke and ash)",
+  "Bala Kanda, sarga 30 (Rama uses the Manavastra to hurl Maricha a hundred yojanas into the sea, unharmed; the Agneyastra kills Subahu; the Vayavyastra scatters the rest; Vishvamitra completes the yajna and blesses Rama)",
+  "Bala Kanda, sargas 30-31 (Vishvamitra proposes going on to Mithila for Janaka's yajna and the great bow). Maricha later returns as the golden deer (told by Valmiki in Aranya Kanda, sargas 41-42); the Manava astra shown as a glowing arrow is artistic licence."
+ ],
+ "lines": [
+  {
+   "text": "Ram let this demon live, and years later it came back as a golden deer.",
+   "caps": "RAM LET THIS DEMON *LIVE | YEARS LATER | A *GOLDEN DEER"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Lakshman": "Lukshmun",
-    "Vishwamitra": "Vishvaamitra",
-    "Maricha": "Maareecha",
-    "Subahu": "Subaahu",
-    "Manava": "Maanuvaa",
-    "astra": "ustra",
-    "yojanas": "yojunas",
-    "Mithila": "Mithilaa",
-    "Dasharatha": "Dusharuth"
+  {
+   "text": "Six days and nights, Ram and Lakshman guarded the sacred fire.",
+   "caps": "*SIX DAYS | AND NIGHTS | THE *SACRED FIRE"
   },
-  "sources": [
-    "Valmiki Ramayana, Bala Kanda, sarga 29 (Rama and Lakshmana guard the yajna six days and nights without sleep; on the sixth night the sky roars and Maricha, Subahu and their army attack, raining down streams of impurity; here shown as dark smoke and ash)",
-    "Bala Kanda, sarga 30 (Rama uses the Manavastra to hurl Maricha a hundred yojanas into the sea, unharmed; the Agneyastra kills Subahu; the Vayavyastra scatters the rest; Vishvamitra completes the yajna and blesses Rama)",
-    "Bala Kanda, sargas 30-31 (Vishvamitra proposes going on to Mithila for Janaka's yajna and the great bow). Maricha later returns as the golden deer (told by Valmiki in Aranya Kanda, sargas 41-42); the Manava astra shown as a glowing arrow is artistic licence."
-  ],
-  "lines": [
-    {
-      "text": "Ram let this demon live, and years later it came back as a golden deer.",
-      "caps": "RAM LET THIS DEMON *LIVE | YEARS LATER | A *GOLDEN DEER"
-    },
-    {
-      "text": "Six days and nights, Ram and Lakshman guarded the sacred fire.",
-      "caps": "*SIX DAYS | AND NIGHTS | THE *SACRED FIRE"
-    },
-    {
-      "text": "They never slept.",
-      "caps": "THEY NEVER *SLEPT"
-    },
-    {
-      "text": "On the sixth night, the sky turned red.",
-      "caps": "THE *SIXTH NIGHT | THE SKY TURNED *RED"
-    },
-    {
-      "text": "Maricha and Subahu came, with a demon army.",
-      "caps": "*MARICHA | AND *SUBAHU | *DEMON ARMY"
-    },
-    {
-      "text": "Dark smoke and ash poured down.",
-      "caps": "DARK *SMOKE | AND *ASH | POURED DOWN"
-    },
-    {
-      "text": "Ram drew his bow. One arrow made a shield of light.",
-      "caps": "RAM DREW HIS *BOW | A *SHIELD | OF LIGHT"
-    },
-    {
-      "text": "Then the Manava astra, aimed at Maricha.",
-      "caps": "THE *MANAVA ASTRA | AIMED AT *MARICHA"
-    },
-    {
-      "text": "It threw him a hundred yojanas, over the ocean.",
-      "caps": "*HUNDRED YOJANAS | OVER THE *OCEAN"
-    },
-    {
-      "text": "Maricha fell into the sea, alive.",
-      "caps": "*MARICHA | FELL INTO THE SEA | *ALIVE"
-    },
-    {
-      "text": "Ram showed mercy.",
-      "caps": "RAM SHOWED *MERCY"
-    },
-    {
-      "text": "Next, a fire arrow for Subahu.",
-      "caps": "A *FIRE ARROW | FOR *SUBAHU"
-    },
-    {
-      "text": "He vanished in flame.",
-      "caps": "HE VANISHED | IN *FLAME"
-    },
-    {
-      "text": "The demons fled. The fire burned on.",
-      "caps": "THE DEMONS *FLED | THE FIRE *BURNED ON"
-    },
-    {
-      "text": "Vishwamitra smiled. Now, to Mithila.",
-      "caps": "*VISHWAMITRA SMILED | TO *MITHILA"
-    },
-    {
-      "text": "There is a bow no king can even lift. Part eight.",
-      "caps": "A BOW *NO KING | CAN *LIFT | PART *EIGHT"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "tense"
-    },
-    {
-      "line": 1,
-      "mood": "calm"
-    },
-    {
-      "line": 3,
-      "mood": "tense"
-    },
-    {
-      "line": 6,
-      "mood": "epic"
-    },
-    {
-      "line": 9,
-      "mood": "calm"
-    },
-    {
-      "line": 11,
-      "mood": "epic"
-    },
-    {
-      "line": 13,
-      "mood": "calm"
-    },
-    {
-      "line": 15,
-      "mood": "tense"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 71,
-    "tempo": 0.9
+  {
+   "text": "They never slept.",
+   "caps": "THEY NEVER *SLEPT"
+  },
+  {
+   "text": "On the sixth night, the sky turned red.",
+   "caps": "THE *SIXTH NIGHT | THE SKY TURNED *RED"
+  },
+  {
+   "text": "Maricha and Subahu came, with a demon army.",
+   "caps": "*MARICHA | AND *SUBAHU | *DEMON ARMY"
+  },
+  {
+   "text": "Dark smoke and ash poured down.",
+   "caps": "DARK *SMOKE | AND *ASH | POURED DOWN"
+  },
+  {
+   "text": "Ram drew his bow. One arrow made a shield of light.",
+   "caps": "RAM DREW HIS *BOW | A *SHIELD | OF LIGHT"
+  },
+  {
+   "text": "Then the Manava astra, aimed at Maricha.",
+   "caps": "THE *MANAVA ASTRA | AIMED AT *MARICHA"
+  },
+  {
+   "text": "It threw him a hundred yojanas, over the ocean.",
+   "caps": "*HUNDRED YOJANAS | OVER THE *OCEAN"
+  },
+  {
+   "text": "Maricha fell into the sea, alive.",
+   "caps": "*MARICHA | FELL INTO THE SEA | *ALIVE"
+  },
+  {
+   "text": "Ram showed mercy.",
+   "caps": "RAM SHOWED *MERCY"
+  },
+  {
+   "text": "Next, a fire arrow for Subahu.",
+   "caps": "A *FIRE ARROW | FOR *SUBAHU"
+  },
+  {
+   "text": "He vanished in flame.",
+   "caps": "HE VANISHED | IN *FLAME"
+  },
+  {
+   "text": "The demons fled. The fire burned on.",
+   "caps": "THE DEMONS *FLED | THE FIRE *BURNED ON"
+  },
+  {
+   "text": "Vishwamitra smiled. Now, to Mithila.",
+   "caps": "*VISHWAMITRA SMILED | TO *MITHILA"
+  },
+  {
+   "text": "There is a bow no king can even lift. Part eight.",
+   "caps": "A BOW *NO KING | CAN *LIFT | PART *EIGHT"
   }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 3,
+   "mood": "tense"
+  },
+  {
+   "line": 6,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  },
+  {
+   "line": 11,
+   "mood": "epic"
+  },
+  {
+   "line": 13,
+   "mood": "calm"
+  },
+  {
+   "line": 15,
+   "mood": "tense"
+  }
+ ],
+ "chatterbox": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.3,
+  "temperature": 0.8,
+  "seed": 71,
+  "tempo": 0.9
+ },
+ "recut": {
+  "drop": [
+   2,
+   3,
+   5,
+   12,
+   13
+  ],
+  "hook": "HE *SPARED | THIS DEMON",
+  "ask": "WAS MERCY | A *MISTAKE?",
+  "askLine": 10
+ }
 }

@@ -1,139 +1,151 @@
 {
-  "title": "Two Secret Words: Bala and Atibala",
-  "episode": 4,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0.35,
-  "outro": 1.2,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "Two Secret Words: Bala and Atibala",
+ "episode": 4,
+ "voice": "am_onyx",
+ "speed": 0.95,
+ "lead": 0.35,
+ "outro": 1.2,
+ "gap": 0.25,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Ravan": "Raavun",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ayodhya": "Ayodhyaa",
+  "Dasharatha's": "Dusharuth's",
+  "Dasharatha": "Dusharuth",
+  "Vishwamitra's": "Vishvaamitra's",
+  "Vishwamitra": "Vishvaamitra",
+  "Vashishtha": "Vushishtuh",
+  "Sarayu": "Surayoo",
+  "Bala": "Baalaa",
+  "Atibala": "Utibaalaa"
+ },
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda, sarga 20 (Dasharatha refuses, offers his army and himself; Vishwamitra's fury shakes the court)",
+  "Bala Kanda, sarga 21 (Vashishtha calms the king; Dasharatha sends Rama and Lakshmana with the sage)",
+  "Bala Kanda, sarga 22 (on the south bank of the Sarayu, Vishwamitra teaches Bala and Atibala: no fatigue, fever, hunger or thirst)",
+  "Bala Kanda, sargas 23-24 (the forest of Malada and Karusha, silent and fearsome, home of Tataka). The 'ribbons of light' picture is our own visual, not in the text."
+ ],
+ "lines": [
+  {
+   "text": "Two secret words, and these boys never felt hunger or tiredness again.",
+   "caps": "TWO *SECRET WORDS | NEVER FELT *HUNGER | OR *TIREDNESS"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Ravan": "Raavun",
-    "Lakshman's": "Lukshmun's",
-    "Lakshman": "Lukshmun",
-    "Ayodhya": "Ayodhyaa",
-    "Dasharatha's": "Dusharuth's",
-    "Dasharatha": "Dusharuth",
-    "Vishwamitra's": "Vishvaamitra's",
-    "Vishwamitra": "Vishvaamitra",
-    "Vashishtha": "Vushishtuh",
-    "Sarayu": "Surayoo",
-    "Bala": "Baalaa",
-    "Atibala": "Utibaalaa"
+  {
+   "text": "But King Dasharatha refused at once.",
+   "caps": "*DASHARATHA | *REFUSED"
   },
-  "sources": [
-    "Valmiki Ramayana, Bala Kanda, sarga 20 (Dasharatha refuses, offers his army and himself; Vishwamitra's fury shakes the court)",
-    "Bala Kanda, sarga 21 (Vashishtha calms the king; Dasharatha sends Rama and Lakshmana with the sage)",
-    "Bala Kanda, sarga 22 (on the south bank of the Sarayu, Vishwamitra teaches Bala and Atibala: no fatigue, fever, hunger or thirst)",
-    "Bala Kanda, sargas 23-24 (the forest of Malada and Karusha, silent and fearsome, home of Tataka). The 'ribbons of light' picture is our own visual, not in the text."
-  ],
-  "lines": [
-    {
-      "text": "Two secret words, and these boys never felt hunger or tiredness again.",
-      "caps": "TWO *SECRET WORDS | NEVER FELT *HUNGER | OR *TIREDNESS"
-    },
-    {
-      "text": "But King Dasharatha refused at once.",
-      "caps": "*DASHARATHA | *REFUSED"
-    },
-    {
-      "text": "Take my army, not my boy!",
-      "caps": "TAKE MY *ARMY | NOT MY *BOY"
-    },
-    {
-      "text": "Vishwamitra's eyes blazed with fury.",
-      "caps": "EYES BLAZED | WITH *FURY"
-    },
-    {
-      "text": "The whole court froze.",
-      "caps": "THE WHOLE COURT | *FROZE"
-    },
-    {
-      "text": "Then wise Vashishtha spoke softly.",
-      "caps": "WISE *VASHISHTHA | SPOKE *SOFTLY"
-    },
-    {
-      "text": "Let him go. The sage will protect him.",
-      "caps": "\"LET HIM *GO | THE SAGE WILL *PROTECT\""
-    },
-    {
-      "text": "The king gave in. Ram and Lakshman left at dawn.",
-      "caps": "THE KING *GAVE IN | *RAM AND *LAKSHMAN | LEFT AT *DAWN"
-    },
-    {
-      "text": "On the Sarayu riverbank, Vishwamitra stopped them.",
-      "caps": "*SARAYU RIVERBANK | SAGE *STOPPED THEM"
-    },
-    {
-      "text": "Sip the water, he said. I will teach you two secrets.",
-      "caps": "\"*SIP THE WATER\" | I WILL TEACH | *TWO SECRETS"
-    },
-    {
-      "text": "Bala and Atibala.",
-      "caps": "*BALA | AND *ATIBALA"
-    },
-    {
-      "text": "Ribbons of sacred light flowed into the boys.",
-      "caps": "SACRED *LIGHT | FLOWED INTO | THE *BOYS"
-    },
-    {
-      "text": "From that day, hunger and thirst could not touch them.",
-      "caps": "*HUNGER | AND *THIRST | COULD NOT TOUCH THEM"
-    },
-    {
-      "text": "Tiredness never slowed them again.",
-      "caps": "*TIREDNESS | NEVER SLOWED THEM"
-    },
-    {
-      "text": "Deeper in, they found a silent forest.",
-      "caps": "DEEPER IN | A *SILENT *FOREST"
-    },
-    {
-      "text": "Not one bird sang.",
-      "caps": "NOT ONE *BIRD | *SANG"
-    },
-    {
-      "text": "This forest belongs to her. Part five.",
-      "caps": "THIS FOREST | BELONGS TO *HER | PART *FIVE"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "calm"
-    },
-    {
-      "line": 1,
-      "mood": "tense"
-    },
-    {
-      "line": 5,
-      "mood": "calm"
-    },
-    {
-      "line": 8,
-      "mood": "calm"
-    },
-    {
-      "line": 10,
-      "mood": "epic"
-    },
-    {
-      "line": 14,
-      "mood": "tense"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 44,
-    "tempo": 0.9
+  {
+   "text": "Take my army, not my boy!",
+   "caps": "TAKE MY *ARMY | NOT MY *BOY"
+  },
+  {
+   "text": "Vishwamitra's eyes blazed with fury.",
+   "caps": "EYES BLAZED | WITH *FURY"
+  },
+  {
+   "text": "The whole court froze.",
+   "caps": "THE WHOLE COURT | *FROZE"
+  },
+  {
+   "text": "Then wise Vashishtha spoke softly.",
+   "caps": "WISE *VASHISHTHA | SPOKE *SOFTLY"
+  },
+  {
+   "text": "Let him go. The sage will protect him.",
+   "caps": "\"LET HIM *GO | THE SAGE WILL *PROTECT\""
+  },
+  {
+   "text": "The king gave in. Ram and Lakshman left at dawn.",
+   "caps": "THE KING *GAVE IN | *RAM AND *LAKSHMAN | LEFT AT *DAWN"
+  },
+  {
+   "text": "On the Sarayu riverbank, Vishwamitra stopped them.",
+   "caps": "*SARAYU RIVERBANK | SAGE *STOPPED THEM"
+  },
+  {
+   "text": "Sip the water, he said. I will teach you two secrets.",
+   "caps": "\"*SIP THE WATER\" | I WILL TEACH | *TWO SECRETS"
+  },
+  {
+   "text": "Bala and Atibala.",
+   "caps": "*BALA | AND *ATIBALA"
+  },
+  {
+   "text": "Ribbons of sacred light flowed into the boys.",
+   "caps": "SACRED *LIGHT | FLOWED INTO | THE *BOYS"
+  },
+  {
+   "text": "From that day, hunger and thirst could not touch them.",
+   "caps": "*HUNGER | AND *THIRST | COULD NOT TOUCH THEM"
+  },
+  {
+   "text": "Tiredness never slowed them again.",
+   "caps": "*TIREDNESS | NEVER SLOWED THEM"
+  },
+  {
+   "text": "Deeper in, they found a silent forest.",
+   "caps": "DEEPER IN | A *SILENT *FOREST"
+  },
+  {
+   "text": "Not one bird sang.",
+   "caps": "NOT ONE *BIRD | *SANG"
+  },
+  {
+   "text": "This forest belongs to her. Part five.",
+   "caps": "THIS FOREST | BELONGS TO *HER | PART *FIVE"
   }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 1,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "calm"
+  },
+  {
+   "line": 8,
+   "mood": "calm"
+  },
+  {
+   "line": 10,
+   "mood": "epic"
+  },
+  {
+   "line": 14,
+   "mood": "tense"
+  }
+ ],
+ "chatterbox": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.3,
+  "temperature": 0.8,
+  "seed": 44,
+  "tempo": 0.9
+ },
+ "recut": {
+  "drop": [
+   4,
+   8,
+   11,
+   13,
+   15
+  ],
+  "hook": "TWO SECRET *WORDS | NO HUNGER. EVER.",
+  "ask": "WOULD YOU SEND | YOUR *SON?",
+  "askLine": 6
+ }
 }
