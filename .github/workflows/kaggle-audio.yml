@@ -80,9 +80,12 @@ jobs:
             case "$S" in *QUEUED*|*queued*) Q=$((Q+1));; *) Q=0;; esac
             if [ "$Q" -ge 10 ] && [ "${{ inputs.download_only }}" != "1" ]; then
               if [ "$RETRY" -ge 3 ]; then echo "still queued after 3 re-pushes"; exit 1; fi
-              RETRY=$((RETRY+1)); Q=0; echo "watchdog: queued 5 min, re-push #$RETRY"
+              Q=0; echo "watchdog: queued 5 min, trying a re-push"
               kaggle kernels push -p build/kernel 2>&1 | tee push.log
+              # GPU cap reached: the queued version just waits for a free slot, so keep waiting instead of failing.
+              if grep -qi "session count" push.log; then echo "GPU cap reached; keep waiting on the queued version"; sleep 30; continue; fi
               if grep -qi "error" push.log; then echo "::error::re-push refused: $(cat push.log)"; exit 1; fi
+              RETRY=$((RETRY+1))
             fi
             sleep 30
           done
