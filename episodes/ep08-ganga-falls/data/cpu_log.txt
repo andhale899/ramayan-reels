@@ -1,0 +1,107 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.55 s: This river fell from heaven, and one god caught it in his hair.
+voiced 2.47 s: Vishvaamitra told Raam and Lukshmun this tale.
+voiced 3.07 s: Sugur's sixty thousand sons chased a stolen horse.
+voiced 3.3 s: They found sage Kapilaa in prayer, and accused him.
+voiced 3.05 s: One burning glance, and they were ash.
+voiced 2.38 s: Their souls waited for Gungaa's touch.
+voiced 2.19 s: Bhaageerath prayed for a thousand years.
+voiced 3.04 s: Gungaa agreed, but her fall would split the earth.
+voiced 3.62 s: So Shiv stood tall, and Gungaa crashed into his hair.
+voiced 3.21 s: He let her go, and she followed Bhaageerath's chariot.
+voiced 2.99 s: One touch, and sixty thousand souls were free.
+voiced 1.9 s: Raam and Lukshmun bowed to the river.
+voiced 2.21 s: Soon they reached an empty hermitage.
+voiced 2.42 s: A woman lived there, but nobody could see her.
+voiced 3.53 s: She had waited thousands of years for one footstep.
+voiced 1.65 s: Part nine.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 125 words (Whisper heard 122)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.55 s: This river fell from heaven, and one god caught it in his hair.
+voiced 2.47 s: Vishvaamitra told Raam and Lukshmun this tale.
+voiced 3.07 s: Sugur's sixty thousand sons chased a stolen horse.
+voiced 3.3 s: They found sage Kapilaa in prayer, and accused him.
+voiced 3.05 s: One burning glance, and they were ash.
+voiced 2.38 s: Their souls waited for Gungaa's touch.
+voiced 2.19 s: Bhaageerath prayed for a thousand years.
+voiced 3.04 s: Gungaa agreed, but her fall would split the earth.
+voiced 3.62 s: So Shiv stood tall, and Gungaa crashed into his hair.
+voiced 3.21 s: He let her go, and she followed Bhaageerath's chariot.
+voiced 2.99 s: One touch, and sixty thousand souls were free.
+voiced 1.9 s: Raam and Lukshmun bowed to the river.
+voiced 2.21 s: Soon they reached an empty hermitage.
+voiced 2.42 s: A woman lived there, but nobody could see her.
+voiced 3.53 s: She had waited thousands of years for one footstep.
+voiced 1.65 s: Part nine.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 125 words (Whisper heard 122)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ RNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 1/1000 [00:00<03:22,  4.93it/s]
+Sampling:   0%|          | 2/1000 [00:00<03:21,  4.96it/s]
+Sampling:   0%|          | 3/1000 [00:00<03:19,  5.00it/s]
+Sampling:   0%|          | 4/1000 [00:00<03:18,  5.01it/s]
+Sampling:   0%|          | 5/1000 [00:01<03:21,  4.94it/s]
+Sampling:   1%|          | 6/1000 [00:01<03:21,  4.93it/s]
+Sampling:   1%|          | 7/1000 [00:01<03:21,  4.93it/s]
+Sampling:   1%|          | 8/1000 [00:01<03:21,  4.92it/s]
+Sampling:   1%|          | 9/1000 [00:01<03:20,  4.93it/s]
+Sampling:   1%|          | 10/1000 [00:02<03:19,  4.95it/s]
+Sampling:   1%|          | 11/1000 [00:02<03:23,  4.85it/s]
+Sampling:   1%|          | 12/1000 [00:02<03:23,  4.86it/s]
+Sampling:   1%|▏         | 13/1000 [00:02<03:21,  4.91it/s]
+Sampling:   1%|▏         | 14/1000 [00:02<03:19,  4.94it/s]
+Sampling:   2%|▏         | 15/1000 [00:03<03:19,  4.94it/s]
+Sampling:   2%|▏         | 16/1000 [00:03<03:21,  4.87it/s]
+Sampling:   2%|▏         | 17/1000 [00:03<03:20,  4.89it/s]
+Sampling:   2%|▏         | 18/1000 [00:03<03:19,  4.91it/s]
+Sampling:   2%|▏         | 19/1000 [00:03<03:18,  4.94it/s]
+Sampling:   2%|▏         | 20/1000 [00:04<03:17,  4.97it/s]
+Sampling:   2%|▏         | 21/1000 [00:04<03:16,  4.97it/s]
+Sampling:   2%|▏         | 22/1000 [00:04<03:19,  4.90it/s]
+Sampling:   2%|▏         | 23/1000 [00:04<03:18,  4.92it/s]
+Sampling:   2%|▏         | 24/1000 [00:04<03:17,  4.95it/s]
+Sampling:   2%|▎         | 25/1000 [00:05<03:16,  4.96it/s]
+Sampling:   3%|▎         | 26/1000 [00:05<03:16,  4.97it/s]
+Sampling:   3%|▎         | 27/1000 [00:05<03:18,  4.89it/s]
+Sampling:   3%|▎         | 28/1000 [00:05<03:17,  4.93it/s]
+Sampling:   3%|▎         | 29/1000 [00:05<03:17,  4.93it/s]
+Sampling:   3%|▎         | 30/1000 [00:06<03:17,  4.92it/s]
+Sampling:   3%|▎         | 31/1000 [00:06<03:16,  4.94it/s]
+Sampling:   3%|▎         | 32/1000 [00:06<03:15,  4.94it/s]
+Sampling:   3%|▎         | 33/1000 [00:06<03:18,  4.88it/s]
+Sampling:   3%|▎         | 34/1000 [00:06<03:16,  4.91it/s]
+Sampling:   4%|▎         | 35/1000 [00:07<03:16,  4.92it/s]
+Sampling:   4%|▎         | 36/1000 [00:07<03:15,  4.93it/s]
+Sampling:   4%|▎         | 37/1000 [00:07<03:14,  4.94it/s]
+Sampling:   4%|▍         | 38/1000 [00:07<03:17,  4.87it/s]
+Sampling:   4%|▍         | 39/1000 [00:07<03:15,  4.90it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:15,  4.92it/s]
+Sampling:   4%|▍         | 41/1000 [00:08<03:14,  4.94it/s]
+Sampling:   4%|▍         | 42/1000 [00:08<03:13,  4.95it/s]
+Sampling:   4%|▍         | 43/1000 [00:08<03:14,  4.91it/s]
+Sampling:   4%|▍         | 44/1000 [00:08<03:15,  4.88it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:15,  4.89it/s]
+Sampling:   5%|▍         | 46/1000 [00:09<03:14,  4.92it/s]
+Sampling:   5%|▍         | 47/1000 [00:09<03:13,  4.93it/s]
+Sampling:   5%|▍         | 47/1000 [00:09<03:13,  4.92it/s]
+
+done in 1087 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
