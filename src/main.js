@@ -33,8 +33,9 @@ function drawRecutOverlays(tf) {
   const rc = OP.script.recut;
   if (rc.hook && tf < 2.2) {   // big hook text from the very first frame
     const out = clamp((tf - 1.9) / 0.3); ctx.save(); ctx.globalAlpha = 1 - out;
-    ctx.fillStyle = 'rgba(10,6,8,0.45)'; ctx.fillRect(0, 150, 1080, 420);
-    richText(rc.hook, 290 - (rc.hook.split('|').length - 1) * 50, 112, 980); ctx.restore();
+    const dy = rc.hookY ?? 0;   // shift the hook band down when it would cover a face (e.g. 1380)
+    ctx.fillStyle = 'rgba(10,6,8,0.45)'; ctx.fillRect(0, 150 + dy, 1080, 420);
+    richText(rc.hook, 290 + dy - (rc.hook.split('|').length - 1) * 50, 112, 980); ctx.restore();
   }
   if (rc.ask && RC.askAt != null && tf >= RC.askAt && tf < RC.askAt + 3.6) {   // comment question on screen
     const lt = tf - RC.askAt, k = eo(clamp(lt / 0.25)) * (1 - clamp((lt - 3.3) / 0.3));
@@ -76,7 +77,7 @@ function draw(tf) {
   // fade to black at the end (re-cut: no fade-in, the first frame is the picture)
   const fade = RC.on ? clamp((RC.dur - tf) / 0.35) : Math.min(clamp(t / 0.25), clamp((T.dur - t) / 0.35));
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
-  drawCaption(t);
+  if (!(RC.on && OP.script.recut.hookY != null && tf < 2.2)) drawCaption(t);   // a low hook replaces the caption
   if (RC.on) { const asking = RC.askAt != null && tf >= RC.askAt && tf < RC.askAt + 3.6; if (tf > 2.2 && !asking) drawBrand(tf - 2.2, RC.dur, OP.script); drawRecutOverlays(tf); }
   else drawBrand(t, T.dur, OP.script);
 }
