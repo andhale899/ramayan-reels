@@ -4,7 +4,7 @@ name: kaggle-audio
 on:
   workflow_dispatch:
     inputs:
-      episode: { description: 'episode folder, e.g. ep00-test', required: true, default: 'ep00-test' }
+      episode: { description: 'episode folder(s), comma-separated for a batch run back to back, e.g. ep04-two-mantras,ep05-tataka', required: true, default: 'ep00-test' }
       voice: { description: 'make narration (1/0)', default: '1' }
       music: { description: 'make music (1/0)', default: '1' }
       download_only: { description: 'skip the run, just fetch the last outputs (1/0)', default: '0' }
@@ -14,8 +14,17 @@ permissions:
 concurrency: { group: kaggle-gpu, cancel-in-progress: false }
 
 jobs:
-  audio:
+  plan:
     runs-on: ubuntu-latest
+    outputs: { list: "${{ steps.l.outputs.list }}" }
+    steps:
+      - id: l
+        run: echo "list=$(python3 -c "import json,sys; print(json.dumps([e.strip() for e in sys.argv[1].split(',') if e.strip()]))" '${{ inputs.episode }}')" >> "$GITHUB_OUTPUT"
+  audio:
+    needs: plan
+    runs-on: ubuntu-latest
+    # batch: one episode at a time, in order, so Kaggle's GPU-session cap is never hit
+    strategy: { max-parallel: 1, fail-fast: false, matrix: { episode: "${{ fromJSON(needs.plan.outputs.list) }}" } }
     timeout-minutes: 90
     env:
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
@@ -47,7 +56,7 @@ jobs:
       - name: Build and push kernel
         id: push
         run: |
-          REF=$(python kaggle/build_kernel.py "${{ inputs.episode }}" "${{ steps.who.outputs.user }}" --voice "${{ inputs.voice }}" --music "${{ inputs.music }}")
+          REF=$(python kaggle/build_kernel.py "${{ matrix.episode }}" "${{ steps.who.outputs.user }}" --voice "${{ inputs.voice }}" --music "${{ inputs.music }}")
           echo "ref=$REF" >> "$GITHUB_OUTPUT"
           if [ "${{ inputs.download_only }}" != "1" ]; then
             kaggle kernels push -p build/kernel 2>&1 | tee push.log
@@ -77,11 +86,11 @@ jobs:
         run: |
           mkdir -p kout && kaggle kernels output "${{ steps.push.outputs.ref }}" -p kout || true
           echo '----- kaggle log -----'; cat kout/out/log.txt 2>/dev/null | tail -150; echo '----------------------'
-          D="episodes/${{ inputs.episode }}/data"; mkdir -p "$D"
+          D="episodes/${{ matrix.episode }}/data"; mkdir -p "$D"
           for f in narration.wav narration_raw.wav lines.json words.json log.txt; do
             P=$(find kout -name "$f" | head -1); [ -n "$P" ] && cp "$P" "$D/$( [ "$f" = log.txt ] && echo kaggle_log.txt || echo $f )"
           done
           find kout -name 'music_*.mp3' -exec cp {} "$D/" \;
           git config user.name "kaggle-audio bot"; git config user.email "actions@users.noreply.github.com"
-          git add "$D"; git commit -m "Kaggle audio for ${{ inputs.episode }}" || echo "nothing new"
+          git add "$D"; git commit -m "Kaggle audio for ${{ matrix.episode }}" || echo "nothing new"
           git pull --rebase origin main && git push
