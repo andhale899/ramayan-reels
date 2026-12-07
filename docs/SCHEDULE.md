@@ -8,13 +8,13 @@ Upload files live in C:\Users\andha\Videos\ramayan-reels\upload\ (copied by Clau
 |---|---|---|---|---|
 | 1 | ep01-first-poem | Tue Dec 08, 07:30 AM IST | Mon Dec 07, 11:00 PM | IG + YT scheduled |
 | 2 | ep02-ravan-boon | Tue Dec 08, 07:30 PM IST | Tue Dec 08, 11:00 AM | IG + YT scheduled (YT shorts/_veh_KYjN8) |
-| 3 | ep03-four-princes | Wed Dec 09, 07:30 AM IST | Tue Dec 08, 11:00 PM | audio on Kaggle |
-| 4 | ep04-two-mantras | Wed Dec 09, 07:30 PM IST | Wed Dec 09, 11:00 AM | audio on Kaggle |
-| 5 | ep05-tataka | Thu Dec 10, 07:30 AM IST | Wed Dec 09, 11:00 PM | audio on Kaggle |
-| 6 | ep06-divine-weapons | Thu Dec 10, 07:30 PM IST | Thu Dec 10, 11:00 AM | audio on Kaggle |
-| 7 | ep07-maricha-spared | Fri Dec 11, 07:30 AM IST | Thu Dec 10, 11:00 PM | audio on Kaggle |
-| 8 | ep08-ganga-falls | Fri Dec 11, 07:30 PM IST | Fri Dec 11, 11:00 AM | audio on Kaggle (batch 2) |
-| 9 | ep09-ahalya | Sat Dec 12, 07:30 AM IST | Fri Dec 11, 11:00 PM | audio on Kaggle (batch 2) |
-| 10 | ep10-shiva-bow | Sat Dec 12, 07:30 PM IST | Sat Dec 12, 11:00 AM | audio on Kaggle (batch 2) |
-| 11 | ep11-bow-breaks | Sun Dec 13, 07:30 AM IST | Sat Dec 12, 11:00 PM | audio on Kaggle (batch 2) |
-| 12 | ep12-parashurama | Sun Dec 13, 07:30 PM IST | Sun Dec 13, 11:00 AM | audio on Kaggle (batch 2) |
+| 3 | ep03-four-princes | Wed Dec 09, 07:30 AM IST | Tue Dec 08, 11:00 PM | rendered, upload file on PC; not scheduled yet |
+| 4 | ep04-two-mantras | Wed Dec 09, 07:30 PM IST | Wed Dec 09, 11:00 AM | rendered, upload file on PC; not scheduled yet |
+| 5 | ep05-tataka | Thu Dec 10, 07:30 AM IST | Wed Dec 09, 11:00 PM | rendered, upload file on PC; not scheduled yet |
+| 6 | ep06-divine-weapons | Thu Dec 10, 07:30 PM IST | Thu Dec 10, 11:00 AM | rendered, upload file on PC; not scheduled yet |
+| 7 | ep07-maricha-spared | Fri Dec 11, 07:30 AM IST | Thu Dec 10, 11:00 PM | rendered, upload file on PC; not scheduled yet |
+| 8 | ep08-ganga-falls | Fri Dec 11, 07:30 PM IST | Fri Dec 11, 11:00 AM | rendered, upload file on PC; not scheduled yet |
+| 9 | ep09-ahalya | Sat Dec 12, 07:30 AM IST | Fri Dec 11, 11:00 PM | rendered, upload file on PC; not scheduled yet |
+| 10 | ep10-shiva-bow | Sat Dec 12, 07:30 PM IST | Sat Dec 12, 11:00 AM | rendered, upload file on PC; not scheduled yet |
+| 11 | ep11-bow-breaks | Sun Dec 13, 07:30 AM IST | Sat Dec 12, 11:00 PM | rendered, upload file on PC; not scheduled yet |
+| 12 | ep12-parashurama | Sun Dec 13, 07:30 PM IST | Sun Dec 13, 11:00 AM | rendered, upload file on PC; not scheduled yet |
