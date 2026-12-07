@@ -1,0 +1,113 @@
+{
+  "title": "A Hunter King Offers Ram His Kingdom",
+  "episode": 20,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram": "Raam",
+    "Lakshman": "Lukshmun",
+    "Sumantra": "Sumuntra",
+    "Ganga": "Gungaa",
+    "Guha": "Guhaa",
+    "Nishadas": "Nishaadhas",
+    "Part": "Part"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 50-52 (Guha, king of the Nishadas, meets Ram at the Ganga; Lakshman keeps watch through the night; the hair matted with banyan sap; the boat crossing; Sumantra sent back to Ayodhya)"
+  ],
+  "lines": [
+    {
+      "text": "A hunter king offered Ram his whole kingdom.",
+      "caps": "A *HUNTER KING | OFFERED RAM HIS *KINGDOM"
+    },
+    {
+      "text": "His name was Guha, king of the Nishadas.",
+      "caps": "HIS NAME WAS *GUHA | KING OF THE *NISHADAS"
+    },
+    {
+      "text": "He rushed to the Ganga with food and honey.",
+      "caps": "FOOD AND *HONEY | FOR HIS *FRIEND"
+    },
+    {
+      "text": "Ram smiled. Thank you, friend. Forest food only.",
+      "caps": "*THANK YOU, FRIEND | ONLY *FOREST FOOD"
+    },
+    {
+      "text": "That night, Ram slept on bare grass.",
+      "caps": "RAM SLEPT | ON *BARE GRASS"
+    },
+    {
+      "text": "Lakshman sat awake, bow in hand.",
+      "caps": "*LAKSHMAN SAT AWAKE | BOW IN HAND"
+    },
+    {
+      "text": "Guha asked, why not sleep?",
+      "caps": "GUHA ASKED | WHY NOT *SLEEP?"
+    },
+    {
+      "text": "How can I sleep while my brother lies on the ground?",
+      "caps": "HOW CAN I *SLEEP | WHILE MY *BROTHER | LIES ON THE GROUND?"
+    },
+    {
+      "text": "Guha wept for them both.",
+      "caps": "GUHA *WEPT | FOR THEM BOTH"
+    },
+    {
+      "text": "At dawn, they matted their hair like forest sages.",
+      "caps": "AT DAWN | MATTED *HAIR | LIKE *SAGES"
+    },
+    {
+      "text": "Then a boat carried them across the Ganga.",
+      "caps": "A *BOAT | ACROSS THE *GANGA"
+    },
+    {
+      "text": "Send this to someone who would stay awake for you.",
+      "caps": "SEND THIS TO SOMEONE | WHO WOULD STAY *AWAKE FOR YOU"
+    },
+    {
+      "text": "Sumantra turned home with an empty chariot.",
+      "caps": "SUMANTRA TURNED HOME | AN *EMPTY CHARIOT"
+    },
+    {
+      "text": "How do I tell the king? Part twenty-one.",
+      "caps": "HOW DO I *TELL | THE KING? | PART *TWENTY-ONE"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 38,
+    "tempo": 0.9
+  }
+}

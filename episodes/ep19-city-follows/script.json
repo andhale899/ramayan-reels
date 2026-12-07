@@ -1,0 +1,118 @@
+{
+  "title": "The City That Ran After One Chariot",
+  "episode": 19,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Dasharatha": "Dusharuth",
+    "Kausalya": "Kowshulyaa",
+    "Sumantra": "Sumuntra",
+    "Tamasa": "Tumasaa",
+    "Ganga": "Gungaa",
+    "Part": "Part"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 40-46 (Dasharatha and Kausalya run behind the chariot; Ram tells Sumantra to drive faster; citizens follow to the Tamasa river and sleep; Ram leaves before dawn, the chariot turned to mislead the crowd; arrival toward the Ganga)"
+  ],
+  "lines": [
+    {
+      "text": "An entire city ran behind one chariot.",
+      "caps": "AN ENTIRE *CITY | RAN BEHIND ONE *CHARIOT"
+    },
+    {
+      "text": "Ram left for the forest.",
+      "caps": "RAM WAS LEAVING | FOR THE *FOREST"
+    },
+    {
+      "text": "Sumantra drove the horses hard.",
+      "caps": "*SUMANTRA | DROVE THEM *HARD"
+    },
+    {
+      "text": "Old King Dasharatha ran behind, in the dust.",
+      "caps": "OLD KING *DASHARATHA | RAN IN THE *DUST"
+    },
+    {
+      "text": "Kausalya ran too, calling Ram's name.",
+      "caps": "*KAUSALYA RAN TOO | CALLING *RAM'S NAME"
+    },
+    {
+      "text": "Ram looked back, and could not bear it.",
+      "caps": "RAM LOOKED *BACK | COULD NOT *BEAR IT"
+    },
+    {
+      "text": "Faster, he told Sumantra. Let them stop.",
+      "caps": "*FASTER | LET THEM *STOP"
+    },
+    {
+      "text": "But the people would not turn back.",
+      "caps": "THE PEOPLE WOULD *NOT | TURN *BACK"
+    },
+    {
+      "text": "Thousands followed him to the Tamasa river.",
+      "caps": "*THOUSANDS FOLLOWED | TO THE *TAMASA"
+    },
+    {
+      "text": "That night, they fell asleep on its banks.",
+      "caps": "THAT NIGHT | THEY FELL *ASLEEP"
+    },
+    {
+      "text": "Ram whispered, Now. Before they wake.",
+      "caps": "RAM WHISPERED | *NOW | BEFORE THEY *WAKE"
+    },
+    {
+      "text": "The chariot slipped away in the dark.",
+      "caps": "THE CHARIOT *SLIPPED AWAY | IN THE *DARK"
+    },
+    {
+      "text": "Sumantra turned the wheels to hide the tracks.",
+      "caps": "TURNED THE WHEELS | TO HIDE THE *TRACKS"
+    },
+    {
+      "text": "At dawn, the city woke to an empty road.",
+      "caps": "AT DAWN | AN *EMPTY ROAD"
+    },
+    {
+      "text": "At the Ganga, a hunter king waited. Friend or enemy? Part twenty.",
+      "caps": "AT THE *GANGA | A *HUNTER KING WAITED | PART *TWENTY"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 37,
+    "tempo": 0.9
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Ram Accepts Exile",
+  "episode": 15,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Dasharatha's": "Dusharuth's",
+    "Dasharatha": "Dusharuth",
+    "Kausalya": "Kowshulyaa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat": "Bhurut",
+    "Lakshman": "Lukshmun",
+    "Sumantra": "Sumuntra",
+    "Manthara": "Muntharaa",
+    "Ayodhya": "Ayodhyaa",
+    "Seeta": "Seeta"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 14-19 (Sumantra brings Ram; Dasharatha cannot speak; Kaikeyi tells him the boons; Ram accepts at once and bows)",
+    "Sarga 20-21 (Lakshman's anger, set up for the next episode)"
+  ],
+  "lines": [
+    {
+      "text": "He lost a kingdom in one sentence, and he smiled.",
+      "caps": "LOST A *KINGDOM | AND *SMILED"
+    },
+    {
+      "text": "Sumantra brought Ram to the king's chamber.",
+      "caps": "SUMANTRA BROUGHT *RAM"
+    },
+    {
+      "text": "Dasharatha could only whisper, Ram, and weep.",
+      "caps": "THE KING COULD ONLY *WEEP"
+    },
+    {
+      "text": "Kaikeyi spoke for him.",
+      "caps": "KAIKEYI *SPOKE"
+    },
+    {
+      "text": "Two boons. Bharat is king. You go to the forest.",
+      "caps": "*BHARAT IS KING | YOU GO TO THE *FOREST"
+    },
+    {
+      "text": "Fourteen years.",
+      "caps": "*FOURTEEN YEARS"
+    },
+    {
+      "text": "Ram felt no anger. Not even a frown.",
+      "caps": "NO *ANGER | NOT EVEN A *FROWN"
+    },
+    {
+      "text": "He set his crown aside.",
+      "caps": "HE SET HIS *CROWN ASIDE"
+    },
+    {
+      "text": "I will go today, Mother.",
+      "caps": "I WILL GO *TODAY"
+    },
+    {
+      "text": "He bowed to the king, and bowed to Kaikeyi.",
+      "caps": "HE *BOWED TO BOTH"
+    },
+    {
+      "text": "Send this to someone who stays calm when life turns upside down.",
+      "caps": "SEND THIS TO SOMEONE WHO *STAYS CALM"
+    },
+    {
+      "text": "But Lakshman heard, and grabbed his bow.",
+      "caps": "LAKSHMAN HEARD | *GRABBED HIS BOW"
+    },
+    {
+      "text": "Then I will fight the whole palace! Part sixteen.",
+      "caps": "I WILL *FIGHT | THE *WHOLE PALACE | PART *SIXTEEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 33,
+    "tempo": 0.9
+  }
+}

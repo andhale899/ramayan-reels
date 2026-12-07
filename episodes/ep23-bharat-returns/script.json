@@ -1,0 +1,133 @@
+{
+  "title": "Bharat Returns",
+  "episode": 23,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Dasharatha's": "Dusharuth's",
+    "Dasharatha": "Dusharuth",
+    "Kausalya": "Kowshulyaa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat's": "Bhurut's",
+    "Bharat": "Bhurut",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Ayodhya's": "Ayodhyaa's",
+    "Sarayu": "Sarayoo",
+    "Kekaya": "Kekuya",
+    "Guha": "Guha",
+    "Chitrakoot": "Chitrakoot",
+    "Kovidara": "Kovidaara",
+    "Seeta": "Seeta",
+    "Sita": "Seeta"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 65-74 (Dasharatha's death, messengers to Kekaya, Bharat's dreams and return, Kaikeyi tells him, Bharat's anger at his mother, refuses the throne)"
+  ],
+  "lines": [
+    {
+      "text": "He came home to be king, and he cursed his own mother.",
+      "caps": "HE CAME HOME TO BE *KING | HE *CURSED | HIS OWN *MOTHER"
+    },
+    {
+      "text": "The king was dead. Nobody told Bharat.",
+      "caps": "THE KING WAS *DEAD | NOBODY *TOLD BHARAT"
+    },
+    {
+      "text": "Riders raced to far Kekaya to fetch him.",
+      "caps": "*RIDERS RACED | TO FAR *KEKAYA"
+    },
+    {
+      "text": "Bharat had terrible dreams that night.",
+      "caps": "BHARAT HAD *TERRIBLE | *DREAMS"
+    },
+    {
+      "text": "He rode home. The city was silent.",
+      "caps": "HE RODE HOME | THE CITY WAS *SILENT"
+    },
+    {
+      "text": "No lamps. No music. No Ram.",
+      "caps": "NO *LAMPS | NO *MUSIC | NO *RAM"
+    },
+    {
+      "text": "Kaikeyi smiled and told him everything.",
+      "caps": "KAIKEYI *SMILED | AND TOLD *EVERYTHING"
+    },
+    {
+      "text": "Your father is gone. Ram is in the forest. The throne is yours.",
+      "caps": "FATHER IS *GONE | RAM IS IN THE *FOREST | THE THRONE IS *YOURS"
+    },
+    {
+      "text": "Bharat was horrified. You killed my father!",
+      "caps": "BHARAT WAS *HORRIFIED | YOU *KILLED | MY FATHER"
+    },
+    {
+      "text": "He turned on her. This crown is cursed.",
+      "caps": "HE *TURNED ON HER | THIS CROWN IS *CURSED"
+    },
+    {
+      "text": "Send this to someone who would give up a throne for family.",
+      "caps": "*SEND THIS TO SOMEONE | WHO WOULD GIVE UP A *THRONE | FOR *FAMILY"
+    },
+    {
+      "text": "Bharat refused the crown.",
+      "caps": "BHARAT *REFUSED | THE *CROWN"
+    },
+    {
+      "text": "I'm going to bring Ram back. Part twenty-four.",
+      "caps": "I WILL BRING *RAM BACK | PART *TWENTY-FOUR"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "epic"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 41,
+    "tempo": 0.9
+  }
+}
