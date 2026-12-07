@@ -6,6 +6,9 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 - Hook in the first 2 s: a surprising claim about what is on screen ("This golden deer was not a deer at all").
 - One cut every 1.5 to 3.5 s; end on a cliffhanger + "part N" card.
 - Pankaj: realistic proportions + period clothes (classic Indian comic style), deep male narrator, music follows the scene, camera moves fit the scene, captions small (92px).
+- (2026-12-07, early data, small sample) First frame must show a FACE + a conflict/question in big text, not an abstract graphic. Ep1 opened on an arrow graphic ("THE FIRST POEM") and got 113 views / 0 likes; the teaser opened on Valmiki + "first poem on Earth was born from a single arrow" and got 181 views / 2 likes.
+- Put the comment question ON SCREEN (mid-video or end card), not only in the caption. Add a "Send this to someone who..." line on some episodes (sends drive IG reach).
+- For Episodes 13-24 aim for 40-50 s (about 95-115 words) until watch-time data proves 60 s holds viewers.
 - (add rules here as data comes in: which hooks, lengths and pacing get the best watch time and shares)
 
 ## Entries
@@ -41,3 +44,12 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 - YouTube Short im_LGbR1a6U: 0 views, 0 likes, 0 subs; Studio says "not enough data" for traffic and retention.
 - Read: IG is testing it beyond followers, but the 8 s teaser gets a look, not a follow (only 1 post on the profile,
   nothing to binge). YT has not pushed it yet, which is common for a new/rebranded channel's first Short. Re-check at 24 h.
+
+## 2026-12-07 · Ep1 + teaser, checked ~5 h after Ep1 went live (16:15 UTC)
+- IG Ep1 (Dgq4dZiOqdA, 61 s): 113 views, 105 viewers, 100% non-followers. Likes 0, comments 1 (our pinned one), saves 0, shares 0, follows 0.
+- IG teaser (Dgns58appgW, 8 s): 181 views total, 2 likes. Account (7 days): profile visits 0, followers 1.
+- YT Ep1 (QXZIy9vuCnA): 3 views, 0 likes, 0 subs; retention "not enough data" (3 of 3 viewers stayed, too few to mean anything).
+- Read: IG is giving each reel a ~100-200 non-follower test, but nobody engages or taps the profile, so it doesn't get pushed further.
+  YouTube hasn't started testing the channel in the Shorts feed yet (normal for a new/rebranded channel; needs consistent daily posts).
+- Missing: average watch time / skip rate. IG web doesn't show it; Pankaj's phone app does (Reel > View insights). This is the most important number.
+- Unsure: one reel with ~100 views is too little data to be confident; treat the rules above as hypotheses and re-check after Ep 2-4.
