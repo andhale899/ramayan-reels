@@ -10,6 +10,9 @@ on:
       download_only: { description: 'skip the run, just fetch the last outputs (1/0)', default: '0' }
 permissions:
   contents: write
+# one Kaggle GPU job at a time (Kaggle caps batch GPU sessions at 2; a second push fails)
+concurrency: { group: kaggle-gpu, cancel-in-progress: false }
+
 jobs:
   audio:
     runs-on: ubuntu-latest
