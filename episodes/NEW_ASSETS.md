@@ -38,3 +38,21 @@ drawn as local functions inside each episode's shots.js; move them into the kit 
 ## ep07-maricha-spared
 - `ashRain`, `shield` (golden dome), `sea` (dusk ocean), `splash`, `astra` (arrow with light trail), `fireArrow`.
 - QA: kings in the bow shot are small; the bow string reads as a stick. Needed for ep10-11: a proper iron Shiva bow on an eight-wheeled cart, and a seated pose.
+## ep08-ganga-falls
+- `waterfall`, `splash`, `shiva` (trident, crescent) + `jataStreams`, `horse`, `cave`, `ashMound`, `orbs` (soul lights), `river` (winding), `rathaChariot`, `ghostWoman`, `footprint`, `himalaya`.
+- Gap: folded-hands pose (ARM.chest + armL) reads as raised arms.
+## ep09-ahalya
+- `ashPlace` (hermitage that desaturates/blooms), `ash` and `petals` particles, `eyeSlash`, translucent `unseen` figure, rough `boxCart` teaser.
+- Gap: kneeling / touch-feet pose.
+## ep10-shiva-bow
+- `bowChest` (iron chest on eight wheels, opening lid), `pullers` (rope-pulling men), `field` (ploughed dawn field), `plough`, `KINGS` (four king configs).
+- QA: chest reads a bit like a flat train car; kings crowd each other in a couple of shots.
+## ep11-bow-breaks
+- `giantBow` (snaps in two), `ring` (shockwave), `petals`, `bolt`, `faller` (knocked-flat pose), `mandap` (wedding canopy + fire), `KINGS`.
+- QA: in the hook the bow string crosses Ram's chin; couple-shot name pills sit close to heads. Gaps: horse and rider, seated and garlanded poses.
+## ep12-parashurama
+- `lightning`, `rain`, `axe`, places `stormRoad`, `mahendra` (mountain).
+## Sound cues
+Drafts used cue names mix.py doesn't have; they were mapped to existing ones (wind/twang/splash/smoke/drone/draw/crack -> whoosh/zip/plop/sizzle/heartbeat/slide/slam). Real `twang`, `crack` (bow snap) and `wind` cues would help ep07, ep11 and ep12.
+## Length
+Estimated 59-65 s at 2.3 words/s (113-125 words), about the same as ep01 v2 (61 s real). Trim a line if the real voice runs long.
