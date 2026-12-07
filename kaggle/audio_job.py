@@ -83,10 +83,11 @@ def music():
         llm = LLMHandler(); llm.initialize(checkpoint_dir='/tmp/ACE-Step-1.5/checkpoints', lm_model_path='acestep-5Hz-lm-0.6B', backend='pt', device='cuda')
     except Exception as e:
         log('LM not available, continuing without it:', e); llm = None
+    # default = devotional set Pankaj picked for EP1 (2026-12-07)
     moods = S.get('music_prompts') or {
-        'calm': 'peaceful ancient Indian forest morning, bansuri flute melody, soft tanpura drone, gentle santoor, light tabla, devotional, cinematic, instrumental',
-        'tense': 'suspenseful Indian cinematic underscore, low drones, deep tabla pulse, sarangi, ominous, building tension, mythological thriller, instrumental',
-        'epic': 'epic Indian mythological battle music, huge dhol and taiko drums, shehnai and brass, choir chants, powerful, heroic, cinematic trailer, instrumental',
+        "calm": "serene Indian devotional instrumental, bansuri flute melody, sitar, soft tanpura drone, temple bells, gentle tabla, spiritual, warm, cinematic",
+        "tense": "mysterious Indian devotional underscore, low tanpura drone, slow tabla, sarangi lament, temple bell hits, suspense, instrumental",
+        "epic": "grand Indian temple music, conch shell, big dhol and mridangam, shehnai melody, bells, joyous divine, cinematic, instrumental"
     }
     # music_styles: {style: {calm, tense, epic}} makes one full mood set per style (for A/B picks) -> music_<style>_<mood>.mp3
     styles = S.get('music_styles')

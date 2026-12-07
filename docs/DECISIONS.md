@@ -12,3 +12,5 @@
 - 2026-12-06: Instagram: old account renamed to @ramayan.retold / Ramayan Retold, public Creator, old posts deleted, bow-and-arrow badge as profile picture, "Grandma told it at bedtime" bio. Details in docs/INSTAGRAM.md.
 - 2026-12-06: Sita Haran is only the test. Real uploads go in story order from the beginning (Episode 1 = start of the Ramayan). Also a YouTube channel (rebranding his old account) alongside Instagram.
 - 2026-12-06: Hindi versions from month 2: same visuals with a Hindi voice, posted on separate Hindi Instagram and YouTube accounts (English channel stays English). See docs/GROWTH_PLAYBOOK.md.
+- 2026-12-07: Music = "devotional" (bansuri, sitar, tanpura, temple bells, tabla; conch/dhol/shehnai for epic beats). Default ACE-Step prompts in kaggle/audio_job.py. Picked over epic-trailer and soft from a 3-way sampler.
+- 2026-12-07: Narrator = Voice 1 (Chatterbox clone of narrator_ref.wav), Indian name spellings, tempo 0.9. No text over faces. Hook in the first line, tension beats, ~50-60 s.
