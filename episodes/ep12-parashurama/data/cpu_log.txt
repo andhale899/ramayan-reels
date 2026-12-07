@@ -1,0 +1,103 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 5.69 s: This sage wiped out warrior kings twenty-one times. Now he wanted Raam.
+voiced 2.15 s: On the road home, a storm hit.
+voiced 2.58 s: Trees fell. The sky turned black.
+voiced 2.48 s: Then a sage blocked the path, axe raised.
+voiced 2.87 s: It was Parushuraama, and he was furious.
+voiced 2.64 s: You broke Shivaa's bow. Now string mine.
+voiced 1.85 s: Dusharuth begged him to stop.
+voiced 3.36 s: He held out Vishnu's bow. String it, if you dare.
+voiced 1.71 s: Raam smiled, and took it.
+voiced 2.01 s: He strung the bow in one move.
+voiced 2.08 s: He set an arrow. Tell me where to strike.
+voiced 2.6 s: His power passed into Raam.
+voiced 2.9 s: He saw Vishnu in him, and gave up his worlds.
+voiced 2.8 s: He bowed, and left for Mahendraa mountain.
+voiced 6.46 s: Years later, Dusharuth decided to crown Raam, but one maid in the palace was not smiling. Part thirteen.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 123 words (Whisper heard 125)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 5.69 s: This sage wiped out warrior kings twenty-one times. Now he wanted Raam.
+voiced 2.15 s: On the road home, a storm hit.
+voiced 2.58 s: Trees fell. The sky turned black.
+voiced 2.48 s: Then a sage blocked the path, axe raised.
+voiced 2.87 s: It was Parushuraama, and he was furious.
+voiced 2.64 s: You broke Shivaa's bow. Now string mine.
+voiced 1.85 s: Dusharuth begged him to stop.
+voiced 3.36 s: He held out Vishnu's bow. String it, if you dare.
+voiced 1.71 s: Raam smiled, and took it.
+voiced 2.01 s: He strung the bow in one move.
+voiced 2.08 s: He set an arrow. Tell me where to strike.
+voiced 2.6 s: His power passed into Raam.
+voiced 2.9 s: He saw Vishnu in him, and gave up his worlds.
+voiced 2.8 s: He bowed, and left for Mahendraa mountain.
+voiced 6.46 s: Years later, Dusharuth decided to crown Raam, but one maid in the palace was not smiling. Part thirteen.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 123 words (Whisper heard 125)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+  4.40it/s]
+Sampling:  12%|█▏        | 122/1000 [00:26<03:19,  4.40it/s]
+Sampling:  12%|█▏        | 123/1000 [00:26<03:21,  4.36it/s]
+Sampling:  12%|█▏        | 124/1000 [00:27<03:22,  4.32it/s]
+Sampling:  12%|█▎        | 125/1000 [00:27<03:19,  4.38it/s]
+Sampling:  13%|█▎        | 126/1000 [00:27<03:16,  4.44it/s]
+Sampling:  13%|█▎        | 127/1000 [00:27<03:15,  4.47it/s]
+Sampling:  13%|█▎        | 128/1000 [00:28<03:13,  4.50it/s]
+Sampling:  13%|█▎        | 129/1000 [00:28<03:14,  4.47it/s]
+Sampling:  13%|█▎        | 130/1000 [00:28<03:14,  4.47it/s]
+Sampling:  13%|█▎        | 131/1000 [00:28<03:12,  4.51it/s]
+Sampling:  13%|█▎        | 132/1000 [00:28<03:11,  4.53it/s]
+Sampling:  13%|█▎        | 133/1000 [00:29<03:12,  4.50it/s]
+Sampling:  13%|█▎        | 134/1000 [00:29<03:14,  4.44it/s]
+Sampling:  14%|█▎        | 135/1000 [00:29<03:15,  4.43it/s]
+Sampling:  14%|█▎        | 136/1000 [00:29<03:13,  4.46it/s]
+Sampling:  14%|█▎        | 137/1000 [00:30<03:12,  4.48it/s]
+Sampling:  14%|█▍        | 138/1000 [00:30<03:11,  4.50it/s]
+Sampling:  14%|█▍        | 139/1000 [00:30<03:14,  4.43it/s]
+Sampling:  14%|█▍        | 140/1000 [00:30<03:13,  4.46it/s]
+Sampling:  14%|█▍        | 141/1000 [00:30<03:13,  4.44it/s]
+Sampling:  14%|█▍        | 142/1000 [00:31<03:16,  4.38it/s]
+Sampling:  14%|█▍        | 143/1000 [00:31<03:16,  4.37it/s]
+Sampling:  14%|█▍        | 144/1000 [00:31<03:16,  4.35it/s]
+Sampling:  14%|█▍        | 145/1000 [00:31<03:14,  4.39it/s]
+Sampling:  15%|█▍        | 146/1000 [00:32<03:13,  4.41it/s]
+Sampling:  15%|█▍        | 147/1000 [00:32<03:12,  4.42it/s]
+Sampling:  15%|█▍        | 148/1000 [00:32<03:11,  4.45it/s]
+Sampling:  15%|█▍        | 149/1000 [00:32<03:12,  4.42it/s]
+Sampling:  15%|█▌        | 150/1000 [00:33<03:12,  4.41it/s]
+Sampling:  15%|█▌        | 151/1000 [00:33<03:13,  4.38it/s]
+Sampling:  15%|█▌        | 152/1000 [00:33<03:13,  4.39it/s]
+Sampling:  15%|█▌        | 153/1000 [00:33<03:13,  4.38it/s]
+Sampling:  15%|█▌        | 154/1000 [00:33<03:16,  4.31it/s]
+Sampling:  16%|█▌        | 155/1000 [00:34<03:15,  4.33it/s]
+Sampling:  16%|█▌        | 156/1000 [00:34<03:14,  4.34it/s]
+Sampling:  16%|█▌        | 157/1000 [00:34<03:18,  4.24it/s]
+Sampling:  16%|█▌        | 158/1000 [00:34<03:42,  3.78it/s]
+Sampling:  16%|█▌        | 159/1000 [00:35<03:42,  3.77it/s]
+Sampling:  16%|█▌        | 160/1000 [00:35<03:43,  3.75it/s]
+Sampling:  16%|█▌        | 161/1000 [00:35<03:44,  3.74it/s]
+Sampling:  16%|█▌        | 162/1000 [00:36<03:45,  3.72it/s]
+Sampling:  16%|█▋        | 163/1000 [00:36<03:38,  3.83it/s]
+Sampling:  16%|█▋        | 164/1000 [00:36<03:32,  3.94it/s]
+Sampling:  16%|█▋        | 165/1000 [00:36<03:26,  4.05it/s]
+Sampling:  17%|█▋        | 166/1000 [00:36<03:23,  4.10it/s]
+Sampling:  17%|█▋        | 167/1000 [00:37<03:24,  4.07it/s]
+Sampling:  17%|█▋        | 168/1000 [00:37<03:23,  4.09it/s]
+Sampling:  17%|█▋        | 169/1000 [00:37<03:22,  4.11it/s]
+Sampling:  17%|█▋        | 169/1000 [00:37<03:05,  4.48it/s]
+
+done in 1063 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
