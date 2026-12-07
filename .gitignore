@@ -3,3 +3,4 @@ build/
 kout/
 __pycache__/
 *.part
+episodes/*/renders/
