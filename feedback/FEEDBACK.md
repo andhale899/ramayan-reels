@@ -63,3 +63,12 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 - v2 vs EP1: no comparison possible yet (EP2 v2 has no views; EP3 v2 goes live 12:30 UTC). Re-check EP2/EP3 at 24 h.
 - Read: YouTube still isn't feeding the channel to the Shorts feed (9 views in 15 h, mostly channel pages). 20% viewed on 61 s means most viewers leave around 12 s: the hook/first 15 s is still the problem, which is what the v2 re-cut targets.
 - Note: Studio Shorts list shows only EP1, teaser and 2 old drafts (EP01/EP02 first poem / ravan boon); API-scheduled EP2-12 do not appear there, but the video pages work. Use studio.youtube.com/video/<id>/analytics.
+
+## 2026-12-08 · Instagram numbers, checked 03:05 UTC (IG logged in on Chrome Browser 2, the andhale899 browser)
+| reel | live for | views | viewers | non-followers | likes | comments | saves | shares | profile visits | follows |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EP1 Dgq4dZiOqdA (61 s) | 15.5 h | 116 | 107 | 100% | 0 | 1 (ours) | 0 | 0 | 0 | 0 |
+| EP2 v2 DgquHLhuy9I (44 s, re-cut hook) | 2.5 h | 127 | 114 | 100% | 2 | 0 | 0 | 0 | 0 | 0 |
+- Account: 1 follower. Avg watch time is not shown on IG web (phone app only).
+- Read: EP2 v2 passed EP1's 15-hour view count in 2.5 h and got the first likes on a full episode. Early sign the shorter re-cut hook keeps more people (IG pushes reels that are watched longer), but one reel is a small sample; re-check at 24 h and compare EP3 v2.
+- Still zero follows/profile visits: nothing yet makes a viewer tap the profile. Idea to test: end card "Episode 3 is on our profile" + series name in the first frame.
