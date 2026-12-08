@@ -68,14 +68,15 @@
       "id": "ep11-bow-breaks",
       "slot": "2026-12-12T12:30:00Z",
       "video": "EP11-bow-breaks-v2.mp4",
-      "ig": "manual"
+      "ig": "manual",
+      "yt": "40QD7yyjH-k"
     },
     {
       "id": "ep12-parashurama",
       "slot": "2026-12-13T00:30:00Z",
       "video": "EP12-parashurama-v2.mp4",
-      "ig": "manual"
+      "ig": "manual",
+      "yt": "vRrM0-96lI8"
     }
-  ],
-  "ytBlockedUntil": "2026-12-08T09:08:25.967Z"
+  ]
 }
