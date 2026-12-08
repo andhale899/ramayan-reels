@@ -54,3 +54,12 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
   YouTube hasn't started testing the channel in the Shorts feed yet (normal for a new/rebranded channel; needs consistent daily posts).
 - Missing: average watch time / skip rate. IG web doesn't show it; Pankaj's phone app does (Reel > View insights). This is the most important number.
 - Unsure: one reel with ~100 views is too little data to be confident; treat the rules above as hypotheses and re-check after Ep 2-4.
+
+## 2026-12-08 · YouTube numbers, checked 02:55 UTC (EP1 ~15.5 h live, EP2 v2 ~2.5 h live)
+- YT EP1 (QXZIy9vuCnA, 61 s): 9 views, avg % viewed 20% (~12 s), 80% stayed / 20% swiped away, 0 likes, 1 comment (ours), 0 subs from it.
+- YT EP2 v2 (68PZj3HP8LM, 44 s, API upload): Public, 0 views at 2.5 h. Confirms API private+publishAt flips to Public on time.
+- YT teaser (im_LGbR1a6U): 1 view. Channel total subscribers: 4.
+- Instagram NOT checked: IG is logged out in Chrome Browser 1 (the "andhale998" browser). IG avg watch time only shows in the phone app anyway.
+- v2 vs EP1: no comparison possible yet (EP2 v2 has no views; EP3 v2 goes live 12:30 UTC). Re-check EP2/EP3 at 24 h.
+- Read: YouTube still isn't feeding the channel to the Shorts feed (9 views in 15 h, mostly channel pages). 20% viewed on 61 s means most viewers leave around 12 s: the hook/first 15 s is still the problem, which is what the v2 re-cut targets.
+- Note: Studio Shorts list shows only EP1, teaser and 2 old drafts (EP01/EP02 first poem / ravan boon); API-scheduled EP2-12 do not appear there, but the video pages work. Use studio.youtube.com/video/<id>/analytics.

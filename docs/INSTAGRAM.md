@@ -16,4 +16,5 @@ The account Pankaj repurposed for the reels. No passwords or codes here: Pankaj 
 ## Notes for agents
 - Meta allows only 2 display-name changes per 14 days.
 - Browser work happens in Pankaj's Chrome ("Browser 1", Windows) with Claude in Chrome. Ask him before any change to the account, and never post without his OK.
+- Browser names (2026-12-08, from Pankaj): "Browser 1" (Windows) = his "andhale998" browser (YouTube Studio signed in; Instagram was logged out there on 2026-12-08). "Browser 2" (Windows) has GitHub as andhale899.
 - Reel logo and captions use the same name: RAMAYAN RETOLD / @ramayan.retold.

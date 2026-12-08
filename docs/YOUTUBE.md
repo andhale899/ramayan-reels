@@ -25,6 +25,7 @@ Also on Instagram: @ramayan.retold
 ## Notes for agents
 - YouTube allows 2 name changes and 2 handle changes per 14 days (the old handle is held for 14 days). Both were used once on 2026-12-06.
 - Managed in Chrome "Browser 1" (Windows) at studio.youtube.com, signed in to andhale998. Pankaj types passwords and codes himself.
+- "Browser 1" is Pankaj's "andhale998" browser (his name for it, 2026-12-08). Read stats at studio.youtube.com/video/<id>/analytics (the API token is upload-only and cannot read stats).
 - Claude in Chrome can only upload screenshots, not files, so the profile picture went up as a screenshot of the raw GitHub image; the banner (min 2048x1152) and videos are uploaded by Pankaj, or by a future upload script (YouTube Data API) once he approves one.
 - Upload in story order from Episode 1. The Sita Haran clip (ep00) was only a test.
 - Shorts: vertical 9:16, up to 3 minutes. Reuse the Instagram caption; add #Shorts #Ramayan.
