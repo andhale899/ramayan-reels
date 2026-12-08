@@ -1,148 +1,176 @@
 {
- "title": "Ravan's Boon and the Fire Ritual",
- "episode": 2,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Ravan's": "Raavun's",
-  "Ravan": "Raavun",
-  "Lakshman": "Lukshmun",
-  "Ayodhya": "Ayodhyaa",
-  "Vishnu": "Vishnu",
-  "Brahma": "Brahmaa",
-  "Dasharatha": "Dusharuth",
-  "Rishyashringa": "Rishyashring",
-  "Shesha": "Sheshaa"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sargas 8-14 (childless Dasharatha, the horse sacrifice, sage Rishyashringa)",
-  "Bala Kanda, sarga 15 (the gods complain about Ravana; his boon from Brahma left out humans; Vishnu agrees to be born as Dasharatha's sons)",
-  "Bala Kanda, sarga 16 (a radiant being rises from the fire with a golden vessel of payasa for the queens)",
-  "Vishnu resting on the serpent Shesha is the standard iconography, used here as the setting"
- ],
- "lines": [
-  {
-   "text": "No god in heaven could kill Ravan.",
-   "caps": "NO *GOD | COULD KILL *RAVAN"
+  "title": "Ravan's Boon and the Fire Ritual",
+  "episode": 2,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "After years of prayer, Brahma granted his wish.",
-   "caps": "YEARS OF *PRAYER | WISH *GRANTED"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brahmaa",
+    "Dasharatha": "Dusharuth",
+    "Rishyashringa": "Rishyashring",
+    "Shesha": "Sheshaa"
   },
-  {
-   "text": "No god, no demon, no spirit could ever destroy him.",
-   "caps": "NO GOD | NO *DEMON | NO *SPIRIT"
-  },
-  {
-   "text": "But in his pride, he left out one word.",
-   "caps": "HE LEFT OUT | ONE *WORD"
-  },
-  {
-   "text": "Humans.",
-   "caps": "*HUMANS.",
-   "gap": 0.4
-  },
-  {
-   "text": "To him, humans were too weak to matter.",
-   "caps": "TOO *WEAK | TO *MATTER"
-  },
-  {
-   "text": "He terrorized heaven and earth, and the gods were desperate.",
-   "caps": "HEAVEN AND *EARTH | GODS *DESPERATE"
-  },
-  {
-   "text": "They ran to Vishnu, resting on the serpent Shesha.",
-   "caps": "*VISHNU | RESTING ON *SHESHA"
-  },
-  {
-   "text": "Vishnu said, I will be born as a man.",
-   "caps": "\"I WILL BE BORN | AS A *MAN\""
-  },
-  {
-   "text": "Far below, in golden Ayodhya,",
-   "caps": "GOLDEN *AYODHYA"
-  },
-  {
-   "text": "King Dasharatha had wealth, armies and fame, but no son.",
-   "caps": "*DASHARATHA | BUT NO *SON"
-  },
-  {
-   "text": "So a sage lit a great sacred fire.",
-   "caps": "A GREAT SACRED *FIRE"
-  },
-  {
-   "text": "The flames roared.",
-   "caps": "THE FLAMES *ROARED"
-  },
-  {
-   "text": "And out of the fire stepped a blazing figure,",
-   "caps": "OUT OF THE *FIRE | A BLAZING *FIGURE"
-  },
-  {
-   "text": "holding a golden pot.",
-   "caps": "A GOLDEN *POT"
-  },
-  {
-   "text": "Give this to your queens.",
-   "caps": "\"GIVE THIS | TO YOUR *QUEENS\""
-  },
-  {
-   "text": "What was inside, and why one queen got it twice, is part three.",
-   "caps": "WHY ONE QUEEN | GOT IT *TWICE | PART *THREE"
-  }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "epic"
-  },
-  {
-   "line": 3,
-   "mood": "tense"
-  },
-  {
-   "line": 7,
-   "mood": "calm"
-  },
-  {
-   "line": 9,
-   "mood": "calm"
-  },
-  {
-   "line": 12,
-   "mood": "epic"
-  },
-  {
-   "line": 16,
-   "mood": "tense"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.3,
-  "temperature": 0.8,
-  "seed": 12,
-  "tempo": 0.9
- },
- "recut": {
-  "drop": [
-   1,
-   5,
-   9,
-   12
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sargas 8-14 (childless Dasharatha, the horse sacrifice, sage Rishyashringa)",
+    "Bala Kanda, sarga 15 (the gods complain about Ravana; his boon from Brahma left out humans; Vishnu agrees to be born as Dasharatha's sons)",
+    "Bala Kanda, sarga 16 (a radiant being rises from the fire with a golden vessel of payasa for the queens)",
+    "Vishnu resting on the serpent Shesha is the standard iconography, used here as the setting"
   ],
-  "hook": "NO GOD | COULD *KILL HIM",
-  "ask": "WHAT WAS IN | THE GOLDEN *POT?",
-  "askLine": 13
- }
+  "lines": [
+    {
+      "text": "No god in heaven could kill Ravan.",
+      "caps": "NO *GOD | COULD KILL *RAVAN"
+    },
+    {
+      "text": "After years of prayer, Brahma granted his wish.",
+      "caps": "YEARS OF *PRAYER | WISH *GRANTED"
+    },
+    {
+      "text": "No god, no demon, no spirit could ever destroy him.",
+      "caps": "NO GOD | NO *DEMON | NO *SPIRIT"
+    },
+    {
+      "text": "But in his pride, he left out one word.",
+      "caps": "HE LEFT OUT | ONE *WORD"
+    },
+    {
+      "text": "Humans.",
+      "caps": "*HUMANS.",
+      "gap": 0.4
+    },
+    {
+      "text": "To him, humans were too weak to matter.",
+      "caps": "TOO *WEAK | TO *MATTER"
+    },
+    {
+      "text": "He terrorized heaven and earth, and the gods were desperate.",
+      "caps": "HEAVEN AND *EARTH | GODS *DESPERATE"
+    },
+    {
+      "text": "They ran to Vishnu, resting on the serpent Shesha.",
+      "caps": "*VISHNU | RESTING ON *SHESHA"
+    },
+    {
+      "text": "Vishnu said, I will be born as a man.",
+      "caps": "\"I WILL BE BORN | AS A *MAN\""
+    },
+    {
+      "text": "Far below, in golden Ayodhya,",
+      "caps": "GOLDEN *AYODHYA"
+    },
+    {
+      "text": "King Dasharatha had wealth, armies and fame, but no son.",
+      "caps": "*DASHARATHA | BUT NO *SON"
+    },
+    {
+      "text": "So a sage lit a great sacred fire.",
+      "caps": "A GREAT SACRED *FIRE"
+    },
+    {
+      "text": "The flames roared.",
+      "caps": "THE FLAMES *ROARED"
+    },
+    {
+      "text": "And out of the fire stepped a blazing figure,",
+      "caps": "OUT OF THE *FIRE | A BLAZING *FIGURE"
+    },
+    {
+      "text": "holding a golden pot.",
+      "caps": "A GOLDEN *POT"
+    },
+    {
+      "text": "Give this to your queens.",
+      "caps": "\"GIVE THIS | TO YOUR *QUEENS\""
+    },
+    {
+      "text": "What was inside, and why one queen got it twice, is part three.",
+      "caps": "WHY ONE QUEEN | GOT IT *TWICE | PART *THREE"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 12,
+    "tempo": 0.9
+  },
+  "recut": {
+    "drop": [
+      1,
+      5,
+      9,
+      12
+    ],
+    "hook": "NO GOD | COULD *KILL HIM",
+    "ask": "WHAT WAS IN | THE GOLDEN *POT?",
+    "askLine": 13
+  },
+  "music_duration": 58.5,
+  "music_styles": {
+    "bansuri": {
+      "calm": "slow meditative solo bansuri flute over warm tanpura drone, long gentle notes, peaceful, no percussion, instrumental, background score, soft, not busy",
+      "tense": "low tanpura drone, breathy bansuri in a dark minor raga, distant slow pakhawaj heartbeat, sparse suspense, instrumental, background score, soft, not busy",
+      "epic": "bansuri melody rising over tanpura drone and swelling warm strings, majestic, hopeful, slow, instrumental, background score, soft, not busy"
+    },
+    "cinematic": {
+      "calm": "soft cinematic film score, warm low strings, cello, gentle piano, subtle Indian flute, emotional, slow, instrumental, background score, soft, not busy",
+      "tense": "dark cinematic underscore, low sustained strings, soft timpani pulse, deep drone, suspense, instrumental, background score, soft, not busy",
+      "epic": "heroic cinematic orchestra, full strings, french horns, soft choir pads, timpani, Indian flute, majestic film score, instrumental"
+    },
+    "santoor": {
+      "calm": "gentle santoor with soft string pad, warm storybook mood, peaceful, light, instrumental, background score, soft, not busy",
+      "tense": "santoor tremolo in a minor mode, low cello drone, mysterious, quiet, instrumental, background score, soft, not busy",
+      "epic": "bright santoor and sitar with soft strings and light tabla, uplifting, joyful, instrumental, background score, soft, not busy"
+    },
+    "sitar": {
+      "calm": "slow sitar alaap in raga Yaman over tanpura drone, no percussion, meditative, classical, instrumental, background score, soft, not busy",
+      "tense": "slow sitar alaap in raga Marwa, deep tanpura drone, dark and sparse, no percussion, instrumental, background score, soft, not busy",
+      "epic": "sitar and sarod jhala, fast strumming over tanpura drone with soft tabla, rising energy, instrumental"
+    },
+    "piano": {
+      "calm": "soft solo piano with faint tanpura drone, emotional storytelling, minimal, slow, instrumental, background score, soft, not busy",
+      "tense": "low sparse piano notes over a dark ambient drone, slow, suspense, minimal, instrumental, background score, soft, not busy",
+      "epic": "piano and strings crescendo with soft taiko drums, emotional, uplifting, cinematic, instrumental"
+    }
+  }
 }
