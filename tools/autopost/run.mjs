@@ -26,8 +26,7 @@ s.episodes.sort((a, b) => Date.parse(a.slot) - Date.parse(b.slot));
 // Covers for videos not in the queue (EP1 was uploaded by hand): s.extraThumbs = { "EP01": "<yt id>" } -> set once, then marked done.
 for (const [ep, id] of Object.entries(s.extraThumbs || {})) {
   const f = `thumbs/${ep}.jpg`; if (ytStop || !fs.existsSync(f) || (s.extraThumbsDone || {})[ep]) continue;
-  try { await ytThumb(id, f); console.log(ep, 'YT thumbnail set'); } catch (x) { console.error(ep, 'YT thumb', x.message); }
-  (s.extraThumbsDone ||= {})[ep] = true;
+  try { await ytThumb(id, f); console.log(ep, 'YT thumbnail set'); (s.extraThumbsDone ||= {})[ep] = true; } catch (x) { console.error(ep, 'YT thumb', x.message); }
 }
 for (const e of s.episodes) {
   const slot = Date.parse(e.slot); const file = `videos/${e.video}`;
