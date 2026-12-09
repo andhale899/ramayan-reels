@@ -1,0 +1,101 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 2.76 s: A hunter king offered Raam his whole kingdom.
+voiced 2.19 s: Guhaa, king of the Nishaadhas.
+voiced 1.35 s: He brought food and honey.
+voiced 3.77 s: Thank you, friend. Only forest food.
+voiced 1.84 s: Raam slept on bare grass.
+voiced 1.83 s: Lukshmun sat awake, bow in hand.
+voiced 2.03 s: Guhaa asked, why not sleep?
+voiced 1.57 s: My brother sleeps on the ground.
+voiced 1.71 s: Guhaa wept for them both.
+voiced 1.69 s: At dawn, they matted their hair.
+voiced 2.04 s: A boat took them across the Gungaa.
+voiced 2.51 s: Send this to someone who'd stay awake for you.
+voiced 2.37 s: Sumuntra turned home, chariot empty.
+voiced 3.14 s: Now he must tell the king. Part twenty-one.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 86 words (Whisper heard 89)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 2.76 s: A hunter king offered Raam his whole kingdom.
+voiced 2.19 s: Guhaa, king of the Nishaadhas.
+voiced 1.35 s: He brought food and honey.
+voiced 3.77 s: Thank you, friend. Only forest food.
+voiced 1.84 s: Raam slept on bare grass.
+voiced 1.83 s: Lukshmun sat awake, bow in hand.
+voiced 2.03 s: Guhaa asked, why not sleep?
+voiced 1.57 s: My brother sleeps on the ground.
+voiced 1.71 s: Guhaa wept for them both.
+voiced 1.69 s: At dawn, they matted their hair.
+voiced 2.04 s: A boat took them across the Gungaa.
+voiced 2.51 s: Send this to someone who'd stay awake for you.
+voiced 2.37 s: Sumuntra turned home, chariot empty.
+voiced 3.14 s: Now he must tell the king. Part twenty-one.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 86 words (Whisper heard 89)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   4%|▍         | 40/1000 [00:08<03:29,  4.58it/s]
+Sampling:   4%|▍         | 41/1000 [00:09<03:28,  4.61it/s]
+Sampling:   4%|▍         | 42/1000 [00:09<03:23,  4.71it/s]
+Sampling:   4%|▍         | 43/1000 [00:09<03:23,  4.70it/s]
+Sampling:   4%|▍         | 44/1000 [00:09<03:25,  4.65it/s]
+Sampling:   4%|▍         | 45/1000 [00:10<03:26,  4.62it/s]
+Sampling:   5%|▍         | 46/1000 [00:10<03:30,  4.53it/s]
+Sampling:   5%|▍         | 47/1000 [00:10<03:26,  4.61it/s]
+Sampling:   5%|▍         | 48/1000 [00:10<03:25,  4.63it/s]
+Sampling:   5%|▍         | 49/1000 [00:10<03:26,  4.60it/s]
+Sampling:   5%|▌         | 50/1000 [00:11<03:26,  4.60it/s]
+Sampling:   5%|▌         | 51/1000 [00:11<03:27,  4.58it/s]
+Sampling:   5%|▌         | 52/1000 [00:11<03:25,  4.61it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:25,  4.61it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:24,  4.63it/s]
+Sampling:   6%|▌         | 55/1000 [00:12<03:26,  4.58it/s]
+Sampling:   6%|▌         | 56/1000 [00:12<03:30,  4.48it/s]
+Sampling:   6%|▌         | 57/1000 [00:12<03:30,  4.49it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:28,  4.52it/s]
+Sampling:   6%|▌         | 59/1000 [00:13<03:24,  4.59it/s]
+Sampling:   6%|▌         | 60/1000 [00:13<03:25,  4.58it/s]
+Sampling:   6%|▌         | 61/1000 [00:13<03:27,  4.52it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:25,  4.56it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:25,  4.57it/s]
+Sampling:   6%|▋         | 64/1000 [00:14<03:26,  4.53it/s]
+Sampling:   6%|▋         | 65/1000 [00:14<03:24,  4.56it/s]
+Sampling:   7%|▋         | 66/1000 [00:14<03:24,  4.57it/s]
+Sampling:   7%|▋         | 67/1000 [00:14<03:24,  4.56it/s]
+Sampling:   7%|▋         | 68/1000 [00:15<03:22,  4.61it/s]
+Sampling:   7%|▋         | 69/1000 [00:15<03:18,  4.69it/s]
+Sampling:   7%|▋         | 70/1000 [00:15<03:18,  4.69it/s]
+Sampling:   7%|▋         | 71/1000 [00:15<03:18,  4.68it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:15,  4.75it/s]
+Sampling:   7%|▋         | 73/1000 [00:16<03:12,  4.82it/s]
+Sampling:   7%|▋         | 74/1000 [00:16<03:11,  4.83it/s]
+Sampling:   8%|▊         | 75/1000 [00:16<03:11,  4.84it/s]
+Sampling:   8%|▊         | 76/1000 [00:16<03:10,  4.85it/s]
+Sampling:   8%|▊         | 77/1000 [00:16<03:14,  4.75it/s]
+Sampling:   8%|▊         | 78/1000 [00:17<03:13,  4.77it/s]
+Sampling:   8%|▊         | 79/1000 [00:17<03:13,  4.77it/s]
+Sampling:   8%|▊         | 80/1000 [00:17<03:12,  4.77it/s]
+Sampling:   8%|▊         | 81/1000 [00:17<03:14,  4.73it/s]
+Sampling:   8%|▊         | 82/1000 [00:17<03:15,  4.69it/s]
+Sampling:   8%|▊         | 83/1000 [00:18<03:12,  4.77it/s]
+Sampling:   8%|▊         | 84/1000 [00:18<03:09,  4.84it/s]
+Sampling:   8%|▊         | 85/1000 [00:18<03:09,  4.82it/s]
+Sampling:   9%|▊         | 86/1000 [00:18<03:07,  4.87it/s]
+Sampling:   9%|▊         | 87/1000 [00:19<03:08,  4.84it/s]
+Sampling:   9%|▉         | 88/1000 [00:19<03:09,  4.82it/s]
+Sampling:   9%|▉         | 88/1000 [00:19<03:19,  4.58it/s]
+
+done in 869 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
