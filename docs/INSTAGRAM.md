@@ -10,7 +10,7 @@ The account Pankaj repurposed for the reels. No passwords or codes here: Pankaj 
 | Privacy | Public | 2026-12-06 |
 | Old posts | 4 unrelated old reels deleted; grid is empty | 2026-12-06 |
 | Profile picture | `assets/brand/profile-picture.png`, drawn by `assets/brand/profile-picture.js` (same badge as the reel logo in `src/kit/brand.js`: saffron disc, gold ring, bow and arrow) | 2026-12-06 |
-| Bio | "Grandma told it at bedtime. We tell it in 60 seconds 🎬 The Ramayan in short episodes, cliffhangers included. Start at Ep 1 👇" (Pankaj asked for human, viral-friendly wording) | 2026-12-06 |
+| Bio | "🏹 Valmiki's Ramayan, retold in 60 seconds. Follow for a new episode daily 👇" (Pankaj picked this 2026-12-09; replaced "Grandma told it at bedtime..." from 2026-12-06) | 2026-12-09 |
 | Website link | none yet (only editable in the mobile app) | |
 
 ## Notes for agents
