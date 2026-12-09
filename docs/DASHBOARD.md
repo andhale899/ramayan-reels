@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 09 Dec 2026, 12:07 PM IST (03:37 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 09 Dec 2026, 02:14 PM IST (05:44 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -12,7 +12,14 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - EP15: YouTube not uploaded yet (slot Sat 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
 - EP16: YouTube not uploaded yet (slot Sun 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
 - EP17: YouTube not uploaded yet (slot Sun 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- Instagram is posted by hand for EP5, EP6, EP7, EP8, EP9, EP10, EP11, EP12, EP13, EP14, EP15, EP16, EP17. Check they are in the IG scheduled list.
+- EP18: YouTube not uploaded yet (slot Sun 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP19: YouTube not uploaded yet (slot Mon 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP20: YouTube not uploaded yet (slot Mon 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP21: YouTube not uploaded yet (slot Mon 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP22: YouTube not uploaded yet (slot Tue 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP23: YouTube not uploaded yet (slot Tue 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP24: YouTube not uploaded yet (slot Tue 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- Instagram is posted by hand for EP6, EP7, EP8, EP9, EP10, EP11, EP12, EP13, EP14, EP15, EP16, EP17, EP18, EP19, EP20, EP21, EP22, EP23, EP24. Check they are in the IG scheduled list.
 
 ## Episodes
 
@@ -22,7 +29,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon/script.json) · [post](../episodes/ep02-ravan-boon/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 AM IST<br>Mon 09:30 PM BA | [YT](https://youtube.com/shorts/68PZj3HP8LM) · IG by hand | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | - |
 | 3 | [The Four Princes and the Sage's Demand](../episodes/ep03-four-princes/script.json) · [post](../episodes/ep03-four-princes/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 PM IST<br>Tue 09:30 AM BA | [YT](https://youtube.com/shorts/SeHnnyfyNP0) · IG by hand | [EP03-four-princes-v2.mp4](../videos/EP03-four-princes-v2.mp4) | - |
 | 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras/script.json) · [post](../episodes/ep04-two-mantras/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Wed 09 Dec 06:00 AM IST<br>Tue 09:30 PM BA | [YT](https://youtube.com/shorts/wZJQSisnxBE) · IG by hand | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | - |
-| 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka/script.json) · [post](../episodes/ep05-tataka/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Wed 09 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/5qvWe_BBbc0) · IG by hand | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | - |
+| 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka/script.json) · [post](../episodes/ep05-tataka/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Wed 09 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/5qvWe_BBbc0) · IG by hand | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | - |
 | 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons/script.json) · [post](../episodes/ep06-divine-weapons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 09 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/30VNXI0bssQ) · IG by hand | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | - |
 | 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared/script.json) · [post](../episodes/ep07-maricha-spared/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Thu 10 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/4CELCB9sf8w) · IG by hand | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | - |
 | 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/7sGQcl1rHK8) · IG by hand | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | - |
@@ -35,19 +42,19 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 12 Dec 08:00 PM IST<br>Sat 11:30 AM BA | YT pending · IG by hand | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | - |
 | 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | YT pending · IG by hand | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | - |
 | 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | YT pending · IG by hand | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | - |
-| 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
-| 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
-| 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
-| 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot/script.json) · [post](../episodes/ep21-chitrakoot/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
-| 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
-| 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 13 Dec 08:00 PM IST<br>Sun 11:30 AM BA | YT pending · IG by hand | [EP18-bark-clothes.mp4](../videos/EP18-bark-clothes.mp4) | - |
+| 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 14 Dec 07:00 AM IST<br>Sun 10:30 PM BA | YT pending · IG by hand | [EP19-city-follows.mp4](../videos/EP19-city-follows.mp4) | - |
+| 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Mon 14 Dec 01:00 PM IST<br>Mon 04:30 AM BA | YT pending · IG by hand | [EP20-guha.mp4](../videos/EP20-guha.mp4) | - |
+| 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot/script.json) · [post](../episodes/ep21-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Mon 14 Dec 08:00 PM IST<br>Mon 11:30 AM BA | YT pending · IG by hand | [EP21-chitrakoot.mp4](../videos/EP21-chitrakoot.mp4) | - |
+| 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | YT pending · IG by hand | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
+| 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | YT pending · IG by hand | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
+| 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | YT pending · IG by hand | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
 
 ## Calendar (next posts)
 
 - Tue 08 Dec 06:00 PM IST · EP3 The Four Princes and the Sage's Demand (live)
 - Wed 09 Dec 06:00 AM IST · EP4 Two Secret Words: Bala and Atibala (live)
-- Wed 09 Dec 01:00 PM IST · EP5 Tataka, the Giant Demoness (scheduled)
+- Wed 09 Dec 01:00 PM IST · EP5 Tataka, the Giant Demoness (live)
 - Wed 09 Dec 08:00 PM IST · EP6 Divine Weapons With Faces (scheduled)
 - Thu 10 Dec 07:00 AM IST · EP7 Ram Spared This Demon (scheduled)
 - Thu 10 Dec 01:00 PM IST · EP8 How Ganga Came Down From Heaven (scheduled)
@@ -60,6 +67,13 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - Sat 12 Dec 08:00 PM IST · EP15 Ram Accepts Exile (scheduled)
 - Sun 13 Dec 07:00 AM IST · EP16 Lakshman's Rage (scheduled)
 - Sun 13 Dec 01:00 PM IST · EP17 Sita Chooses the Forest (scheduled)
+- Sun 13 Dec 08:00 PM IST · EP18 Bark Clothes (scheduled)
+- Mon 14 Dec 07:00 AM IST · EP19 The City That Ran After One Chariot (scheduled)
+- Mon 14 Dec 01:00 PM IST · EP20 A Hunter King Offers Ram His Kingdom (scheduled)
+- Mon 14 Dec 08:00 PM IST · EP21 Crossing the Yamuna on a Raft (scheduled)
+- Tue 15 Dec 07:00 AM IST · EP22 Dasharatha's Curse (scheduled)
+- Tue 15 Dec 01:00 PM IST · EP23 Bharat Returns (scheduled)
+- Tue 15 Dec 08:00 PM IST · EP24 The Army at Chitrakoot (scheduled)
 
 ## What works (music style vs stats)
 
@@ -163,7 +177,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > This forest belongs to her. Part five.
 
 </details>
-<details><summary><b>EP5 · Tataka, the Giant Demoness</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP5 · Tataka, the Giant Demoness</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/5qvWe_BBbc0/mqdefault.jpg)<br>
 **Hook:** She had the strength of a thousand elephants, and Ram did not want to fight her.
@@ -454,7 +468,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > and a poor old man threw his stick. Part eighteen.
 
 </details>
-<details><summary><b>EP18 · Bark Clothes</b> (scripted, music: santoor)</summary>
+<details><summary><b>EP18 · Bark Clothes</b> (scheduled, music: santoor)</summary>
 
 
 **Hook:** One throw of a stick won this poor man a herd of cows.
@@ -475,7 +489,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > and the whole city ran after it. Part nineteen.
 
 </details>
-<details><summary><b>EP19 · The City That Ran After One Chariot</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP19 · The City That Ran After One Chariot</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** An entire city ran behind one chariot.
@@ -497,7 +511,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > At the Ganga, a hunter king waited. Friend or enemy? Part twenty.
 
 </details>
-<details><summary><b>EP20 · A Hunter King Offers Ram His Kingdom</b> (scripted, music: bansuri)</summary>
+<details><summary><b>EP20 · A Hunter King Offers Ram His Kingdom</b> (scheduled, music: bansuri)</summary>
 
 
 **Hook:** A hunter king offered Ram his whole kingdom.
@@ -518,7 +532,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Now he must tell the king. Part twenty-one.
 
 </details>
-<details><summary><b>EP21 · Crossing the Yamuna on a Raft</b> (scripted, music: santoor)</summary>
+<details><summary><b>EP21 · Crossing the Yamuna on a Raft</b> (scheduled, music: santoor)</summary>
 
 
 **Hook:** They crossed a river on a raft they built themselves.
@@ -538,7 +552,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > He called Kausalya close, to confess a sin. Part twenty-two.
 
 </details>
-<details><summary><b>EP22 · Dasharatha's Curse</b> (scripted, music: piano)</summary>
+<details><summary><b>EP22 · Dasharatha's Curse</b> (scheduled, music: piano)</summary>
 
 
 **Hook:** He shot at a sound in the dark, and it was a boy.
@@ -558,7 +572,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > That night, he said Ram's name one last time. Part twenty-three.
 
 </details>
-<details><summary><b>EP23 · Bharat Returns</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP23 · Bharat Returns</b> (scheduled, music: sitar)</summary>
 
 
 **Hook:** He came home to be king, and he cursed his own mother.
@@ -578,7 +592,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Bharat set out to bring Ram back. Part twenty-four.
 
 </details>
-<details><summary><b>EP24 · The Army at Chitrakoot</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP24 · The Army at Chitrakoot</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** Lakshman saw his brother's army and reached for his bow.
