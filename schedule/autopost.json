@@ -115,6 +115,48 @@
       "slot": "2026-12-13T07:30:00Z",
       "video": "EP17-sita-chooses.mp4",
       "ig": "manual"
+    },
+    {
+      "id": "ep18-bark-clothes",
+      "slot": "2026-12-13T14:30:00Z",
+      "video": "EP18-bark-clothes.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep19-city-follows",
+      "slot": "2026-12-14T01:30:00Z",
+      "video": "EP19-city-follows.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep20-guha",
+      "slot": "2026-12-14T07:30:00Z",
+      "video": "EP20-guha.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep21-chitrakoot",
+      "slot": "2026-12-14T14:30:00Z",
+      "video": "EP21-chitrakoot.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep22-dasharatha-curse",
+      "slot": "2026-12-15T01:30:00Z",
+      "video": "EP22-dasharatha-curse.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep23-bharat-returns",
+      "slot": "2026-12-15T07:30:00Z",
+      "video": "EP23-bharat-returns.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep24-army-at-chitrakoot",
+      "slot": "2026-12-15T14:30:00Z",
+      "video": "EP24-army-at-chitrakoot.mp4",
+      "ig": "manual"
     }
   ],
   "extraThumbs": {
