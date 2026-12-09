@@ -103,3 +103,19 @@ Read:
 - Music: from EP5 each episode uses one of 5 styles (docs/MUSIC_LOG.md); alarm/sparkle/tock sound effects removed. Note the style when logging stats.
 - Pankaj: end question "Would you send your son?" was not punchy; EP5's last line mixed Vishwamitra's dialogue with the "Part six" teaser. Rules added to docs/EPISODE_WRITER_BRIEF.md ("Ending rules"). EP5-12 IG files got punchier questions (v3, same music); YT EP5-10 keep the earlier questions (already uploaded); last-line fix applies from EP13 (needs re-voicing).
 
+
+## 2026-12-09 · All live episodes, checked ~15:40 UTC (IG Browser 2, YT Studio Browser 1, text only)
+| ep | IG views (viewers) | IG likes / saves / shares | YT views | YT stayed to watch | follows / subs |
+|---|---|---|---|---|---|
+| EP1 | 117 (108) | 0 / 0 / 0 | 9* | 80%* | 0 |
+| EP2 v2 | 127 (114) | 2 / 0 / 0 | 7* | 100%* | 0 |
+| EP3 v2 | 118 (108) | 1 / 0 / 0 | 49 (46 from YT search) | 33% | 0 |
+| EP4 v2 | **1,121 (987)** | 16 / 1 / 0 | 14 | 44% | 0 |
+| EP5 v3 (8 h) | 113 (106) | 0 / 0 / 0 | 5 | 33% | 0 |
+| EP6 v3 (1 h) | 73 (48) | 1 / 0 / 0 | 4 | 100% | 0 |
+\* YT EP1/EP2 from the 02:40 UTC check (flat). Totals: IG 1,669 views, 20 likes, 1 save; YT ~88 views, 0 likes. Channel analytics (lags 1 day) show +2 YT subs in the last 28 days.
+
+Read:
+- EP4 kept growing (496 -> 1,121 IG views in 13 h); every other reel froze at ~110-130. So IG gave EP4 a second push; the rest never left the first test batch.
+- EP5 (8 h, hook "concrete payoff" style too) did NOT break out: 113 views, 0 likes. So the hook rule alone is not enough; EP4's topic (a secret / superpower: "never felt hunger again") may be what pulled. Test: lead future hooks with a secret, power or rule-breaking fact.
+- YouTube: viewers swipe away 56-67% on EP3-5. Most YT views come from YouTube search, not the Shorts feed. Still 0 likes and 0 follows on both platforms across all episodes.
