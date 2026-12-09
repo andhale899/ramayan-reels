@@ -17,10 +17,11 @@ let ytStop = !!s.ytBlockedUntil && now < Date.parse(s.ytBlockedUntil);
 if (ytStop) console.log('YouTube paused until', s.ytBlockedUntil);
 else delete s.ytBlockedUntil;
 // Wrong-channel guard: s.ytHold = true marks the CURRENT token as bad (saved as s.ytBadToken). No YouTube calls while
-// the token is that bad one; replacing the YT_REFRESH_TOKEN secret resumes uploads by itself. Every upload is also checked:
+// the token is that bad one; replacing the YT_REFRESH_TOKEN_EN secret resumes uploads by itself. Every upload is also checked:
 // if YouTube says it landed on another channel, the token is marked bad and the video id kept in e.ytWrong.
-if (s.ytHold) { s.ytBadToken = ytTokenTag(); delete s.ytHold; }
-if (s.ytBadToken && s.ytBadToken === ytTokenTag()) { ytStop = true; console.log('YouTube held: YT_REFRESH_TOKEN is for the wrong channel. Replace it (docs/AUTOPOST.md).'); }
+if (!process.env.YT_REFRESH_TOKEN_EN) { ytStop = true; console.log('YouTube off: secret YT_REFRESH_TOKEN_EN (English channel key) is missing.'); }
+else if (s.ytHold) { s.ytBadToken = ytTokenTag(); delete s.ytHold; }
+if (!ytStop && s.ytBadToken && s.ytBadToken === ytTokenTag()) { ytStop = true; console.log('YouTube held: YT_REFRESH_TOKEN_EN is for the wrong channel. Replace it (docs/AUTOPOST.md).'); }
 function nextPacificMidnight() {
   const fmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', hour: 'numeric', hour12: false });
   const start = Math.ceil(now / 3600e3) * 3600e3;
