@@ -3,7 +3,7 @@
   "episode": 21,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -32,15 +32,15 @@
       "caps": "THEY BUILT A *RAFT | AND CROSSED A *RIVER"
     },
     {
-      "text": "First, they met the sage Bharadvaja, where two rivers meet.",
-      "caps": "THE SAGE *BHARADVAJA | WHERE *TWO RIVERS MEET"
+      "text": "At two rivers, sage Bharadvaja blessed them.",
+      "caps": "*TWO RIVERS | SAGE *BHARADVAJA"
     },
     {
-      "text": "Go to Chitrakoot, he said. It is a peaceful mountain.",
+      "text": "Go to peaceful Chitrakoot, he said.",
       "caps": "GO TO *CHITRAKOOT | A *PEACEFUL MOUNTAIN"
     },
     {
-      "text": "But the Yamuna was wide, and there was no boat.",
+      "text": "The Yamuna was wide. No boat.",
       "caps": "THE YAMUNA WAS *WIDE | *NO BOAT"
     },
     {
@@ -48,19 +48,19 @@
       "caps": "LAKSHMAN CUT *BAMBOO | RAM TIED THE *LOGS"
     },
     {
-      "text": "Sita folded her hands. Bring us safely across.",
-      "caps": "*SITA FOLDED HER HANDS | *SAFELY ACROSS"
+      "text": "Sita prayed: bring us safely across.",
+      "caps": "*SITA PRAYED | *SAFELY ACROSS"
     },
     {
-      "text": "The raft pushed off. The current pulled hard.",
+      "text": "The current pulled hard.",
       "caps": "THE CURRENT | PULLED *HARD"
     },
     {
-      "text": "Slowly, the far bank came near.",
-      "caps": "SLOWLY | THE *FAR BANK"
+      "text": "The far bank came near.",
+      "caps": "THE *FAR BANK | CAME NEAR"
     },
     {
-      "text": "At Chitrakoot, peacocks danced on the hills.",
+      "text": "At Chitrakoot, peacocks danced.",
       "caps": "AT *CHITRAKOOT | *PEACOCKS DANCED"
     },
     {
@@ -68,7 +68,7 @@
       "caps": "LAKSHMAN BUILT | A *HUT OF LEAVES"
     },
     {
-      "text": "For once, there was peace.",
+      "text": "For once, peace.",
       "caps": "FOR ONCE | *PEACE"
     },
     {
@@ -76,8 +76,8 @@
       "caps": "BUT IN AYODHYA | THE KING COULD *NOT SLEEP"
     },
     {
-      "text": "He asked Kausalya to sit close. I must confess a sin. Part twenty-two.",
-      "caps": "*I MUST CONFESS | A *SIN | PART *TWENTY-TWO"
+      "text": "He called Kausalya close, to confess a sin. Part twenty-two.",
+      "caps": "A *SIN TO CONFESS | PART *TWENTY-TWO"
     }
   ],
   "moods": [
@@ -104,5 +104,7 @@
     "temperature": 0.8,
     "seed": 39,
     "tempo": 0.9
-  }
+  },
+  "music_style": "santoor",
+  "approved": false
 }

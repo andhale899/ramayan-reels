@@ -9,7 +9,7 @@ import * as FX from '../../src/kit/fx.js';
 const { ARM, armMix } = K;
 const feet = (s, ground = 1290) => ground - K.FEET * s;
 
-const QUESTION = 'WOULD YOU HAVE FOLLOWED HIM?';
+const QUESTION = 'STAY OR GO?';
 const RAM = K.PRINCE_RAM, LAK = { ...K.PRINCE_LAKSHMAN, quiver: false };
 const SITA = K.BRIDE_SITA;
 const TRIJATA = { ...K.SAGE, skin: '#B88A64', shade: '#9A6F4C', lower: '#EFE6CF', lowerDark: '#CFC4A8', top: '#EFE6CF', stole: '#B8A070', stoleDark: '#8F7A50', hairCol: '#EDEAE4', beard: '#EDEAE4' };

@@ -3,7 +3,7 @@
   "episode": 14,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -33,16 +33,16 @@
   ],
   "lines": [
     {
-      "text": "Years ago, she saved the king's life. Tonight, she asked for the price.",
-      "caps": "SHE *SAVED HIS LIFE | TONIGHT SHE ASKED THE *PRICE"
+      "text": "She once saved the king's life. Tonight, she named her price.",
+      "caps": "SHE *SAVED HIS LIFE | TONIGHT SHE NAMED HER *PRICE"
     },
     {
       "text": "Dasharatha found her on the floor.",
       "caps": "DASHARATHA FOUND HER *ON THE FLOOR"
     },
     {
-      "text": "Tell me what is wrong, and it is done.",
-      "caps": "TELL ME | AND IT IS *DONE"
+      "text": "Ask, and it is done.",
+      "caps": "ASK | AND IT IS *DONE"
     },
     {
       "text": "Swear it, she said. Swear by Ram.",
@@ -53,19 +53,19 @@
       "caps": "HE *SWORE"
     },
     {
-      "text": "Remember the war of gods and demons?",
+      "text": "Remember the demon war?",
       "caps": "REMEMBER THE *WAR?"
     },
     {
-      "text": "I drove your chariot through the arrows. I saved your life.",
+      "text": "I drove your chariot. I saved your life.",
       "caps": "I DROVE YOUR *CHARIOT | I SAVED YOUR *LIFE"
     },
     {
-      "text": "You gave me two boons. I want them now.",
+      "text": "Two boons. I want them now.",
       "caps": "TWO *BOONS | I WANT THEM *NOW"
     },
     {
-      "text": "First, crown Bharat tomorrow.",
+      "text": "First, crown Bharat.",
       "caps": "FIRST: CROWN *BHARAT"
     },
     {
@@ -73,12 +73,12 @@
       "caps": "SECOND: *RAM TO THE FOREST | *14 YEARS"
     },
     {
-      "text": "The king cried out, and fell senseless.",
-      "caps": "THE KING *CRIED OUT | FELL *SENSELESS"
+      "text": "The king fell senseless.",
+      "caps": "THE KING FELL *SENSELESS"
     },
     {
-      "text": "All night, he lay silent.",
-      "caps": "ALL NIGHT | *SILENT"
+      "text": "He lay silent all night.",
+      "caps": "HE LAY *SILENT | ALL *NIGHT"
     },
     {
       "text": "At dawn, Ram was summoned,",
@@ -117,5 +117,7 @@
     "temperature": 0.8,
     "seed": 32,
     "tempo": 0.9
-  }
+  },
+  "music_style": "sitar",
+  "approved": false
 }

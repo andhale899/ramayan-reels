@@ -16,7 +16,7 @@ for k, v in load('schedule/extra.json', {}).get('episodes', {}).items():
 stats = load('schedule/stats.json', {}).get('episodes', {})
 videos = sorted(os.listdir(os.path.join(R, 'videos'))) if os.path.isdir(os.path.join(R, 'videos')) else []
 STEPS = ['scripted', 'voiced', 'rendered', 'scheduled', 'live']
-rows, cal, todo, cards, igman = [], [], [], [], []
+rows, cal, todo, cards, igman, review = [], [], [], [], [], []
 for sj in sorted(glob.glob(os.path.join(R, 'episodes/ep*/script.json'))):
     d = os.path.dirname(sj); eid = os.path.basename(d)
     if eid.startswith('ep00'): continue
@@ -32,6 +32,7 @@ for sj in sorted(glob.glob(os.path.join(R, 'episodes/ep*/script.json'))):
     if rendered: st = 'rendered'
     if t and (yt or ig): st = 'scheduled'
     if t and t <= now and (yt or ig): st = 'live'
+    pend = s.get('approved') is False
     bar = ' '.join(('🟢' if STEPS.index(x) <= STEPS.index(st) else '⚪') for x in STEPS)
     slot_s = f"{(t+IST):%a %d %b %I:%M %p} IST<br>{(t+BA):%a %I:%M %p} BA" if t else '-'
     ytl = f"[YT](https://youtube.com/shorts/{yt})" if yt else ('YT pending' if t else '-')
@@ -42,13 +43,14 @@ for sj in sorted(glob.glob(os.path.join(R, 'episodes/ep*/script.json'))):
     m = s.get('music_style') or ('devotional' if n <= 4 else '-')
     stt = stats.get(eid, {})
     sv = ' / '.join(f"{k} {stt[k]}" for k in ('ig_views', 'yt_views', 'likes', 'shares', 'avg_watch') if k in stt) or '-'
-    rows.append(f"| {n} | [{s.get('title', eid)}](../episodes/{eid}/script.json) · [post](../episodes/{eid}/post.md) | {bar} {st} | {m} | {slot_s} | {ytl} · {igl} | {vl} | {sv} |")
+    rows.append(f"| {n} | [{s.get('title', eid)}](../episodes/{eid}/script.json) · [post](../episodes/{eid}/post.md) | {bar} {st}{' ⏳ needs your OK' if pend else ''} | {m} | {slot_s} | {ytl} · {igl} | {vl} | {sv} |")
     if t: cal.append((t, n, s.get('title', eid), st))
     if t and not yt and t > now: todo.append(f"- EP{n}: YouTube not uploaded yet (slot {(t+IST):%a %I:%M %p} IST). The autopost Action uploads it if the file is in videos/.")
     if ig == 'manual' and t and t > now: igman.append(f"EP{n}")
     thumb = f"![](https://i.ytimg.com/vi/{yt}/mqdefault.jpg)<br>" if yt else ''
-    cards.append(f"<details><summary><b>EP{n} · {s.get('title', eid)}</b> ({st}, music: {m})</summary>\n\n{thumb}\n**Hook:** {hook}\n\n"
+    card = (f"<details{' open' if pend else ''}><summary><b>EP{n} · {s.get('title', eid)}</b> ({st}, music: {m})</summary>\n\n{thumb}\n**Hook:** {hook}\n\n"
                  + '\n'.join(f"> {l.get('text','')}" for l in s.get('lines', [])) + "\n\n</details>")
+    (review if pend else cards).append(card)
 out = [f"# Ramayan Retold dashboard\n\n_Auto-built by `tools/dashboard.py` on {(now+IST):%a %d %b %Y, %I:%M %p} IST "
        f"({(now+BA):%I:%M %p} Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._\n",
        "Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.\n",
@@ -57,6 +59,9 @@ if igman: todo.append(f"- Instagram is posted by hand for {', '.join(igman)}. Ch
 np = os.path.join(R, 'schedule/needs-pankaj.md')
 manual = open(np).read().strip() if os.path.exists(np) else ''
 out.append((manual + '\n' if manual else '') + ('\n'.join(todo) if todo else '- Nothing automatic is waiting.') + '\n')
+if review:
+    out.append("## Scripts to approve\n\nFull transcripts below (one line = one spoken sentence). Reply in the project chat with OK, or the episode number and what to change. Nothing is voiced or rendered until you approve.\n")
+    out += review
 out.append("## Episodes\n\n| # | script | status | music | slot (IST / Buenos Aires) | links | video | stats (views / likes / shares / avg watch) |\n|---|---|---|---|---|---|---|---|")
 out += rows
 out.append("\n## Calendar (next posts)\n")

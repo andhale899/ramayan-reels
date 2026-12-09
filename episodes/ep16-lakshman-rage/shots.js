@@ -9,7 +9,7 @@ const { ARM, armMix } = K;
 const feet = (s, ground = 1290) => ground - K.FEET * s;
 
 // ---- local props / places ----
-const QUESTION = 'WOULD YOU HAVE STAYED CALM?';
+const QUESTION = 'FURY OR CALM?';
 function aura(cx, cy, r, k, t, cool = 0) {   // red rage aura that turns blue as cool goes 0..1
   if (k <= 0) return;
   const col = cool > 0.5 ? '#6FA8FF' : '#E0302A';

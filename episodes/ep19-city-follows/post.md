@@ -3,7 +3,7 @@
 ## Instagram caption
 An entire city ran behind one chariot.
 Ram left Ayodhya for the forest, and old King Dasharatha and Queen Kausalya ran after him in the dust. The people followed him all the way to the Tamasa river and fell asleep on its banks. Before dawn, Ram slipped away. At the Ganga, a hunter king was waiting.
-Would you have followed Ram?
+Follow or stay?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 40 to 46).
 Part 19 of the Ramayan in order. Follow @ramayan.retold
@@ -19,4 +19,4 @@ Part 19 of the Ramayan in order. Follow for Part 20.
 #shorts #ramayana #ram
 
 ## Pinned comment idea
-Would you have followed Ram into the forest? Tell us below, and see Part 20 to meet the hunter king.
+Follow or stay? Tell us below, then see Part 20 to meet the hunter king.

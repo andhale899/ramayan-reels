@@ -219,7 +219,7 @@ export function buildShots() {
       draw(lt, d, t) {
         angerRoom(t); FX.vignette(0.65);
         K.hero(K.KAIKEYI, { x: 540, y: feet(0.95, 1320), s: 0.95, t, armR: ARM.chest, eyes: 'angry', mouth: 'frown', brow: -0.8, look: 0.2 });
-        endCard(lt, pr, fr, 'WHO IS TO BLAME?', 14);
+        endCard(lt, pr, fr, 'MANTHARA OR KAIKEYI?', 14);
       } });
     cue(st, 'thud'); cue(st + pr, 'slam'); cue(st + fr, 'thud');
   }

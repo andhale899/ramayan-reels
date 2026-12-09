@@ -137,7 +137,7 @@ export function buildShots() {
   // 15 PART 21
   { const st = at('Part', 13), fr = Wd('twenty', 13) - st;
     add({ id: 'S15', at: st, punch: 0.2, zoom: 0.16, cam: [540, 780], note: 'Sumantra in shadow; question pill, PART 21, FOLLOW pill',
-      draw(lt, d, t) { dawn(t); FX.flash('#0A1230', 0.3); FX.vignette(0.5); K.hero(SUMANTRA, { x: 540, y: 1560, s: 1.4, t, armR: ARM.chest, eyes: 'sad', mouth: 'frown', brow: 0.9 }); endCard(lt, st, 0, fr, 21, 'STAY AWAKE FOR YOUR BROTHER?', '#E8742C'); } });
+      draw(lt, d, t) { dawn(t); FX.flash('#0A1230', 0.3); FX.vignette(0.5); K.hero(SUMANTRA, { x: 540, y: 1560, s: 1.4, t, armR: ARM.chest, eyes: 'sad', mouth: 'frown', brow: 0.9 }); endCard(lt, st, 0, fr, 21, 'SLEEP OR GUARD?', '#E8742C'); } });
     cue(st, 'slam'); cue(st + fr, 'thud'); }
   return { shots: S, cues: CUES };
 }

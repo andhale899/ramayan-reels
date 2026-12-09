@@ -4,7 +4,7 @@
 He shot at a sound in the dark, and it was a boy.
 As Dasharatha lay grieving for Ram, he finally told Kausalya his oldest secret: a night hunt by the Sarayu river, a young hermit filling a water pot for his blind parents, and the curse that followed. You too will die grieving for your son.
 That night, the king whispered Ram's name one last time.
-Would you have forgiven him?
+Forgive or curse?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 63 to 64). Valmiki does not name the young hermit.
 Part 22 of the Ramayan in order. Follow @ramayan.retold
@@ -20,4 +20,4 @@ Part 22 of the Ramayan in order. Follow for Part 23.
 #shorts #ramayana #dasharatha
 
 ## Pinned comment idea
-Would you have forgiven Dasharatha? Tell us below, and see Part 23.
+Forgive or curse? Tell us below, then see Part 23.

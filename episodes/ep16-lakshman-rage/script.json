@@ -3,7 +3,7 @@
   "episode": 16,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -57,16 +57,16 @@
       "caps": "RAM HAD JUST | *LOST THE THRONE"
     },
     {
-      "text": "He told his mother, Kausalya. She fell to the floor.",
-      "caps": "HE TOLD *KAUSALYA | SHE *FELL TO THE FLOOR"
+      "text": "Kausalya heard, and fell.",
+      "caps": "KAUSALYA HEARD | *FELL"
     },
     {
       "text": "Lakshman's eyes burned red.",
       "caps": "LAKSHMAN'S EYES | *BURNED *RED"
     },
     {
-      "text": "Brother, the king is old and fooled. I will fight him myself!",
-      "caps": "THE KING IS *FOOLED | I WILL *FIGHT HIM *MYSELF"
+      "text": "The king is fooled! I will fight!",
+      "caps": "THE KING IS *FOOLED | I WILL *FIGHT"
     },
     {
       "text": "He gripped his bow.",
@@ -77,36 +77,36 @@
       "caps": "RAM RAISED *ONE HAND | *WAIT"
     },
     {
-      "text": "This is not Kaikeyi's fault. It is fate, and father's word.",
+      "text": "Not Kaikeyi's fault. It is fate, and father's word.",
       "caps": "NOT *KAIKEYI'S FAULT | IT IS *FATE | AND *FATHER'S WORD"
     },
     {
-      "text": "Lakshman's anger slowly cooled.",
-      "caps": "LAKSHMAN'S ANGER | SLOWLY *COOLED"
+      "text": "Lakshman's anger cooled.",
+      "caps": "LAKSHMAN'S ANGER | *COOLED"
     },
     {
       "text": "Kausalya begged Ram to stay.",
       "caps": "KAUSALYA *BEGGED | RAM TO *STAY"
     },
     {
-      "text": "But a promise is a promise, Mother.",
+      "text": "A promise is a promise, Mother.",
       "caps": "A *PROMISE | IS A *PROMISE"
     },
     {
-      "text": "She wiped her tears and blessed him.",
+      "text": "She wiped her tears, and blessed him.",
       "caps": "SHE *WIPED HER TEARS | AND *BLESSED HIM"
     },
     {
-      "text": "May the road be safe, my son.",
-      "caps": "MAY THE *ROAD | BE *SAFE"
+      "text": "Go safely, my son.",
+      "caps": "GO *SAFELY | MY *SON"
     },
     {
-      "text": "Then Ram went to say goodbye to Sita,",
-      "caps": "THEN *RAM WENT | TO SAY *GOODBYE"
+      "text": "Ram went to say goodbye to Sita,",
+      "caps": "RAM WENT | TO SAY *GOODBYE"
     },
     {
-      "text": "but she had an answer he did not expect. Part seventeen.",
-      "caps": "SHE HAD AN *ANSWER | HE DID NOT *EXPECT | PART *SEVENTEEN"
+      "text": "but her answer stunned him. Part seventeen.",
+      "caps": "HER *ANSWER | *STUNNED HIM | PART *SEVENTEEN"
     }
   ],
   "moods": [
@@ -141,5 +141,7 @@
     "temperature": 0.8,
     "seed": 34,
     "tempo": 0.9
-  }
+  },
+  "music_style": "cinematic",
+  "approved": false
 }

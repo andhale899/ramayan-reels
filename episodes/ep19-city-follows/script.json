@@ -3,7 +3,7 @@
   "episode": 19,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -31,38 +31,38 @@
     },
     {
       "text": "Ram left for the forest.",
-      "caps": "RAM WAS LEAVING | FOR THE *FOREST"
+      "caps": "RAM LEFT | FOR THE *FOREST"
     },
     {
-      "text": "Sumantra drove the horses hard.",
-      "caps": "*SUMANTRA | DROVE THEM *HARD"
+      "text": "Sumantra drove hard.",
+      "caps": "*SUMANTRA | DROVE *HARD"
     },
     {
-      "text": "Old King Dasharatha ran behind, in the dust.",
-      "caps": "OLD KING *DASHARATHA | RAN IN THE *DUST"
+      "text": "King Dasharatha ran in the dust.",
+      "caps": "KING *DASHARATHA | RAN IN THE *DUST"
     },
     {
       "text": "Kausalya ran too, calling Ram's name.",
       "caps": "*KAUSALYA RAN TOO | CALLING *RAM'S NAME"
     },
     {
-      "text": "Ram looked back, and could not bear it.",
-      "caps": "RAM LOOKED *BACK | COULD NOT *BEAR IT"
+      "text": "Ram could not bear it.",
+      "caps": "RAM COULD NOT | *BEAR IT"
     },
     {
-      "text": "Faster, he told Sumantra. Let them stop.",
-      "caps": "*FASTER | LET THEM *STOP"
+      "text": "Faster, he told Sumantra.",
+      "caps": "*FASTER | HE TOLD SUMANTRA"
     },
     {
-      "text": "But the people would not turn back.",
+      "text": "The people would not turn back.",
       "caps": "THE PEOPLE WOULD *NOT | TURN *BACK"
     },
     {
-      "text": "Thousands followed him to the Tamasa river.",
+      "text": "Thousands followed to the Tamasa river.",
       "caps": "*THOUSANDS FOLLOWED | TO THE *TAMASA"
     },
     {
-      "text": "That night, they fell asleep on its banks.",
+      "text": "That night, they fell asleep.",
       "caps": "THAT NIGHT | THEY FELL *ASLEEP"
     },
     {
@@ -70,15 +70,15 @@
       "caps": "RAM WHISPERED | *NOW | BEFORE THEY *WAKE"
     },
     {
-      "text": "The chariot slipped away in the dark.",
-      "caps": "THE CHARIOT *SLIPPED AWAY | IN THE *DARK"
+      "text": "The chariot slipped into the dark.",
+      "caps": "THE CHARIOT *SLIPPED AWAY | INTO THE *DARK"
     },
     {
-      "text": "Sumantra turned the wheels to hide the tracks.",
-      "caps": "TURNED THE WHEELS | TO HIDE THE *TRACKS"
+      "text": "Sumantra hid the tracks.",
+      "caps": "SUMANTRA | HID THE *TRACKS"
     },
     {
-      "text": "At dawn, the city woke to an empty road.",
+      "text": "At dawn, an empty road.",
       "caps": "AT DAWN | AN *EMPTY ROAD"
     },
     {
@@ -114,5 +114,7 @@
     "temperature": 0.8,
     "seed": 37,
     "tempo": 0.9
-  }
+  },
+  "music_style": "cinematic",
+  "approved": false
 }

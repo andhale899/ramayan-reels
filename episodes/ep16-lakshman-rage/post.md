@@ -3,7 +3,7 @@
 ## Instagram caption
 Lakshman was ready to fight his own father.
 When Ram told his mother Kausalya about the exile, she collapsed. Lakshman's eyes burned red and he gripped his bow. Ram raised one hand: it was fate and father's word, not Kaikeyi's fault. Lakshman cooled, Kausalya blessed Ram, and he went to say goodbye to Sita. But she had an answer he did not expect.
-Would you have stayed as calm as Ram?
+Fury or calm?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 20 to 25).
 Part 16 of the Ramayan in order. Follow @ramayan.retold
@@ -19,4 +19,4 @@ Part 16 of the Ramayan in order. Follow for Part 17.
 #shorts #ramayana #ram
 
 ## Pinned comment idea
-WOULD YOU HAVE STAYED CALM? Would you have calmed Lakshman, or fought alongside him? Tell us below, and see Part 17.
+Fury or calm? Would you have calmed Lakshman, or fought beside him? Tell us below, then see Part 17.

@@ -1,10 +1,10 @@
 # Episode 17: Sita Chooses the Forest
 
 ## Instagram caption
-He told her to stay. She said no.
+Ram said stay. Sita said no, and chose the forest.
 Ram asked Sita to stay in the palace and serve the family. Sita answered that a wife's place is beside her husband, and a forest with him is better than a palace without him. She walked ahead of him. Lakshman begged to come too, and Ram agreed. Then they began giving away everything they owned, and a poor old man threw his stick.
 Send this to someone who would follow you anywhere.
-Would you have followed Ram into the forest?
+Stay or go?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 26 to 31).
 Part 17 of the Ramayan in order. Follow @ramayan.retold
@@ -20,4 +20,4 @@ Part 17 of the Ramayan in order. Follow for Part 18.
 #shorts #ramayana #sita
 
 ## Pinned comment idea
-WOULD YOU HAVE FOLLOWED HIM? Who would you follow anywhere? Tag them below, and see Part 18.
+Stay or go? Who would you follow anywhere? Tag them below, then see Part 18.

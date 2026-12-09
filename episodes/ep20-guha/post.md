@@ -3,7 +3,7 @@
 ## Instagram caption
 A hunter king offered Ram his whole kingdom.
 Guha, king of the Nishadas, met Ram at the Ganga with food and honey. Ram slept on bare grass while Lakshman stayed awake all night with his bow. At dawn they crossed the river by boat, and Sumantra turned home with an empty chariot.
-Would you stay awake for your brother?
+Sleep or guard?
 Send this to someone who would stay awake for you.
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 50 to 52).
@@ -20,4 +20,4 @@ Part 20 of the Ramayan in order. Follow for Part 21.
 #shorts #ramayana #ram
 
 ## Pinned comment idea
-Would you stay awake all night for your brother? Tell us below, and see Part 21.
+Sleep or guard? Tell us below, then see Part 21.

@@ -3,7 +3,7 @@
   "episode": 20,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -29,19 +29,19 @@
       "caps": "A *HUNTER KING | OFFERED RAM HIS *KINGDOM"
     },
     {
-      "text": "His name was Guha, king of the Nishadas.",
-      "caps": "HIS NAME WAS *GUHA | KING OF THE *NISHADAS"
+      "text": "Guha, king of the Nishadas.",
+      "caps": "*GUHA | KING OF THE *NISHADAS"
     },
     {
-      "text": "He rushed to the Ganga with food and honey.",
-      "caps": "FOOD AND *HONEY | FOR HIS *FRIEND"
+      "text": "He brought food and honey.",
+      "caps": "FOOD AND *HONEY"
     },
     {
-      "text": "Ram smiled. Thank you, friend. Forest food only.",
+      "text": "Thank you, friend. Only forest food.",
       "caps": "*THANK YOU, FRIEND | ONLY *FOREST FOOD"
     },
     {
-      "text": "That night, Ram slept on bare grass.",
+      "text": "Ram slept on bare grass.",
       "caps": "RAM SLEPT | ON *BARE GRASS"
     },
     {
@@ -53,32 +53,32 @@
       "caps": "GUHA ASKED | WHY NOT *SLEEP?"
     },
     {
-      "text": "How can I sleep while my brother lies on the ground?",
-      "caps": "HOW CAN I *SLEEP | WHILE MY *BROTHER | LIES ON THE GROUND?"
+      "text": "My brother sleeps on the ground.",
+      "caps": "MY *BROTHER | SLEEPS ON THE *GROUND"
     },
     {
       "text": "Guha wept for them both.",
       "caps": "GUHA *WEPT | FOR THEM BOTH"
     },
     {
-      "text": "At dawn, they matted their hair like forest sages.",
-      "caps": "AT DAWN | MATTED *HAIR | LIKE *SAGES"
+      "text": "At dawn, they matted their hair.",
+      "caps": "AT DAWN | *MATTED *HAIR"
     },
     {
-      "text": "Then a boat carried them across the Ganga.",
+      "text": "A boat took them across the Ganga.",
       "caps": "A *BOAT | ACROSS THE *GANGA"
     },
     {
-      "text": "Send this to someone who would stay awake for you.",
-      "caps": "SEND THIS TO SOMEONE | WHO WOULD STAY *AWAKE FOR YOU"
+      "text": "Send this to someone who'd stay awake for you.",
+      "caps": "SEND THIS TO SOMEONE | WHO'D STAY *AWAKE FOR YOU"
     },
     {
-      "text": "Sumantra turned home with an empty chariot.",
-      "caps": "SUMANTRA TURNED HOME | AN *EMPTY CHARIOT"
+      "text": "Sumantra turned home, chariot empty.",
+      "caps": "SUMANTRA TURNED HOME | CHARIOT *EMPTY"
     },
     {
-      "text": "How do I tell the king? Part twenty-one.",
-      "caps": "HOW DO I *TELL | THE KING? | PART *TWENTY-ONE"
+      "text": "Now he must tell the king. Part twenty-one.",
+      "caps": "NOW HE MUST *TELL | THE KING | PART *TWENTY-ONE"
     }
   ],
   "moods": [
@@ -109,5 +109,7 @@
     "temperature": 0.8,
     "seed": 38,
     "tempo": 0.9
-  }
+  },
+  "music_style": "bansuri",
+  "approved": false
 }

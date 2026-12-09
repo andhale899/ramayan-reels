@@ -192,7 +192,7 @@ export function buildShots() {
       draw(lt, d, t) {
         PL.forest(t, { scroll: lt * 100 }); grey(0.15); FX.vignette(0.45);
         K.hero(BHARAT_W, { x: 540, y: feet(1.1, 1330), s: 1.0, t, armR: ARM.down, eyes: 'n', mouth: 'flat', brow: -0.5, look: 0.5 });
-        FX.pill('COULD YOU REFUSE A THRONE?', 540, 330, 44, '#5A6270', '#FFFFFF', eob(seg(lt, pr - 0.2, pr + 0.1)));
+        FX.pill('THRONE OR FAMILY?', 540, 330, 44, '#5A6270', '#FFFFFF', eob(seg(lt, pr - 0.2, pr + 0.1)));
         const k = eob(seg(lt, pr + 0.1, pr + 0.35));
         if (k > 0) { bigText('PART 24', 540, 470, 110, '#FFFFFF', -0.04, k); FX.pill('FOLLOW FOR MORE', 540, 1150, 40, '#E8742C', '#FFFFFF', eob(seg(lt, pr + 0.4, pr + 0.6))); }
       } });

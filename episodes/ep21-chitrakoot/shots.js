@@ -145,7 +145,7 @@ export function buildShots() {
   // 15 PART 22
   { const st = at('Part', 12), fr = Wd('twenty', 12) - st;
     add({ id: 'S15', at: st, punch: 0.2, zoom: 0.16, cam: [540, 780], note: 'Dasharatha in shadow; question pill, PART 22, FOLLOW pill',
-      draw(lt, d, t) { PL.palaceChamber(t, {}); FX.flash('#0A0A2A', 0.5); FX.vignette(0.55); K.hero(K.KING_DASHARATHA_OLD, { x: 540, y: 1560, s: 1.4, t, armR: ARM.down, eyes: 'sad', mouth: 'frown', brow: 0.9 }); endCard(lt, st, 0, fr, 22, 'WOULD YOU HAVE BUILT THE RAFT?', '#2F8A5A'); } });
+      draw(lt, d, t) { PL.palaceChamber(t, {}); FX.flash('#0A0A2A', 0.5); FX.vignette(0.55); K.hero(K.KING_DASHARATHA_OLD, { x: 540, y: 1560, s: 1.4, t, armR: ARM.down, eyes: 'sad', mouth: 'frown', brow: 0.9 }); endCard(lt, st, 0, fr, 22, 'COULD YOU SURVIVE?', '#2F8A5A'); } });
     cue(st, 'slam'); cue(st + fr, 'thud'); }
   return { shots: S, cues: CUES };
 }

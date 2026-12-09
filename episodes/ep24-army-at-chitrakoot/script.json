@@ -3,7 +3,7 @@
   "episode": 24,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -37,24 +37,24 @@
   ],
   "lines": [
     {
-      "text": "Lakshman saw the army and grabbed his bow.",
-      "caps": "LAKSHMAN SAW *AN ARMY | GRABBED HIS *BOW"
+      "text": "Lakshman saw his brother's army and reached for his bow.",
+      "caps": "LAKSHMAN SAW *AN ARMY | REACHED FOR HIS *BOW"
     },
     {
       "text": "Dust rose over Chitrakoot.",
       "caps": "*DUST | ROSE OVER *CHITRAKOOT"
     },
     {
-      "text": "From a treetop, he saw flags and a huge army.",
-      "caps": "FROM A *TREETOP | *FLAGS | A HUGE *ARMY"
+      "text": "From a treetop, he saw a huge army.",
+      "caps": "FROM A *TREETOP | A HUGE *ARMY"
     },
     {
-      "text": "He knew the Kovidara flag. It was Ayodhya's.",
-      "caps": "THE *KOVIDARA FLAG | IT WAS *AYODHYA'S"
+      "text": "That Kovidara flag was Ayodhya's.",
+      "caps": "THE *KOVIDARA FLAG | WAS *AYODHYA'S"
     },
     {
-      "text": "Bharat has come to kill us, he said.",
-      "caps": "BHARAT HAS COME | TO *KILL US"
+      "text": "Bharat comes to kill us!",
+      "caps": "BHARAT COMES | TO *KILL US"
     },
     {
       "text": "Brother, get ready to fight!",
@@ -69,12 +69,12 @@
       "caps": "LAKSHMAN *LOWERED | HIS BOW"
     },
     {
-      "text": "Bharat had left the throne empty, and walked here with the whole city.",
-      "caps": "THE THRONE *EMPTY | WALKED HERE | WITH THE *WHOLE CITY"
+      "text": "Bharat had left the throne empty, and brought the city.",
+      "caps": "THE THRONE *EMPTY | HE BROUGHT THE *CITY"
     },
     {
-      "text": "Even Guha feared a war, until he saw Bharat's tears.",
-      "caps": "EVEN *GUHA FEARED WAR | UNTIL HE SAW *TEARS"
+      "text": "Even Guha feared war, until Bharat's tears.",
+      "caps": "EVEN *GUHA FEARED WAR | UNTIL BHARAT'S *TEARS"
     },
     {
       "text": "Bharat ran ahead of everyone.",
@@ -85,8 +85,8 @@
       "caps": "HE *FELL | AT *RAM'S FEET"
     },
     {
-      "text": "Ram lifted him up, and Bharat asked for one thing. Part twenty-five.",
-      "caps": "RAM *LIFTED HIM | HE ASKED FOR *ONE THING | PART *TWENTY-FIVE"
+      "text": "Bharat begged for one thing. Part twenty-five.",
+      "caps": "BHARAT BEGGED | FOR *ONE THING | PART *TWENTY-FIVE"
     }
   ],
   "moods": [
@@ -121,5 +121,7 @@
     "temperature": 0.8,
     "seed": 42,
     "tempo": 0.9
-  }
+  },
+  "music_style": "cinematic",
+  "approved": false
 }
