@@ -1,14 +1,12 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 09 Dec 2026, 09:32 AM IST (01:02 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 09 Dec 2026, 09:34 AM IST (01:04 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Needs Pankaj
 
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
-- EP11: YouTube not uploaded yet (slot Fri 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP12: YouTube not uploaded yet (slot Fri 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
 - Instagram is posted by hand for EP5, EP6, EP7, EP8, EP9, EP10, EP11, EP12. Check they are in the IG scheduled list.
 
 ## Scripts to approve
@@ -278,8 +276,8 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/7sGQcl1rHK8) · IG by hand | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | - |
 | 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya/script.json) · [post](../episodes/ep09-ahalya/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Thu 10 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/x6JlPh6-l4Q) · IG by hand | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | - |
 | 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/LlDsxQkgvL4) · IG by hand | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | - |
-| 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | YT pending · IG by hand | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | - |
-| 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | YT pending · IG by hand | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | - |
+| 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/NCXE-JN9nQ0) · IG by hand | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | - |
+| 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/dr5d4R2zuVQ) · IG by hand | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | - |
 | 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | cinematic | - | - · - | - | - |
 | 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | sitar | - | - · - | - | - |
 | 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | bansuri | - | - · - | - | - |
@@ -551,7 +549,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details><summary><b>EP11 · The Bow Breaks and Four Weddings</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/NCXE-JN9nQ0/mqdefault.jpg)<br>
 **Hook:** He only tried to string Shiva's bow, and the sound knocked people to the ground.
 
 > He only tried to string Shiva's bow, and the sound knocked people to the ground.
@@ -573,7 +571,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details><summary><b>EP12 · Parashurama Challenges Ram</b> (scheduled, music: santoor)</summary>
 
-
+![](https://i.ytimg.com/vi/dr5d4R2zuVQ/mqdefault.jpg)<br>
 **Hook:** This sage wiped out warrior kings twenty-one times. Now he wanted Ram.
 
 > This sage wiped out warrior kings twenty-one times. Now he wanted Ram.
