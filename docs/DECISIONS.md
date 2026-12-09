@@ -16,3 +16,5 @@
 - 2026-12-07: Narrator = Voice 1 (Chatterbox clone of narrator_ref.wav), Indian name spellings, tempo 0.9. No text over faces. Hook in the first line, tension beats, ~50-60 s.
 - 2026-12-09: Music: devotional tune and the "dum-dum" alert sound were irritating. Now 5 styles (bansuri, cinematic, santoor, sitar, piano) rotate, one per episode, chosen by story, to A/B test. Alert/sparkle/tock sound effects off. Log: docs/MUSIC_LOG.md. EP5-12 re-rendered as v3 and swapped in the schedule.
 - 2026-12-09: New bio on IG and first line of YT description: "🏹 Valmiki's Ramayan, retold in 60 seconds. Follow for a new episode daily 👇" (Pankaj's pick).
+
+- 2026-12-09: Episode thumbnails = style A "Comic burst" (promo/covers, tools/covers.mjs). Every new episode gets one.

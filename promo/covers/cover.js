@@ -63,7 +63,7 @@ function comic(e) {
 
 // B · CINEMATIC: the episode's place at dusk, teacher + hero, glowing gold title in the lower third.
 function cinematic(e) {
-  ctx.save(); ctx.translate(0, -60); PL[e.place](0, { mood: e.mood, hut: false }); ctx.restore();
+  ctx.save(); ctx.translate(0, -60); PL[e.place](0, { mood: e.mood, hut: false, ...(e.po || {}) }); ctx.restore();
   ctx.fillStyle = 'rgba(14,10,30,0.45)'; ctx.fillRect(0, 0, W, H);
   FX.glow(560, 760, 620, e.accent, 0.5);
   if (e.side) who(e.side, 300, 640, 1.35, { look: 0.6 });
