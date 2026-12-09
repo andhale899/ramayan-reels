@@ -1,0 +1,99 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.36 s: They crossed a river on a raft they built themselves.
+voiced 3.7 s: At two rivers, sage Bhuradvaajaa blessed them.
+voiced 2.01 s: Go to peaceful Chitrakoot, he said.
+voiced 2.96 s: The Yamunaa was wide. No boat.
+voiced 2.98 s: Lukshmun cut bamboo. Raam tied the logs.
+voiced 2.45 s: Seeta prayed: bring us safely across.
+voiced 1.26 s: The current pulled hard.
+voiced 2.79 s: The far bank came near.
+voiced 2.63 s: At Chitrakoot, peacocks danced.
+voiced 1.73 s: Lukshmun built a hut of leaves.
+voiced 1.6 s: For once, peace.
+voiced 2.72 s: But in Ayodhyaa, the king could not sleep.
+voiced 4.02 s: He called Kowshulyaa close, to confess a sin. Part twenty-two.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 82 words (Whisper heard 84)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.36 s: They crossed a river on a raft they built themselves.
+voiced 3.7 s: At two rivers, sage Bhuradvaajaa blessed them.
+voiced 2.01 s: Go to peaceful Chitrakoot, he said.
+voiced 2.96 s: The Yamunaa was wide. No boat.
+voiced 2.98 s: Lukshmun cut bamboo. Raam tied the logs.
+voiced 2.45 s: Seeta prayed: bring us safely across.
+voiced 1.26 s: The current pulled hard.
+voiced 2.79 s: The far bank came near.
+voiced 2.63 s: At Chitrakoot, peacocks danced.
+voiced 1.73 s: Lukshmun built a hut of leaves.
+voiced 1.6 s: For once, peace.
+voiced 2.72 s: But in Ayodhyaa, the king could not sleep.
+voiced 4.02 s: He called Kowshulyaa close, to confess a sin. Part twenty-two.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 82 words (Whisper heard 84)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+   6%|▌         | 60/1000 [00:16<04:05,  3.83it/s]
+Sampling:   6%|▌         | 61/1000 [00:16<04:07,  3.80it/s]
+Sampling:   6%|▌         | 62/1000 [00:16<04:05,  3.82it/s]
+Sampling:   6%|▋         | 63/1000 [00:16<04:05,  3.82it/s]
+Sampling:   6%|▋         | 64/1000 [00:17<04:04,  3.83it/s]
+Sampling:   6%|▋         | 65/1000 [00:17<04:09,  3.75it/s]
+Sampling:   7%|▋         | 66/1000 [00:17<04:09,  3.75it/s]
+Sampling:   7%|▋         | 67/1000 [00:17<04:07,  3.77it/s]
+Sampling:   7%|▋         | 68/1000 [00:18<04:05,  3.80it/s]
+Sampling:   7%|▋         | 69/1000 [00:18<04:09,  3.74it/s]
+Sampling:   7%|▋         | 70/1000 [00:18<04:06,  3.78it/s]
+Sampling:   7%|▋         | 71/1000 [00:18<04:04,  3.80it/s]
+Sampling:   7%|▋         | 72/1000 [00:19<04:05,  3.79it/s]
+Sampling:   7%|▋         | 73/1000 [00:19<04:09,  3.72it/s]
+Sampling:   7%|▋         | 74/1000 [00:19<04:09,  3.71it/s]
+Sampling:   8%|▊         | 75/1000 [00:20<04:08,  3.73it/s]
+Sampling:   8%|▊         | 76/1000 [00:20<04:07,  3.73it/s]
+Sampling:   8%|▊         | 77/1000 [00:20<04:09,  3.70it/s]
+Sampling:   8%|▊         | 78/1000 [00:20<04:06,  3.73it/s]
+Sampling:   8%|▊         | 79/1000 [00:21<04:04,  3.76it/s]
+Sampling:   8%|▊         | 80/1000 [00:21<04:04,  3.77it/s]
+Sampling:   8%|▊         | 81/1000 [00:21<04:06,  3.73it/s]
+Sampling:   8%|▊         | 82/1000 [00:21<04:05,  3.74it/s]
+Sampling:   8%|▊         | 83/1000 [00:22<04:03,  3.77it/s]
+Sampling:   8%|▊         | 84/1000 [00:22<04:04,  3.74it/s]
+Sampling:   8%|▊         | 85/1000 [00:22<04:07,  3.70it/s]
+Sampling:   9%|▊         | 86/1000 [00:22<04:04,  3.74it/s]
+Sampling:   9%|▊         | 87/1000 [00:23<04:00,  3.79it/s]
+Sampling:   9%|▉         | 88/1000 [00:23<04:00,  3.79it/s]
+Sampling:   9%|▉         | 89/1000 [00:23<04:04,  3.73it/s]
+Sampling:   9%|▉         | 90/1000 [00:24<04:02,  3.76it/s]
+Sampling:   9%|▉         | 91/1000 [00:24<04:01,  3.76it/s]
+Sampling:   9%|▉         | 92/1000 [00:24<04:02,  3.75it/s]
+Sampling:   9%|▉         | 93/1000 [00:24<04:04,  3.71it/s]
+Sampling:   9%|▉         | 94/1000 [00:25<04:05,  3.70it/s]
+Sampling:  10%|▉         | 95/1000 [00:25<04:05,  3.69it/s]
+Sampling:  10%|▉         | 96/1000 [00:25<04:05,  3.69it/s]
+Sampling:  10%|▉         | 97/1000 [00:25<04:09,  3.62it/s]
+Sampling:  10%|▉         | 98/1000 [00:26<04:08,  3.63it/s]
+Sampling:  10%|▉         | 99/1000 [00:26<04:07,  3.64it/s]
+Sampling:  10%|█         | 100/1000 [00:26<04:04,  3.68it/s]
+Sampling:  10%|█         | 101/1000 [00:27<04:06,  3.64it/s]
+Sampling:  10%|█         | 102/1000 [00:27<04:06,  3.65it/s]
+Sampling:  10%|█         | 103/1000 [00:27<04:05,  3.66it/s]
+Sampling:  10%|█         | 104/1000 [00:27<04:03,  3.68it/s]
+Sampling:  10%|█         | 105/1000 [00:28<04:04,  3.66it/s]
+Sampling:  11%|█         | 106/1000 [00:28<04:03,  3.67it/s]
+Sampling:  11%|█         | 107/1000 [00:28<04:01,  3.70it/s]
+Sampling:  11%|█         | 108/1000 [00:28<04:01,  3.70it/s]
+Sampling:  11%|█         | 108/1000 [00:28<03:59,  3.73it/s]
+
+done in 930 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
