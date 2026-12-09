@@ -97,3 +97,8 @@ Read:
 - YT: EP3 is the first Short the Shorts feed tested (25 views, but 56% swiped away). Still 0 likes/subs across all.
 - 0 follows and 0 profile visits on every reel on both platforms. Nothing pulls viewers to the profile yet.
 - Music: Pankaj finds the "dum-dum" BGM irritating; random BGM per clip is being tested from here (separate thread), so later episodes double as a music test.
+
+## 2026-12-09 · Rules from EP4 + music change
+- Pankaj: "study the pattern and follow that which is making videos successful." Rule: line 0 = one concrete surprising payoff (see docs/EPISODE_WRITER_BRIEF.md "Hook rule"). EP5-12 openings already match, so no re-voice.
+- Music: from EP5 each episode uses one of 5 styles (docs/MUSIC_LOG.md); alarm/sparkle/tock sound effects removed. Note the style when logging stats.
+

@@ -1,147 +1,148 @@
 {
- "title": "Parashurama Challenges Ram",
- "episode": 12,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Ravan's": "Raavun's",
-  "Ravan": "Raavun",
-  "Lakshman": "Lukshmun",
-  "Ayodhya": "Ayodhyaa",
-  "Vishnu": "Vishnu",
-  "Brahma": "Brahmaa",
-  "Dasharatha": "Dusharuth",
-  "Kausalya's": "Kowshulyaa's",
-  "Kausalya": "Kowshulyaa",
-  "Sumitra": "Sumitraa",
-  "Kaikeyi's": "Kaikayee's",
-  "Kaikeyi": "Kaikayee",
-  "Bharat": "Bhurut",
-  "Shatrughna": "Shutrughun",
-  "Vishwamitra": "Vishvaamitra",
-  "Parashurama": "Parushuraama",
-  "Shiva's": "Shivaa's",
-  "Shiva": "Shivaa",
-  "Mahendra": "Mahendraa",
-  "Vishnu's": "Vishnu's"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sargas 74-77 (omens and storm on the road home; Parashurama with axe and bow, angry about Shiva's bow; Dasharatha pleads; Parashurama gives Ram the bow of Vishnu; Ram strings it and asks where to strike; Parashurama's power passes into Ram, he recognises Vishnu and departs to Mahendra mountain; return to Ayodhya)",
-  "Dasharatha crowning Ram years later and the maid Manthara: Ayodhya Kanda (set up for next week)"
- ],
- "lines": [
-  {
-   "text": "This sage wiped out warrior kings twenty-one times. Now he wanted Ram.",
-   "caps": "THIS SAGE WIPED OUT | *KINGS *21 TIMES | NOW HE WANTED *RAM"
+  "title": "Parashurama Challenges Ram",
+  "episode": 12,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "On the road home, a storm hit.",
-   "caps": "ON THE ROAD HOME | A *STORM HIT"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brahmaa",
+    "Dasharatha": "Dusharuth",
+    "Kausalya's": "Kowshulyaa's",
+    "Kausalya": "Kowshulyaa",
+    "Sumitra": "Sumitraa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat": "Bhurut",
+    "Shatrughna": "Shutrughun",
+    "Vishwamitra": "Vishvaamitra",
+    "Parashurama": "Parushuraama",
+    "Shiva's": "Shivaa's",
+    "Shiva": "Shivaa",
+    "Mahendra": "Mahendraa",
+    "Vishnu's": "Vishnu's"
   },
-  {
-   "text": "Trees fell. The sky turned black.",
-   "caps": "TREES *FELL | THE SKY TURNED *BLACK"
-  },
-  {
-   "text": "Then a sage blocked the path, axe raised.",
-   "caps": "A SAGE *BLOCKED THE PATH | *AXE RAISED"
-  },
-  {
-   "text": "It was Parashurama, and he was furious.",
-   "caps": "IT WAS *PARASHURAMA | AND HE WAS *FURIOUS"
-  },
-  {
-   "text": "You broke Shiva's bow. Now string mine.",
-   "caps": "YOU BROKE *SHIVA'S BOW | NOW *STRING MINE"
-  },
-  {
-   "text": "Dasharatha begged him to stop.",
-   "caps": "DASHARATHA *BEGGED | HIM TO *STOP"
-  },
-  {
-   "text": "He held out Vishnu's bow. String it, if you dare.",
-   "caps": "*VISHNU'S BOW | STRING IT *IF YOU DARE"
-  },
-  {
-   "text": "Ram smiled, and took it.",
-   "caps": "RAM *SMILED | AND *TOOK IT"
-  },
-  {
-   "text": "He strung the bow in one move.",
-   "caps": "*STRUNG | IN ONE *MOVE"
-  },
-  {
-   "text": "He set an arrow. Tell me where to strike.",
-   "caps": "HE SET AN *ARROW | \"WHERE TO *STRIKE?\""
-  },
-  {
-   "text": "His power passed into Ram.",
-   "caps": "HIS *POWER | PASSED INTO *RAM"
-  },
-  {
-   "text": "He saw Vishnu in him, and gave up his worlds.",
-   "caps": "HE SAW *VISHNU IN HIM | GAVE UP HIS *WORLDS"
-  },
-  {
-   "text": "He bowed, and left for Mahendra mountain.",
-   "caps": "HE *BOWED | LEFT FOR *MAHENDRA"
-  },
-  {
-   "text": "Years later, Dasharatha decided to crown Ram,",
-   "caps": "YEARS LATER | CROWN *RAM"
-  },
-  {
-   "text": "but one maid in the palace was not smiling. Part thirteen.",
-   "caps": "ONE *MAID | WAS NOT *SMILING | PART *THIRTEEN"
-  }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "tense"
-  },
-  {
-   "line": 3,
-   "mood": "epic"
-  },
-  {
-   "line": 8,
-   "mood": "epic"
-  },
-  {
-   "line": 13,
-   "mood": "calm"
-  },
-  {
-   "line": 14,
-   "mood": "tense"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.3,
-  "temperature": 0.8,
-  "seed": 21,
-  "tempo": 0.9
- },
- "recut": {
-  "drop": [
-   2,
-   6,
-   11
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sargas 74-77 (omens and storm on the road home; Parashurama with axe and bow, angry about Shiva's bow; Dasharatha pleads; Parashurama gives Ram the bow of Vishnu; Ram strings it and asks where to strike; Parashurama's power passes into Ram, he recognises Vishnu and departs to Mahendra mountain; return to Ayodhya)",
+    "Dasharatha crowning Ram years later and the maid Manthara: Ayodhya Kanda (set up for next week)"
   ],
-  "hook": "HE WIPED OUT | KINGS *21 TIMES",
-  "ask": "WHO IS | *STRONGER?",
-  "askLine": 9
- }
+  "lines": [
+    {
+      "text": "This sage wiped out warrior kings twenty-one times. Now he wanted Ram.",
+      "caps": "THIS SAGE WIPED OUT | *KINGS *21 TIMES | NOW HE WANTED *RAM"
+    },
+    {
+      "text": "On the road home, a storm hit.",
+      "caps": "ON THE ROAD HOME | A *STORM HIT"
+    },
+    {
+      "text": "Trees fell. The sky turned black.",
+      "caps": "TREES *FELL | THE SKY TURNED *BLACK"
+    },
+    {
+      "text": "Then a sage blocked the path, axe raised.",
+      "caps": "A SAGE *BLOCKED THE PATH | *AXE RAISED"
+    },
+    {
+      "text": "It was Parashurama, and he was furious.",
+      "caps": "IT WAS *PARASHURAMA | AND HE WAS *FURIOUS"
+    },
+    {
+      "text": "You broke Shiva's bow. Now string mine.",
+      "caps": "YOU BROKE *SHIVA'S BOW | NOW *STRING MINE"
+    },
+    {
+      "text": "Dasharatha begged him to stop.",
+      "caps": "DASHARATHA *BEGGED | HIM TO *STOP"
+    },
+    {
+      "text": "He held out Vishnu's bow. String it, if you dare.",
+      "caps": "*VISHNU'S BOW | STRING IT *IF YOU DARE"
+    },
+    {
+      "text": "Ram smiled, and took it.",
+      "caps": "RAM *SMILED | AND *TOOK IT"
+    },
+    {
+      "text": "He strung the bow in one move.",
+      "caps": "*STRUNG | IN ONE *MOVE"
+    },
+    {
+      "text": "He set an arrow. Tell me where to strike.",
+      "caps": "HE SET AN *ARROW | \"WHERE TO *STRIKE?\""
+    },
+    {
+      "text": "His power passed into Ram.",
+      "caps": "HIS *POWER | PASSED INTO *RAM"
+    },
+    {
+      "text": "He saw Vishnu in him, and gave up his worlds.",
+      "caps": "HE SAW *VISHNU IN HIM | GAVE UP HIS *WORLDS"
+    },
+    {
+      "text": "He bowed, and left for Mahendra mountain.",
+      "caps": "HE *BOWED | LEFT FOR *MAHENDRA"
+    },
+    {
+      "text": "Years later, Dasharatha decided to crown Ram,",
+      "caps": "YEARS LATER | CROWN *RAM"
+    },
+    {
+      "text": "but one maid in the palace was not smiling. Part thirteen.",
+      "caps": "ONE *MAID | WAS NOT *SMILING | PART *THIRTEEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 21,
+    "tempo": 0.9
+  },
+  "recut": {
+    "drop": [
+      2,
+      6,
+      11
+    ],
+    "hook": "HE WIPED OUT | KINGS *21 TIMES",
+    "ask": "WHO IS | *STRONGER?",
+    "askLine": 9
+  },
+  "music_style": "santoor"
 }

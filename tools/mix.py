@@ -223,7 +223,7 @@ def music_score(moods):
         sty = os.environ.get('MUSIC_STYLE') or script.get('music_style')   # e.g. devotional -> data/music_devotional_calm.mp3
         f = P / (f'data/music_{sty}_{md}.mp3' if sty else f'data/music_{md}.mp3')
         if script.get('music') == 'kaggle' and f.exists():
-            a = load_audio(f).mean(1); y = np.zeros(N); y[:min(N, len(a))] = a[:N]; layers[md] = y / (np.abs(y).max() + 1e-9)
+            a = load_audio(f).mean(1); a = np.tile(a, int(np.ceil(N / len(a)))) if len(a) < N else a; y = a[:N].copy()  # loop a short track; layers[md] = y / (np.abs(y).max() + 1e-9)
     LJ = json.loads((P / 'data/lines.json').read_text())['lines']
     starts = [(max(0.0, LJ[m['line']]['start'] - 0.1), m['mood']) for m in moods]
     out = np.zeros(N); xf = int(0.35 * SR)
@@ -262,10 +262,13 @@ if mus and mus != 'none':
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
         m *= (1 - 0.55 * np.clip(lev * 3, 0, 1))[:, None]
     mix += m
-# effects
+# effects (tonal cues alarm/sparkle/tock sounded like a repeating piano beat to Pankaj, 2026-12-09: off by default;
+# MIX_SKIP='' brings them back, or list other types to drop)
+SKIP = set(filter(None, os.environ.get('MIX_SKIP', script.get('mix_skip', 'alarm,sparkle,tock')).split(',')))
 for c in cj['cues']:
     fn = FX.get(c['type'])
     if not fn: print('unknown cue type, skipped:', c['type']); continue
+    if c['type'] in SKIP: continue
     x = fn(**({'d': c['dur']} if c.get('dur') else {}))
     x = lp(x, 5000) * db(LEVEL[c['type']]) * c.get('gain', 1.0) / (np.abs(x).max() + 1e-9) * 0.9
     i = int(c['t'] * SR); n = min(len(x), N - i)

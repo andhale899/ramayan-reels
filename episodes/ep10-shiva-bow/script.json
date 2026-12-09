@@ -1,142 +1,143 @@
 {
- "title": "Shiva's Bow and the Girl in the Furrow",
- "episode": 10,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Ravan's": "Raavun's",
-  "Ravan": "Raavun",
-  "Shiva's": "Shivaa's",
-  "Shiva": "Shivaa",
-  "Janaka": "Junuk",
-  "Janaka's": "Junuk's",
-  "Mithila": "Mithilaa",
-  "Sita": "Seeta",
-  "Sita's": "Seeta's"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sarga 66 (Janaka tells how he found Sita in the furrow while ploughing the sacrificial ground and named her Sita; Shiva's bow kept in his family; her hand promised to whoever strings it)",
-  "Bala Kanda, sarga 66 (kings who could not lift the bow besieged Mithila for a year until the gods helped Janaka)",
-  "Bala Kanda, sargas 66-67 (the bow in an iron chest on eight wheels pulled by 5,000 strong men; Ram steps up). Sita glowing at birth is a popular-retelling touch, not in Valmiki."
- ],
- "lines": [
-  {
-   "text": "It took five thousand men just to wheel this bow in.",
-   "caps": "FIVE THOUSAND *MEN | JUST TO *WHEEL IT IN"
+  "title": "Shiva's Bow and the Girl in the Furrow",
+  "episode": 10,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "It was Shiva's own bow.",
-   "caps": "SHIVA'S OWN *BOW"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Shiva's": "Shivaa's",
+    "Shiva": "Shivaa",
+    "Janaka": "Junuk",
+    "Janaka's": "Junuk's",
+    "Mithila": "Mithilaa",
+    "Sita": "Seeta",
+    "Sita's": "Seeta's"
   },
-  {
-   "text": "King Janaka guarded it.",
-   "caps": "KING *JANAKA | GUARDED IT"
-  },
-  {
-   "text": "Years ago, he was ploughing a sacred field.",
-   "caps": "*PLOUGHING | A SACRED FIELD"
-  },
-  {
-   "text": "The plough stopped. Something lay in the furrow.",
-   "caps": "THE PLOUGH *STOPPED | SOMETHING IN THE *FURROW"
-  },
-  {
-   "text": "A glowing baby girl.",
-   "caps": "A GLOWING *BABY GIRL"
-  },
-  {
-   "text": "He named her Sita, which means furrow.",
-   "caps": "NAMED *SITA | MEANS *FURROW"
-  },
-  {
-   "text": "Kings came to ask for her hand.",
-   "caps": "*KINGS CAME | FOR HER *HAND"
-  },
-  {
-   "text": "Janaka said, string Shiva's bow, and she is yours.",
-   "caps": "\"*STRING | SHIVA'S BOW | AND SHE'S *YOURS\""
-  },
-  {
-   "text": "Not one king could even lift it.",
-   "caps": "NOT ONE KING | COULD EVEN *LIFT IT"
-  },
-  {
-   "text": "Furious, they besieged Mithila for a whole year.",
-   "caps": "FURIOUS | *BESIEGED MITHILA | A WHOLE *YEAR"
-  },
-  {
-   "text": "The gods saved Janaka.",
-   "caps": "THE *GODS | SAVED *JANAKA"
-  },
-  {
-   "text": "The bow sat in an iron chest on eight wheels.",
-   "caps": "IRON *CHEST | ON *EIGHT WHEELS"
-  },
-  {
-   "text": "Five thousand men dragged it in.",
-   "caps": "*FIVE THOUSAND | MEN *DRAGGED IT"
-  },
-  {
-   "text": "Every king went silent.",
-   "caps": "EVERY KING | WENT *SILENT"
-  },
-  {
-   "text": "Then Ram stepped forward and lifted it, with one hand.",
-   "caps": "*RAM STEPPED UP | LIFTED IT | *ONE HAND"
-  },
-  {
-   "text": "And then he reached for the string. Part eleven.",
-   "caps": "THEN HE REACHED | FOR THE *STRING | PART *ELEVEN",
-   "gap": 0.4
-  }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "epic"
-  },
-  {
-   "line": 3,
-   "mood": "calm"
-  },
-  {
-   "line": 7,
-   "mood": "tense"
-  },
-  {
-   "line": 12,
-   "mood": "epic"
-  },
-  {
-   "line": 15,
-   "mood": "epic"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.3,
-  "temperature": 0.8,
-  "seed": 101,
-  "tempo": 0.9
- },
- "recut": {
-  "drop": [
-   11,
-   13,
-   14
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 66 (Janaka tells how he found Sita in the furrow while ploughing the sacrificial ground and named her Sita; Shiva's bow kept in his family; her hand promised to whoever strings it)",
+    "Bala Kanda, sarga 66 (kings who could not lift the bow besieged Mithila for a year until the gods helped Janaka)",
+    "Bala Kanda, sargas 66-67 (the bow in an iron chest on eight wheels pulled by 5,000 strong men; Ram steps up). Sita glowing at birth is a popular-retelling touch, not in Valmiki."
   ],
-  "hook": "5000 MEN | FOR *ONE BOW",
-  "ask": "CAN RAM | *STRING IT?",
-  "askLine": 15
- }
+  "lines": [
+    {
+      "text": "It took five thousand men just to wheel this bow in.",
+      "caps": "FIVE THOUSAND *MEN | JUST TO *WHEEL IT IN"
+    },
+    {
+      "text": "It was Shiva's own bow.",
+      "caps": "SHIVA'S OWN *BOW"
+    },
+    {
+      "text": "King Janaka guarded it.",
+      "caps": "KING *JANAKA | GUARDED IT"
+    },
+    {
+      "text": "Years ago, he was ploughing a sacred field.",
+      "caps": "*PLOUGHING | A SACRED FIELD"
+    },
+    {
+      "text": "The plough stopped. Something lay in the furrow.",
+      "caps": "THE PLOUGH *STOPPED | SOMETHING IN THE *FURROW"
+    },
+    {
+      "text": "A glowing baby girl.",
+      "caps": "A GLOWING *BABY GIRL"
+    },
+    {
+      "text": "He named her Sita, which means furrow.",
+      "caps": "NAMED *SITA | MEANS *FURROW"
+    },
+    {
+      "text": "Kings came to ask for her hand.",
+      "caps": "*KINGS CAME | FOR HER *HAND"
+    },
+    {
+      "text": "Janaka said, string Shiva's bow, and she is yours.",
+      "caps": "\"*STRING | SHIVA'S BOW | AND SHE'S *YOURS\""
+    },
+    {
+      "text": "Not one king could even lift it.",
+      "caps": "NOT ONE KING | COULD EVEN *LIFT IT"
+    },
+    {
+      "text": "Furious, they besieged Mithila for a whole year.",
+      "caps": "FURIOUS | *BESIEGED MITHILA | A WHOLE *YEAR"
+    },
+    {
+      "text": "The gods saved Janaka.",
+      "caps": "THE *GODS | SAVED *JANAKA"
+    },
+    {
+      "text": "The bow sat in an iron chest on eight wheels.",
+      "caps": "IRON *CHEST | ON *EIGHT WHEELS"
+    },
+    {
+      "text": "Five thousand men dragged it in.",
+      "caps": "*FIVE THOUSAND | MEN *DRAGGED IT"
+    },
+    {
+      "text": "Every king went silent.",
+      "caps": "EVERY KING | WENT *SILENT"
+    },
+    {
+      "text": "Then Ram stepped forward and lifted it, with one hand.",
+      "caps": "*RAM STEPPED UP | LIFTED IT | *ONE HAND"
+    },
+    {
+      "text": "And then he reached for the string. Part eleven.",
+      "caps": "THEN HE REACHED | FOR THE *STRING | PART *ELEVEN",
+      "gap": 0.4
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 101,
+    "tempo": 0.9
+  },
+  "recut": {
+    "drop": [
+      11,
+      13,
+      14
+    ],
+    "hook": "5000 MEN | FOR *ONE BOW",
+    "ask": "CAN RAM | *STRING IT?",
+    "askLine": 15
+  },
+  "music_style": "bansuri"
 }
