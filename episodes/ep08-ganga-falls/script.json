@@ -1,153 +1,154 @@
 {
- "title": "How Ganga Came Down From Heaven",
- "episode": 8,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Lakshman": "Lukshmun",
-  "Vishwamitra's": "Vishvaamitra's",
-  "Vishwamitra": "Vishvaamitra",
-  "Sagara's": "Sugur's",
-  "Sagara": "Sugur",
-  "Kapila": "Kapilaa",
-  "Bhagiratha's": "Bhaageerath's",
-  "Bhagiratha": "Bhaageerath",
-  "Ganga's": "Gungaa's",
-  "Ganga": "Gungaa",
-  "Shiva": "Shiv",
-  "Shiva's": "Shiv's",
-  "Mithila": "Mithilaa"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sargas 38-40 (Sagara's 60,000 sons dig the earth hunting the sacrificial horse, find Kapila, and are burnt to ash by his wrath)",
-  "Bala Kanda, sargas 41-43 (generations of kings fail; Bhagiratha's penance; Ganga agrees; Shiva receives her fall on his head)",
-  "Bala Kanda, sarga 43-44 (Ganga follows Bhagiratha's chariot and her water frees the ashes). The road-to-Mithila frame and the hermitage cliffhanger lead into sarga 48 (Ahalya). Wandering in Shiva's locks and the 'accused him' detail are from popular retelling and later sargas' summaries; Valmiki mentions the sons' rage at Kapila."
- ],
- "lines": [
-  {
-   "text": "This river fell from heaven, and one god caught it in his hair.",
-   "caps": "THIS RIVER *FELL | FROM HEAVEN | ONE GOD *CAUGHT IT"
+  "title": "How Ganga Came Down From Heaven",
+  "episode": 8,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "Vishwamitra told Ram and Lakshman this tale.",
-   "caps": "*VISHWAMITRA'S TALE | TO *RAM AND LAKSHMAN"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Lakshman": "Lukshmun",
+    "Vishwamitra's": "Vishvaamitra's",
+    "Vishwamitra": "Vishvaamitra",
+    "Sagara's": "Sugur's",
+    "Sagara": "Sugur",
+    "Kapila": "Kapilaa",
+    "Bhagiratha's": "Bhaageerath's",
+    "Bhagiratha": "Bhaageerath",
+    "Ganga's": "Gungaa's",
+    "Ganga": "Gungaa",
+    "Shiva": "Shiv",
+    "Shiva's": "Shiv's",
+    "Mithila": "Mithilaa"
   },
-  {
-   "text": "Sagara's sixty thousand sons chased a stolen horse.",
-   "caps": "*60,000 SONS | CHASED A STOLEN *HORSE"
-  },
-  {
-   "text": "They found sage Kapila in prayer, and accused him.",
-   "caps": "SAGE *KAPILA | IN PRAYER | THEY *ACCUSED HIM"
-  },
-  {
-   "text": "One burning glance, and they were ash.",
-   "caps": "ONE BURNING *GLANCE | ALL *ASH"
-  },
-  {
-   "text": "Their souls waited for Ganga's touch.",
-   "caps": "THEIR SOULS WAITED | FOR *GANGA"
-  },
-  {
-   "text": "Bhagiratha prayed for a thousand years.",
-   "caps": "*BHAGIRATHA PRAYED | A *THOUSAND YEARS"
-  },
-  {
-   "text": "Ganga agreed, but her fall would split the earth.",
-   "caps": "GANGA *AGREED | BUT HER FALL WOULD | *SPLIT THE EARTH"
-  },
-  {
-   "text": "So Shiva stood tall, and Ganga crashed into his hair.",
-   "caps": "SHIVA STOOD *TALL | GANGA CRASHED INTO HIS *HAIR"
-  },
-  {
-   "text": "He let her go, and she followed Bhagiratha's chariot.",
-   "caps": "HE *LET HER GO | SHE FOLLOWED THE *CHARIOT"
-  },
-  {
-   "text": "One touch, and sixty thousand souls were free.",
-   "caps": "ONE *TOUCH | 60,000 SOULS *FREE"
-  },
-  {
-   "text": "Ram and Lakshman bowed to the river.",
-   "caps": "RAM AND LAKSHMAN | *BOWED"
-  },
-  {
-   "text": "Soon they reached an empty hermitage.",
-   "caps": "AN *EMPTY HERMITAGE"
-  },
-  {
-   "text": "A woman lived there, but nobody could see her.",
-   "caps": "A *WOMAN LIVED THERE | NOBODY COULD *SEE HER"
-  },
-  {
-   "text": "She had waited thousands of years for one footstep.",
-   "caps": "WAITED *THOUSANDS OF YEARS | FOR ONE *FOOTSTEP"
-  },
-  {
-   "text": "Part nine.",
-   "caps": "PART *NINE"
-  }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "epic"
-  },
-  {
-   "line": 1,
-   "mood": "calm"
-  },
-  {
-   "line": 3,
-   "mood": "tense"
-  },
-  {
-   "line": 5,
-   "mood": "calm"
-  },
-  {
-   "line": 7,
-   "mood": "tense"
-  },
-  {
-   "line": 8,
-   "mood": "epic"
-  },
-  {
-   "line": 11,
-   "mood": "calm"
-  },
-  {
-   "line": 13,
-   "mood": "tense"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.3,
-  "temperature": 0.8,
-  "seed": 88,
-  "tempo": 0.9
- },
- "recut": {
-  "drop": [
-   1,
-   11,
-   12
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sargas 38-40 (Sagara's 60,000 sons dig the earth hunting the sacrificial horse, find Kapila, and are burnt to ash by his wrath)",
+    "Bala Kanda, sargas 41-43 (generations of kings fail; Bhagiratha's penance; Ganga agrees; Shiva receives her fall on his head)",
+    "Bala Kanda, sarga 43-44 (Ganga follows Bhagiratha's chariot and her water frees the ashes). The road-to-Mithila frame and the hermitage cliffhanger lead into sarga 48 (Ahalya). Wandering in Shiva's locks and the 'accused him' detail are from popular retelling and later sargas' summaries; Valmiki mentions the sons' rage at Kapila."
   ],
-  "hook": "A RIVER FELL | FROM *HEAVEN",
-  "ask": "HAVE YOU SEEN | THE *GANGA?",
-  "askLine": 10
- }
+  "lines": [
+    {
+      "text": "This river fell from heaven, and one god caught it in his hair.",
+      "caps": "THIS RIVER *FELL | FROM HEAVEN | ONE GOD *CAUGHT IT"
+    },
+    {
+      "text": "Vishwamitra told Ram and Lakshman this tale.",
+      "caps": "*VISHWAMITRA'S TALE | TO *RAM AND LAKSHMAN"
+    },
+    {
+      "text": "Sagara's sixty thousand sons chased a stolen horse.",
+      "caps": "*60,000 SONS | CHASED A STOLEN *HORSE"
+    },
+    {
+      "text": "They found sage Kapila in prayer, and accused him.",
+      "caps": "SAGE *KAPILA | IN PRAYER | THEY *ACCUSED HIM"
+    },
+    {
+      "text": "One burning glance, and they were ash.",
+      "caps": "ONE BURNING *GLANCE | ALL *ASH"
+    },
+    {
+      "text": "Their souls waited for Ganga's touch.",
+      "caps": "THEIR SOULS WAITED | FOR *GANGA"
+    },
+    {
+      "text": "Bhagiratha prayed for a thousand years.",
+      "caps": "*BHAGIRATHA PRAYED | A *THOUSAND YEARS"
+    },
+    {
+      "text": "Ganga agreed, but her fall would split the earth.",
+      "caps": "GANGA *AGREED | BUT HER FALL WOULD | *SPLIT THE EARTH"
+    },
+    {
+      "text": "So Shiva stood tall, and Ganga crashed into his hair.",
+      "caps": "SHIVA STOOD *TALL | GANGA CRASHED INTO HIS *HAIR"
+    },
+    {
+      "text": "He let her go, and she followed Bhagiratha's chariot.",
+      "caps": "HE *LET HER GO | SHE FOLLOWED THE *CHARIOT"
+    },
+    {
+      "text": "One touch, and sixty thousand souls were free.",
+      "caps": "ONE *TOUCH | 60,000 SOULS *FREE"
+    },
+    {
+      "text": "Ram and Lakshman bowed to the river.",
+      "caps": "RAM AND LAKSHMAN | *BOWED"
+    },
+    {
+      "text": "Soon they reached an empty hermitage.",
+      "caps": "AN *EMPTY HERMITAGE"
+    },
+    {
+      "text": "A woman lived there, but nobody could see her.",
+      "caps": "A *WOMAN LIVED THERE | NOBODY COULD *SEE HER"
+    },
+    {
+      "text": "She had waited thousands of years for one footstep.",
+      "caps": "WAITED *THOUSANDS OF YEARS | FOR ONE *FOOTSTEP"
+    },
+    {
+      "text": "Part nine.",
+      "caps": "PART *NINE"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 88,
+    "tempo": 0.9
+  },
+  "recut": {
+    "drop": [
+      1,
+      11,
+      12
+    ],
+    "hook": "A RIVER FELL | FROM *HEAVEN",
+    "ask": "HAVE YOU SEEN | THE *GANGA?",
+    "askLine": 10
+  },
+  "music_style": "santoor"
 }

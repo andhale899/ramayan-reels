@@ -1,143 +1,144 @@
 {
- "title": "The Bow Breaks and Four Weddings",
- "episode": 11,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Lakshman": "Lukshmun",
-  "Sita": "Seeta",
-  "Janaka": "Janak",
-  "Janaka's": "Janak's",
-  "Shiva's": "Shiva's",
-  "Ayodhya": "Ayodhyaa",
-  "Dasharatha": "Dusharuth",
-  "Bharat": "Bhurut",
-  "Shatrughna": "Shutrughun",
-  "Vishwamitra": "Vishvaamitra",
-  "Urmila": "Urmilaa",
-  "Mandavi": "Maandavee",
-  "Shrutakirti": "Shrutkeerti"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sarga 67 (Ram lifts the bow, strings it, draws it and it breaks in the middle with a sound like thunder; all but Janaka, Vishwamitra, Ram and Lakshman fall down; Janaka offers Sita)",
-  "Bala Kanda, sargas 68-69 (messengers sent to Ayodhya; Dasharatha arrives with his sons and the court)",
-  "Bala Kanda, sargas 70-73 (Janaka offers his brother's daughters; weddings of Sita-Ram, Urmila-Lakshmana, Mandavi-Bharata, Shrutakirti-Shatrughna in one ceremony)",
-  "Popular retelling, NOT Valmiki: the swayamvara hall with the varmala garland is from later versions; in Valmiki the contest is the bow itself. Dasharatha's party meeting Parashurama on the road home is Bala Kanda sarga 74 (next episode)."
- ],
- "lines": [
-  {
-   "text": "He only tried to string Shiva's bow, and the sound knocked people to the ground.",
-   "caps": "HE ONLY *TRIED | TO STRING IT | THE SOUND *KNOCKED PEOPLE DOWN"
+  "title": "The Bow Breaks and Four Weddings",
+  "episode": 11,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "Five thousand men had pulled it in.",
-   "caps": "*FIVE THOUSAND MEN | HAD PULLED IT IN"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Lakshman": "Lukshmun",
+    "Sita": "Seeta",
+    "Janaka": "Janak",
+    "Janaka's": "Janak's",
+    "Shiva's": "Shiva's",
+    "Ayodhya": "Ayodhyaa",
+    "Dasharatha": "Dusharuth",
+    "Bharat": "Bhurut",
+    "Shatrughna": "Shutrughun",
+    "Vishwamitra": "Vishvaamitra",
+    "Urmila": "Urmilaa",
+    "Mandavi": "Maandavee",
+    "Shrutakirti": "Shrutkeerti"
   },
-  {
-   "text": "Ram lifted it like a toy.",
-   "caps": "RAM LIFTED IT | LIKE A *TOY"
-  },
-  {
-   "text": "He strung it. He pulled.",
-   "caps": "HE *STRUNG IT | HE *PULLED"
-  },
-  {
-   "text": "Crack! The bow snapped in half, with a roar like thunder.",
-   "caps": "*CRACK! | SNAPPED IN *HALF | A ROAR LIKE *THUNDER"
-  },
-  {
-   "text": "The hall fell flat.",
-   "caps": "THE HALL | *FELL FLAT"
-  },
-  {
-   "text": "Only four stood: Janaka, Vishwamitra, Ram and Lakshman.",
-   "caps": "ONLY *FOUR STOOD | JANAKA | VISHWAMITRA | *RAM | *LAKSHMAN"
-  },
-  {
-   "text": "Janaka wept with joy. My promise is kept. Sita is yours.",
-   "caps": "JANAKA *WEPT | \"MY *PROMISE IS KEPT\" | *SITA IS YOURS"
-  },
-  {
-   "text": "Riders raced to Ayodhya to bring Dasharatha.",
-   "caps": "*RIDERS RACED | TO BRING *DASHARATHA"
-  },
-  {
-   "text": "He came with his sons Bharat and Shatrughna.",
-   "caps": "HIS SONS | *BHARAT | AND *SHATRUGHNA"
-  },
-  {
-   "text": "Janaka offered his three other daughters too.",
-   "caps": "JANAKA OFFERED | *THREE MORE | *DAUGHTERS"
-  },
-  {
-   "text": "Sita for Ram. Urmila for Lakshman.",
-   "caps": "*SITA FOR RAM | *URMILA FOR LAKSHMAN"
-  },
-  {
-   "text": "Mandavi for Bharat. Shrutakirti for Shatrughna.",
-   "caps": "*MANDAVI FOR BHARAT | *SHRUTAKIRTI | FOR SHATRUGHNA"
-  },
-  {
-   "text": "Four brothers, four sisters, one wedding.",
-   "caps": "*FOUR BROTHERS | *FOUR SISTERS | ONE *WEDDING"
-  },
-  {
-   "text": "The sky turned black. An axe-wielding sage blocked the road home. Part twelve.",
-   "caps": "THE SKY TURNED *BLACK | AN *AXE SAGE | BLOCKED THE ROAD | PART *TWELVE"
-  }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "epic"
-  },
-  {
-   "line": 1,
-   "mood": "tense"
-  },
-  {
-   "line": 6,
-   "mood": "calm"
-  },
-  {
-   "line": 10,
-   "mood": "calm"
-  },
-  {
-   "line": 13,
-   "mood": "epic"
-  },
-  {
-   "line": 14,
-   "mood": "tense"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.3,
-  "temperature": 0.8,
-  "seed": 41,
-  "tempo": 0.9
- },
- "recut": {
-  "drop": [
-   1,
-   5,
-   8,
-   9
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 67 (Ram lifts the bow, strings it, draws it and it breaks in the middle with a sound like thunder; all but Janaka, Vishwamitra, Ram and Lakshman fall down; Janaka offers Sita)",
+    "Bala Kanda, sargas 68-69 (messengers sent to Ayodhya; Dasharatha arrives with his sons and the court)",
+    "Bala Kanda, sargas 70-73 (Janaka offers his brother's daughters; weddings of Sita-Ram, Urmila-Lakshmana, Mandavi-Bharata, Shrutakirti-Shatrughna in one ceremony)",
+    "Popular retelling, NOT Valmiki: the swayamvara hall with the varmala garland is from later versions; in Valmiki the contest is the bow itself. Dasharatha's party meeting Parashurama on the road home is Bala Kanda sarga 74 (next episode)."
   ],
-  "hook": "ONE SOUND | *FLOORED THEM ALL",
-  "ask": "WHICH COUPLE | IS YOUR *FAVOURITE?",
-  "askLine": 12
- }
+  "lines": [
+    {
+      "text": "He only tried to string Shiva's bow, and the sound knocked people to the ground.",
+      "caps": "HE ONLY *TRIED | TO STRING IT | THE SOUND *KNOCKED PEOPLE DOWN"
+    },
+    {
+      "text": "Five thousand men had pulled it in.",
+      "caps": "*FIVE THOUSAND MEN | HAD PULLED IT IN"
+    },
+    {
+      "text": "Ram lifted it like a toy.",
+      "caps": "RAM LIFTED IT | LIKE A *TOY"
+    },
+    {
+      "text": "He strung it. He pulled.",
+      "caps": "HE *STRUNG IT | HE *PULLED"
+    },
+    {
+      "text": "Crack! The bow snapped in half, with a roar like thunder.",
+      "caps": "*CRACK! | SNAPPED IN *HALF | A ROAR LIKE *THUNDER"
+    },
+    {
+      "text": "The hall fell flat.",
+      "caps": "THE HALL | *FELL FLAT"
+    },
+    {
+      "text": "Only four stood: Janaka, Vishwamitra, Ram and Lakshman.",
+      "caps": "ONLY *FOUR STOOD | JANAKA | VISHWAMITRA | *RAM | *LAKSHMAN"
+    },
+    {
+      "text": "Janaka wept with joy. My promise is kept. Sita is yours.",
+      "caps": "JANAKA *WEPT | \"MY *PROMISE IS KEPT\" | *SITA IS YOURS"
+    },
+    {
+      "text": "Riders raced to Ayodhya to bring Dasharatha.",
+      "caps": "*RIDERS RACED | TO BRING *DASHARATHA"
+    },
+    {
+      "text": "He came with his sons Bharat and Shatrughna.",
+      "caps": "HIS SONS | *BHARAT | AND *SHATRUGHNA"
+    },
+    {
+      "text": "Janaka offered his three other daughters too.",
+      "caps": "JANAKA OFFERED | *THREE MORE | *DAUGHTERS"
+    },
+    {
+      "text": "Sita for Ram. Urmila for Lakshman.",
+      "caps": "*SITA FOR RAM | *URMILA FOR LAKSHMAN"
+    },
+    {
+      "text": "Mandavi for Bharat. Shrutakirti for Shatrughna.",
+      "caps": "*MANDAVI FOR BHARAT | *SHRUTAKIRTI | FOR SHATRUGHNA"
+    },
+    {
+      "text": "Four brothers, four sisters, one wedding.",
+      "caps": "*FOUR BROTHERS | *FOUR SISTERS | ONE *WEDDING"
+    },
+    {
+      "text": "The sky turned black. An axe-wielding sage blocked the road home. Part twelve.",
+      "caps": "THE SKY TURNED *BLACK | AN *AXE SAGE | BLOCKED THE ROAD | PART *TWELVE"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 41,
+    "tempo": 0.9
+  },
+  "recut": {
+    "drop": [
+      1,
+      5,
+      8,
+      9
+    ],
+    "hook": "ONE SOUND | *FLOORED THEM ALL",
+    "ask": "WHICH COUPLE | IS YOUR *FAVOURITE?",
+    "askLine": 12
+  },
+  "music_style": "cinematic"
 }

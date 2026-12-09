@@ -1,160 +1,161 @@
 {
- "title": "Divine Weapons With Faces",
- "episode": 6,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Ravan's": "Raavun's",
-  "Ravan": "Raavun",
-  "Lakshman": "Lukshmun",
-  "Ayodhya": "Ayodhyaa",
-  "Vishnu": "Vishnu",
-  "Brahma": "Brahmaa",
-  "Dasharatha": "Dusharuth",
-  "Kausalya's": "Kowshulyaa's",
-  "Kausalya": "Kowshulyaa",
-  "Sumitra": "Sumitraa",
-  "Kaikeyi's": "Kaikayee's",
-  "Kaikeyi": "Kaikayee",
-  "Bharat": "Bhurut",
-  "Shatrughna": "Shutrughun",
-  "Vishwamitra": "Vishvaamitra",
-  "Tataka": "Taatakaa",
-  "Vajra": "Vujra",
-  "Chakra": "Chukra",
-  "Brahmastra": "Brahmaastra",
-  "Siddhashrama": "Siddhaashrum",
-  "Lakshman's": "Lukshmun's",
-  "Vishwamitra's": "Vishvaamitra's"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sarga 26 (Tataka defeated)",
-  "Bala Kanda, sarga 27 (Vishvamitra gives Rama the divine astras: Dandachakra, Dharmachakra, Kalachakra, Vishnu chakra, Indra's vajra, Brahmastra and more; they appear as shining beings with folded hands and say 'we are yours')",
-  "Bala Kanda, sarga 28 (Rama learns to withdraw the weapons; Vishvamitra gives more, such as the Sanhara astras)",
-  "Bala Kanda, sarga 29 (Siddhashrama; six nights of vigil, demons arrive on the sixth day; the sky-goes-red cliffhanger is a retelling flourish)"
- ],
- "lines": [
-  {
-   "text": "These weapons had faces, and they bowed to a teenager.",
-   "caps": "THESE WEAPONS HAD *FACES | THEY *BOWED | TO A *TEENAGER"
+  "title": "Divine Weapons With Faces",
+  "episode": 6,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "Ram and Lakshman had just defeated the demoness Tataka.",
-   "caps": "RAM AND LAKSHMAN | DEFEATED *TATAKA"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Ayodhya": "Ayodhyaa",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brahmaa",
+    "Dasharatha": "Dusharuth",
+    "Kausalya's": "Kowshulyaa's",
+    "Kausalya": "Kowshulyaa",
+    "Sumitra": "Sumitraa",
+    "Kaikeyi's": "Kaikayee's",
+    "Kaikeyi": "Kaikayee",
+    "Bharat": "Bhurut",
+    "Shatrughna": "Shutrughun",
+    "Vishwamitra": "Vishvaamitra",
+    "Tataka": "Taatakaa",
+    "Vajra": "Vujra",
+    "Chakra": "Chukra",
+    "Brahmastra": "Brahmaastra",
+    "Siddhashrama": "Siddhaashrum",
+    "Lakshman's": "Lukshmun's",
+    "Vishwamitra's": "Vishvaamitra's"
   },
-  {
-   "text": "Vishwamitra called every celestial weapon he owned.",
-   "caps": "*VISHWAMITRA CALLED | EVERY *CELESTIAL WEAPON"
-  },
-  {
-   "text": "The night sky turned violet.",
-   "caps": "THE NIGHT SKY | TURNED *VIOLET"
-  },
-  {
-   "text": "Out of the dark, they rose, glowing and alive.",
-   "caps": "OUT OF THE DARK | THEY *ROSE | GLOWING AND *ALIVE"
-  },
-  {
-   "text": "The Chakra, the Vajra, the Brahmastra.",
-   "caps": "THE *CHAKRA | THE *VAJRA | THE *BRAHMASTRA"
-  },
-  {
-   "text": "Each one had a face.",
-   "caps": "EACH ONE | HAD A *FACE"
-  },
-  {
-   "text": "They folded their hands. We are yours, Ram.",
-   "caps": "THEY FOLDED *THEIR HANDS | \"WE ARE *YOURS\""
-  },
-  {
-   "text": "Ram promised to use them only in need.",
-   "caps": "*RAM PROMISED | USE THEM *ONLY IN NEED"
-  },
-  {
-   "text": "Then the sage taught him something rarer.",
-   "caps": "THEN THE SAGE TAUGHT | SOMETHING *RARER"
-  },
-  {
-   "text": "How to call a weapon back.",
-   "caps": "HOW TO CALL | A WEAPON *BACK"
-  },
-  {
-   "text": "Anyone can release these. Only a master withdraws them.",
-   "caps": "ANYONE CAN *RELEASE | ONLY A *MASTER | WITHDRAWS"
-  },
-  {
-   "text": "Ram learned it all before dawn.",
-   "caps": "RAM LEARNED *IT ALL | BEFORE *DAWN"
-  },
-  {
-   "text": "They reached the hermitage, Siddhashrama.",
-   "caps": "THEY REACHED | *SIDDHASHRAMA"
-  },
-  {
-   "text": "Six nights of sacrifice began.",
-   "caps": "*SIX NIGHTS | OF SACRIFICE *BEGAN"
-  },
-  {
-   "text": "Demons were coming. Ram stayed awake.",
-   "caps": "*DEMONS WERE COMING | RAM STAYED *AWAKE"
-  },
-  {
-   "text": "On the sixth night, the sky went red. Part seven.",
-   "caps": "ON THE *SIXTH NIGHT | THE SKY WENT *RED | PART *SEVEN"
-  }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "epic"
-  },
-  {
-   "line": 1,
-   "mood": "calm"
-  },
-  {
-   "line": 3,
-   "mood": "epic"
-  },
-  {
-   "line": 9,
-   "mood": "calm"
-  },
-  {
-   "line": 13,
-   "mood": "calm"
-  },
-  {
-   "line": 15,
-   "mood": "tense"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.3,
-  "temperature": 0.8,
-  "seed": 61,
-  "tempo": 0.9
- },
- "recut": {
-  "drop": [
-   1,
-   3,
-   12,
-   13
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 26 (Tataka defeated)",
+    "Bala Kanda, sarga 27 (Vishvamitra gives Rama the divine astras: Dandachakra, Dharmachakra, Kalachakra, Vishnu chakra, Indra's vajra, Brahmastra and more; they appear as shining beings with folded hands and say 'we are yours')",
+    "Bala Kanda, sarga 28 (Rama learns to withdraw the weapons; Vishvamitra gives more, such as the Sanhara astras)",
+    "Bala Kanda, sarga 29 (Siddhashrama; six nights of vigil, demons arrive on the sixth day; the sky-goes-red cliffhanger is a retelling flourish)"
   ],
-  "hook": "THESE WEAPONS | HAD *FACES",
-  "ask": "WHICH WEAPON | WOULD YOU *PICK?",
-  "askLine": 8
- }
+  "lines": [
+    {
+      "text": "These weapons had faces, and they bowed to a teenager.",
+      "caps": "THESE WEAPONS HAD *FACES | THEY *BOWED | TO A *TEENAGER"
+    },
+    {
+      "text": "Ram and Lakshman had just defeated the demoness Tataka.",
+      "caps": "RAM AND LAKSHMAN | DEFEATED *TATAKA"
+    },
+    {
+      "text": "Vishwamitra called every celestial weapon he owned.",
+      "caps": "*VISHWAMITRA CALLED | EVERY *CELESTIAL WEAPON"
+    },
+    {
+      "text": "The night sky turned violet.",
+      "caps": "THE NIGHT SKY | TURNED *VIOLET"
+    },
+    {
+      "text": "Out of the dark, they rose, glowing and alive.",
+      "caps": "OUT OF THE DARK | THEY *ROSE | GLOWING AND *ALIVE"
+    },
+    {
+      "text": "The Chakra, the Vajra, the Brahmastra.",
+      "caps": "THE *CHAKRA | THE *VAJRA | THE *BRAHMASTRA"
+    },
+    {
+      "text": "Each one had a face.",
+      "caps": "EACH ONE | HAD A *FACE"
+    },
+    {
+      "text": "They folded their hands. We are yours, Ram.",
+      "caps": "THEY FOLDED *THEIR HANDS | \"WE ARE *YOURS\""
+    },
+    {
+      "text": "Ram promised to use them only in need.",
+      "caps": "*RAM PROMISED | USE THEM *ONLY IN NEED"
+    },
+    {
+      "text": "Then the sage taught him something rarer.",
+      "caps": "THEN THE SAGE TAUGHT | SOMETHING *RARER"
+    },
+    {
+      "text": "How to call a weapon back.",
+      "caps": "HOW TO CALL | A WEAPON *BACK"
+    },
+    {
+      "text": "Anyone can release these. Only a master withdraws them.",
+      "caps": "ANYONE CAN *RELEASE | ONLY A *MASTER | WITHDRAWS"
+    },
+    {
+      "text": "Ram learned it all before dawn.",
+      "caps": "RAM LEARNED *IT ALL | BEFORE *DAWN"
+    },
+    {
+      "text": "They reached the hermitage, Siddhashrama.",
+      "caps": "THEY REACHED | *SIDDHASHRAMA"
+    },
+    {
+      "text": "Six nights of sacrifice began.",
+      "caps": "*SIX NIGHTS | OF SACRIFICE *BEGAN"
+    },
+    {
+      "text": "Demons were coming. Ram stayed awake.",
+      "caps": "*DEMONS WERE COMING | RAM STAYED *AWAKE"
+    },
+    {
+      "text": "On the sixth night, the sky went red. Part seven.",
+      "caps": "ON THE *SIXTH NIGHT | THE SKY WENT *RED | PART *SEVEN"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 61,
+    "tempo": 0.9
+  },
+  "recut": {
+    "drop": [
+      1,
+      3,
+      12,
+      13
+    ],
+    "hook": "THESE WEAPONS | HAD *FACES",
+    "ask": "WHICH WEAPON | WOULD YOU *PICK?",
+    "askLine": 8
+  },
+  "music_style": "sitar"
 }

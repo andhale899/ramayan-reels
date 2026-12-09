@@ -1,146 +1,147 @@
 {
- "title": "Tataka, the Giant Demoness",
- "episode": 5,
- "voice": "am_onyx",
- "speed": 0.95,
- "lead": 0.35,
- "outro": 1.2,
- "gap": 0.25,
- "music": "kaggle",
- "brand": {
-  "name": "RAMAYAN RETOLD",
-  "handle": "@ramayan.retold"
- },
- "pron": {
-  "Ram's": "Raam's",
-  "Ram": "Raam",
-  "Ravan's": "Raavun's",
-  "Ravan": "Raavun",
-  "Lakshman": "Lukshmun",
-  "Vishwamitra": "Vishvaamitra",
-  "Tataka": "Taatakaa",
-  "Yaksha": "Yuksha",
-  "yaksha": "yuksha"
- },
- "sources": [
-  "Valmiki Ramayana, Bala Kanda, sarga 24 (the forest of Tataka; she has the strength of a thousand elephants; Vishwamitra tells her story)",
-  "Bala Kanda, sargas 25-26 (Rama hesitates to strike a woman; Vishwamitra urges him; Tataka hurls stones, vanishes by maya; Rama shoots her by sound with a single arrow; the gods rejoice and Vishwamitra promises the divine weapons)",
-  "Her origin as a yaksha cursed (by Agastya) into a man-eater is told in sarga 24-25; 'glowing arrow' is a popular-retelling flourish, Valmiki says Rama's arrow struck her chest"
- ],
- "lines": [
-  {
-   "text": "She had the strength of a thousand elephants, and Ram did not want to fight her.",
-   "caps": "*THOUSAND ELEPHANTS | RAM DID NOT | WANT TO *FIGHT"
+  "title": "Tataka, the Giant Demoness",
+  "episode": 5,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
   },
-  {
-   "text": "Her name was Tataka, once a beautiful yaksha.",
-   "caps": "HER NAME WAS | *TATAKA | ONCE *BEAUTIFUL"
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Lakshman": "Lukshmun",
+    "Vishwamitra": "Vishvaamitra",
+    "Tataka": "Taatakaa",
+    "Yaksha": "Yuksha",
+    "yaksha": "yuksha"
   },
-  {
-   "text": "Then a sage's curse made her a man-eating giant.",
-   "caps": "A SAGE'S *CURSE | A MAN-EATING *GIANT"
-  },
-  {
-   "text": "Now Ram and Lakshman entered her forest.",
-   "caps": "RAM AND *LAKSHMAN | HER *FOREST"
-  },
-  {
-   "text": "Suddenly, the ground shook.",
-   "caps": "*SUDDENLY | THE GROUND *SHOOK"
-  },
-  {
-   "text": "Vishwamitra said, Ram, she is evil. Strike her.",
-   "caps": "\"SHE IS *EVIL | *STRIKE HER\""
-  },
-  {
-   "text": "But Ram hesitated. She was a woman.",
-   "caps": "BUT RAM *HESITATED | SHE WAS A *WOMAN",
-   "gap": 0.4
-  },
-  {
-   "text": "Tataka roared and hurled huge rocks.",
-   "caps": "TATAKA *ROARED | HUGE *ROCKS"
-  },
-  {
-   "text": "Ram's arrows turned them to dust.",
-   "caps": "ARROWS | TURNED THEM TO *DUST"
-  },
-  {
-   "text": "Then she vanished into the dust.",
-   "caps": "THEN SHE *VANISHED"
-  },
-  {
-   "text": "Ram could not see her, but he could hear her.",
-   "caps": "COULD NOT *SEE HER | BUT COULD *HEAR HER"
-  },
-  {
-   "text": "He shot by sound.",
-   "caps": "HE SHOT BY *SOUND"
-  },
-  {
-   "text": "One glowing arrow flew, and Tataka fell.",
-   "caps": "ONE *GLOWING ARROW | TATAKA *FELL"
-  },
-  {
-   "text": "The curse was over.",
-   "caps": "THE *CURSE | WAS OVER"
-  },
-  {
-   "text": "The gods showered flowers from the sky.",
-   "caps": "THE *GODS | SHOWERED *FLOWERS"
-  },
-  {
-   "text": "Vishwamitra said, take my divine weapons.",
-   "caps": "\"TAKE MY | *DIVINE WEAPONS\""
-  },
-  {
-   "text": "One of them could end the world. Part six.",
-   "caps": "COULD END THE *WORLD | PART *SIX"
-  }
- ],
- "moods": [
-  {
-   "line": 0,
-   "mood": "tense"
-  },
-  {
-   "line": 1,
-   "mood": "calm"
-  },
-  {
-   "line": 4,
-   "mood": "tense"
-  },
-  {
-   "line": 7,
-   "mood": "epic"
-  },
-  {
-   "line": 13,
-   "mood": "calm"
-  },
-  {
-   "line": 15,
-   "mood": "epic"
-  }
- ],
- "chatterbox": {
-  "exaggeration": 0.65,
-  "cfg_weight": 0.3,
-  "temperature": 0.8,
-  "seed": 51,
-  "tempo": 0.9
- },
- "recut": {
-  "drop": [
-   3,
-   9,
-   13,
-   14
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 24 (the forest of Tataka; she has the strength of a thousand elephants; Vishwamitra tells her story)",
+    "Bala Kanda, sargas 25-26 (Rama hesitates to strike a woman; Vishwamitra urges him; Tataka hurls stones, vanishes by maya; Rama shoots her by sound with a single arrow; the gods rejoice and Vishwamitra promises the divine weapons)",
+    "Her origin as a yaksha cursed (by Agastya) into a man-eater is told in sarga 24-25; 'glowing arrow' is a popular-retelling flourish, Valmiki says Rama's arrow struck her chest"
   ],
-  "hook": "STRENGTH OF 1000 | *ELEPHANTS",
-  "ask": "SHOULD RAM | *FIGHT HER?",
-  "askLine": 6,
-  "hookY": 1180
- }
+  "lines": [
+    {
+      "text": "She had the strength of a thousand elephants, and Ram did not want to fight her.",
+      "caps": "*THOUSAND ELEPHANTS | RAM DID NOT | WANT TO *FIGHT"
+    },
+    {
+      "text": "Her name was Tataka, once a beautiful yaksha.",
+      "caps": "HER NAME WAS | *TATAKA | ONCE *BEAUTIFUL"
+    },
+    {
+      "text": "Then a sage's curse made her a man-eating giant.",
+      "caps": "A SAGE'S *CURSE | A MAN-EATING *GIANT"
+    },
+    {
+      "text": "Now Ram and Lakshman entered her forest.",
+      "caps": "RAM AND *LAKSHMAN | HER *FOREST"
+    },
+    {
+      "text": "Suddenly, the ground shook.",
+      "caps": "*SUDDENLY | THE GROUND *SHOOK"
+    },
+    {
+      "text": "Vishwamitra said, Ram, she is evil. Strike her.",
+      "caps": "\"SHE IS *EVIL | *STRIKE HER\""
+    },
+    {
+      "text": "But Ram hesitated. She was a woman.",
+      "caps": "BUT RAM *HESITATED | SHE WAS A *WOMAN",
+      "gap": 0.4
+    },
+    {
+      "text": "Tataka roared and hurled huge rocks.",
+      "caps": "TATAKA *ROARED | HUGE *ROCKS"
+    },
+    {
+      "text": "Ram's arrows turned them to dust.",
+      "caps": "ARROWS | TURNED THEM TO *DUST"
+    },
+    {
+      "text": "Then she vanished into the dust.",
+      "caps": "THEN SHE *VANISHED"
+    },
+    {
+      "text": "Ram could not see her, but he could hear her.",
+      "caps": "COULD NOT *SEE HER | BUT COULD *HEAR HER"
+    },
+    {
+      "text": "He shot by sound.",
+      "caps": "HE SHOT BY *SOUND"
+    },
+    {
+      "text": "One glowing arrow flew, and Tataka fell.",
+      "caps": "ONE *GLOWING ARROW | TATAKA *FELL"
+    },
+    {
+      "text": "The curse was over.",
+      "caps": "THE *CURSE | WAS OVER"
+    },
+    {
+      "text": "The gods showered flowers from the sky.",
+      "caps": "THE *GODS | SHOWERED *FLOWERS"
+    },
+    {
+      "text": "Vishwamitra said, take my divine weapons.",
+      "caps": "\"TAKE MY | *DIVINE WEAPONS\""
+    },
+    {
+      "text": "One of them could end the world. Part six.",
+      "caps": "COULD END THE *WORLD | PART *SIX"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 51,
+    "tempo": 0.9
+  },
+  "recut": {
+    "drop": [
+      3,
+      9,
+      13,
+      14
+    ],
+    "hook": "STRENGTH OF 1000 | *ELEPHANTS",
+    "ask": "SHOULD RAM | *FIGHT HER?",
+    "askLine": 6,
+    "hookY": 1180
+  },
+  "music_style": "cinematic"
 }

@@ -25,58 +25,58 @@
     {
       "id": "ep05-tataka",
       "slot": "2026-12-09T12:30:00Z",
-      "video": "EP05-tataka-v2.mp4",
+      "video": "EP05-tataka-v3.mp4",
       "ig": "manual",
-      "yt": "2dQfYdAOYCA"
+      "yt_old": "2dQfYdAOYCA"
     },
     {
       "id": "ep06-divine-weapons",
       "slot": "2026-12-10T00:30:00Z",
-      "video": "EP06-divine-weapons-v2.mp4",
+      "video": "EP06-divine-weapons-v3.mp4",
       "ig": "manual",
-      "yt": "sNauZK_kNGc"
+      "yt_old": "sNauZK_kNGc"
     },
     {
       "id": "ep07-maricha-spared",
       "slot": "2026-12-10T12:30:00Z",
-      "video": "EP07-maricha-spared-v2.mp4",
+      "video": "EP07-maricha-spared-v3.mp4",
       "ig": "manual",
-      "yt": "X5sCAXlOhyA"
+      "yt_old": "X5sCAXlOhyA"
     },
     {
       "id": "ep08-ganga-falls",
       "slot": "2026-12-11T00:30:00Z",
-      "video": "EP08-ganga-falls-v2.mp4",
+      "video": "EP08-ganga-falls-v3.mp4",
       "ig": "manual",
-      "yt": "QzMy1bY4BDo"
+      "yt_old": "QzMy1bY4BDo"
     },
     {
       "id": "ep09-ahalya",
       "slot": "2026-12-11T12:30:00Z",
-      "video": "EP09-ahalya-v2.mp4",
+      "video": "EP09-ahalya-v3.mp4",
       "ig": "manual",
-      "yt": "HbBixnf8NYU"
+      "yt_old": "HbBixnf8NYU"
     },
     {
       "id": "ep10-shiva-bow",
       "slot": "2026-12-12T00:30:00Z",
-      "video": "EP10-shiva-bow-v2.mp4",
+      "video": "EP10-shiva-bow-v3.mp4",
       "ig": "manual",
-      "yt": "GtmPcm-f0oc"
+      "yt_old": "GtmPcm-f0oc"
     },
     {
       "id": "ep11-bow-breaks",
       "slot": "2026-12-12T12:30:00Z",
-      "video": "EP11-bow-breaks-v2.mp4",
+      "video": "EP11-bow-breaks-v3.mp4",
       "ig": "manual",
-      "yt": "40QD7yyjH-k"
+      "yt_old": "40QD7yyjH-k"
     },
     {
       "id": "ep12-parashurama",
       "slot": "2026-12-13T00:30:00Z",
-      "video": "EP12-parashurama-v2.mp4",
+      "video": "EP12-parashurama-v3.mp4",
       "ig": "manual",
-      "yt": "vRrM0-96lI8"
+      "yt_old": "vRrM0-96lI8"
     }
   ]
 }

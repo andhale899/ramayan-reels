@@ -26,3 +26,10 @@
    Do not git commit. Only write inside `episodes/<id>/`.
 6. Reply in under 150 words: word count, estimated seconds, CHECK result, and any new place/prop/character the build
    thread should add to the kit (one line each).
+
+## Hook rule (2026-12-09, from stats)
+EP4 broke out on Instagram (496 views in 2 h vs ~120 for EP1-3). Its line 0 is one concrete, surprising payoff, stated
+as a fact: "Two secret words, and these boys never felt hunger or tiredness again." Write line 0 like that: a specific
+object/number/event + an impossible-sounding result, in under 15 words, no setup, no names the viewer must know first.
+EP5-12 already open this way (v2 re-cut). Still one data point: re-check per episode in feedback/FEEDBACK.md.
+

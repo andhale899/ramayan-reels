@@ -14,3 +14,4 @@
 - 2026-12-06: Hindi versions from month 2: same visuals with a Hindi voice, posted on separate Hindi Instagram and YouTube accounts (English channel stays English). See docs/GROWTH_PLAYBOOK.md.
 - 2026-12-07: Music = "devotional" (bansuri, sitar, tanpura, temple bells, tabla; conch/dhol/shehnai for epic beats). Default ACE-Step prompts in kaggle/audio_job.py. Picked over epic-trailer and soft from a 3-way sampler.
 - 2026-12-07: Narrator = Voice 1 (Chatterbox clone of narrator_ref.wav), Indian name spellings, tempo 0.9. No text over faces. Hook in the first line, tension beats, ~50-60 s.
+- 2026-12-09: Music: devotional tune and the "dum-dum" alert sound were irritating. Now 5 styles (bansuri, cinematic, santoor, sitar, piano) rotate, one per episode, chosen by story, to A/B test. Alert/sparkle/tock sound effects off. Log: docs/MUSIC_LOG.md. EP5-12 re-rendered as v3 and swapped in the schedule.

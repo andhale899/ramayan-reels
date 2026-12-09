@@ -223,7 +223,7 @@ def music_score(moods):
         sty = os.environ.get('MUSIC_STYLE') or script.get('music_style')   # e.g. devotional -> data/music_devotional_calm.mp3
         f = P / (f'data/music_{sty}_{md}.mp3' if sty else f'data/music_{md}.mp3')
         if script.get('music') == 'kaggle' and f.exists():
-            a = load_audio(f).mean(1); y = np.zeros(N); y[:min(N, len(a))] = a[:N]; layers[md] = y / (np.abs(y).max() + 1e-9)
+            a = load_audio(f).mean(1); a = np.tile(a, int(np.ceil(N / len(a)))) if len(a) < N else a; y = a[:N].copy()  # loop a short track; layers[md] = y / (np.abs(y).max() + 1e-9)
     LJ = json.loads((P / 'data/lines.json').read_text())['lines']
     starts = [(max(0.0, LJ[m['line']]['start'] - 0.1), m['mood']) for m in moods]
     out = np.zeros(N); xf = int(0.35 * SR)
