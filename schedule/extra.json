@@ -1,0 +1,6 @@
+{
+  "_doc": "Episodes not in schedule/autopost.json, for the dashboard (tools/dashboard.py). Same fields: slot (UTC), video, yt, ig, ig_url.",
+  "episodes": {
+    "ep01-first-poem": { "slot": "2026-12-07T11:30:00Z", "yt": "QXZIy9vuCnA", "ig": "manual", "video": "" }
+  }
+}

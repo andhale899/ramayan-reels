@@ -1,0 +1,4 @@
+{
+  "_doc": "Per-episode stats for the dashboard. Stats checks update this (keys: ig_views, yt_views, likes, shares, avg_watch, updated). Example: \"ep05-tataka\": {\"ig_views\": 120, \"yt_views\": 300, \"likes\": 4, \"updated\": \"2026-12-10\"}",
+  "episodes": {}
+}
