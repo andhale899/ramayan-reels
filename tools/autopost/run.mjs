@@ -5,7 +5,7 @@
 // Videos are committed in the repo under videos/ (the GitHub API blocks release uploads for agents).
 import fs from 'node:fs';
 import { load, save, parsePost } from './lib.mjs';
-import { ytUpload } from './youtube.mjs';
+import { ytUpload, ytThumb } from './youtube.mjs';
 import { igPublish } from './instagram.mjs';
 const [cmd, arg] = process.argv.slice(2);
 if (cmd === 'test-yt') { console.log('YT id', await ytUpload({ file: arg, title: 'Auto-upload test (private)', description: 'test', privacy: 'private' })); process.exit(0); }
@@ -23,6 +23,12 @@ function nextPacificMidnight() {
   return new Date(now + 8 * 3600e3);
 }
 s.episodes.sort((a, b) => Date.parse(a.slot) - Date.parse(b.slot));
+// Covers for videos not in the queue (EP1 was uploaded by hand): s.extraThumbs = { "EP01": "<yt id>" } -> set once, then marked done.
+for (const [ep, id] of Object.entries(s.extraThumbs || {})) {
+  const f = `thumbs/${ep}.jpg`; if (ytStop || !fs.existsSync(f) || (s.extraThumbsDone || {})[ep]) continue;
+  try { await ytThumb(id, f); console.log(ep, 'YT thumbnail set'); } catch (x) { console.error(ep, 'YT thumb', x.message); }
+  (s.extraThumbsDone ||= {})[ep] = true;
+}
 for (const e of s.episodes) {
   const slot = Date.parse(e.slot); const file = `videos/${e.video}`;
   if (!fs.existsSync(file)) continue;            // video not attached to the release yet
@@ -30,6 +36,11 @@ for (const e of s.episodes) {
   // YouTube: upload in slot order (private + publishAt = slot); stop for the day when the API quota runs out
   if (!e.yt && !ytStop && ytUploads < 6 && slot > now + 20 * 60e3) {
     try { e.yt = await ytUpload({ file, title: post.ytTitle, description: post.ytDescription, publishAt: new Date(slot).toISOString() }); console.log(e.id, 'YT scheduled', e.yt); ytUploads++; } catch (x) { console.error(e.id, 'YT', x.message); if (/quota|uploadLimitExceeded/i.test(x.message)) { ytStop = true; s.ytBlockedUntil = (/uploadLimit/i.test(x.message) ? new Date(now + 6 * 3600e3) : nextPacificMidnight()).toISOString(); console.log('YouTube paused until', s.ytBlockedUntil); } else failed++; }
+  }
+  // YouTube cover: thumbs/EPNN.jpg (2026-12-09, cover style B). One try per video; errors are recorded, not retried.
+  const thumb = `thumbs/${e.video.slice(0, 4)}.jpg`;
+  if (e.yt && !e.thumb && !e.thumbErr && !ytStop && fs.existsSync(thumb)) {
+    try { e.thumb = await ytThumb(e.yt, thumb); console.log(e.id, 'YT thumbnail set'); } catch (x) { e.thumbErr = x.message.slice(0, 200); console.error(e.id, 'YT thumb', x.message); }
   }
   // Instagram: publish when the slot arrives (up to 6 h late, otherwise leave for a human)
   if (!e.ig && now >= slot && now - slot < 6 * 3600e3) {
