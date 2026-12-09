@@ -42,3 +42,10 @@ until he says otherwise.
 ## Risk note
 This is a normal logged-in browser session doing what a person does (pick a file, click Share),
 at a human pace (2 posts/day). No private API, no scraping. Keep it at that pace.
+
+## Lessons (2026-12-09)
+- The message listener in 1-ig-listen.js must keep video and cover apart: a second postMessage overwrites `__rrFile`. Send the video, attach it, then send the cover.
+- At the Edit step (videos only) there is a hidden cover input `input[type=file][accept*=jpeg]`: set `thumbs/EPNN.jpg` with the same DataTransfer trick, then check the blob size (img/video/style blob URLs) before Next.
+- The schedule date/time spinbuttons (Hours, Minutes, AM PM) ignore synthetic JS keys: click the field with `computer`, then real ArrowUp/ArrowDown presses (typing digits fails). The date calendar buttons accept JS clicks. Verify with aria-valuenow.
+- Caption: paste a ClipboardEvent with DataTransfer into the textbox (keeps line breaks). Schedule toggle is the 2nd `[role=switch]`.
+- Scheduled list: https://www.instagram.com/scheduled_content/ (weekly view, Next week button).
