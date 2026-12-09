@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 09 Dec 2026, 09:34 AM IST (01:04 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 09 Dec 2026, 09:42 AM IST (01:12 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -9,259 +9,6 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
 - Instagram is posted by hand for EP5, EP6, EP7, EP8, EP9, EP10, EP11, EP12. Check they are in the IG scheduled list.
 
-## Scripts to approve
-
-Full transcripts below (one line = one spoken sentence). Reply in the project chat with OK, or the episode number and what to change. Nothing is voiced or rendered until you approve.
-
-<details open><summary><b>EP13 · Manthara Poisons Kaikeyi</b> (scripted, music: cinematic)</summary>
-
-
-**Hook:** One whisper from this maid cost Ram fourteen years.
-
-> One whisper from this maid cost Ram fourteen years.
-> It began with good news.
-> Ram will be crowned tomorrow!
-> Every lamp lit. Every flag raised.
-> From a rooftop, old Manthara watched.
-> She ran to Queen Kaikeyi.
-> Kaikeyi, delighted, gave her a necklace.
-> Manthara threw it down.
-> Fool! Your son Bharat will be a servant.
-> And you will serve Kausalya.
-> Kaikeyi's smile died.
-> Joy turned to shadow.
-> She tore off her jewels, and lay on the floor.
-> By night, the king would pay. Part fourteen.
-
-</details>
-<details open><summary><b>EP14 · Kaikeyi Asks for Two Boons</b> (scripted, music: sitar)</summary>
-
-
-**Hook:** She once saved the king's life. Tonight, she named her price.
-
-> She once saved the king's life. Tonight, she named her price.
-> Dasharatha found her on the floor.
-> Ask, and it is done.
-> Swear it, she said. Swear by Ram.
-> He swore.
-> Remember the demon war?
-> I drove your chariot. I saved your life.
-> Two boons. I want them now.
-> First, crown Bharat.
-> Second, send Ram to the forest for fourteen years.
-> The king fell senseless.
-> He lay silent all night.
-> At dawn, Ram was summoned,
-> and he had no idea why. Part fifteen.
-
-</details>
-<details open><summary><b>EP15 · Ram Accepts Exile</b> (scripted, music: bansuri)</summary>
-
-
-**Hook:** He lost a kingdom in one sentence, and he smiled.
-
-> He lost a kingdom in one sentence, and he smiled.
-> Sumantra brought Ram to the king.
-> The king could only whisper, Ram.
-> Kaikeyi spoke for him.
-> Bharat is king. You go to the forest.
-> Fourteen years.
-> No anger. Not even a frown.
-> He set his crown aside.
-> I will go today, Mother.
-> He bowed to both.
-> Send this to someone who stays calm.
-> Lakshman heard, and grabbed his bow.
-> Lakshman swore to fight the whole palace. Part sixteen.
-
-</details>
-<details open><summary><b>EP16 · Lakshman's Rage</b> (scripted, music: cinematic)</summary>
-
-
-**Hook:** Lakshman was ready to fight his own father.
-
-> Lakshman was ready to fight his own father.
-> Ram had just lost the throne.
-> Kausalya heard, and fell.
-> Lakshman's eyes burned red.
-> The king is fooled! I will fight!
-> He gripped his bow.
-> Ram raised one hand. Wait.
-> Not Kaikeyi's fault. It is fate, and father's word.
-> Lakshman's anger cooled.
-> Kausalya begged Ram to stay.
-> A promise is a promise, Mother.
-> She wiped her tears, and blessed him.
-> Go safely, my son.
-> Ram went to say goodbye to Sita,
-> but her answer stunned him. Part seventeen.
-
-</details>
-<details open><summary><b>EP17 · Sita Chooses the Forest</b> (scripted, music: piano)</summary>
-
-
-**Hook:** Ram said stay. Sita said no, and chose the forest.
-
-> Ram said stay. Sita said no, and chose the forest.
-> Ram found Sita. Stay here, he said.
-> Serve my mother. The forest is hard.
-> Sita's eyes flashed.
-> A wife's place is beside her husband.
-> With you, a forest beats a palace.
-> Ram still said no.
-> So she walked ahead of him.
-> Lakshman begged to come too.
-> I will serve you both.
-> Ram agreed.
-> Send this to someone who'd follow you anywhere.
-> They gave away everything they owned,
-> and a poor old man threw his stick. Part eighteen.
-
-</details>
-<details open><summary><b>EP18 · Bark Clothes</b> (scripted, music: santoor)</summary>
-
-
-**Hook:** One throw of a stick won this poor man a herd of cows.
-
-> One throw of a stick won this poor man a herd of cows.
-> Ram gave away everything.
-> Old Trijata came with his staff.
-> Throw it far, said Ram.
-> He spun it hard.
-> It flew across the Sarayu.
-> Every cow up to where it fell was his.
-> Then Kaikeyi handed them bark clothes.
-> Rough bark, in place of silk.
-> Ram and Lakshman wore them at once.
-> Sita had never worn bark.
-> The whole court gasped.
-> Then the chariot rolled out,
-> and the whole city ran after it. Part nineteen.
-
-</details>
-<details open><summary><b>EP19 · The City That Ran After One Chariot</b> (scripted, music: cinematic)</summary>
-
-
-**Hook:** An entire city ran behind one chariot.
-
-> An entire city ran behind one chariot.
-> Ram left for the forest.
-> Sumantra drove hard.
-> King Dasharatha ran in the dust.
-> Kausalya ran too, calling Ram's name.
-> Ram could not bear it.
-> Faster, he told Sumantra.
-> The people would not turn back.
-> Thousands followed to the Tamasa river.
-> That night, they fell asleep.
-> Ram whispered, Now. Before they wake.
-> The chariot slipped into the dark.
-> Sumantra hid the tracks.
-> At dawn, an empty road.
-> At the Ganga, a hunter king waited. Friend or enemy? Part twenty.
-
-</details>
-<details open><summary><b>EP20 · A Hunter King Offers Ram His Kingdom</b> (scripted, music: bansuri)</summary>
-
-
-**Hook:** A hunter king offered Ram his whole kingdom.
-
-> A hunter king offered Ram his whole kingdom.
-> Guha, king of the Nishadas.
-> He brought food and honey.
-> Thank you, friend. Only forest food.
-> Ram slept on bare grass.
-> Lakshman sat awake, bow in hand.
-> Guha asked, why not sleep?
-> My brother sleeps on the ground.
-> Guha wept for them both.
-> At dawn, they matted their hair.
-> A boat took them across the Ganga.
-> Send this to someone who'd stay awake for you.
-> Sumantra turned home, chariot empty.
-> Now he must tell the king. Part twenty-one.
-
-</details>
-<details open><summary><b>EP21 · Crossing the Yamuna on a Raft</b> (scripted, music: santoor)</summary>
-
-
-**Hook:** They crossed a river on a raft they built themselves.
-
-> They crossed a river on a raft they built themselves.
-> At two rivers, sage Bharadvaja blessed them.
-> Go to peaceful Chitrakoot, he said.
-> The Yamuna was wide. No boat.
-> Lakshman cut bamboo. Ram tied the logs.
-> Sita prayed: bring us safely across.
-> The current pulled hard.
-> The far bank came near.
-> At Chitrakoot, peacocks danced.
-> Lakshman built a hut of leaves.
-> For once, peace.
-> But in Ayodhya, the king could not sleep.
-> He called Kausalya close, to confess a sin. Part twenty-two.
-
-</details>
-<details open><summary><b>EP22 · Dasharatha's Curse</b> (scripted, music: piano)</summary>
-
-
-**Hook:** He shot at a sound in the dark, and it was a boy.
-
-> He shot at a sound in the dark, and it was a boy.
-> Dying, Dasharatha finally confessed.
-> Years ago, he hunted by night.
-> A gurgle came from the river.
-> He thought: an elephant. He shot.
-> Then came a human cry.
-> A hermit boy, filling a water pot.
-> His blind parents waited, thirsty.
-> He carried water to them.
-> The father wept, then cursed him.
-> You too will die grieving for your son.
-> Now it had come true.
-> That night, he said Ram's name one last time. Part twenty-three.
-
-</details>
-<details open><summary><b>EP23 · Bharat Returns</b> (scripted, music: sitar)</summary>
-
-
-**Hook:** He came home to be king, and he cursed his own mother.
-
-> He came home to be king, and he cursed his own mother.
-> The king was dead. Nobody told Bharat.
-> Riders raced to Kekaya to fetch him.
-> Bharat had terrible dreams.
-> He rode home. The city was silent.
-> No lamps. No music. No Ram.
-> Kaikeyi smiled and told him everything.
-> Father is gone. Ram is exiled. The throne is yours.
-> You killed my father!
-> This crown is cursed!
-> Send this to someone who'd give up a throne.
-> Bharat refused the crown.
-> Bharat set out to bring Ram back. Part twenty-four.
-
-</details>
-<details open><summary><b>EP24 · The Army at Chitrakoot</b> (scripted, music: cinematic)</summary>
-
-
-**Hook:** Lakshman saw his brother's army and reached for his bow.
-
-> Lakshman saw his brother's army and reached for his bow.
-> Dust rose over Chitrakoot.
-> From a treetop, he saw a huge army.
-> That Kovidara flag was Ayodhya's.
-> Bharat comes to kill us!
-> Brother, get ready to fight!
-> Ram stayed calm. Bharat is not like that.
-> Lakshman lowered his bow.
-> Bharat had left the throne empty, and brought the city.
-> Even Guha feared war, until Bharat's tears.
-> Bharat ran ahead of everyone.
-> He fell at Ram's feet.
-> Bharat begged for one thing. Part twenty-five.
-
-</details>
 ## Episodes
 
 | # | script | status | music | slot (IST / Buenos Aires) | links | video | stats (views / likes / shares / avg watch) |
@@ -278,18 +25,18 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/LlDsxQkgvL4) · IG by hand | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | - |
 | 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/NCXE-JN9nQ0) · IG by hand | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | - |
 | 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/dr5d4R2zuVQ) · IG by hand | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | - |
-| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | cinematic | - | - · - | - | - |
-| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | sitar | - | - · - | - | - |
-| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | bansuri | - | - · - | - | - |
-| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | cinematic | - | - · - | - | - |
-| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | piano | - | - · - | - | - |
-| 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | santoor | - | - · - | - | - |
-| 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | cinematic | - | - · - | - | - |
-| 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | bansuri | - | - · - | - | - |
-| 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot/script.json) · [post](../episodes/ep21-chitrakoot/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | santoor | - | - · - | - | - |
-| 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | piano | - | - · - | - | - |
-| 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | sitar | - | - · - | - | - |
-| 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted ⏳ needs your OK | cinematic | - | - · - | - | - |
+| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
+| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
+| 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
+| 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot/script.json) · [post](../episodes/ep21-chitrakoot/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
+| 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
 
 ## Calendar (next posts)
 
@@ -590,5 +337,254 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > He bowed, and left for Mahendra mountain.
 > Years later, Dasharatha decided to crown Ram,
 > but one maid in the palace was not smiling. Part thirteen.
+
+</details>
+<details><summary><b>EP13 · Manthara Poisons Kaikeyi</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** One whisper from this maid cost Ram fourteen years.
+
+> One whisper from this maid cost Ram fourteen years.
+> It began with good news.
+> Ram will be crowned tomorrow!
+> Every lamp lit. Every flag raised.
+> From a rooftop, old Manthara watched.
+> She ran to Queen Kaikeyi.
+> Kaikeyi, delighted, gave her a necklace.
+> Manthara threw it down.
+> Fool! Your son Bharat will be a servant.
+> And you will serve Kausalya.
+> Kaikeyi's smile died.
+> Joy turned to shadow.
+> She tore off her jewels, and lay on the floor.
+> By night, the king would pay. Part fourteen.
+
+</details>
+<details><summary><b>EP14 · Kaikeyi Asks for Two Boons</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** She once saved the king's life. Tonight, she named her price.
+
+> She once saved the king's life. Tonight, she named her price.
+> Dasharatha found her on the floor.
+> Ask, and it is done.
+> Swear it, she said. Swear by Ram.
+> He swore.
+> Remember the demon war?
+> I drove your chariot. I saved your life.
+> Two boons. I want them now.
+> First, crown Bharat.
+> Second, send Ram to the forest for fourteen years.
+> The king fell senseless.
+> He lay silent all night.
+> At dawn, Ram was summoned,
+> and he had no idea why. Part fifteen.
+
+</details>
+<details><summary><b>EP15 · Ram Accepts Exile</b> (scripted, music: bansuri)</summary>
+
+
+**Hook:** He lost a kingdom in one sentence, and he smiled.
+
+> He lost a kingdom in one sentence, and he smiled.
+> Sumantra brought Ram to the king.
+> The king could only whisper, Ram.
+> Kaikeyi spoke for him.
+> Bharat is king. You go to the forest.
+> Fourteen years.
+> No anger. Not even a frown.
+> He set his crown aside.
+> I will go today, Mother.
+> He bowed to both.
+> Send this to someone who stays calm.
+> Lakshman heard, and grabbed his bow.
+> Lakshman swore to fight the whole palace. Part sixteen.
+
+</details>
+<details><summary><b>EP16 · Lakshman's Rage</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** Lakshman was ready to fight his own father.
+
+> Lakshman was ready to fight his own father.
+> Ram had just lost the throne.
+> Kausalya heard, and fell.
+> Lakshman's eyes burned red.
+> The king is fooled! I will fight!
+> He gripped his bow.
+> Ram raised one hand. Wait.
+> Not Kaikeyi's fault. It is fate, and father's word.
+> Lakshman's anger cooled.
+> Kausalya begged Ram to stay.
+> A promise is a promise, Mother.
+> She wiped her tears, and blessed him.
+> Go safely, my son.
+> Ram went to say goodbye to Sita,
+> but her answer stunned him. Part seventeen.
+
+</details>
+<details><summary><b>EP17 · Sita Chooses the Forest</b> (scripted, music: piano)</summary>
+
+
+**Hook:** Ram said stay. Sita said no, and chose the forest.
+
+> Ram said stay. Sita said no, and chose the forest.
+> Ram found Sita. Stay here, he said.
+> Serve my mother. The forest is hard.
+> Sita's eyes flashed.
+> A wife's place is beside her husband.
+> With you, a forest beats a palace.
+> Ram still said no.
+> So she walked ahead of him.
+> Lakshman begged to come too.
+> I will serve you both.
+> Ram agreed.
+> Send this to someone who'd follow you anywhere.
+> They gave away everything they owned,
+> and a poor old man threw his stick. Part eighteen.
+
+</details>
+<details><summary><b>EP18 · Bark Clothes</b> (scripted, music: santoor)</summary>
+
+
+**Hook:** One throw of a stick won this poor man a herd of cows.
+
+> One throw of a stick won this poor man a herd of cows.
+> Ram gave away everything.
+> Old Trijata came with his staff.
+> Throw it far, said Ram.
+> He spun it hard.
+> It flew across the Sarayu.
+> Every cow up to where it fell was his.
+> Then Kaikeyi handed them bark clothes.
+> Rough bark, in place of silk.
+> Ram and Lakshman wore them at once.
+> Sita had never worn bark.
+> The whole court gasped.
+> Then the chariot rolled out,
+> and the whole city ran after it. Part nineteen.
+
+</details>
+<details><summary><b>EP19 · The City That Ran After One Chariot</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** An entire city ran behind one chariot.
+
+> An entire city ran behind one chariot.
+> Ram left for the forest.
+> Sumantra drove hard.
+> King Dasharatha ran in the dust.
+> Kausalya ran too, calling Ram's name.
+> Ram could not bear it.
+> Faster, he told Sumantra.
+> The people would not turn back.
+> Thousands followed to the Tamasa river.
+> That night, they fell asleep.
+> Ram whispered, Now. Before they wake.
+> The chariot slipped into the dark.
+> Sumantra hid the tracks.
+> At dawn, an empty road.
+> At the Ganga, a hunter king waited. Friend or enemy? Part twenty.
+
+</details>
+<details><summary><b>EP20 · A Hunter King Offers Ram His Kingdom</b> (scripted, music: bansuri)</summary>
+
+
+**Hook:** A hunter king offered Ram his whole kingdom.
+
+> A hunter king offered Ram his whole kingdom.
+> Guha, king of the Nishadas.
+> He brought food and honey.
+> Thank you, friend. Only forest food.
+> Ram slept on bare grass.
+> Lakshman sat awake, bow in hand.
+> Guha asked, why not sleep?
+> My brother sleeps on the ground.
+> Guha wept for them both.
+> At dawn, they matted their hair.
+> A boat took them across the Ganga.
+> Send this to someone who'd stay awake for you.
+> Sumantra turned home, chariot empty.
+> Now he must tell the king. Part twenty-one.
+
+</details>
+<details><summary><b>EP21 · Crossing the Yamuna on a Raft</b> (scripted, music: santoor)</summary>
+
+
+**Hook:** They crossed a river on a raft they built themselves.
+
+> They crossed a river on a raft they built themselves.
+> At two rivers, sage Bharadvaja blessed them.
+> Go to peaceful Chitrakoot, he said.
+> The Yamuna was wide. No boat.
+> Lakshman cut bamboo. Ram tied the logs.
+> Sita prayed: bring us safely across.
+> The current pulled hard.
+> The far bank came near.
+> At Chitrakoot, peacocks danced.
+> Lakshman built a hut of leaves.
+> For once, peace.
+> But in Ayodhya, the king could not sleep.
+> He called Kausalya close, to confess a sin. Part twenty-two.
+
+</details>
+<details><summary><b>EP22 · Dasharatha's Curse</b> (scripted, music: piano)</summary>
+
+
+**Hook:** He shot at a sound in the dark, and it was a boy.
+
+> He shot at a sound in the dark, and it was a boy.
+> Dying, Dasharatha finally confessed.
+> Years ago, he hunted by night.
+> A gurgle came from the river.
+> He thought: an elephant. He shot.
+> Then came a human cry.
+> A hermit boy, filling a water pot.
+> His blind parents waited, thirsty.
+> He carried water to them.
+> The father wept, then cursed him.
+> You too will die grieving for your son.
+> Now it had come true.
+> That night, he said Ram's name one last time. Part twenty-three.
+
+</details>
+<details><summary><b>EP23 · Bharat Returns</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** He came home to be king, and he cursed his own mother.
+
+> He came home to be king, and he cursed his own mother.
+> The king was dead. Nobody told Bharat.
+> Riders raced to Kekaya to fetch him.
+> Bharat had terrible dreams.
+> He rode home. The city was silent.
+> No lamps. No music. No Ram.
+> Kaikeyi smiled and told him everything.
+> Father is gone. Ram is exiled. The throne is yours.
+> You killed my father!
+> This crown is cursed!
+> Send this to someone who'd give up a throne.
+> Bharat refused the crown.
+> Bharat set out to bring Ram back. Part twenty-four.
+
+</details>
+<details><summary><b>EP24 · The Army at Chitrakoot</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** Lakshman saw his brother's army and reached for his bow.
+
+> Lakshman saw his brother's army and reached for his bow.
+> Dust rose over Chitrakoot.
+> From a treetop, he saw a huge army.
+> That Kovidara flag was Ayodhya's.
+> Bharat comes to kill us!
+> Brother, get ready to fight!
+> Ram stayed calm. Bharat is not like that.
+> Lakshman lowered his bow.
+> Bharat had left the throne empty, and brought the city.
+> Even Guha feared war, until Bharat's tears.
+> Bharat ran ahead of everyone.
+> He fell at Ram's feet.
+> Bharat begged for one thing. Part twenty-five.
 
 </details>
