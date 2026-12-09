@@ -16,6 +16,7 @@ Owner: Pankaj. He wants low token use, questions asked as short multiple-choice 
 |---|---|---|
 | write the episode | `episodes/<id>/script.json` (narration lines, caption chunks, pron map, music moods) + `shots.js` (one shot per cut) | by hand / agent |
 | voice + word timing + music (best quality) | Kaggle free GPU via GitHub Action `kaggle-audio` (Chatterbox voice cloned from `assets/voice/narrator_ref.wav`, Whisper timing, ACE-Step mood tracks) | Actions tab → kaggle-audio → episode id. Results are committed to `episodes/<id>/data/` |
+| auto-fallback | If Kaggle's GPU queue stays stuck ~100 min, `kaggle-audio` now starts `cpu-voice` for that episode by itself and ends green (warning, no failure email). `dashboard` retries its push up to 5 times when other Actions push to main at the same moment. | nothing to do |
 | voice (quick local fallback) | Kokoro on CPU | `python tools/voice.py episodes/<id> && python tools/words.py episodes/<id>` |
 | check + sound cues | headless Chrome | `EP=<id> node tools/capture.mjs check` then `EP=<id> node tools/capture.mjs cues` |
 | mix | numpy | `python tools/mix.py episodes/<id>` (music "kaggle" = ACE-Step tracks crossfaded by `moods`; "score" = built-in synth) |
