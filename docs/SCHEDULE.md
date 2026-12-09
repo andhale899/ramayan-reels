@@ -23,3 +23,19 @@ Upload files live in C:\Users\andha\Videos\ramayan-reels\upload\ (Pankaj picks t
 | 12 | ep12-parashurama | Sun Dec 13, 06:00 AM IST | Sat Dec 12, 09:30 PM | IG v2 re-cut scheduled; YT v2 upload pending |
 
 Re-cut v2 (2026-12-07): EP2-12 openings re-cut (tools/recut.py, `recut` in script.json; render with tools/recut_render.sh). Upload copies: upload\EPNN-name-v2.mp4. All old IG posts deleted; IG calendar has exactly one v2 post per episode (verified 2026-12-07).
+
+## 2026-12-09 change: 3 a day (Pankaj), new music, punchier questions
+Slots now 7 AM, 1 PM, 8 PM IST = 01:30Z, 07:30Z, 14:30Z = 10:30 PM (prev day), 4:30 AM, 11:30 AM Buenos Aires. Strict episode order.
+EP5-12 use the v3 files (videos/EPNN-*-v3.mp4, music style per docs/MUSIC_LOG.md). Old IG posts deleted by Pankaj; old YT versions set Private.
+
+| # | episode | slot (IST) | UTC |
+|---|---|---|---|
+| 5 | ep05-tataka | Wed Dec 09, 1 PM | 07:30Z |
+| 6 | ep06-divine-weapons | Wed Dec 09, 8 PM | 14:30Z |
+| 7 | ep07-maricha-spared | Thu Dec 10, 7 AM | 01:30Z |
+| 8 | ep08-ganga-falls | Thu Dec 10, 1 PM | 07:30Z |
+| 9 | ep09-ahalya | Thu Dec 10, 8 PM | 14:30Z |
+| 10 | ep10-shiva-bow | Fri Dec 11, 7 AM | 01:30Z |
+| 11 | ep11-bow-breaks | Fri Dec 11, 1 PM | 07:30Z |
+| 12 | ep12-parashurama | Fri Dec 11, 8 PM | 14:30Z |
+Note: YT EP5-10 were uploaded before the question rewrite, so their end question is the older wording.

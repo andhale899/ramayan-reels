@@ -136,7 +136,7 @@
       14
     ],
     "hook": "5000 MEN | FOR *ONE BOW",
-    "ask": "CAN RAM | *STRING IT?",
+    "ask": "COULD YOU | *LIFT IT?",
     "askLine": 15
   },
   "music_style": "bansuri"

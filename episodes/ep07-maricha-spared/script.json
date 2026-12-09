@@ -145,7 +145,7 @@
       13
     ],
     "hook": "HE *SPARED | THIS DEMON",
-    "ask": "WAS MERCY | A *MISTAKE?",
+    "ask": "MERCY | OR *MISTAKE?",
     "askLine": 10
   },
   "music_style": "bansuri"
