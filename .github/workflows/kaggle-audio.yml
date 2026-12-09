@@ -10,6 +10,7 @@ on:
       download_only: { description: 'skip the run, just fetch the last outputs (1/0)', default: '0' }
 permissions:
   contents: write
+  actions: write
 # one Kaggle GPU job at a time (Kaggle caps batch GPU sessions at 2; a second push fails)
 concurrency: { group: kaggle-gpu, cancel-in-progress: false }
 
@@ -71,6 +72,8 @@ jobs:
             if grep -qi "error" push.log; then echo "::error::Kaggle refused the push: $(cat push.log)"; exit 1; fi
           fi
       - name: Wait for the kernel (watchdog re-pushes if stuck queued)
+        id: wait
+        env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           # Kaggle sometimes leaves a new version on "Starting..." (API status QUEUED) forever.
           # Watchdog: if it stays queued for 5 min, push a fresh version (up to 3 retries).
@@ -81,7 +84,7 @@ jobs:
             case "$S" in *COMPLETE*|*complete*) exit 0;; *ERROR*|*error*) exit 0;; *CANCEL*) echo "::error::kernel was cancelled"; exit 1;; esac
             case "$S" in *QUEUED*|*queued*) Q=$((Q+1));; *) Q=0;; esac
             if [ "$Q" -ge 10 ] && [ "${{ inputs.download_only }}" != "1" ]; then
-              if [ "$RETRY" -ge 3 ]; then echo "still queued after 3 re-pushes"; exit 1; fi
+              if [ "$RETRY" -ge 3 ]; then echo "still queued after 3 re-pushes"; break; fi
               Q=0; echo "watchdog: queued 5 min, trying a re-push"
               kaggle kernels push -p build/kernel 2>&1 | tee push.log
               # GPU cap reached: the queued version just waits for a free slot, so keep waiting instead of failing.
@@ -91,8 +94,12 @@ jobs:
             fi
             sleep 30
           done
+          # Kaggle's GPU queue is stuck: hand the episode to the CPU fallback instead of failing (no failure email).
+          echo "::warning::Kaggle GPU still queued after 100 min; starting cpu-voice for ${{ matrix.episode }}"
+          gh workflow run cpu-voice.yml -f episode="${{ matrix.episode }}" && echo "skip=1" >> "$GITHUB_OUTPUT" && exit 0
           echo "timed out"; exit 1
       - name: Download outputs and commit
+        if: steps.wait.outputs.skip != '1'
         run: |
           mkdir -p kout && kaggle kernels output "${{ steps.push.outputs.ref }}" -p kout || true
           echo '----- kaggle log -----'; cat kout/out/log.txt 2>/dev/null | tail -150; echo '----------------------'
