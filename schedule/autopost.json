@@ -1,5 +1,5 @@
 {
-  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = old value (scheduled by hand); ig 'scheduled' = scheduled in IG's web scheduler via the Chrome JS method (tools/ig-web), seen in instagram.com/scheduled_content. The Action skips both. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only). 2026-12-09 WRONG CHANNEL: every API upload before this date went to the HINDI channel (token picked it). Those ids are kept in ytHindi; yt was cleared so the English channel gets them again (missed slots go public at once, in order). ytHold/ytBadToken = wrong-channel guard. 2026-12-09 22:20Z: YouTube paused (ytBlockedUntil) because EP2-24 are being uploaded BY HAND in Studio to the English channel; their ids get filled into yt, then the pause is lifted.",
+  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = old value (scheduled by hand); ig 'scheduled' = scheduled in IG's web scheduler via the Chrome JS method (tools/ig-web), seen in instagram.com/scheduled_content. The Action skips both. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only). 2026-12-09 WRONG CHANNEL: every API upload before this date went to the HINDI channel (token picked it). Those ids are kept in ytHindi; yt was cleared so the English channel gets them again (missed slots go public at once, in order). ytHold/ytBadToken = wrong-channel guard. 2026-12-09: EP2-24 uploaded BY HAND in Studio to the English channel (ytBy). EP2-6 went public late on Dec 9 (ytLate); EP7-24 scheduled at their slots.",
   "episodes": [
     {
       "id": "ep02-ravan-boon",
@@ -8,7 +8,10 @@
       "ig": "manual",
       "ytHindi": [
         "68PZj3HP8LM"
-      ]
+      ],
+      "yt": "l_d0cbe7soA",
+      "ytBy": "studio-hand",
+      "ytLate": true
     },
     {
       "id": "ep03-four-princes",
@@ -17,7 +20,10 @@
       "ig": "manual",
       "ytHindi": [
         "SeHnnyfyNP0"
-      ]
+      ],
+      "yt": "TtgL7eW34h4",
+      "ytBy": "studio-hand",
+      "ytLate": true
     },
     {
       "id": "ep04-two-mantras",
@@ -26,7 +32,10 @@
       "ig": "manual",
       "ytHindi": [
         "wZJQSisnxBE"
-      ]
+      ],
+      "yt": "BF2Zu65byIs",
+      "ytBy": "studio-hand",
+      "ytLate": true
     },
     {
       "id": "ep05-tataka",
@@ -36,7 +45,10 @@
       "ytHindi": [
         "2dQfYdAOYCA",
         "5qvWe_BBbc0"
-      ]
+      ],
+      "yt": "TRUViF_pb44",
+      "ytBy": "studio-hand",
+      "ytLate": true
     },
     {
       "id": "ep06-divine-weapons",
@@ -46,7 +58,10 @@
       "ytHindi": [
         "sNauZK_kNGc",
         "30VNXI0bssQ"
-      ]
+      ],
+      "yt": "YuJTROprljI",
+      "ytBy": "studio-hand",
+      "ytLate": true
     },
     {
       "id": "ep07-maricha-spared",
@@ -56,7 +71,9 @@
       "ytHindi": [
         "X5sCAXlOhyA",
         "4CELCB9sf8w"
-      ]
+      ],
+      "yt": "eThBwVS0D64",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep08-ganga-falls",
@@ -66,7 +83,9 @@
       "ytHindi": [
         "QzMy1bY4BDo",
         "7sGQcl1rHK8"
-      ]
+      ],
+      "yt": "mhqH-wWXly0",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep09-ahalya",
@@ -76,7 +95,9 @@
       "ytHindi": [
         "HbBixnf8NYU",
         "x6JlPh6-l4Q"
-      ]
+      ],
+      "yt": "1mN3jBQMN-4",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep10-shiva-bow",
@@ -86,7 +107,9 @@
       "ytHindi": [
         "GtmPcm-f0oc",
         "LlDsxQkgvL4"
-      ]
+      ],
+      "yt": "EiQSjSCU5z8",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep11-bow-breaks",
@@ -96,7 +119,9 @@
       "ytHindi": [
         "40QD7yyjH-k",
         "NCXE-JN9nQ0"
-      ]
+      ],
+      "yt": "2JcrztS8y3c",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep12-parashurama",
@@ -106,85 +131,110 @@
       "ytHindi": [
         "vRrM0-96lI8",
         "dr5d4R2zuVQ"
-      ]
+      ],
+      "yt": "hYO2YTR4WLs",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep13-manthara",
       "slot": "2026-12-12T01:30:00Z",
       "video": "EP13-manthara.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "wnZ3Mm32CME",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep14-two-boons",
       "slot": "2026-12-12T07:30:00Z",
       "video": "EP14-two-boons.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "isCNDM7Cn_A",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep15-ram-smiles",
       "slot": "2026-12-12T14:30:00Z",
       "video": "EP15-ram-smiles.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "ZfAJS7svIsE",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep16-lakshman-rage",
       "slot": "2026-12-13T01:30:00Z",
       "video": "EP16-lakshman-rage.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "o2cPyLnsQ3Q",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep17-sita-chooses",
       "slot": "2026-12-13T07:30:00Z",
       "video": "EP17-sita-chooses.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "KTzZ4PZJXc8",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep18-bark-clothes",
       "slot": "2026-12-13T14:30:00Z",
       "video": "EP18-bark-clothes.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "aAK4n2n-uro",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep19-city-follows",
       "slot": "2026-12-14T01:30:00Z",
       "video": "EP19-city-follows.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "KnvfiqRvuOI",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep20-guha",
       "slot": "2026-12-14T07:30:00Z",
       "video": "EP20-guha.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "FdrEjBin9mE",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep21-chitrakoot",
       "slot": "2026-12-14T14:30:00Z",
       "video": "EP21-chitrakoot.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "F110dcbeu_Q",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep22-dasharatha-curse",
       "slot": "2026-12-15T01:30:00Z",
       "video": "EP22-dasharatha-curse.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "om97mkeSAW8",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep23-bharat-returns",
       "slot": "2026-12-15T07:30:00Z",
       "video": "EP23-bharat-returns.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "JvHzjWLjGwM",
+      "ytBy": "studio-hand"
     },
     {
       "id": "ep24-army-at-chitrakoot",
       "slot": "2026-12-15T14:30:00Z",
       "video": "EP24-army-at-chitrakoot.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "sr3MGdwPZq0",
+      "ytBy": "studio-hand"
     }
   ],
   "extraThumbs": {
     "EP01": "QXZIy9vuCnA"
   },
   "thumbRetryAt": "2026-12-10T04:05:00Z",
-  "ytBlockedUntil": "2026-12-31T00:00:00Z",
   "ytHindiTest": "CSLU81nWNHs"
 }
