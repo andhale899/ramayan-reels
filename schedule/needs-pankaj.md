@@ -1,0 +1,1 @@
+- YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
