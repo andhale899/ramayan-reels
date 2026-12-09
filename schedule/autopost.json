@@ -1,90 +1,112 @@
 {
-  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = old value (scheduled by hand); ig 'scheduled' = scheduled in IG's web scheduler via the Chrome JS method (tools/ig-web), seen in instagram.com/scheduled_content. The Action skips both. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only).",
+  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = old value (scheduled by hand); ig 'scheduled' = scheduled in IG's web scheduler via the Chrome JS method (tools/ig-web), seen in instagram.com/scheduled_content. The Action skips both. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only). 2026-12-09 WRONG CHANNEL: every API upload before this date went to the HINDI channel (token picked it). Those ids are kept in ytHindi; yt was cleared so the English channel gets them again (missed slots go public at once, in order). ytHold/ytBadToken = wrong-channel guard.",
   "episodes": [
     {
       "id": "ep02-ravan-boon",
       "slot": "2026-12-08T00:30:00Z",
       "video": "EP02-ravan-boon-v2.mp4",
       "ig": "manual",
-      "yt": "68PZj3HP8LM"
+      "ytHindi": [
+        "68PZj3HP8LM"
+      ]
     },
     {
       "id": "ep03-four-princes",
       "slot": "2026-12-08T12:30:00Z",
       "video": "EP03-four-princes-v2.mp4",
       "ig": "manual",
-      "yt": "SeHnnyfyNP0"
+      "ytHindi": [
+        "SeHnnyfyNP0"
+      ]
     },
     {
       "id": "ep04-two-mantras",
       "slot": "2026-12-09T00:30:00Z",
       "video": "EP04-two-mantras-v2.mp4",
       "ig": "manual",
-      "yt": "wZJQSisnxBE"
+      "ytHindi": [
+        "wZJQSisnxBE"
+      ]
     },
     {
       "id": "ep05-tataka",
       "slot": "2026-12-09T07:30:00Z",
       "video": "EP05-tataka-v3.mp4",
       "ig": "manual",
-      "yt_old": "2dQfYdAOYCA",
-      "yt": "5qvWe_BBbc0"
+      "ytHindi": [
+        "2dQfYdAOYCA",
+        "5qvWe_BBbc0"
+      ]
     },
     {
       "id": "ep06-divine-weapons",
       "slot": "2026-12-09T14:30:00Z",
       "video": "EP06-divine-weapons-v3.mp4",
       "ig": "scheduled",
-      "yt_old": "sNauZK_kNGc",
-      "yt": "30VNXI0bssQ"
+      "ytHindi": [
+        "sNauZK_kNGc",
+        "30VNXI0bssQ"
+      ]
     },
     {
       "id": "ep07-maricha-spared",
       "slot": "2026-12-10T01:30:00Z",
       "video": "EP07-maricha-spared-v3.mp4",
       "ig": "scheduled",
-      "yt_old": "X5sCAXlOhyA",
-      "yt": "4CELCB9sf8w"
+      "ytHindi": [
+        "X5sCAXlOhyA",
+        "4CELCB9sf8w"
+      ]
     },
     {
       "id": "ep08-ganga-falls",
       "slot": "2026-12-10T07:30:00Z",
       "video": "EP08-ganga-falls-v3.mp4",
       "ig": "scheduled",
-      "yt_old": "QzMy1bY4BDo",
-      "yt": "7sGQcl1rHK8"
+      "ytHindi": [
+        "QzMy1bY4BDo",
+        "7sGQcl1rHK8"
+      ]
     },
     {
       "id": "ep09-ahalya",
       "slot": "2026-12-10T14:30:00Z",
       "video": "EP09-ahalya-v3.mp4",
       "ig": "scheduled",
-      "yt_old": "HbBixnf8NYU",
-      "yt": "x6JlPh6-l4Q"
+      "ytHindi": [
+        "HbBixnf8NYU",
+        "x6JlPh6-l4Q"
+      ]
     },
     {
       "id": "ep10-shiva-bow",
       "slot": "2026-12-11T01:30:00Z",
       "video": "EP10-shiva-bow-v3.mp4",
       "ig": "scheduled",
-      "yt_old": "GtmPcm-f0oc",
-      "yt": "LlDsxQkgvL4"
+      "ytHindi": [
+        "GtmPcm-f0oc",
+        "LlDsxQkgvL4"
+      ]
     },
     {
       "id": "ep11-bow-breaks",
       "slot": "2026-12-11T07:30:00Z",
       "video": "EP11-bow-breaks-v3.mp4",
       "ig": "scheduled",
-      "yt_old": "40QD7yyjH-k",
-      "yt": "NCXE-JN9nQ0"
+      "ytHindi": [
+        "40QD7yyjH-k",
+        "NCXE-JN9nQ0"
+      ]
     },
     {
       "id": "ep12-parashurama",
       "slot": "2026-12-11T14:30:00Z",
       "video": "EP12-parashurama-v3.mp4",
       "ig": "scheduled",
-      "yt_old": "vRrM0-96lI8",
-      "yt": "dr5d4R2zuVQ"
+      "ytHindi": [
+        "vRrM0-96lI8",
+        "dr5d4R2zuVQ"
+      ]
     },
     {
       "id": "ep13-manthara",
@@ -163,5 +185,7 @@
     "EP01": "QXZIy9vuCnA"
   },
   "thumbRetryAt": "2026-12-10T04:05:00Z",
-  "ytBlockedUntil": "2026-12-09T23:57:27.798Z"
+  "ytBlockedUntil": "2026-12-09T23:57:27.798Z",
+  "ytHold": true,
+  "ytHindiTest": "CSLU81nWNHs"
 }

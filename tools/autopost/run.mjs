@@ -5,10 +5,10 @@
 // Videos are committed in the repo under videos/ (the GitHub API blocks release uploads for agents).
 import fs from 'node:fs';
 import { load, save, parsePost } from './lib.mjs';
-import { ytUpload, ytThumb } from './youtube.mjs';
+import { ytUpload, ytThumb, YT_CHANNEL, ytTokenTag } from './youtube.mjs';
 import { igPublish } from './instagram.mjs';
 const [cmd, arg] = process.argv.slice(2);
-if (cmd === 'test-yt') { console.log('YT id', await ytUpload({ file: arg, title: 'Auto-upload test (private)', description: 'test', privacy: 'private' })); process.exit(0); }
+if (cmd === 'test-yt') { console.log('YT', await ytUpload({ file: arg, title: 'Auto-upload test (private)', description: 'test', privacy: 'private' })); process.exit(0); }
 if (cmd === 'test-ig') { console.log('IG id', await igPublish({ file: arg, caption: 'Test post from the auto-uploader #ramayan' })); process.exit(0); }
 const s = load(), now = Date.now(); let failed = 0, ytUploads = 0;
 // Graceful limits: after a quota / upload-limit error, make NO YouTube calls until s.ytBlockedUntil.
@@ -16,6 +16,11 @@ const s = load(), now = Date.now(); let failed = 0, ytUploads = 0;
 let ytStop = !!s.ytBlockedUntil && now < Date.parse(s.ytBlockedUntil);
 if (ytStop) console.log('YouTube paused until', s.ytBlockedUntil);
 else delete s.ytBlockedUntil;
+// Wrong-channel guard: s.ytHold = true marks the CURRENT token as bad (saved as s.ytBadToken). No YouTube calls while
+// the token is that bad one; replacing the YT_REFRESH_TOKEN secret resumes uploads by itself. Every upload is also checked:
+// if YouTube says it landed on another channel, the token is marked bad and the video id kept in e.ytWrong.
+if (s.ytHold) { s.ytBadToken = ytTokenTag(); delete s.ytHold; }
+if (s.ytBadToken && s.ytBadToken === ytTokenTag()) { ytStop = true; console.log('YouTube held: YT_REFRESH_TOKEN is for the wrong channel. Replace it (docs/AUTOPOST.md).'); }
 function nextPacificMidnight() {
   const fmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', hour: 'numeric', hour12: false });
   const start = Math.ceil(now / 3600e3) * 3600e3;
@@ -35,9 +40,16 @@ for (const e of s.episodes) {
   const slot = Date.parse(e.slot); const file = `videos/${e.video}`;
   if (!fs.existsSync(file)) continue;            // video not attached to the release yet
   const post = parsePost(`episodes/${e.id}/post.md`);
-  // YouTube: upload in slot order (private + publishAt = slot); stop for the day when the API quota runs out
-  if (!e.yt && !ytStop && ytUploads < 6 && slot > now + 20 * 60e3) {
-    try { e.yt = await ytUpload({ file, title: post.ytTitle, description: post.ytDescription, publishAt: new Date(slot).toISOString() }); console.log(e.id, 'YT scheduled', e.yt); ytUploads++; } catch (x) { console.error(e.id, 'YT', x.message); if (/quota|uploadLimitExceeded/i.test(x.message)) { ytStop = true; s.ytBlockedUntil = (/uploadLimit/i.test(x.message) ? new Date(now + 6 * 3600e3) : nextPacificMidnight()).toISOString(); console.log('YouTube paused until', s.ytBlockedUntil); } else failed++; }
+  // YouTube: upload in slot order (private + publishAt = slot). A slot already missed (e.g. after a wrong-channel fix)
+  // is uploaded PUBLIC right away, still in episode order, so the story never skips. Stop for the day on quota errors.
+  if (!e.yt && !ytStop && ytUploads < 6) {
+    const late = slot <= now + 20 * 60e3;
+    try {
+      const v = await ytUpload({ file, title: post.ytTitle, description: post.ytDescription, ...(late ? { privacy: 'public' } : { publishAt: new Date(slot).toISOString() }) });
+      ytUploads++;
+      if (v.channelId !== YT_CHANNEL) { (e.ytWrong ||= []).push(v.id); s.ytBadToken = ytTokenTag(); ytStop = true; failed++; console.error(e.id, 'YT WRONG CHANNEL', v.channelId, v.id, '- holding YouTube until the token is replaced'); }
+      else { e.yt = v.id; if (late) e.ytLate = true; console.log(e.id, late ? 'YT published now (missed slot)' : 'YT scheduled', e.yt); }
+    } catch (x) { console.error(e.id, 'YT', x.message); if (/quota|uploadLimitExceeded/i.test(x.message)) { ytStop = true; s.ytBlockedUntil = (/uploadLimit/i.test(x.message) ? new Date(now + 6 * 3600e3) : nextPacificMidnight()).toISOString(); console.log('YouTube paused until', s.ytBlockedUntil); } else failed++; }
   }
   // YouTube cover: thumbs/EPNN.jpg (2026-12-09, cover style B). 403 = retried daily (see thumbRetryAt); other errors recorded, not retried.
   const thumb = `thumbs/${e.video.slice(0, 4)}.jpg`;

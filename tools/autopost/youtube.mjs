@@ -1,7 +1,13 @@
 // Upload a video to YouTube as PRIVATE with publishAt (YouTube flips it public at that time).
 // Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Quota: ~1600 units per upload (10,000/day).
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import { env, j } from './lib.mjs';
+// The ONLY channel we post to: English "Ramayan Retold" (@ramayan.retold). The same Google account also owns the
+// Hindi channel (UChUBWQw9a-ZUILid1BQTYmg, reserved for month 2); a token picked for it uploads there. See docs/AUTOPOST.md.
+export const YT_CHANNEL = 'UCX6-yo5ABbBrcWcnQAiCSTA';
+// Short fingerprint of the refresh token, so a token known to be for the wrong channel can be held back.
+export const ytTokenTag = () => crypto.createHash('sha256').update(env('YT_REFRESH_TOKEN')).digest('hex').slice(0, 12);
 async function accessToken() {
   const body = new URLSearchParams({ client_id: env('YT_CLIENT_ID'), client_secret: env('YT_CLIENT_SECRET'), refresh_token: env('YT_REFRESH_TOKEN'), grant_type: 'refresh_token' });
   return (await j('https://oauth2.googleapis.com/token', { method: 'POST', body })).access_token;
@@ -19,7 +25,7 @@ export async function ytUpload({ file, title, description, publishAt, privacy = 
   const put = await fetch(up, { method: 'PUT', headers: { 'Content-Type': 'video/mp4', 'Content-Length': String(size) }, body: fs.readFileSync(file) });
   if (!put.ok) throw new Error(`YT upload ${put.status} ${(await put.text()).slice(0, 400)}`);
   const v = await put.json();
-  return v.id;
+  return { id: v.id, channelId: v.snippet?.channelId };
 }
 // Set a custom thumbnail (JPEG <= 2 MB). Needs the channel to be allowed custom thumbnails (phone-verified).
 export async function ytThumb(videoId, file) {
