@@ -1,0 +1,99 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.12 s: One throw of a stick won this poor man a herd of cows.
+voiced 1.58 s: Raam gave away everything.
+voiced 1.69 s: Old Trijutaa came with his staff.
+voiced 1.64 s: Throw it far, said Raam.
+voiced 1.09 s: He spun it hard.
+voiced 2.34 s: It flew across the Sarayoo.
+voiced 2.63 s: Every cow up to where it fell was his.
+voiced 2.21 s: Then Kaikayee handed them bark clothes.
+voiced 2.11 s: Rough bark, in place of silk.
+voiced 2.1 s: Raam and Lukshmun wore them at once.
+voiced 1.76 s: Seeta had never worn bark.
+voiced 1.45 s: The whole court gasped.
+voiced 4.5 s: Then the chariot rolled out, and the whole city ran after it. Part nineteen.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 88 words (Whisper heard 88)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.12 s: One throw of a stick won this poor man a herd of cows.
+voiced 1.58 s: Raam gave away everything.
+voiced 1.69 s: Old Trijutaa came with his staff.
+voiced 1.64 s: Throw it far, said Raam.
+voiced 1.09 s: He spun it hard.
+voiced 2.34 s: It flew across the Sarayoo.
+voiced 2.63 s: Every cow up to where it fell was his.
+voiced 2.21 s: Then Kaikayee handed them bark clothes.
+voiced 2.11 s: Rough bark, in place of silk.
+voiced 2.1 s: Raam and Lukshmun wore them at once.
+voiced 1.76 s: Seeta had never worn bark.
+voiced 1.45 s: The whole court gasped.
+voiced 4.5 s: Then the chariot rolled out, and the whole city ran after it. Part nineteen.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 88 words (Whisper heard 88)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ ▋         | 65/1000 [00:17<04:00,  3.89it/s]
+Sampling:   7%|▋         | 66/1000 [00:17<03:59,  3.89it/s]
+Sampling:   7%|▋         | 67/1000 [00:17<04:02,  3.85it/s]
+Sampling:   7%|▋         | 68/1000 [00:17<03:59,  3.89it/s]
+Sampling:   7%|▋         | 69/1000 [00:18<03:57,  3.91it/s]
+Sampling:   7%|▋         | 70/1000 [00:18<03:56,  3.93it/s]
+Sampling:   7%|▋         | 71/1000 [00:18<03:56,  3.93it/s]
+Sampling:   7%|▋         | 72/1000 [00:19<03:56,  3.92it/s]
+Sampling:   7%|▋         | 73/1000 [00:19<03:55,  3.93it/s]
+Sampling:   7%|▋         | 74/1000 [00:19<03:59,  3.87it/s]
+Sampling:   8%|▊         | 75/1000 [00:19<03:59,  3.86it/s]
+Sampling:   8%|▊         | 76/1000 [00:20<04:01,  3.83it/s]
+Sampling:   8%|▊         | 77/1000 [00:20<04:00,  3.84it/s]
+Sampling:   8%|▊         | 78/1000 [00:20<03:59,  3.86it/s]
+Sampling:   8%|▊         | 79/1000 [00:20<03:57,  3.89it/s]
+Sampling:   8%|▊         | 80/1000 [00:21<03:59,  3.83it/s]
+Sampling:   8%|▊         | 81/1000 [00:21<03:59,  3.84it/s]
+Sampling:   8%|▊         | 82/1000 [00:21<03:58,  3.86it/s]
+Sampling:   8%|▊         | 83/1000 [00:21<03:56,  3.88it/s]
+Sampling:   8%|▊         | 84/1000 [00:22<03:58,  3.84it/s]
+Sampling:   8%|▊         | 85/1000 [00:22<03:57,  3.86it/s]
+Sampling:   9%|▊         | 86/1000 [00:22<03:56,  3.87it/s]
+Sampling:   9%|▊         | 87/1000 [00:22<03:55,  3.87it/s]
+Sampling:   9%|▉         | 88/1000 [00:23<03:57,  3.84it/s]
+Sampling:   9%|▉         | 89/1000 [00:23<03:56,  3.85it/s]
+Sampling:   9%|▉         | 90/1000 [00:23<03:54,  3.88it/s]
+Sampling:   9%|▉         | 91/1000 [00:23<03:54,  3.88it/s]
+Sampling:   9%|▉         | 92/1000 [00:24<03:53,  3.89it/s]
+Sampling:   9%|▉         | 93/1000 [00:24<03:55,  3.85it/s]
+Sampling:   9%|▉         | 94/1000 [00:24<03:55,  3.85it/s]
+Sampling:  10%|▉         | 95/1000 [00:24<03:54,  3.86it/s]
+Sampling:  10%|▉         | 96/1000 [00:25<03:54,  3.85it/s]
+Sampling:  10%|▉         | 97/1000 [00:25<03:57,  3.80it/s]
+Sampling:  10%|▉         | 98/1000 [00:25<03:56,  3.82it/s]
+Sampling:  10%|▉         | 99/1000 [00:26<03:54,  3.85it/s]
+Sampling:  10%|█         | 100/1000 [00:26<03:53,  3.86it/s]
+Sampling:  10%|█         | 101/1000 [00:26<03:56,  3.80it/s]
+Sampling:  10%|█         | 102/1000 [00:26<03:55,  3.82it/s]
+Sampling:  10%|█         | 103/1000 [00:27<03:53,  3.84it/s]
+Sampling:  10%|█         | 104/1000 [00:27<03:52,  3.85it/s]
+Sampling:  10%|█         | 105/1000 [00:27<03:55,  3.80it/s]
+Sampling:  11%|█         | 106/1000 [00:27<03:53,  3.83it/s]
+Sampling:  11%|█         | 107/1000 [00:28<03:52,  3.85it/s]
+Sampling:  11%|█         | 108/1000 [00:28<03:51,  3.85it/s]
+Sampling:  11%|█         | 109/1000 [00:28<03:53,  3.81it/s]
+Sampling:  11%|█         | 110/1000 [00:28<03:52,  3.82it/s]
+Sampling:  11%|█         | 111/1000 [00:29<03:50,  3.85it/s]
+Sampling:  11%|█         | 112/1000 [00:29<03:50,  3.85it/s]
+Sampling:  11%|█▏        | 113/1000 [00:29<03:48,  3.87it/s]
+Sampling:  11%|█▏        | 113/1000 [00:29<03:52,  3.81it/s]
+
+done in 853 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
