@@ -1,1 +1,3 @@
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
+- In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
+- Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.

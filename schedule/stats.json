@@ -3,76 +3,73 @@
   "episodes": {
     "ep01-first-poem": {
       "ig_views": 117,
-      "yt_views": 9,
+      "yt_views": 10,
       "likes": 0,
       "comments": 1,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "yt_stayed": "80%",
-      "note": "YT from 02:40Z check",
-      "avg_watch": "IG: n/a on web; YT stayed 80%",
-      "updated": "2026-12-09T15:45Z"
+      "note": "YT EP1 original upload",
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "updated": "2026-12-09T23:05Z"
     },
     "ep02-ravan-boon": {
       "ig_views": 127,
-      "yt_views": 7,
+      "yt_views": 0,
       "likes": 2,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "yt_stayed": "100%",
-      "note": "YT from 02:40Z check",
-      "avg_watch": "IG: n/a on web; YT stayed 100%",
-      "updated": "2026-12-09T15:45Z"
+      "note": "YT: re-uploaded on English channel 2026-12-09 (new ids), 0 views yet",
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "updated": "2026-12-09T23:05Z"
     },
     "ep03-four-princes": {
-      "ig_views": 118,
-      "yt_views": 49,
+      "ig_views": 119,
+      "yt_views": 0,
       "likes": 1,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "yt_stayed": "33%",
-      "avg_watch": "IG: n/a on web; YT stayed 33%",
-      "updated": "2026-12-09T15:45Z"
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "updated": "2026-12-09T23:05Z",
+      "note": "YT: re-uploaded on English channel 2026-12-09 (new ids), 0 views yet"
     },
     "ep04-two-mantras": {
-      "ig_views": 1121,
-      "ig_viewers": 987,
-      "yt_views": 14,
+      "ig_views": 1128,
+      "ig_viewers": 990,
+      "yt_views": 0,
       "likes": 16,
       "saves": 1,
       "shares": 0,
       "follows": 0,
-      "yt_stayed": "44%",
-      "avg_watch": "IG: n/a on web; YT stayed 44%",
-      "updated": "2026-12-09T15:45Z"
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "updated": "2026-12-09T23:05Z",
+      "note": "YT: re-uploaded on English channel 2026-12-09 (new ids), 0 views yet"
     },
     "ep05-tataka": {
-      "ig_views": 113,
+      "ig_views": 114,
       "ig_viewers": 106,
-      "yt_views": 5,
+      "yt_views": 0,
       "likes": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "yt_stayed": "33%",
-      "avg_watch": "IG: n/a on web; YT stayed 33%",
-      "updated": "2026-12-09T15:45Z"
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "updated": "2026-12-09T23:05Z",
+      "note": "YT: re-uploaded on English channel 2026-12-09 (new ids), 0 views yet"
     },
     "ep06-divine-weapons": {
-      "ig_views": 73,
+      "ig_views": 133,
       "ig_viewers": 48,
-      "yt_views": 4,
-      "likes": 1,
+      "yt_views": 0,
+      "likes": 3,
       "saves": 0,
       "shares": 0,
       "follows": 0,
-      "yt_stayed": "100%",
-      "note": "live ~1 h",
-      "avg_watch": "IG: n/a on web; YT stayed 100%",
-      "updated": "2026-12-09T15:45Z"
+      "note": "YT: re-uploaded on English channel 2026-12-09 (new ids), 0 views yet",
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "updated": "2026-12-09T23:05Z"
     }
   }
 }
