@@ -24,3 +24,10 @@ YouTube also caps uploads per channel per day ("uploadLimitExceeded", 400), sepa
 
 ### Graceful limits
 On a quota or upload-limit error the Action writes `ytBlockedUntil` into `schedule/autopost.json` and makes no YouTube calls until then (API quota: next midnight Pacific + 10 min; channel upload limit: 6 h). Max 6 uploads per run. So at most one failing call per pause instead of one every 15 minutes.
+
+## YouTube covers (2026-12-09)
+autopost calls thumbnails.set with `thumbs/EPNN.jpg` (cover style B) once per video (EP1 via `extraThumbs`).
+First run failed for all with 403 "doesn't have permissions to upload and set custom video thumbnails": the channel
+must be phone-verified first (youtube.com/verify, signed in as the Ramayan Retold account). After that, delete the
+`thumbErr` fields and `extraThumbsDone` in schedule/autopost.json and the next run sets them.
+Instagram covers can't be changed on already-scheduled or posted reels from the web; new posts can pick a cover at upload.
