@@ -1,4 +1,78 @@
 {
   "_doc": "Per-episode stats for the dashboard. Stats checks update this (keys: ig_views, yt_views, likes, shares, avg_watch, updated). Example: \"ep05-tataka\": {\"ig_views\": 120, \"yt_views\": 300, \"likes\": 4, \"updated\": \"2026-12-10\"}",
-  "episodes": {}
+  "episodes": {
+    "ep01-first-poem": {
+      "ig_views": 117,
+      "yt_views": 9,
+      "likes": 0,
+      "comments": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "yt_stayed": "80%",
+      "note": "YT from 02:40Z check",
+      "avg_watch": "IG: n/a on web; YT stayed 80%",
+      "updated": "2026-12-09T15:45Z"
+    },
+    "ep02-ravan-boon": {
+      "ig_views": 127,
+      "yt_views": 7,
+      "likes": 2,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "yt_stayed": "100%",
+      "note": "YT from 02:40Z check",
+      "avg_watch": "IG: n/a on web; YT stayed 100%",
+      "updated": "2026-12-09T15:45Z"
+    },
+    "ep03-four-princes": {
+      "ig_views": 118,
+      "yt_views": 49,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "yt_stayed": "33%",
+      "avg_watch": "IG: n/a on web; YT stayed 33%",
+      "updated": "2026-12-09T15:45Z"
+    },
+    "ep04-two-mantras": {
+      "ig_views": 1121,
+      "ig_viewers": 987,
+      "yt_views": 14,
+      "likes": 16,
+      "saves": 1,
+      "shares": 0,
+      "follows": 0,
+      "yt_stayed": "44%",
+      "avg_watch": "IG: n/a on web; YT stayed 44%",
+      "updated": "2026-12-09T15:45Z"
+    },
+    "ep05-tataka": {
+      "ig_views": 113,
+      "ig_viewers": 106,
+      "yt_views": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "yt_stayed": "33%",
+      "avg_watch": "IG: n/a on web; YT stayed 33%",
+      "updated": "2026-12-09T15:45Z"
+    },
+    "ep06-divine-weapons": {
+      "ig_views": 73,
+      "ig_viewers": 48,
+      "yt_views": 4,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "yt_stayed": "100%",
+      "note": "live ~1 h",
+      "avg_watch": "IG: n/a on web; YT stayed 100%",
+      "updated": "2026-12-09T15:45Z"
+    }
+  }
 }
