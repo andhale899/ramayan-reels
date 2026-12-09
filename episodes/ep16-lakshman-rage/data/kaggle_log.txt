@@ -1,0 +1,105 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /kaggle/src/script.py voice
+voice env GPU: True 2.6.0+cu124
+voiced 3.05 s: Lukshmun was ready to fight his own father.
+voiced 2.0 s: Raam had just lost the throne.
+voiced 2.1 s: Kowshulyaa heard, and fell.
+voiced 1.72 s: Lukshmun's eyes burned red.
+voiced 2.11 s: The king is fooled! I will fight!
+voiced 1.08 s: He gripped his bow.
+voiced 1.74 s: Raam raised one hand. Wait.
+voiced 3.37 s: Not Kaikayee's fault. It is fate, and father's word.
+voiced 1.66 s: Lukshmun's anger cooled.
+voiced 2.48 s: Kowshulyaa begged Raam to stay.
+voiced 1.66 s: A promise is a promise, Mother.
+voiced 2.41 s: She wiped her tears, and blessed him.
+voiced 1.39 s: Go safely, my son.
+voiced 4.19 s: Raam went to say goodbye to Seeta, but her answer stunned him. Part seventeen.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /kaggle/working/out/narration_raw.wav
+ 
+$ cd /kaggle/working && /tmp/v_voice/bin/python words.py /kaggle/working/proj --audio /kaggle/working/out/narration_raw.wav
+data/words.json: 86 words (Whisper heard 86)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: True 2.6.0+cu124
+voiced 3.05 s: Lukshmun was ready to fight his own father.
+voiced 2.0 s: Raam had just lost the throne.
+voiced 2.1 s: Kowshulyaa heard, and fell.
+voiced 1.72 s: Lukshmun's eyes burned red.
+voiced 2.11 s: The king is fooled! I will fight!
+voiced 1.08 s: He gripped his bow.
+voiced 1.74 s: Raam raised one hand. Wait.
+voiced 3.37 s: Not Kaikayee's fault. It is fate, and father's word.
+voiced 1.66 s: Lukshmun's anger cooled.
+voiced 2.48 s: Kowshulyaa begged Raam to stay.
+voiced 1.66 s: A promise is a promise, Mother.
+voiced 2.41 s: She wiped her tears, and blessed him.
+voiced 1.39 s: Go safely, my son.
+voiced 4.19 s: Raam went to say goodbye to Seeta, but her answer stunned him. Part seventeen.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /kaggle/working/out/narration_raw.wav
+ 
+$ cd /kaggle/working && /tmp/v_voice/bin/python words.py /kaggle/working/proj --audio /kaggle/working/out/narration_raw.wav
+data/words.json: 86 words (Whisper heard 86)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+    | 47/1000 [00:01<00:27, 35.26it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:26, 35.56it/s]
+Sampling:   6%|▌         | 55/1000 [00:01<00:27, 34.64it/s]
+Sampling:   6%|▌         | 59/1000 [00:01<00:26, 35.15it/s]
+Sampling:   6%|▋         | 63/1000 [00:01<00:28, 32.75it/s]
+Sampling:   6%|▋         | 64/1000 [00:01<00:27, 34.39it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 3/1000 [00:00<00:36, 27.48it/s]
+Sampling:   1%|          | 7/1000 [00:00<00:30, 32.85it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:28, 34.23it/s]
+Sampling:   2%|▏         | 15/1000 [00:00<00:28, 34.98it/s]
+Sampling:   2%|▏         | 19/1000 [00:00<00:27, 35.55it/s]
+Sampling:   2%|▏         | 23/1000 [00:00<00:27, 35.96it/s]
+Sampling:   3%|▎         | 27/1000 [00:00<00:27, 35.50it/s]
+Sampling:   3%|▎         | 31/1000 [00:00<00:27, 35.22it/s]
+Sampling:   4%|▎         | 35/1000 [00:01<00:27, 35.14it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:27, 35.13it/s]
+Sampling:   4%|▍         | 40/1000 [00:01<00:27, 34.85it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 3/1000 [00:00<00:39, 25.04it/s]
+Sampling:   1%|          | 7/1000 [00:00<00:33, 29.54it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:30, 32.69it/s]
+Sampling:   2%|▏         | 15/1000 [00:00<00:28, 34.34it/s]
+Sampling:   2%|▏         | 19/1000 [00:00<00:27, 35.37it/s]
+Sampling:   2%|▏         | 23/1000 [00:00<00:27, 35.96it/s]
+Sampling:   3%|▎         | 27/1000 [00:00<00:27, 35.64it/s]
+Sampling:   3%|▎         | 31/1000 [00:00<00:27, 35.08it/s]
+Sampling:   4%|▎         | 35/1000 [00:01<00:27, 35.51it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:26, 36.05it/s]
+Sampling:   4%|▍         | 43/1000 [00:01<00:26, 35.95it/s]
+Sampling:   5%|▍         | 47/1000 [00:01<00:26, 36.04it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:26, 36.39it/s]
+Sampling:   6%|▌         | 55/1000 [00:01<00:25, 36.68it/s]
+Sampling:   6%|▌         | 59/1000 [00:01<00:25, 36.77it/s]
+Sampling:   6%|▋         | 63/1000 [00:01<00:25, 36.68it/s]
+Sampling:   7%|▋         | 67/1000 [00:01<00:25, 36.75it/s]
+Sampling:   7%|▋         | 71/1000 [00:01<00:25, 36.95it/s]
+Sampling:   8%|▊         | 75/1000 [00:02<00:25, 36.89it/s]
+Sampling:   8%|▊         | 79/1000 [00:02<00:24, 36.96it/s]
+Sampling:   8%|▊         | 83/1000 [00:02<00:24, 36.85it/s]
+Sampling:   9%|▊         | 87/1000 [00:02<00:24, 36.63it/s]
+Sampling:   9%|▉         | 91/1000 [00:02<00:24, 36.90it/s]
+Sampling:  10%|▉         | 95/1000 [00:02<00:24, 37.10it/s]
+Sampling:  10%|▉         | 99/1000 [00:02<00:24, 37.07it/s]
+Sampling:  10%|█         | 103/1000 [00:02<00:24, 37.10it/s]
+Sampling:  11%|█         | 107/1000 [00:02<00:24, 37.13it/s]
+Sampling:  11%|█         | 111/1000 [00:03<00:24, 36.89it/s]
+Sampling:  11%|█         | 112/1000 [00:03<00:24, 36.09it/s]
+
+done in 192 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
