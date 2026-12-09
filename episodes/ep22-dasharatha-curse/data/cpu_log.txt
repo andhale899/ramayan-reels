@@ -1,0 +1,99 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 2.94 s: He shot at a sound in the dark, and it was a boy.
+voiced 2.2 s: Dying, Dusharuth finally confessed.
+voiced 2.11 s: Years ago, he hunted by night.
+voiced 1.51 s: A gurgle came from the river.
+voiced 2.31 s: He thought: an elephant. He shot.
+voiced 1.46 s: Then came a human cry.
+voiced 2.16 s: A hermit boy, filling a water pot.
+voiced 2.32 s: His blind parents waited, thirsty.
+voiced 1.42 s: He carried water to them.
+voiced 2.31 s: The father wept, then cursed him.
+voiced 2.37 s: You too will die grieving for your son.
+voiced 1.7 s: Now it had come true.
+voiced 3.97 s: That night, he said Raam's name one last time. Part twenty-three.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 87 words (Whisper heard 87)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 2.94 s: He shot at a sound in the dark, and it was a boy.
+voiced 2.2 s: Dying, Dusharuth finally confessed.
+voiced 2.11 s: Years ago, he hunted by night.
+voiced 1.51 s: A gurgle came from the river.
+voiced 2.31 s: He thought: an elephant. He shot.
+voiced 1.46 s: Then came a human cry.
+voiced 2.16 s: A hermit boy, filling a water pot.
+voiced 2.32 s: His blind parents waited, thirsty.
+voiced 1.42 s: He carried water to them.
+voiced 2.31 s: The father wept, then cursed him.
+voiced 2.37 s: You too will die grieving for your son.
+voiced 1.7 s: Now it had come true.
+voiced 3.97 s: That night, he said Raam's name one last time. Part twenty-three.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 87 words (Whisper heard 87)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ mpling:   5%|▌         | 52/1000 [00:10<03:17,  4.80it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:16,  4.83it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:14,  4.86it/s]
+Sampling:   6%|▌         | 55/1000 [00:11<03:15,  4.83it/s]
+Sampling:   6%|▌         | 56/1000 [00:11<03:18,  4.77it/s]
+Sampling:   6%|▌         | 57/1000 [00:11<03:17,  4.78it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:17,  4.78it/s]
+Sampling:   6%|▌         | 59/1000 [00:12<03:17,  4.77it/s]
+Sampling:   6%|▌         | 60/1000 [00:12<03:16,  4.78it/s]
+Sampling:   6%|▌         | 61/1000 [00:12<03:23,  4.62it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:30,  4.45it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:35,  4.34it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:40,  4.25it/s]
+Sampling:   6%|▋         | 65/1000 [00:13<03:44,  4.17it/s]
+Sampling:   7%|▋         | 66/1000 [00:14<03:56,  3.94it/s]
+Sampling:   7%|▋         | 67/1000 [00:14<03:47,  4.10it/s]
+Sampling:   7%|▋         | 68/1000 [00:14<03:37,  4.29it/s]
+Sampling:   7%|▋         | 69/1000 [00:14<03:28,  4.46it/s]
+Sampling:   7%|▋         | 70/1000 [00:14<03:24,  4.55it/s]
+Sampling:   7%|▋         | 71/1000 [00:15<03:22,  4.59it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:18,  4.67it/s]
+Sampling:   7%|▋         | 73/1000 [00:15<03:16,  4.72it/s]
+Sampling:   7%|▋         | 74/1000 [00:15<03:14,  4.76it/s]
+Sampling:   8%|▊         | 75/1000 [00:15<03:13,  4.78it/s]
+Sampling:   8%|▊         | 76/1000 [00:16<03:15,  4.74it/s]
+Sampling:   8%|▊         | 77/1000 [00:16<03:12,  4.79it/s]
+Sampling:   8%|▊         | 78/1000 [00:16<03:11,  4.81it/s]
+Sampling:   8%|▊         | 79/1000 [00:16<03:10,  4.84it/s]
+Sampling:   8%|▊         | 80/1000 [00:16<03:09,  4.85it/s]
+Sampling:   8%|▊         | 81/1000 [00:17<03:12,  4.78it/s]
+Sampling:   8%|▊         | 82/1000 [00:17<03:12,  4.78it/s]
+Sampling:   8%|▊         | 83/1000 [00:17<03:11,  4.80it/s]
+Sampling:   8%|▊         | 84/1000 [00:17<03:10,  4.82it/s]
+Sampling:   8%|▊         | 85/1000 [00:18<03:09,  4.82it/s]
+Sampling:   9%|▊         | 86/1000 [00:18<03:10,  4.80it/s]
+Sampling:   9%|▊         | 87/1000 [00:18<03:11,  4.77it/s]
+Sampling:   9%|▉         | 88/1000 [00:18<03:10,  4.79it/s]
+Sampling:   9%|▉         | 89/1000 [00:18<03:10,  4.79it/s]
+Sampling:   9%|▉         | 90/1000 [00:19<03:09,  4.81it/s]
+Sampling:   9%|▉         | 91/1000 [00:19<03:08,  4.83it/s]
+Sampling:   9%|▉         | 92/1000 [00:19<03:11,  4.74it/s]
+Sampling:   9%|▉         | 93/1000 [00:19<03:12,  4.72it/s]
+Sampling:   9%|▉         | 94/1000 [00:19<03:11,  4.73it/s]
+Sampling:  10%|▉         | 95/1000 [00:20<03:10,  4.75it/s]
+Sampling:  10%|▉         | 96/1000 [00:20<03:09,  4.78it/s]
+Sampling:  10%|▉         | 97/1000 [00:20<03:12,  4.70it/s]
+Sampling:  10%|▉         | 98/1000 [00:20<03:11,  4.71it/s]
+Sampling:  10%|▉         | 99/1000 [00:20<03:10,  4.72it/s]
+Sampling:  10%|█         | 100/1000 [00:21<03:11,  4.69it/s]
+Sampling:  10%|█         | 100/1000 [00:21<03:10,  4.72it/s]
+
+done in 820 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
