@@ -36,8 +36,8 @@ for sj in sorted(glob.glob(os.path.join(R, 'episodes/ep*/script.json'))):
     bar = ' '.join(('🟢' if STEPS.index(x) <= STEPS.index(st) else '⚪') for x in STEPS)
     slot_s = f"{(t+IST):%a %d %b %I:%M %p} IST<br>{(t+BA):%a %I:%M %p} BA" if t else '-'
     ytl = f"[YT](https://youtube.com/shorts/{yt})" if yt else ('YT pending' if t else '-')
-    igv = sc.get('ig_url') or (f"https://instagram.com/reel/{ig}" if ig and ig != 'manual' else None)
-    igl = f"[IG]({igv})" if igv else ('IG by hand' if ig == 'manual' else '-')
+    igv = sc.get('ig_url') or (f"https://instagram.com/reel/{ig}" if ig and ig not in ('manual', 'scheduled') else None)
+    igl = f"[IG]({igv})" if igv else ('IG by hand' if ig == 'manual' else 'IG scheduled' if ig == 'scheduled' else '-')
     vl = f"[{vid}](../videos/{vid})" if vid else '-'
     hook = (s.get('lines') or [{}])[0].get('text', '')[:90]
     m = s.get('music_style') or ('devotional' if n <= 4 else '-')
