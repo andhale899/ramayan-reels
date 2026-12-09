@@ -41,3 +41,9 @@ The Google account andhale998 owns TWO channels: English **Ramayan Retold** `UCX
 - Missed slots: an episode with no `yt` whose slot has passed is uploaded **public right away**, in episode order, so the English channel never skips a part of the story.
 - **Making a new token (Pankaj, on the computer where andhale998 is signed in):** OAuth Playground (https://developers.google.com/oauthplayground) > gear > "Use your own OAuth credentials" (client id/secret of project ramayan-retold-uploader, APIs & Services > Credentials) > scope `https://www.googleapis.com/auth/youtube.upload` > Authorize APIs > account andhale998 > **on "Choose an account or channel" pick "Ramayan Retold" (English), NOT रामायण** > Allow > "Exchange authorization code for tokens" > copy the Refresh token into the GitHub secret `YT_REFRESH_TOKEN` (repo Settings > Secrets and variables > Actions). If Google no longer shows the old client secret, use "Add secret" there and also update `YT_CLIENT_SECRET`.
 - Check after: the next autopost run log shows `YT published now` / `YT scheduled`, not `WRONG CHANNEL`; or open youtube.com/oembed?format=json&url=https://youtu.be/<id> and check `author_url` is @ramayan.retold.
+
+## Two keys, one per channel (2026-12-09, Pankaj)
+- `YT_REFRESH_TOKEN_EN` = key for the English channel Ramayan Retold. The autopost Action uses only this one.
+- `YT_REFRESH_TOKEN` = the old key, which belongs to the Hindi channel. Kept for month 2 (Hindi posts); not used now. When Hindi starts, add a separate queue/workflow that uses it with a guard on `UChUBWQw9a-ZUILid1BQTYmg`.
+- Both keys use the same `YT_CLIENT_ID` / `YT_CLIENT_SECRET` (Web client 1 in project ramayan-retold-uploader).
+- 2026-12-09 EP2-24 were uploaded to the English channel BY HAND in Studio (Chrome); their ids were then written into `yt` so the Action does not upload them again.
