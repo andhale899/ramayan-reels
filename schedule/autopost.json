@@ -1,5 +1,5 @@
 {
-  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = Instagram is scheduled by hand, the Action skips it. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only).",
+  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = old value (scheduled by hand); ig 'scheduled' = scheduled in IG's web scheduler via the Chrome JS method (tools/ig-web), seen in instagram.com/scheduled_content. The Action skips both. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only).",
   "episodes": [
     {
       "id": "ep02-ravan-boon",
@@ -34,7 +34,7 @@
       "id": "ep06-divine-weapons",
       "slot": "2026-12-09T14:30:00Z",
       "video": "EP06-divine-weapons-v3.mp4",
-      "ig": "manual",
+      "ig": "scheduled",
       "yt_old": "sNauZK_kNGc",
       "yt": "30VNXI0bssQ"
     },
@@ -42,7 +42,7 @@
       "id": "ep07-maricha-spared",
       "slot": "2026-12-10T01:30:00Z",
       "video": "EP07-maricha-spared-v3.mp4",
-      "ig": "manual",
+      "ig": "scheduled",
       "yt_old": "X5sCAXlOhyA",
       "yt": "4CELCB9sf8w"
     },
@@ -50,7 +50,7 @@
       "id": "ep08-ganga-falls",
       "slot": "2026-12-10T07:30:00Z",
       "video": "EP08-ganga-falls-v3.mp4",
-      "ig": "manual",
+      "ig": "scheduled",
       "yt_old": "QzMy1bY4BDo",
       "yt": "7sGQcl1rHK8"
     },
@@ -58,7 +58,7 @@
       "id": "ep09-ahalya",
       "slot": "2026-12-10T14:30:00Z",
       "video": "EP09-ahalya-v3.mp4",
-      "ig": "manual",
+      "ig": "scheduled",
       "yt_old": "HbBixnf8NYU",
       "yt": "x6JlPh6-l4Q"
     },
@@ -66,7 +66,7 @@
       "id": "ep10-shiva-bow",
       "slot": "2026-12-11T01:30:00Z",
       "video": "EP10-shiva-bow-v3.mp4",
-      "ig": "manual",
+      "ig": "scheduled",
       "yt_old": "GtmPcm-f0oc",
       "yt": "LlDsxQkgvL4"
     },
@@ -74,7 +74,7 @@
       "id": "ep11-bow-breaks",
       "slot": "2026-12-11T07:30:00Z",
       "video": "EP11-bow-breaks-v3.mp4",
-      "ig": "manual",
+      "ig": "scheduled",
       "yt_old": "40QD7yyjH-k",
       "yt": "NCXE-JN9nQ0"
     },
@@ -82,7 +82,7 @@
       "id": "ep12-parashurama",
       "slot": "2026-12-11T14:30:00Z",
       "video": "EP12-parashurama-v3.mp4",
-      "ig": "manual",
+      "ig": "scheduled",
       "yt_old": "vRrM0-96lI8",
       "yt": "dr5d4R2zuVQ"
     },
@@ -90,73 +90,73 @@
       "id": "ep13-manthara",
       "slot": "2026-12-12T01:30:00Z",
       "video": "EP13-manthara.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep14-two-boons",
       "slot": "2026-12-12T07:30:00Z",
       "video": "EP14-two-boons.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep15-ram-smiles",
       "slot": "2026-12-12T14:30:00Z",
       "video": "EP15-ram-smiles.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep16-lakshman-rage",
       "slot": "2026-12-13T01:30:00Z",
       "video": "EP16-lakshman-rage.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep17-sita-chooses",
       "slot": "2026-12-13T07:30:00Z",
       "video": "EP17-sita-chooses.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep18-bark-clothes",
       "slot": "2026-12-13T14:30:00Z",
       "video": "EP18-bark-clothes.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep19-city-follows",
       "slot": "2026-12-14T01:30:00Z",
       "video": "EP19-city-follows.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep20-guha",
       "slot": "2026-12-14T07:30:00Z",
       "video": "EP20-guha.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep21-chitrakoot",
       "slot": "2026-12-14T14:30:00Z",
       "video": "EP21-chitrakoot.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep22-dasharatha-curse",
       "slot": "2026-12-15T01:30:00Z",
       "video": "EP22-dasharatha-curse.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep23-bharat-returns",
       "slot": "2026-12-15T07:30:00Z",
       "video": "EP23-bharat-returns.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     },
     {
       "id": "ep24-army-at-chitrakoot",
       "slot": "2026-12-15T14:30:00Z",
       "video": "EP24-army-at-chitrakoot.mp4",
-      "ig": "manual"
+      "ig": "scheduled"
     }
   ],
   "extraThumbs": {
