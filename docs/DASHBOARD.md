@@ -1,13 +1,18 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 09 Dec 2026, 09:42 AM IST (01:12 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 09 Dec 2026, 12:07 PM IST (03:37 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Needs Pankaj
 
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
-- Instagram is posted by hand for EP5, EP6, EP7, EP8, EP9, EP10, EP11, EP12. Check they are in the IG scheduled list.
+- EP13: YouTube not uploaded yet (slot Sat 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP14: YouTube not uploaded yet (slot Sat 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP15: YouTube not uploaded yet (slot Sat 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP16: YouTube not uploaded yet (slot Sun 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP17: YouTube not uploaded yet (slot Sun 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- Instagram is posted by hand for EP5, EP6, EP7, EP8, EP9, EP10, EP11, EP12, EP13, EP14, EP15, EP16, EP17. Check they are in the IG scheduled list.
 
 ## Episodes
 
@@ -25,11 +30,11 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/LlDsxQkgvL4) · IG by hand | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | - |
 | 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/NCXE-JN9nQ0) · IG by hand | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | - |
 | 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/dr5d4R2zuVQ) · IG by hand | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | - |
-| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
-| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
-| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
-| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sat 12 Dec 07:00 AM IST<br>Fri 10:30 PM BA | YT pending · IG by hand | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | - |
+| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 12 Dec 01:00 PM IST<br>Sat 04:30 AM BA | YT pending · IG by hand | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | - |
+| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 12 Dec 08:00 PM IST<br>Sat 11:30 AM BA | YT pending · IG by hand | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | - |
+| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | YT pending · IG by hand | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | - |
+| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | YT pending · IG by hand | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | - |
 | 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
 | 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
 | 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
@@ -50,6 +55,11 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - Fri 11 Dec 07:00 AM IST · EP10 Shiva's Bow and the Girl in the Furrow (scheduled)
 - Fri 11 Dec 01:00 PM IST · EP11 The Bow Breaks and Four Weddings (scheduled)
 - Fri 11 Dec 08:00 PM IST · EP12 Parashurama Challenges Ram (scheduled)
+- Sat 12 Dec 07:00 AM IST · EP13 Manthara Poisons Kaikeyi (scheduled)
+- Sat 12 Dec 01:00 PM IST · EP14 Kaikeyi Asks for Two Boons (scheduled)
+- Sat 12 Dec 08:00 PM IST · EP15 Ram Accepts Exile (scheduled)
+- Sun 13 Dec 07:00 AM IST · EP16 Lakshman's Rage (scheduled)
+- Sun 13 Dec 01:00 PM IST · EP17 Sita Chooses the Forest (scheduled)
 
 ## What works (music style vs stats)
 
@@ -339,7 +349,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > but one maid in the palace was not smiling. Part thirteen.
 
 </details>
-<details><summary><b>EP13 · Manthara Poisons Kaikeyi</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP13 · Manthara Poisons Kaikeyi</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** One whisper from this maid cost Ram fourteen years.
@@ -360,7 +370,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > By night, the king would pay. Part fourteen.
 
 </details>
-<details><summary><b>EP14 · Kaikeyi Asks for Two Boons</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP14 · Kaikeyi Asks for Two Boons</b> (scheduled, music: sitar)</summary>
 
 
 **Hook:** She once saved the king's life. Tonight, she named her price.
@@ -381,7 +391,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > and he had no idea why. Part fifteen.
 
 </details>
-<details><summary><b>EP15 · Ram Accepts Exile</b> (scripted, music: bansuri)</summary>
+<details><summary><b>EP15 · Ram Accepts Exile</b> (scheduled, music: bansuri)</summary>
 
 
 **Hook:** He lost a kingdom in one sentence, and he smiled.
@@ -401,7 +411,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Lakshman swore to fight the whole palace. Part sixteen.
 
 </details>
-<details><summary><b>EP16 · Lakshman's Rage</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP16 · Lakshman's Rage</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** Lakshman was ready to fight his own father.
@@ -423,7 +433,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > but her answer stunned him. Part seventeen.
 
 </details>
-<details><summary><b>EP17 · Sita Chooses the Forest</b> (scripted, music: piano)</summary>
+<details><summary><b>EP17 · Sita Chooses the Forest</b> (scheduled, music: piano)</summary>
 
 
 **Hook:** Ram said stay. Sita said no, and chose the forest.
