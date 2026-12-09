@@ -1,5 +1,5 @@
 {
-  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = old value (scheduled by hand); ig 'scheduled' = scheduled in IG's web scheduler via the Chrome JS method (tools/ig-web), seen in instagram.com/scheduled_content. The Action skips both. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only). 2026-12-09 WRONG CHANNEL: every API upload before this date went to the HINDI channel (token picked it). Those ids are kept in ytHindi; yt was cleared so the English channel gets them again (missed slots go public at once, in order). ytHold/ytBadToken = wrong-channel guard.",
+  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = old value (scheduled by hand); ig 'scheduled' = scheduled in IG's web scheduler via the Chrome JS method (tools/ig-web), seen in instagram.com/scheduled_content. The Action skips both. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only). 2026-12-09 WRONG CHANNEL: every API upload before this date went to the HINDI channel (token picked it). Those ids are kept in ytHindi; yt was cleared so the English channel gets them again (missed slots go public at once, in order). ytHold/ytBadToken = wrong-channel guard. 2026-12-09 22:20Z: YouTube paused (ytBlockedUntil) because EP2-24 are being uploaded BY HAND in Studio to the English channel; their ids get filled into yt, then the pause is lifted.",
   "episodes": [
     {
       "id": "ep02-ravan-boon",
@@ -185,7 +185,7 @@
     "EP01": "QXZIy9vuCnA"
   },
   "thumbRetryAt": "2026-12-10T04:05:00Z",
-  "ytBlockedUntil": "2026-12-09T23:57:27.798Z",
+  "ytBlockedUntil": "2026-12-31T00:00:00Z",
   "ytHold": true,
   "ytHindiTest": "CSLU81nWNHs"
 }
