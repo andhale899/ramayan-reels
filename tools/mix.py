@@ -262,10 +262,13 @@ if mus and mus != 'none':
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
         m *= (1 - 0.55 * np.clip(lev * 3, 0, 1))[:, None]
     mix += m
-# effects
+# effects (tonal cues alarm/sparkle/tock sounded like a repeating piano beat to Pankaj, 2026-12-09: off by default;
+# MIX_SKIP='' brings them back, or list other types to drop)
+SKIP = set(filter(None, os.environ.get('MIX_SKIP', script.get('mix_skip', 'alarm,sparkle,tock')).split(',')))
 for c in cj['cues']:
     fn = FX.get(c['type'])
     if not fn: print('unknown cue type, skipped:', c['type']); continue
+    if c['type'] in SKIP: continue
     x = fn(**({'d': c['dur']} if c.get('dur') else {}))
     x = lp(x, 5000) * db(LEVEL[c['type']]) * c.get('gain', 1.0) / (np.abs(x).max() + 1e-9) * 0.9
     i = int(c['t'] * SR); n = min(len(x), N - i)
