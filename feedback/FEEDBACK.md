@@ -4,7 +4,7 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 
 ## Rules learned (the script writer must follow these)
 - Hook in the first 2 s: a surprising claim about what is on screen ("This golden deer was not a deer at all").
-- One cut every 1.5 to 3.5 s; end on a cliffhanger + "part N" card.
+- One cut every 1.5 to 3.5 s; end on a cliffhanger, then a CALM soft CTA ("Continue in Part N" / "Follow for more parts"), never a loud rushed "Part N" (Pankaj 2026-12-09).
 - Pankaj: realistic proportions + period clothes (classic Indian comic style), deep male narrator, music follows the scene, camera moves fit the scene, captions small (92px).
 - (2026-12-07, early data, small sample) First frame must show a FACE + a conflict/question in big text, not an abstract graphic. Ep1 opened on an arrow graphic ("THE FIRST POEM") and got 113 views / 0 likes; the teaser opened on Valmiki + "first poem on Earth was born from a single arrow" and got 181 views / 2 likes.
 - Put the comment question ON SCREEN (mid-video or end card), not only in the caption. Add a "Send this to someone who..." line on some episodes (sends drive IG reach).
@@ -119,3 +119,9 @@ Read:
 - EP4 kept growing (496 -> 1,121 IG views in 13 h); every other reel froze at ~110-130. So IG gave EP4 a second push; the rest never left the first test batch.
 - EP5 (8 h, hook "concrete payoff" style too) did NOT break out: 113 views, 0 likes. So the hook rule alone is not enough; EP4's topic (a secret / superpower: "never felt hunger again") may be what pulled. Test: lead future hooks with a secret, power or rule-breaking fact.
 - YouTube: viewers swipe away 56-67% on EP3-5. Most YT views come from YouTube search, not the Shorts feed. Still 0 likes and 0 follows on both platforms across all episodes.
+
+## 2026-12-09 · Pankaj: calm endings (future renders only)
+- Pankaj: endings feel too quick ("Part 5, Part 7, Part 9"). Make them calm, with a soft call to action like "Continue in Part 5",
+  "Follow for more parts" or "Next in Part 7". Nothing loud. A few extra seconds of length is fine.
+- Keep everything already rendered as is (EP1-24). Applies from the next render on. Replaces the "punchy 2-4 word end question" rule.
+  Details: docs/EPISODE_WRITER_BRIEF.md "Ending rules".

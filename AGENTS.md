@@ -63,7 +63,7 @@ Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uplo
 
 ## Next episode recipe
 1. Read FEEDBACK.md and DECISIONS.md. 2. Copy `episodes/ep00-test` to `episodes/epNN-<name>`. 3. Write script.json:
-   hook in the first 2 s, cuts every 1.5-3.5 s, cliffhanger + "Part N" end, facts from Valmiki Ramayana (list sources).
+   hook in the first 2 s, cuts every 1.5-3.5 s, cliffhanger then a CALM soft CTA end ("Continue in Part N" / "Follow for more parts", no loud sting; see docs/EPISODE_WRITER_BRIEF.md "Ending rules"), facts from Valmiki Ramayana (list sources).
 4. Write shots.js reusing the kit; add new characters/places to the kit (not to the episode) so they're reusable.
 5. Run the kaggle-audio Action, pull, then cues → mix → sheet QA → render. 6. Show Pankaj, log his feedback in FEEDBACK.md.
 

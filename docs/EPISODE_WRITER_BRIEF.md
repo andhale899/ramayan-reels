@@ -5,8 +5,8 @@
    Skim `src/kit/characters.js` exports (hero configs at the bottom incl. the ep04-12 cast), `src/kit/places.js`, `src/kit/fx.js`.
 2. script.json: same keys as ep03 (`episode` = N, `music: "kaggle"`, same `chatterbox` block but a different `seed`).
    15-18 lines, **110-125 words total**. Line 0 = the hook from the outline (you may sharpen it). A turn, surprise or
-   tension beat every 2-3 lines; no reflective filler. Short spoken sentences, simple English. Last line ends
-   "Part <N+1>." `caps`: 1-3 chunks per line split by " | ", `*` before the key word, CAPITALS.
+   tension beat every 2-3 lines; no reflective filler. Short spoken sentences, simple English. Last line = calm
+   soft call to action (see "Ending rules"), e.g. "Continue in Part <N+1>." `caps`: 1-3 chunks per line split by " | ", `*` before the key word, CAPITALS.
    `pron` map: every name used, Indian spellings like ep03 (Raam, Raavun, Lukshmun, Seeta, Vishvaamitra, Dusharuth...),
    include possessive forms ("Ram's"). `moods` follow the scene (calm / tense / epic). `sources`: Valmiki Bala Kanda
    sarga numbers; label popular-retelling details as such.
@@ -14,7 +14,8 @@
    `K.hero(K.X, {...})`, places from PL, effects from FX. Camera moves per shot (punch/zoom/pan/shake) to fit the mood.
    Keep action above y 1250 (captions below). New places/props: write them as local functions in your shots.js
    (like ep03's `wheel`), do NOT edit src/kit. Respectful depiction of gods and sages, no gore, no blood, no politics.
-   Final shot: big "PART <N+1>" text + "FOLLOW FOR MORE" pill, like ep03 S24. Make the look distinct from other
+   Final shot: calm end card (slow fade/zoom, no shake or punch) with "PART <N+1>" text + "FOLLOW FOR MORE PARTS" pill.
+   Hold it 2-3 s so the ending is not rushed. Make the look distinct from other
    episodes (use the outline's palette and signature visual).
 4. post.md: same sections as ep03 (Instagram caption with a question to drive comments, 5 hashtags, YouTube Shorts
    title under 70 chars, YouTube description, pinned comment idea).
@@ -33,9 +34,10 @@ as a fact: "Two secret words, and these boys never felt hunger or tiredness agai
 object/number/event + an impossible-sounding result, in under 15 words, no setup, no names the viewer must know first.
 EP5-12 already open this way (v2 re-cut). Still one data point: re-check per episode in feedback/FEEDBACK.md.
 
-## Ending rules (Pankaj, 2026-12-09)
-- The on-screen comment question (`recut.ask`) must be punchy: 2-4 words, a sharp either/or or dare
-  ("STRIKE OR SPARE?", "MERCY OR MISTAKE?", "RAM OR PARASHURAMA?"). Not soft questions like "Would you send your son?".
-- The last line is the narrator's cliffhanger only. Never mix a character's quote ("Vishwamitra said, ...") into the
-  final teaser line with "Part N". Put any dialogue one line earlier.
-
+## Ending rules (Pankaj, 2026-12-09, FUTURE renders only; already-rendered episodes stay as they are)
+- Calm, unhurried ending. No loud, rushed "Part 7!" sting: the old punchy 2-4 word end question rule is REPLACED.
+- Last line = narrator's gentle cliffhanger + soft call to action, spoken slowly, for example:
+  "Continue in Part 7.", "Follow for more parts.", "Next, in Part 7." Keep the music soft under it (no hit/stinger).
+- If an on-screen comment question (`recut.ask`) is used, keep it gentle and short, shown mid-video or calmly on the end card.
+- It is fine if the episode runs a few seconds longer to land the ending calmly (aim 45-60 s; add ~2-3 s of end hold).
+- Never mix a character's quote into the final CTA line. Put any dialogue one line earlier.
