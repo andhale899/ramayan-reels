@@ -1,0 +1,101 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /kaggle/src/script.py voice
+voice env GPU: True 2.6.0+cu124
+voiced 3.99 s: Raam said stay. Seeta said no, and chose the forest.
+voiced 2.58 s: Raam found Seeta. Stay here, he said.
+voiced 1.95 s: Serve my mother. The forest is hard.
+voiced 1.36 s: Seeta's eyes flashed.
+voiced 2.15 s: A wife's place is beside her husband.
+voiced 2.85 s: With you, a forest beats a palace.
+voiced 1.46 s: Raam still said no.
+voiced 1.29 s: So she walked ahead of him.
+voiced 1.58 s: Lukshmun begged to come too.
+voiced 1.6 s: I will serve you both.
+voiced 1.73 s: Raam agreed.
+voiced 2.56 s: Send this to someone who'd follow you anywhere.
+voiced 5.28 s: They gave away everything they owned, and a poor old man threw his stick. Part eighteen.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /kaggle/working/out/narration_raw.wav
+ 
+$ cd /kaggle/working && /tmp/v_voice/bin/python words.py /kaggle/working/proj --audio /kaggle/working/out/narration_raw.wav
+data/words.json: 87 words (Whisper heard 88)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: True 2.6.0+cu124
+voiced 3.99 s: Raam said stay. Seeta said no, and chose the forest.
+voiced 2.58 s: Raam found Seeta. Stay here, he said.
+voiced 1.95 s: Serve my mother. The forest is hard.
+voiced 1.36 s: Seeta's eyes flashed.
+voiced 2.15 s: A wife's place is beside her husband.
+voiced 2.85 s: With you, a forest beats a palace.
+voiced 1.46 s: Raam still said no.
+voiced 1.29 s: So she walked ahead of him.
+voiced 1.58 s: Lukshmun begged to come too.
+voiced 1.6 s: I will serve you both.
+voiced 1.73 s: Raam agreed.
+voiced 2.56 s: Send this to someone who'd follow you anywhere.
+voiced 5.28 s: They gave away everything they owned, and a poor old man threw his stick. Part eighteen.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /kaggle/working/out/narration_raw.wav
+ 
+$ cd /kaggle/working && /tmp/v_voice/bin/python words.py /kaggle/working/proj --audio /kaggle/working/out/narration_raw.wav
+data/words.json: 87 words (Whisper heard 88)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+       | 27/1000 [00:00<00:28, 33.76it/s]
+Sampling:   3%|▎         | 31/1000 [00:00<00:28, 34.18it/s]
+Sampling:   4%|▎         | 35/1000 [00:01<00:28, 34.28it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:28, 34.27it/s]
+Sampling:   4%|▍         | 43/1000 [00:01<00:27, 34.38it/s]
+Sampling:   5%|▍         | 47/1000 [00:01<00:27, 34.71it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:27, 34.73it/s]
+Sampling:   6%|▌         | 55/1000 [00:01<00:27, 34.63it/s]
+Sampling:   6%|▌         | 59/1000 [00:01<00:27, 34.84it/s]
+Sampling:   6%|▋         | 63/1000 [00:01<00:27, 34.68it/s]
+Sampling:   7%|▋         | 67/1000 [00:01<00:26, 34.73it/s]
+Sampling:   7%|▋         | 71/1000 [00:02<00:26, 34.81it/s]
+Sampling:   7%|▋         | 72/1000 [00:02<00:27, 33.88it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 3/1000 [00:00<00:40, 24.72it/s]
+Sampling:   1%|          | 7/1000 [00:00<00:34, 29.17it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:32, 30.68it/s]
+Sampling:   2%|▏         | 15/1000 [00:00<00:31, 31.25it/s]
+Sampling:   2%|▏         | 19/1000 [00:00<00:31, 30.92it/s]
+Sampling:   2%|▏         | 23/1000 [00:00<00:31, 31.36it/s]
+Sampling:   3%|▎         | 27/1000 [00:00<00:30, 31.46it/s]
+Sampling:   3%|▎         | 31/1000 [00:01<00:30, 31.46it/s]
+Sampling:   4%|▎         | 35/1000 [00:01<00:30, 31.60it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:30, 31.90it/s]
+Sampling:   4%|▍         | 43/1000 [00:01<00:29, 32.12it/s]
+Sampling:   5%|▍         | 47/1000 [00:01<00:29, 32.12it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:29, 31.85it/s]
+Sampling:   6%|▌         | 55/1000 [00:01<00:29, 31.66it/s]
+Sampling:   6%|▌         | 59/1000 [00:01<00:29, 31.68it/s]
+Sampling:   6%|▋         | 63/1000 [00:02<00:29, 31.73it/s]
+Sampling:   7%|▋         | 67/1000 [00:02<00:30, 31.02it/s]
+Sampling:   7%|▋         | 71/1000 [00:02<00:29, 31.07it/s]
+Sampling:   8%|▊         | 75/1000 [00:02<00:29, 31.38it/s]
+Sampling:   8%|▊         | 79/1000 [00:02<00:31, 29.22it/s]
+Sampling:   8%|▊         | 83/1000 [00:02<00:30, 29.69it/s]
+Sampling:   9%|▊         | 87/1000 [00:02<00:30, 30.28it/s]
+Sampling:   9%|▉         | 91/1000 [00:02<00:29, 30.69it/s]
+Sampling:  10%|▉         | 95/1000 [00:03<00:28, 31.26it/s]
+Sampling:  10%|▉         | 99/1000 [00:03<00:28, 31.69it/s]
+Sampling:  10%|█         | 103/1000 [00:03<00:27, 32.36it/s]
+Sampling:  11%|█         | 107/1000 [00:03<00:27, 33.00it/s]
+Sampling:  11%|█         | 111/1000 [00:03<00:26, 33.26it/s]
+Sampling:  12%|█▏        | 115/1000 [00:03<00:26, 33.56it/s]
+Sampling:  12%|█▏        | 119/1000 [00:03<00:25, 34.02it/s]
+Sampling:  12%|█▏        | 123/1000 [00:03<00:25, 34.17it/s]
+Sampling:  13%|█▎        | 127/1000 [00:03<00:25, 34.27it/s]
+Sampling:  13%|█▎        | 131/1000 [00:04<00:25, 34.43it/s]
+Sampling:  14%|█▎        | 135/1000 [00:04<00:24, 34.67it/s]
+Sampling:  14%|█▎        | 136/1000 [00:04<00:27, 31.99it/s]
+
+done in 277 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
