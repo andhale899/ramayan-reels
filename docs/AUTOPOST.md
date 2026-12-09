@@ -27,7 +27,10 @@ On a quota or upload-limit error the Action writes `ytBlockedUntil` into `schedu
 
 ## YouTube covers (2026-12-09)
 autopost calls thumbnails.set with `thumbs/EPNN.jpg` (cover style B) once per video (EP1 via `extraThumbs`).
-First run failed for all with 403 "doesn't have permissions to upload and set custom video thumbnails": the channel
-must be phone-verified first (youtube.com/verify, signed in as the Ramayan Retold account). After that, delete the
-`thumbErr` fields and `extraThumbsDone` in schedule/autopost.json and the next run sets them.
+Still 403 "doesn't have permissions to upload and set custom video thumbnails" on 2026-12-09 04:05Z, right after
+Pankaj confirmed the phone is verified. Not a scope problem: `youtube.upload` is an accepted scope for thumbnails.set.
+YouTube can take up to ~24 h to unlock custom thumbnails after verification, so on a 403 the Action now pauses all
+cover tries for 24 h (`thumbRetryAt` in schedule/autopost.json) and then retries automatically, daily, until it works.
+Studio's "Upload file" button IS shown on the edit page, but setting a cover by hand from Chrome needs the jpg inside
+Browser 1, which is not logged in to GitHub (private repo), so that route is blocked without Pankaj.
 Instagram covers can't be changed on already-scheduled or posted reels from the web; new posts can pick a cover at upload.
