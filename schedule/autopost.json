@@ -85,6 +85,36 @@
       "ig": "manual",
       "yt_old": "vRrM0-96lI8",
       "yt": "dr5d4R2zuVQ"
+    },
+    {
+      "id": "ep13-manthara",
+      "slot": "2026-12-12T01:30:00Z",
+      "video": "EP13-manthara.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep14-two-boons",
+      "slot": "2026-12-12T07:30:00Z",
+      "video": "EP14-two-boons.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep15-ram-smiles",
+      "slot": "2026-12-12T14:30:00Z",
+      "video": "EP15-ram-smiles.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep16-lakshman-rage",
+      "slot": "2026-12-13T01:30:00Z",
+      "video": "EP16-lakshman-rage.mp4",
+      "ig": "manual"
+    },
+    {
+      "id": "ep17-sita-chooses",
+      "slot": "2026-12-13T07:30:00Z",
+      "video": "EP17-sita-chooses.mp4",
+      "ig": "manual"
     }
   ],
   "extraThumbs": {

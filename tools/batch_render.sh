@@ -2,7 +2,7 @@
 # Render every episode whose Kaggle audio is in data/ but has no render yet.
 # Usage: tools/batch_render.sh ep04-two-mantras ep05-tataka ...   (needs NODE_PATH=$(npm root -g) in the cloud)
 # Writes a QA sheet review/<id>.jpg, the render episodes/<id>/renders/<id>.mp4 and an upload copy (crf 22) in $UPLOAD.
-set -e
+set -eo pipefail
 UPLOAD=${UPLOAD:-/mnt/project-files/reels/upload}
 mkdir -p "$UPLOAD"
 for E in "$@"; do
