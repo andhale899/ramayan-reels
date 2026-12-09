@@ -72,3 +72,28 @@ How to use: after each reel, add one entry. Pankaj's comments + Instagram number
 - Account: 1 follower. Avg watch time is not shown on IG web (phone app only).
 - Read: EP2 v2 passed EP1's 15-hour view count in 2.5 h and got the first likes on a full episode. Early sign the shorter re-cut hook keeps more people (IG pushes reels that are watched longer), but one reel is a small sample; re-check at 24 h and compare EP3 v2.
 - Still zero follows/profile visits: nothing yet makes a viewer tap the profile. Idea to test: end card "Episode 3 is on our profile" + series name in the first frame.
+
+## 2026-12-09 · All live episodes, checked ~02:40 UTC (IG on Browser 2, YT Studio on Browser 1)
+Instagram (insights page: instagram.com/insights/media/<numeric id>/; numeric id = shortcode decoded as base64-url):
+| reel | live for | views | viewers | non-followers | likes | comments | saves | shares | profile visits | follows |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EP1 Dgq4dZiOqdA (61 s) | 34 h | 117 | 108 | 100% | 0 | 1 (ours) | 0 | 0 | 0 | 0 |
+| EP2 v2 DgquHLhuy9I (44 s) | 26 h | 127 | 114 | 100% | 2 | 0 | 0 | 0 | 0 | 0 |
+| EP3 v2 DgsAjKOOpu9 | 14 h | 118 | 108 | 100% | 1 | 0 | 0 | 0 | 0 | 0 |
+| EP4 v2 DgtS326O7d8 | 2 h | 496 | 273 | 100% | 10 | 0 | 1 | 0 | 0 | 0 |
+- Teaser Dgns58appgW: 189 views. Account: 5 posts, 1 follower.
+- Avg watch time is still NOT on IG web (the "0:0x" at the top of the insights page is the auto-playing video clock, not watch time).
+
+YouTube (studio.youtube.com/video/<id>/analytics):
+| short | live for | views | stayed to watch | likes | subs | traffic |
+|---|---|---|---|---|---|---|
+| EP1 QXZIy9vuCnA | 34 h | 9 | 80% | 0 | 0 | direct 4, channel pages 3, other 2 |
+| EP2 v2 68PZj3HP8LM | 26 h | 7 | 100% | 0 | 0 | YouTube search 7 |
+| EP3 v2 SeHnnyfyNP0 | 14 h | 25 | 43.8% (56.2% swiped) | 0 | 0 | not enough data |
+| EP4 v2 wZJQSisnxBE | 2 h | 0 | n/a | 0 | 0 | n/a |
+
+Read:
+- IG views stall at ~120 per reel after the first test batch (EP1-3 all froze at 117-127). EP4 broke out: 496 views, 10 likes and 1 save in 2 h, 4x the others. Its hook is a concrete promise ("Two secret words, and these boys never felt hunger or tiredness again"). Hypothesis: a specific, curious payoff in line 1 beats a story-setup hook. Small sample; re-check EP4 at 24 h.
+- YT: EP3 is the first Short the Shorts feed tested (25 views, but 56% swiped away). Still 0 likes/subs across all.
+- 0 follows and 0 profile visits on every reel on both platforms. Nothing pulls viewers to the profile yet.
+- Music: Pankaj finds the "dum-dum" BGM irritating; random BGM per clip is being tested from here (separate thread), so later episodes double as a music test.
