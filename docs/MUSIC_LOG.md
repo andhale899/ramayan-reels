@@ -14,7 +14,7 @@ Pankaj, 2026-12-09: the old devotional tune (and the code "dum-dum-dum-dum" aler
 | episode | style | why | slot (UTC) |
 |---|---|---|---|
 | ep01-ep04 | old devotional (with alert) | already live before the change | |
-| ep05-tataka | cinematic | demon battle | 2026-12-09 12:30 |
+| ep05-tataka | cinematic | demon battle | 2026-12-09 07:30 |
 | ep06-divine-weapons | sitar | sage teaching, classical | 2026-12-10 00:30 |
 | ep07-maricha-spared | bansuri | mercy, calm | 2026-12-10 12:30 |
 | ep08-ganga-falls | santoor | flowing river, wonder | 2026-12-11 00:30 |

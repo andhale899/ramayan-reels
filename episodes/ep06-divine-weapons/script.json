@@ -154,7 +154,7 @@
       13
     ],
     "hook": "THESE WEAPONS | HAD *FACES",
-    "ask": "WHICH WEAPON | WOULD YOU *PICK?",
+    "ask": "PICK YOUR | *WEAPON",
     "askLine": 8
   },
   "music_style": "sitar"

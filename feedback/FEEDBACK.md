@@ -101,4 +101,5 @@ Read:
 ## 2026-12-09 · Rules from EP4 + music change
 - Pankaj: "study the pattern and follow that which is making videos successful." Rule: line 0 = one concrete surprising payoff (see docs/EPISODE_WRITER_BRIEF.md "Hook rule"). EP5-12 openings already match, so no re-voice.
 - Music: from EP5 each episode uses one of 5 styles (docs/MUSIC_LOG.md); alarm/sparkle/tock sound effects removed. Note the style when logging stats.
+- Pankaj: end question "Would you send your son?" was not punchy; EP5's last line mixed Vishwamitra's dialogue with the "Part six" teaser. Rules added to docs/EPISODE_WRITER_BRIEF.md ("Ending rules"). EP5-12 IG files got punchier questions (v3, same music); YT EP5-10 keep the earlier questions (already uploaded); last-line fix applies from EP13 (needs re-voicing).
 

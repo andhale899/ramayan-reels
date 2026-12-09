@@ -1,5 +1,5 @@
 {
-  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = Instagram is scheduled by hand, the Action skips it.",
+  "_doc": "Auto-poster queue (see docs/AUTOPOST.md). slot = UTC time. video = file name in the repo folder videos/. yt/ig = ids once done. EP1-12 are scheduled by hand already, so they are NOT listed here. ig 'manual' = Instagram is scheduled by hand, the Action skips it. 2026-12-09: 3 a day at 7 AM, 1 PM, 8 PM IST (01:30Z, 07:30Z, 14:30Z). EP5-10 YouTube publish times were changed in Studio (the API token is upload-only).",
   "episodes": [
     {
       "id": "ep02-ravan-boon",
@@ -24,7 +24,7 @@
     },
     {
       "id": "ep05-tataka",
-      "slot": "2026-12-09T12:30:00Z",
+      "slot": "2026-12-09T07:30:00Z",
       "video": "EP05-tataka-v3.mp4",
       "ig": "manual",
       "yt_old": "2dQfYdAOYCA",
@@ -32,7 +32,7 @@
     },
     {
       "id": "ep06-divine-weapons",
-      "slot": "2026-12-10T00:30:00Z",
+      "slot": "2026-12-09T14:30:00Z",
       "video": "EP06-divine-weapons-v3.mp4",
       "ig": "manual",
       "yt_old": "sNauZK_kNGc",
@@ -40,7 +40,7 @@
     },
     {
       "id": "ep07-maricha-spared",
-      "slot": "2026-12-10T12:30:00Z",
+      "slot": "2026-12-10T01:30:00Z",
       "video": "EP07-maricha-spared-v3.mp4",
       "ig": "manual",
       "yt_old": "X5sCAXlOhyA",
@@ -48,7 +48,7 @@
     },
     {
       "id": "ep08-ganga-falls",
-      "slot": "2026-12-11T00:30:00Z",
+      "slot": "2026-12-10T07:30:00Z",
       "video": "EP08-ganga-falls-v3.mp4",
       "ig": "manual",
       "yt_old": "QzMy1bY4BDo",
@@ -56,7 +56,7 @@
     },
     {
       "id": "ep09-ahalya",
-      "slot": "2026-12-11T12:30:00Z",
+      "slot": "2026-12-10T14:30:00Z",
       "video": "EP09-ahalya-v3.mp4",
       "ig": "manual",
       "yt_old": "HbBixnf8NYU",
@@ -64,7 +64,7 @@
     },
     {
       "id": "ep10-shiva-bow",
-      "slot": "2026-12-12T00:30:00Z",
+      "slot": "2026-12-11T01:30:00Z",
       "video": "EP10-shiva-bow-v3.mp4",
       "ig": "manual",
       "yt_old": "GtmPcm-f0oc",
@@ -72,14 +72,14 @@
     },
     {
       "id": "ep11-bow-breaks",
-      "slot": "2026-12-12T12:30:00Z",
+      "slot": "2026-12-11T07:30:00Z",
       "video": "EP11-bow-breaks-v3.mp4",
       "ig": "manual",
       "yt_old": "40QD7yyjH-k"
     },
     {
       "id": "ep12-parashurama",
-      "slot": "2026-12-13T00:30:00Z",
+      "slot": "2026-12-11T14:30:00Z",
       "video": "EP12-parashurama-v3.mp4",
       "ig": "manual",
       "yt_old": "vRrM0-96lI8"

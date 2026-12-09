@@ -139,7 +139,7 @@
       14
     ],
     "hook": "STRENGTH OF 1000 | *ELEPHANTS",
-    "ask": "SHOULD RAM | *FIGHT HER?",
+    "ask": "STRIKE | OR *SPARE?",
     "askLine": 6,
     "hookY": 1180
   },

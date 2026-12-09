@@ -33,3 +33,9 @@ as a fact: "Two secret words, and these boys never felt hunger or tiredness agai
 object/number/event + an impossible-sounding result, in under 15 words, no setup, no names the viewer must know first.
 EP5-12 already open this way (v2 re-cut). Still one data point: re-check per episode in feedback/FEEDBACK.md.
 
+## Ending rules (Pankaj, 2026-12-09)
+- The on-screen comment question (`recut.ask`) must be punchy: 2-4 words, a sharp either/or or dare
+  ("STRIKE OR SPARE?", "MERCY OR MISTAKE?", "RAM OR PARASHURAMA?"). Not soft questions like "Would you send your son?".
+- The last line is the narrator's cliffhanger only. Never mix a character's quote ("Vishwamitra said, ...") into the
+  final teaser line with "Part N". Put any dialogue one line earlier.
+
