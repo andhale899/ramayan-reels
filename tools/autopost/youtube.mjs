@@ -21,3 +21,11 @@ export async function ytUpload({ file, title, description, publishAt, privacy = 
   const v = await put.json();
   return v.id;
 }
+// Set a custom thumbnail (JPEG <= 2 MB). Needs the channel to be allowed custom thumbnails (phone-verified).
+export async function ytThumb(videoId, file) {
+  const tok = await accessToken();
+  const r = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${videoId}&uploadType=media`, {
+    method: 'POST', headers: { Authorization: `Bearer ${tok}`, 'Content-Type': 'image/jpeg' }, body: fs.readFileSync(file) });
+  if (!r.ok) throw new Error(`YT thumb ${r.status} ${(await r.text()).slice(0, 300)}`);
+  return true;
+}

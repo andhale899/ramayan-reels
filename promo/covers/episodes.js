@@ -5,6 +5,12 @@ const RAMK = { c: 'PRINCE_RAM', o: { kid: 0.2, noQuiver: true, eyes: 'wide', mou
 const ramk = (o) => ({ c: 'PRINCE_RAM', o: { ...RAMK.o, ...o } });
 const SAGE = { c: 'VISHWAMITRA', o: { eyes: 'closed', mouth: 'flat', armR: 'bless' } };
 export const EPISODES = {
+  ep01: { n: 1, words: ['ONE ARROW', 'FIRST POEM'], hi: 1, place: 'forest', mood: 'dawn', accent: '#FFD36A', bg: ['#2E7D5B', '#0B2A1E'],
+    hero: { c: 'VALMIKI', o: { eyes: 'wide', mouth: 'o', brow: 0.6, armR: 'chest' } }, side: { c: 'HUNTER', o: { eyes: 'n', mouth: 'flat', armR: 'draw' } } },
+  ep02: { n: 2, words: ['NO GOD', 'COULD KILL HIM'], hi: 1, place: 'lanka', accent: '#FF3B3B', bg: ['#8E2230', '#1A0608'],
+    hero: { c: 'RAVAN', o: { eyes: 'angry', mouth: 'grin', brow: -1, armR: 'up' } }, side: { c: 'BRAHMA', o: { eyes: 'closed', mouth: 'flat', armR: 'bless' } } },
+  ep03: { n: 3, words: ['A GOLDEN POT', 'FROM FIRE'], hi: 0, place: 'yajnaShala', accent: '#FFB03B', bg: ['#E8742C', '#3A1408'],
+    hero: { c: 'FIRE_BEING', o: { eyes: 'n', mouth: 'smile', armR: 'up' } }, side: { c: 'DASHARATHA', o: { eyes: 'wide', mouth: 'o', brow: 0.8 } } },
   ep04: { n: 4, words: ['2 SECRET', 'WORDS'], hi: 0, place: 'hermitage', mood: 'dawn', accent: '#FFD36A', bg: ['#1FA8A0', '#0E3B44'], hero: RAMK, side: SAGE },
   ep05: { n: 5, words: ['1000', 'ELEPHANTS'], hi: 0, place: 'forest', po: { dark: 1 }, accent: '#FF5A3C', bg: ['#3A6A3A', '#0E1A12'],
     hero: { c: 'TATAKA', o: { eyes: 'angry', mouth: 'shout', brow: -1, armR: 'up' } }, side: ramk({ eyes: 'n', mouth: 'flat', brow: -0.4 }) },
