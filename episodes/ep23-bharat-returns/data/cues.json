@@ -1,0 +1,145 @@
+{
+ "duration": 40.01,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 2.09,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 3.64,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 3.84,
+   "type": "thud",
+   "gain": 0.7
+  },
+  {
+   "t": 7.2,
+   "type": "whoosh",
+   "dur": 2.5,
+   "gain": 0.6
+  },
+  {
+   "t": 7.5,
+   "type": "tock"
+  },
+  {
+   "t": 7.75,
+   "type": "tock"
+  },
+  {
+   "t": 8,
+   "type": "tock"
+  },
+  {
+   "t": 8.25,
+   "type": "tock"
+  },
+  {
+   "t": 9.12,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 11,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 12.02,
+   "type": "whoosh",
+   "dur": 2,
+   "gain": 0.3
+  },
+  {
+   "t": 14.9,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 15.8,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 17.4,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 17.6,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 18.76,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 21.42,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 22.08,
+   "type": "thud",
+   "gain": 0.7
+  },
+  {
+   "t": 26.3,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 26.64,
+   "type": "thud"
+  },
+  {
+   "t": 27.7,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 29.18,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 30.2,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 30.28,
+   "type": "pop"
+  },
+  {
+   "t": 32.16,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 33.32,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 34.38,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 37.48,
+   "type": "slam"
+  }
+ ]
+}
