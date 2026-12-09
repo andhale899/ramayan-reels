@@ -197,7 +197,7 @@ export function buildShots() {
         const k = eo(seg(lt, 0, 0.8));
         K.hero(K.PRINCE_RAM, { x: 700, y: feet(0.85, 1400), s: 0.85, kid: 0.1, t, flip: true, armR: ARM.reach, eyes: 'n', mouth: 'smile', look: -0.4, noQuiver: true });
         K.hero(K.BHARAT, { x: 330, y: feet(lerp(0.72, 0.85, k), 1400), s: lerp(0.72, 0.85, k), t, armR: ARM.chest, headTilt: 0.3 * (1 - k), eyes: 'sad', mouth: 'flat', brow: 0.7, look: 0.6 });
-        FX.pill('WOULD YOU HAVE TRUSTED HIM?', 540, 330, 44, '#6A727E', '#FFFFFF', eob(seg(lt, pr - 0.2, pr + 0.1)));
+        FX.pill('TRUST OR FIGHT?', 540, 330, 44, '#6A727E', '#FFFFFF', eob(seg(lt, pr - 0.2, pr + 0.1)));
         const kk = eob(seg(lt, pr + 0.1, pr + 0.35));
         if (kk > 0) { bigText('PART 25', 540, 470, 110, '#FFD43B', -0.04, kk); FX.pill('FOLLOW FOR MORE', 540, 1150, 40, '#E8742C', '#FFFFFF', eob(seg(lt, pr + 0.4, pr + 0.6))); }
       } });

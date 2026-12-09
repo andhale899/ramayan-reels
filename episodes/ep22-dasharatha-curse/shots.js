@@ -198,7 +198,7 @@ export function buildShots() {
       draw(lt, d, t) {
         PL.palaceChamber(t, {}); FX.flash('#05070C', 0.72); FX.vignette(0.7);
         K.hero(K.KING_DASHARATHA_OLD, { x: 540, y: feet(1.0, 1330), s: 1.0, t, armR: ARM.chest, headTilt: -0.2, eyes: 'closed', mouth: 'o', brow: 0.9, look: 0.1 });
-        FX.pill('WOULD YOU HAVE FORGIVEN HIM?', 540, 330, 44, '#5A6A88', '#FFFFFF', eob(seg(lt, pr - 0.2, pr + 0.1)));
+        FX.pill('FORGIVE OR CURSE?', 540, 330, 44, '#5A6A88', '#FFFFFF', eob(seg(lt, pr - 0.2, pr + 0.1)));
         const k = eob(seg(lt, pr + 0.1, pr + 0.35));
         if (k > 0) { bigText('PART 23', 540, 480, 120, '#DCE8FF', -0.04, k); FX.pill('FOLLOW FOR MORE', 540, 1150, 40, '#5A6A88', '#FFFFFF', eob(seg(lt, pr + 0.4, pr + 0.6))); }
       } });

@@ -3,7 +3,7 @@
   "episode": 22,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -46,48 +46,48 @@
       "caps": "DYING | DASHARATHA *CONFESSED"
     },
     {
-      "text": "Years ago, a young prince went hunting at night.",
-      "caps": "YEARS AGO | A YOUNG PRINCE *HUNTING | AT *NIGHT"
+      "text": "Years ago, he hunted by night.",
+      "caps": "YEARS AGO | HE HUNTED BY *NIGHT"
     },
     {
-      "text": "He heard a gurgle in the river.",
-      "caps": "HE HEARD A *GURGLE | IN THE *RIVER"
+      "text": "A gurgle came from the river.",
+      "caps": "A *GURGLE | FROM THE *RIVER"
     },
     {
-      "text": "He thought it was an elephant, and he shot.",
-      "caps": "HE THOUGHT *ELEPHANT | AND HE *SHOT"
+      "text": "He thought: an elephant. He shot.",
+      "caps": "HE THOUGHT *ELEPHANT | AND *SHOT"
     },
     {
-      "text": "Then came a cry. A human cry.",
-      "caps": "THEN CAME A *CRY | A *HUMAN CRY"
+      "text": "Then came a human cry.",
+      "caps": "THEN CAME A | *HUMAN CRY"
     },
     {
-      "text": "A young hermit had been filling a water pot.",
-      "caps": "A YOUNG *HERMIT | FILLING A *WATER POT"
+      "text": "A hermit boy, filling a water pot.",
+      "caps": "A *HERMIT BOY | FILLING A *WATER POT"
     },
     {
-      "text": "His blind parents waited under a tree, thirsty.",
+      "text": "His blind parents waited, thirsty.",
       "caps": "HIS *BLIND PARENTS | WAITED *THIRSTY"
     },
     {
-      "text": "The prince ran to them with water.",
-      "caps": "THE PRINCE *RAN | TO THEM"
+      "text": "He carried water to them.",
+      "caps": "HE *CARRIED WATER | TO THEM"
     },
     {
-      "text": "The father wept, then spoke a curse.",
-      "caps": "THE FATHER *WEPT | THEN A *CURSE"
+      "text": "The father wept, then cursed him.",
+      "caps": "THE FATHER *WEPT | THEN *CURSED HIM"
     },
     {
       "text": "You too will die grieving for your son.",
       "caps": "YOU TOO WILL *DIE | *GRIEVING | FOR YOUR *SON"
     },
     {
-      "text": "Now the curse had come true.",
-      "caps": "NOW THE *CURSE | HAD COME *TRUE"
+      "text": "Now it had come true.",
+      "caps": "NOW IT HAD | COME *TRUE"
     },
     {
-      "text": "That night, the king whispered Ram's name one last time. Part twenty-three.",
-      "caps": "THAT NIGHT | HE WHISPERED *RAM'S NAME | PART *TWENTY-THREE"
+      "text": "That night, he said Ram's name one last time. Part twenty-three.",
+      "caps": "HE SAID *RAM'S NAME | ONE LAST TIME | PART *TWENTY-THREE"
     }
   ],
   "moods": [
@@ -130,5 +130,7 @@
     "temperature": 0.8,
     "seed": 40,
     "tempo": 0.9
-  }
+  },
+  "music_style": "piano",
+  "approved": false
 }

@@ -208,7 +208,7 @@ export function buildShots() {
       draw(lt, d, t) {
         PL.palaceChamber(t, { night: false }); FX.flash('#0A1030', 0.3); FX.glow(540, 760, 600, '#FFB84D', 0.35); FX.vignette(0.5);
         K.hero(K.PRINCE_RAM, { x: 540, y: feet(0.95, 1320), s: 0.95, kid: 0.1, t, armR: ARM.down, eyes: 'n', mouth: 'smile', look: 0.1, noQuiver: true });
-        endCard(lt, pr, fr, 'WOULD YOU KEEP THAT PROMISE?', 15);
+        endCard(lt, pr, fr, 'PROMISE OR SON?', 15);
       } });
     cue(st, 'thud'); cue(st + pr, 'slam'); cue(st + fr, 'thud');
   }

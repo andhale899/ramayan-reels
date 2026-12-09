@@ -3,7 +3,7 @@
   "episode": 23,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -45,11 +45,11 @@
       "caps": "THE KING WAS *DEAD | NOBODY *TOLD BHARAT"
     },
     {
-      "text": "Riders raced to far Kekaya to fetch him.",
-      "caps": "*RIDERS RACED | TO FAR *KEKAYA"
+      "text": "Riders raced to Kekaya to fetch him.",
+      "caps": "*RIDERS RACED | TO *KEKAYA"
     },
     {
-      "text": "Bharat had terrible dreams that night.",
+      "text": "Bharat had terrible dreams.",
       "caps": "BHARAT HAD *TERRIBLE | *DREAMS"
     },
     {
@@ -65,28 +65,28 @@
       "caps": "KAIKEYI *SMILED | AND TOLD *EVERYTHING"
     },
     {
-      "text": "Your father is gone. Ram is in the forest. The throne is yours.",
-      "caps": "FATHER IS *GONE | RAM IS IN THE *FOREST | THE THRONE IS *YOURS"
+      "text": "Father is gone. Ram is exiled. The throne is yours.",
+      "caps": "FATHER IS *GONE | RAM IS *EXILED | THE THRONE IS *YOURS"
     },
     {
-      "text": "Bharat was horrified. You killed my father!",
-      "caps": "BHARAT WAS *HORRIFIED | YOU *KILLED | MY FATHER"
+      "text": "You killed my father!",
+      "caps": "YOU *KILLED | MY FATHER"
     },
     {
-      "text": "He turned on her. This crown is cursed.",
-      "caps": "HE *TURNED ON HER | THIS CROWN IS *CURSED"
+      "text": "This crown is cursed!",
+      "caps": "THIS CROWN | IS *CURSED"
     },
     {
-      "text": "Send this to someone who would give up a throne for family.",
-      "caps": "*SEND THIS TO SOMEONE | WHO WOULD GIVE UP A *THRONE | FOR *FAMILY"
+      "text": "Send this to someone who'd give up a throne.",
+      "caps": "*SEND THIS TO SOMEONE | WHO'D GIVE UP A *THRONE"
     },
     {
       "text": "Bharat refused the crown.",
       "caps": "BHARAT *REFUSED | THE *CROWN"
     },
     {
-      "text": "I'm going to bring Ram back. Part twenty-four.",
-      "caps": "I WILL BRING *RAM BACK | PART *TWENTY-FOUR"
+      "text": "Bharat set out to bring Ram back. Part twenty-four.",
+      "caps": "BHARAT SET OUT | TO BRING *RAM BACK | PART *TWENTY-FOUR"
     }
   ],
   "moods": [
@@ -129,5 +129,7 @@
     "temperature": 0.8,
     "seed": 41,
     "tempo": 0.9
-  }
+  },
+  "music_style": "sitar",
+  "approved": false
 }

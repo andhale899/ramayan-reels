@@ -3,7 +3,7 @@
 ## Instagram caption
 One whisper from this maid cost Ram fourteen years.
 Ayodhya was ready for Ram's coronation. Then the old maid Manthara watched from a rooftop, ran to Queen Kaikeyi, and turned her joy into fear. By night, Kaikeyi was on the floor of the anger room.
-Who is more to blame, Manthara or Kaikeyi?
+Manthara or Kaikeyi? Who is more to blame?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 1 to 9).
 Part 13 of the Ramayan in order. Follow @ramayan.retold
@@ -19,4 +19,4 @@ Part 13 of the Ramayan in order. Follow for Part 14.
 #shorts #ramayana #ram
 
 ## Pinned comment idea
-Who is to blame? Manthara or Kaikeyi? Tell us, then see Part 14.
+Manthara or Kaikeyi? Tell us who is to blame, then see Part 14.

@@ -183,7 +183,7 @@ export function buildShots() {
     const st = at('Part', 14), pr = 0, fr = Wd('twenty', 14) - st;
     add({ id: 'S16', at: st, punch: 0.2, zoom: 0.16, cam: [540, 780], note: 'Guha silhouette at dawn; question pill, PART 20, FOLLOW pill',
       draw(lt, d, t) { grad([[0, '#2E3A5A'], [0.5, '#C9744A'], [1, '#F2B27A']]); riverBand(960, 1200, t, ['#3A5A8A', '#B87A6A']); ground(1200, '#4A3A2E'); FX.silhouette(() => K.hero(GUHA, { x: 540, y: 1560, s: 1.4, t, armR: ARM.hip, armL: [0.6, -2.0] }), '#0B0612', 0.85); FX.vignette(0.4);
-        endCard(lt, st, 0.0, fr, 20, 'WOULD YOU HAVE FOLLOWED HIM?'); } });
+        endCard(lt, st, 0.0, fr, 20, 'FOLLOW OR STAY?'); } });
     cue(st, 'slam'); cue(st + fr, 'thud');
   }
   return { shots: S, cues: CUES };

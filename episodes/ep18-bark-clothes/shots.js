@@ -9,7 +9,7 @@ import * as FX from '../../src/kit/fx.js';
 const { ARM, armMix } = K;
 const feet = (s, ground = 1290) => ground - K.FEET * s;
 
-const QUESTION = 'COULD YOU WEAR BARK FOR 14 YEARS?';
+const QUESTION = 'SILK OR BARK?';
 const RAM = K.PRINCE_RAM, LAK = { ...K.PRINCE_LAKSHMAN, quiver: false }, SITA = { ...K.SITA, saree: '#E88AA8', sareeDark: '#B85A78', blouse: '#F2D28A', hair: 'tiara' };
 const BARK = { lower: '#7A5A3A', lowerDark: '#5A4026', stole: '#5A4026', stoleDark: '#3E2C1A', border: '#3E2C1A', necklace: false, armband: false, bangles: false, earring: false, hair: 'jata' };
 const RAM_B = { ...RAM, ...BARK }, LAK_B = { ...LAK, ...BARK }, SITA_B = { ...SITA, saree: '#7A5A3A', sareeDark: '#5A4026', blouse: '#5A4026', necklace: false, bangles: false, earring: false };

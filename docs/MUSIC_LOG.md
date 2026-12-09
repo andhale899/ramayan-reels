@@ -22,3 +22,15 @@ Pankaj, 2026-12-09: the old devotional tune (and the code "dum-dum-dum-dum" aler
 | ep10-shiva-bow | bansuri | royal court, suspense | 2026-12-12 00:30 |
 | ep11-bow-breaks | cinematic | big heroic moment | 2026-12-12 12:30 |
 | ep12-parashurama | santoor | anger turns to blessing | 2026-12-13 00:30 |
+| ep13-manthara | cinematic | sly whisper, tension builds | tbd |
+| ep14-two-boons | sitar | dark night palace, classical drama | tbd |
+| ep15-ram-smiles | bansuri | calm acceptance | tbd |
+| ep16-lakshman-rage | cinematic | rage then cooling | tbd |
+| ep17-sita-chooses | piano | tender defiance | tbd |
+| ep18-bark-clothes | santoor | river, cows, sparkle then bark | tbd |
+| ep19-city-follows | cinematic | spectacle, sorrow, chase | tbd |
+| ep20-guha | bansuri | friendship, campfire night | tbd |
+| ep21-chitrakoot | santoor | rivers and peace | tbd |
+| ep22-dasharatha-curse | piano | grief and guilt | tbd |
+| ep23-bharat-returns | sitar | silent mourning, reproach | tbd |
+| ep24-army-at-chitrakoot | cinematic | huge army, then reunion | tbd |

@@ -3,7 +3,7 @@
   "episode": 17,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -49,11 +49,11 @@
   ],
   "lines": [
     {
-      "text": "He told her to stay. She said no.",
-      "caps": "HE TOLD HER *TO STAY | SHE SAID *NO"
+      "text": "Ram said stay. Sita said no, and chose the forest.",
+      "caps": "RAM SAID *STAY | SITA SAID *NO"
     },
     {
-      "text": "Ram found Sita in the palace. Stay here, he said.",
+      "text": "Ram found Sita. Stay here, he said.",
       "caps": "RAM FOUND *SITA | *STAY HERE | HE SAID"
     },
     {
@@ -69,35 +69,35 @@
       "caps": "A WIFE'S PLACE IS | *BESIDE HER *HUSBAND"
     },
     {
-      "text": "A forest with you is better than a palace without you.",
-      "caps": "A *FOREST WITH YOU | BEATS A *PALACE | WITHOUT YOU"
+      "text": "With you, a forest beats a palace.",
+      "caps": "WITH YOU | A *FOREST BEATS A *PALACE"
     },
     {
       "text": "Ram still said no.",
       "caps": "RAM STILL | SAID *NO"
     },
     {
-      "text": "So she turned and walked ahead of him.",
+      "text": "So she walked ahead of him.",
       "caps": "SHE WALKED | *AHEAD OF HIM"
     },
     {
-      "text": "Lakshman also begged to come.",
-      "caps": "LAKSHMAN ALSO | *BEGGED TO COME"
+      "text": "Lakshman begged to come too.",
+      "caps": "LAKSHMAN | *BEGGED TO COME"
     },
     {
-      "text": "I will serve you both, day and night.",
-      "caps": "I WILL *SERVE YOU BOTH | DAY AND *NIGHT"
+      "text": "I will serve you both.",
+      "caps": "I WILL *SERVE YOU BOTH"
     },
     {
       "text": "Ram agreed.",
       "caps": "RAM *AGREED"
     },
     {
-      "text": "Send this to someone who would follow you anywhere.",
-      "caps": "*SEND THIS TO SOMEONE | WHO WOULD *FOLLOW YOU | *ANYWHERE"
+      "text": "Send this to someone who'd follow you anywhere.",
+      "caps": "*SEND THIS TO SOMEONE | WHO'D *FOLLOW YOU | *ANYWHERE"
     },
     {
-      "text": "Then they began giving away everything they owned,",
+      "text": "They gave away everything they owned,",
       "caps": "THEY GAVE AWAY | *EVERYTHING"
     },
     {
@@ -133,5 +133,7 @@
     "temperature": 0.8,
     "seed": 35,
     "tempo": 0.9
-  }
+  },
+  "music_style": "piano",
+  "approved": false
 }

@@ -169,12 +169,12 @@ export function buildShots() {
   }
   // 12 · fight the whole palace; PART 16
   {
-    const st = at('Then', 12), pr = Wd('Part', 12) - st, fr = Wd('sixteen', 12) - st;
+    const st = at('Lakshman', 12), pr = Wd('Part', 12) - st, fr = Wd('sixteen', 12) - st;
     add({ id: 'S12', at: st, punch: 0.2, zoom: 0.2, cam: [540, 760], note: 'Lakshman fierce, bow raised; question pill + PART 16 + FOLLOW',
       draw(lt, d, t) {
         tealRoom(t, { dark: 0.6 }); FX.flash('#8A1E2E', 0.2); FX.vignette(0.6);
         K.hero(K.PRINCE_LAKSHMAN, { x: 540, y: feet(0.95, 1320), s: 0.95, t, armR: ARM.bowHold, holdR: (x, y) => K.bow(x, y, 0, 1.1, 0), eyes: 'angry', mouth: 'grin', brow: -1, look: 0.1, noQuiver: true });
-        endCard(lt, pr, fr, 'COULD YOU STAY THIS CALM?', 16);
+        endCard(lt, pr, fr, 'CALM OR ANGRY?', 16);
       } });
     cue(st, 'thud'); cue(st + pr, 'slam'); cue(st + fr, 'thud');
   }

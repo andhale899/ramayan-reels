@@ -3,7 +3,7 @@
   "episode": 15,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -36,19 +36,19 @@
       "caps": "LOST A *KINGDOM | AND *SMILED"
     },
     {
-      "text": "Sumantra brought Ram to the king's chamber.",
+      "text": "Sumantra brought Ram to the king.",
       "caps": "SUMANTRA BROUGHT *RAM"
     },
     {
-      "text": "Dasharatha could only whisper, Ram, and weep.",
-      "caps": "THE KING COULD ONLY *WEEP"
+      "text": "The king could only whisper, Ram.",
+      "caps": "THE KING COULD ONLY *WHISPER"
     },
     {
       "text": "Kaikeyi spoke for him.",
       "caps": "KAIKEYI *SPOKE"
     },
     {
-      "text": "Two boons. Bharat is king. You go to the forest.",
+      "text": "Bharat is king. You go to the forest.",
       "caps": "*BHARAT IS KING | YOU GO TO THE *FOREST"
     },
     {
@@ -56,7 +56,7 @@
       "caps": "*FOURTEEN YEARS"
     },
     {
-      "text": "Ram felt no anger. Not even a frown.",
+      "text": "No anger. Not even a frown.",
       "caps": "NO *ANGER | NOT EVEN A *FROWN"
     },
     {
@@ -68,20 +68,20 @@
       "caps": "I WILL GO *TODAY"
     },
     {
-      "text": "He bowed to the king, and bowed to Kaikeyi.",
+      "text": "He bowed to both.",
       "caps": "HE *BOWED TO BOTH"
     },
     {
-      "text": "Send this to someone who stays calm when life turns upside down.",
-      "caps": "SEND THIS TO SOMEONE WHO *STAYS CALM"
+      "text": "Send this to someone who stays calm.",
+      "caps": "*SEND THIS TO SOMEONE | WHO STAYS *CALM"
     },
     {
-      "text": "But Lakshman heard, and grabbed his bow.",
+      "text": "Lakshman heard, and grabbed his bow.",
       "caps": "LAKSHMAN HEARD | *GRABBED HIS BOW"
     },
     {
-      "text": "Then I will fight the whole palace! Part sixteen.",
-      "caps": "I WILL *FIGHT | THE *WHOLE PALACE | PART *SIXTEEN"
+      "text": "Lakshman swore to fight the whole palace. Part sixteen.",
+      "caps": "HE'LL *FIGHT | THE *WHOLE PALACE | PART *SIXTEEN"
     }
   ],
   "moods": [
@@ -108,5 +108,7 @@
     "temperature": 0.8,
     "seed": 33,
     "tempo": 0.9
-  }
+  },
+  "music_style": "bansuri",
+  "approved": false
 }

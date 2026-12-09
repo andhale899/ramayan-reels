@@ -3,7 +3,7 @@
   "episode": 18,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -53,27 +53,27 @@
       "caps": "ONE *THROW OF A *STICK | WON A *HERD OF COWS"
     },
     {
-      "text": "Ram was giving away everything he owned.",
-      "caps": "RAM GAVE AWAY | *EVERYTHING HE OWNED"
+      "text": "Ram gave away everything.",
+      "caps": "RAM GAVE AWAY | *EVERYTHING"
     },
     {
       "text": "Old Trijata came with his staff.",
       "caps": "OLD *TRIJATA | CAME WITH HIS *STAFF"
     },
     {
-      "text": "Throw it as far as you can, said Ram.",
-      "caps": "THROW IT *AS FAR | AS YOU CAN"
+      "text": "Throw it far, said Ram.",
+      "caps": "THROW IT *FAR | SAID *RAM"
     },
     {
-      "text": "He spun it with all his strength.",
-      "caps": "HE *SPUN IT | WITH ALL HIS *STRENGTH"
+      "text": "He spun it hard.",
+      "caps": "HE *SPUN IT | *HARD"
     },
     {
-      "text": "It flew across the Sarayu river.",
+      "text": "It flew across the Sarayu.",
       "caps": "IT FLEW ACROSS | THE *SARAYU"
     },
     {
-      "text": "Ram gave him every cow up to where it fell.",
+      "text": "Every cow up to where it fell was his.",
       "caps": "*EVERY COW | UP TO WHERE IT *FELL"
     },
     {
@@ -85,11 +85,11 @@
       "caps": "ROUGH *BARK | IN PLACE OF *SILK"
     },
     {
-      "text": "Ram and Lakshman put them on at once.",
-      "caps": "RAM AND LAKSHMAN | PUT THEM ON *AT ONCE"
+      "text": "Ram and Lakshman wore them at once.",
+      "caps": "RAM AND LAKSHMAN | WORE THEM *AT ONCE"
     },
     {
-      "text": "Sita had never worn bark. She did not know how.",
+      "text": "Sita had never worn bark.",
       "caps": "SITA HAD *NEVER | WORN BARK"
     },
     {
@@ -97,7 +97,7 @@
       "caps": "THE WHOLE COURT | *GASPED"
     },
     {
-      "text": "Then the chariot rolled out of the palace,",
+      "text": "Then the chariot rolled out,",
       "caps": "THE *CHARIOT | ROLLED OUT"
     },
     {
@@ -129,5 +129,7 @@
     "temperature": 0.8,
     "seed": 36,
     "tempo": 0.9
-  }
+  },
+  "music_style": "santoor",
+  "approved": false
 }

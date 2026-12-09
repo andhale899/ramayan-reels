@@ -3,7 +3,7 @@
   "episode": 13,
   "voice": "am_onyx",
   "speed": 0.95,
-  "lead": 0.35,
+  "lead": 0,
   "outro": 1.2,
   "gap": 0.25,
   "music": "kaggle",
@@ -24,7 +24,8 @@
     "Sumantra": "Sumuntra",
     "Manthara": "Muntharaa",
     "Ayodhya": "Ayodhyaa",
-    "Seeta": "Seeta"
+    "Seeta": "Seeta",
+    "Kausalya's": "Kowshulyaa's"
   },
   "sources": [
     "Valmiki Ramayana, Ayodhya Kanda, sargas 1-6 (Dasharatha decides to crown Ram; the city is decorated)",
@@ -41,52 +42,52 @@
       "caps": "IT BEGAN WITH *GOOD NEWS"
     },
     {
-      "text": "Dasharatha announced: Ram will be crowned tomorrow.",
+      "text": "Ram will be crowned tomorrow!",
       "caps": "RAM WILL BE *CROWNED | *TOMORROW"
     },
     {
-      "text": "Ayodhya lit every lamp and raised every flag.",
+      "text": "Every lamp lit. Every flag raised.",
       "caps": "EVERY *LAMP LIT | EVERY *FLAG RAISED"
     },
     {
-      "text": "From a rooftop, old Manthara watched it all.",
-      "caps": "OLD *MANTHARA | WATCHED IT ALL"
+      "text": "From a rooftop, old Manthara watched.",
+      "caps": "OLD *MANTHARA | WATCHED FROM A ROOF"
     },
     {
       "text": "She ran to Queen Kaikeyi.",
       "caps": "SHE RAN TO *KAIKEYI"
     },
     {
-      "text": "Kaikeyi was delighted, and gave her a necklace.",
-      "caps": "KAIKEYI WAS *DELIGHTED | GAVE HER A *NECKLACE"
+      "text": "Kaikeyi, delighted, gave her a necklace.",
+      "caps": "KAIKEYI *DELIGHTED | GAVE HER A *NECKLACE"
     },
     {
       "text": "Manthara threw it down.",
       "caps": "MANTHARA *THREW IT DOWN"
     },
     {
-      "text": "Fool! Ram will be king, and your son Bharat will be his servant.",
+      "text": "Fool! Your son Bharat will be a servant.",
       "caps": "*FOOL! | YOUR SON *BHARAT | WILL BE A *SERVANT"
     },
     {
-      "text": "And you will serve Kausalya for life.",
+      "text": "And you will serve Kausalya.",
       "caps": "YOU WILL *SERVE KAUSALYA"
     },
     {
-      "text": "Kaikeyi's smile slowly died.",
-      "caps": "KAIKEYI'S *SMILE | SLOWLY *DIED"
+      "text": "Kaikeyi's smile died.",
+      "caps": "KAIKEYI'S *SMILE | *DIED"
     },
     {
-      "text": "The joy of Ayodhya turned to shadow in her mind.",
+      "text": "Joy turned to shadow.",
       "caps": "JOY TURNED TO *SHADOW"
     },
     {
-      "text": "She tore off her jewels and lay on the floor of the anger room.",
-      "caps": "SHE *TORE OFF HER JEWELS | THE *ANGER ROOM"
+      "text": "She tore off her jewels, and lay on the floor.",
+      "caps": "SHE *TORE OFF HER JEWELS | LAY ON THE *FLOOR"
     },
     {
-      "text": "Tonight, the king will pay. Part fourteen.",
-      "caps": "TONIGHT, THE KING WILL *PAY | PART *FOURTEEN"
+      "text": "By night, the king would pay. Part fourteen.",
+      "caps": "BY NIGHT | THE KING WOULD *PAY | PART *FOURTEEN"
     }
   ],
   "moods": [
@@ -117,5 +118,7 @@
     "temperature": 0.8,
     "seed": 31,
     "tempo": 0.9
-  }
+  },
+  "music_style": "cinematic",
+  "approved": false
 }
