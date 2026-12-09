@@ -1,4 +1,6 @@
-# Auto-poster (YouTube automated; Instagram still manual)
+# Auto-poster (YouTube automated; Instagram via Chrome JS, no human clicks)
+
+**2026-12-09: Instagram upload with zero help from Pankaj works in Chrome.** Claude in Chrome pulls the mp4 from this private repo (logged-in github.com popup), passes it to the instagram.com tab with postMessage, and sets it on IG's file input with DataTransfer. Tested to IG's Crop step with EP05 (nothing published). Steps and scripts: `tools/ig-web/README.md`. The rest of the post flow (crop, caption, schedule) is unchanged, see docs/INSTAGRAM.md.
 
 Status 2026-12-07: **YouTube works end to end** (test upload from the Action succeeded). **Instagram API is NOT set up**: Meta's developer registration rejected every email Pankaj tried ("This email address can't be used"), so he chose to drop it for now. Instagram posts are still scheduled by hand (docs/INSTAGRAM.md). Retry idea: a brand-new email on Meta for Developers, then follow "Instagram later" below. Pankaj wants no public link between the accounts and his personal Facebook: no Facebook Page, no mention of his Facebook name in the repo.
 
