@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Cover render</title>
+<style>@font-face { font-family: 'Inter'; font-weight: 900; src: url('../../fonts/Inter-Black.otf') format('opentype'); } html,body{margin:0;background:#111}</style></head>
+<body><canvas id="cv" width="1080" height="1920"></canvas>
+<script type="module">
+// window.COVER.render(epId, style) → PNG dataURL (1080x1920). Used by tools/covers.mjs.
+import { setCtx, FACES } from '../../src/core/lib.js';
+import { draw } from './cover.js';
+import { EPISODES } from './episodes.js';
+const cv = document.getElementById('cv'); setCtx(cv.getContext('2d'));
+await document.fonts.load('900 100px Inter');
+window.COVER = { episodes: Object.keys(EPISODES), render(id, style) { FACES.length = 0; draw(EPISODES[id], style); return cv.toDataURL('image/png'); }, ready: true };
+</script></body></html>
