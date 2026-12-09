@@ -125,3 +125,9 @@ Read:
   "Follow for more parts" or "Next in Part 7". Nothing loud. A few extra seconds of length is fine.
 - Keep everything already rendered as is (EP1-24). Applies from the next render on. Replaces the "punchy 2-4 word end question" rule.
   Details: docs/EPISODE_WRITER_BRIEF.md "Ending rules".
+
+## 2026-12-09 23:05 UTC · Pattern study EP1-6 (full write-up: docs/PERFORMANCE_STUDY.md)
+- IG views: EP1 117, EP2 127, EP3 119, EP4 1,128, EP5 114, EP6 133 (8 h). EP4 is flat since ~13 h. YT EP2-6 re-uploaded on the English channel, 0 views yet.
+- No effect found from post time, length (43-61 s), music (EP1-4 same track), or animation. Only EP4's hook TOPIC stands out
+  (a secret power the viewer would want). Could also be luck. Still 0 shares, 0 follows on every reel.
+- Rule added: hook = secret/power/lesson the viewer wants, understandable without knowing the Ramayan.

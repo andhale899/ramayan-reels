@@ -33,6 +33,9 @@ EP4 broke out on Instagram (496 views in 2 h vs ~120 for EP1-3). Its line 0 is o
 as a fact: "Two secret words, and these boys never felt hunger or tiredness again." Write line 0 like that: a specific
 object/number/event + an impossible-sounding result, in under 15 words, no setup, no names the viewer must know first.
 EP5-12 already open this way (v2 re-cut). Still one data point: re-check per episode in feedback/FEEDBACK.md.
+Update 2026-12-09 (docs/PERFORMANCE_STUDY.md): EP5 and EP6 used the same format and flopped, so the TOPIC matters too.
+Prefer a secret, power, rule or lesson the viewer would want for themselves (EP4: no hunger, no tiredness) over a
+character's strength or a plot fact. It must make sense to someone who has never heard the Ramayan.
 
 ## Ending rules (Pankaj, 2026-12-09, FUTURE renders only; already-rendered episodes stay as they are)
 - Calm, unhurried ending. No loud, rushed "Part 7!" sting: the old punchy 2-4 word end question rule is REPLACED.

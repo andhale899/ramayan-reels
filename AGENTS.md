@@ -79,6 +79,8 @@ Project folder on his Windows laptop: `C:\Users\andha\Videos\ramayan-reels` (a c
 - Instagram: `docs/INSTAGRAM.md`
 - YouTube Shorts: `docs/YOUTUBE.md`
 - Growth and monetization: `docs/GROWTH_PLAYBOOK.md`
+- What performs (pattern study, re-check after EP7-12): `docs/PERFORMANCE_STUDY.md`
+- Cheap IG stats: on instagram.com in Browser 2, JS `fetch("/api/v1/media/<numeric id>/info/", {headers: {"x-ig-app-id": "936619743392459"}})` returns play_count, like_count, comment_count as JSON for every reel in one call (no page loads).
 - Auto-poster (YouTube automated by the autopost Action): `docs/AUTOPOST.md`. **YouTube: post ONLY to the English channel UCX6-yo5ABbBrcWcnQAiCSTA. The same Google account has a Hindi channel; a token made with it picked uploads there (happened 2026-12-09, see AUTOPOST.md 'Wrong-channel incident'). The uploader now refuses the wrong channel.**
 - **Instagram rule (Pankaj, 2026-12-09): every IG post/schedule is done by the Chrome JS script method in `tools/ig-web/README.md` (Claude in Chrome, Browser 2, IG + GitHub logged in), never "by hand" and never left for Pankaj.** Video must be in `videos/` on main, cover `thumbs/EPNN.jpg`. Check https://www.instagram.com/scheduled_content/ first (read as text) so nothing is scheduled twice, then set `ig: "scheduled"` in `schedule/autopost.json`.
 - Hindi accounts (reserved, empty until month 2): `docs/HINDI_ACCOUNTS.md`
