@@ -13,10 +13,10 @@ Same reels as Instagram, posted as YouTube Shorts. No passwords or tokens are ke
 | Profile picture | `assets/brand/profile-picture.png` (same badge as Instagram) | 2026-12-06 |
 | Banner | `assets/brand/youtube-banner.png`, drawn by `assets/brand/youtube-banner.js` (2560x1440, logo and text inside the 1546x423 centre safe area) | 2026-12-06 (Pankaj uploaded; a browser screenshot is too small for the 2048x1152 minimum) |
 
-Description:
+Description (first line changed 2026-12-09, Pankaj's pick):
 
 ```
-Grandma told it at bedtime. We tell it in 60 seconds 🎬
+🏹 Valmiki's Ramayan, retold in 60 seconds. Follow for a new episode daily 👇
 The Ramayan as short animated episodes in English, told in story order from Ayodhya to Lanka, cliffhangers included.
 Start at Episode 1 and subscribe so you don't miss what happens next 🏹
 Also on Instagram: @ramayan.retold
