@@ -17,4 +17,4 @@
 - 2026-12-09: Music: devotional tune and the "dum-dum" alert sound were irritating. Now 5 styles (bansuri, cinematic, santoor, sitar, piano) rotate, one per episode, chosen by story, to A/B test. Alert/sparkle/tock sound effects off. Log: docs/MUSIC_LOG.md. EP5-12 re-rendered as v3 and swapped in the schedule.
 - 2026-12-09: New bio on IG and first line of YT description: "🏹 Valmiki's Ramayan, retold in 60 seconds. Follow for a new episode daily 👇" (Pankaj's pick).
 
-- 2026-12-09: Episode thumbnails = style A "Comic burst" (promo/covers, tools/covers.mjs). Every new episode gets one.
+- 2026-12-09: Episode thumbnails = style A "Comic burst", B "Cinematic" also liked; both built (promo/covers, tools/covers.mjs). Every new episode gets one.

@@ -35,6 +35,6 @@ if (mode === 'options') {
 }
 if (mode === 'build') {
   const all = await page.evaluate(() => window.COVER.episodes), eps = a2 ? a2.split(',') : all;
-  for (const ep of eps) { const u = await png(ep, a1 || 'A'); save(`${ep}.png`, u); save(`${ep}-grid.jpg`, await grid(u)); }
+  for (const ep of eps) { const st = a1 || 'A', sf = st === 'A' ? '' : '-' + st, u = await png(ep, st); save(`${ep}${sf}.png`, u); save(`${ep}${sf}-grid.jpg`, await grid(u)); }
 }
 await browser.close(); srv.close();

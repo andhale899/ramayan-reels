@@ -1,6 +1,6 @@
 # Episode covers (thumbnails)
 
-Pankaj picked **style A "Comic burst"** on 2026-12-09: red/saffron sunburst, giant face close-up, tilted 2-4 word title
+Pankaj picked **style A "Comic burst"** and also liked **B "Cinematic"** on 2026-12-09 (both are built; `build B` writes `epNN-B.png`). A: red/saffron sunburst, giant face close-up, tilted 2-4 word title
 (one line yellow), red "EP n" sticker, RAMAYAN RETOLD pill. 1080x1920 for the IG reel cover and the YT Shorts frame.
 Text and face stay inside the middle 3:4 band (y 240-1680) because the Instagram profile grid crops covers to 3:4.
 
