@@ -131,3 +131,25 @@ Read:
 - No effect found from post time, length (43-61 s), music (EP1-4 same track), or animation. Only EP4's hook TOPIC stands out
   (a secret power the viewer would want). Could also be luck. Still 0 shares, 0 follows on every reel.
 - Rule added: hook = secret/power/lesson the viewer wants, understandable without knowing the Ramayan.
+
+## 2026-12-10 22:05 UTC · Daily check EP1-9 (IG API JSON in Browser 2, YT Studio list in Browser 1, text only)
+| ep | music | IG views | IG likes / comments / shares | YT views |
+|---|---|---|---|---|
+| EP1 | old | 117 | 0 / 1 / 0 | 10 |
+| EP2 v2 | old | 127 | 2 / 0 / 0 | 1 |
+| EP3 v2 | old | 119 | 1 / 0 / 0 | 3 |
+| EP4 v2 | old | **1,130** | 16 / 0 / 0 | 4 |
+| EP5 v3 | style test | 114 | 0 / 0 / 0 | 1 |
+| EP6 v3 | style test | 143 | 4 / 0 / 0 | 5 |
+| EP7 v3 | style test | 143 | 1 / 0 / 0 | 2 |
+| EP8 v3 | style test | 156 | 4 / 0 / 0 | 1 |
+| EP9 v3 (7.5 h) | style test | 115 | 3 / 0 / 0 | 5 |
+Teaser (Dec 6): 189 IG views. Totals: IG ~2,350 views, 31 likes, 0 shares, **1 follower**. YT English channel: 32 views on 9 Shorts.
+(YT "views" = Studio content-list column; EP2-6 YT copies only went public late on Dec 9.)
+
+Read:
+- Since Dec 9 nothing moved: EP4 is flat at 1,130; every other reel stops at 114-156 (IG's first test batch) and never gets a second push.
+- EP7-9 used the "secret / myth-busting" hook rule and still stalled. Hook wording alone is not the fix; likely the series framing (Part N, story from the very start: Valmiki, yagna, princes' training) gives cold viewers no reason to care, share or follow.
+- Small sign: likes per view improved on EP6-9 (~2-3%) vs EP1-3 (~1%), and EP8 (river from heaven) is the best non-EP4 reel.
+- Zero shares and 1 follower after 10 reels. Nothing in the reels asks for or earns a share.
+- YouTube Shorts feed is not testing the English re-uploads at all (1-5 views each). Two old stray drafts (EP01/EP02) and four duplicate drafts sit in Studio; harmless.
