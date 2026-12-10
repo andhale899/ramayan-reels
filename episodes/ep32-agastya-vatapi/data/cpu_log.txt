@@ -1,0 +1,111 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.8 s: One sage ate a demon, and the demon never came back out.
+voiced 5.46 s: Long ago, two demon brothers lived in the forest, Ilvaalaa and Vaataapi.
+voiced 1.33 s: They hated holy men.
+voiced 3.11 s: Ilvaalaa invited a sage to a grand feast.
+voiced 3.65 s: The main dish was his own brother, Vaataapi, who could change shape.
+voiced 4.55 s: The sage ate. Then Ilvaalaa shouted, Vaataapi, come out!
+voiced 3.99 s: Vaataapi always came roaring back, and no sage survived.
+voiced 2.55 s: So many sages were lost this way.
+voiced 2.66 s: Then the great sage Ugustya was invited.
+voiced 3.09 s: Ugustya sat down calmly, and ate every bite.
+voiced 3.07 s: Ilvaalaa shouted, Vaataapi, come out!
+voiced 2.2 s: Nothing came. Only a rumble.
+voiced 2.57 s: Ugustya patted his belly. He is digested.
+voiced 4.3 s: Ilvaalaa charged in rage, but the sage's glance turned him to ash.
+voiced 1.2 s: The forest was safe again.
+voiced 4.73 s: Years later, Raam, a prince in forest clothes, came to his hermitage.
+voiced 2.2 s: Ugustya looked at Raam, and smiled.
+voiced 2.3 s: He said, I have kept something for you.
+voiced 2.62 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 167)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.8 s: One sage ate a demon, and the demon never came back out.
+voiced 5.46 s: Long ago, two demon brothers lived in the forest, Ilvaalaa and Vaataapi.
+voiced 1.33 s: They hated holy men.
+voiced 3.11 s: Ilvaalaa invited a sage to a grand feast.
+voiced 3.65 s: The main dish was his own brother, Vaataapi, who could change shape.
+voiced 4.55 s: The sage ate. Then Ilvaalaa shouted, Vaataapi, come out!
+voiced 3.99 s: Vaataapi always came roaring back, and no sage survived.
+voiced 2.55 s: So many sages were lost this way.
+voiced 2.66 s: Then the great sage Ugustya was invited.
+voiced 3.09 s: Ugustya sat down calmly, and ate every bite.
+voiced 3.07 s: Ilvaalaa shouted, Vaataapi, come out!
+voiced 2.2 s: Nothing came. Only a rumble.
+voiced 2.57 s: Ugustya patted his belly. He is digested.
+voiced 4.3 s: Ilvaalaa charged in rage, but the sage's glance turned him to ash.
+voiced 1.2 s: The forest was safe again.
+voiced 4.73 s: Years later, Raam, a prince in forest clothes, came to his hermitage.
+voiced 2.2 s: Ugustya looked at Raam, and smiled.
+voiced 2.3 s: He said, I have kept something for you.
+voiced 2.62 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 167)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   2%|▏         | 24/1000 [00:05<03:23,  4.79it/s]
+Sampling:   2%|▎         | 25/1000 [00:05<03:26,  4.72it/s]
+Sampling:   3%|▎         | 26/1000 [00:05<03:25,  4.74it/s]
+Sampling:   3%|▎         | 27/1000 [00:05<03:23,  4.78it/s]
+Sampling:   3%|▎         | 28/1000 [00:05<03:21,  4.82it/s]
+Sampling:   3%|▎         | 29/1000 [00:06<03:22,  4.80it/s]
+Sampling:   3%|▎         | 30/1000 [00:06<03:25,  4.73it/s]
+Sampling:   3%|▎         | 31/1000 [00:06<03:24,  4.75it/s]
+Sampling:   3%|▎         | 32/1000 [00:06<03:23,  4.76it/s]
+Sampling:   3%|▎         | 33/1000 [00:06<03:24,  4.74it/s]
+Sampling:   3%|▎         | 34/1000 [00:07<03:24,  4.73it/s]
+Sampling:   4%|▎         | 35/1000 [00:07<03:24,  4.72it/s]
+Sampling:   4%|▎         | 36/1000 [00:07<03:26,  4.67it/s]
+Sampling:   4%|▎         | 37/1000 [00:07<03:24,  4.70it/s]
+Sampling:   4%|▍         | 38/1000 [00:07<03:22,  4.74it/s]
+Sampling:   4%|▍         | 39/1000 [00:08<03:24,  4.69it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:26,  4.64it/s]
+Sampling:   4%|▍         | 41/1000 [00:08<03:30,  4.56it/s]
+Sampling:   4%|▍         | 42/1000 [00:08<03:30,  4.56it/s]
+Sampling:   4%|▍         | 43/1000 [00:09<03:31,  4.52it/s]
+Sampling:   4%|▍         | 44/1000 [00:09<03:38,  4.38it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:37,  4.40it/s]
+Sampling:   5%|▍         | 46/1000 [00:09<03:34,  4.44it/s]
+Sampling:   5%|▍         | 47/1000 [00:09<03:30,  4.54it/s]
+Sampling:   5%|▍         | 48/1000 [00:10<03:29,  4.54it/s]
+Sampling:   5%|▍         | 49/1000 [00:10<03:28,  4.56it/s]
+Sampling:   5%|▌         | 50/1000 [00:10<03:26,  4.60it/s]
+Sampling:   5%|▌         | 51/1000 [00:10<03:27,  4.58it/s]
+Sampling:   5%|▌         | 52/1000 [00:11<03:25,  4.60it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:25,  4.60it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:26,  4.58it/s]
+Sampling:   6%|▌         | 55/1000 [00:11<03:27,  4.55it/s]
+Sampling:   6%|▌         | 56/1000 [00:11<03:29,  4.51it/s]
+Sampling:   6%|▌         | 57/1000 [00:12<03:24,  4.61it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:23,  4.63it/s]
+Sampling:   6%|▌         | 59/1000 [00:12<03:20,  4.68it/s]
+Sampling:   6%|▌         | 60/1000 [00:12<03:18,  4.73it/s]
+Sampling:   6%|▌         | 61/1000 [00:13<03:21,  4.66it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:20,  4.67it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:19,  4.70it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:18,  4.71it/s]
+Sampling:   6%|▋         | 65/1000 [00:13<03:19,  4.68it/s]
+Sampling:   7%|▋         | 66/1000 [00:14<03:21,  4.64it/s]
+Sampling:   7%|▋         | 67/1000 [00:14<03:19,  4.67it/s]
+Sampling:   7%|▋         | 68/1000 [00:14<03:18,  4.69it/s]
+Sampling:   7%|▋         | 69/1000 [00:14<03:19,  4.66it/s]
+Sampling:   7%|▋         | 70/1000 [00:14<03:19,  4.67it/s]
+Sampling:   7%|▋         | 71/1000 [00:15<03:23,  4.58it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:21,  4.62it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:18,  4.69it/s]
+
+done in 1335 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
