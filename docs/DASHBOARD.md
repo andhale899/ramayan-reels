@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 10 Dec 2026, 01:01 PM IST (04:31 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 03:26 AM IST (06:56 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -16,14 +16,14 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | # | script | status | music | slot (IST / Buenos Aires) | links | video | stats (views / likes / shares / avg watch) |
 |---|---|---|---|---|---|---|---|
 | 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem/script.json) · [post](../episodes/ep01-first-poem/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Mon 07 Dec 05:00 PM IST<br>Mon 08:30 AM BA | [YT](https://youtube.com/shorts/QXZIy9vuCnA) · IG by hand | - | ig_views 117 / yt_views 10 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon/script.json) · [post](../episodes/ep02-ravan-boon/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 AM IST<br>Mon 09:30 PM BA | [YT](https://youtube.com/shorts/l_d0cbe7soA) · IG by hand | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | ig_views 127 / yt_views 0 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 3 | [The Four Princes and the Sage's Demand](../episodes/ep03-four-princes/script.json) · [post](../episodes/ep03-four-princes/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 PM IST<br>Tue 09:30 AM BA | [YT](https://youtube.com/shorts/TtgL7eW34h4) · IG by hand | [EP03-four-princes-v2.mp4](../videos/EP03-four-princes-v2.mp4) | ig_views 119 / yt_views 0 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras/script.json) · [post](../episodes/ep04-two-mantras/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Wed 09 Dec 06:00 AM IST<br>Tue 09:30 PM BA | [YT](https://youtube.com/shorts/BF2Zu65byIs) · IG by hand | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | ig_views 1128 / yt_views 0 / likes 16 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka/script.json) · [post](../episodes/ep05-tataka/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Wed 09 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/TRUViF_pb44) · IG by hand | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | ig_views 114 / yt_views 0 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons/script.json) · [post](../episodes/ep06-divine-weapons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 09 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/YuJTROprljI) · IG scheduled | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | ig_views 133 / yt_views 0 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared/script.json) · [post](../episodes/ep07-maricha-spared/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Thu 10 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/eThBwVS0D64) · IG scheduled | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | - |
-| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/mhqH-wWXly0) · IG scheduled | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | - |
-| 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya/script.json) · [post](../episodes/ep09-ahalya/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Thu 10 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/1mN3jBQMN-4) · IG scheduled | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | - |
+| 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon/script.json) · [post](../episodes/ep02-ravan-boon/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 AM IST<br>Mon 09:30 PM BA | [YT](https://youtube.com/shorts/l_d0cbe7soA) · IG by hand | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | ig_views 127 / yt_views 1 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 3 | [The Four Princes and the Sage's Demand](../episodes/ep03-four-princes/script.json) · [post](../episodes/ep03-four-princes/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 PM IST<br>Tue 09:30 AM BA | [YT](https://youtube.com/shorts/TtgL7eW34h4) · IG by hand | [EP03-four-princes-v2.mp4](../videos/EP03-four-princes-v2.mp4) | ig_views 119 / yt_views 3 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras/script.json) · [post](../episodes/ep04-two-mantras/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Wed 09 Dec 06:00 AM IST<br>Tue 09:30 PM BA | [YT](https://youtube.com/shorts/BF2Zu65byIs) · IG by hand | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | ig_views 1130 / yt_views 4 / likes 16 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka/script.json) · [post](../episodes/ep05-tataka/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Wed 09 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/TRUViF_pb44) · IG by hand | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | ig_views 114 / yt_views 1 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons/script.json) · [post](../episodes/ep06-divine-weapons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 09 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/YuJTROprljI) · IG scheduled | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | ig_views 143 / yt_views 5 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared/script.json) · [post](../episodes/ep07-maricha-spared/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Thu 10 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/eThBwVS0D64) · IG scheduled | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | ig_views 143 / yt_views 2 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
+| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/mhqH-wWXly0) · IG scheduled | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | ig_views 156 / yt_views 1 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
+| 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya/script.json) · [post](../episodes/ep09-ahalya/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Thu 10 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/1mN3jBQMN-4) · IG scheduled | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | ig_views 115 / yt_views 5 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
 | 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/EiQSjSCU5z8) · IG scheduled | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | - |
 | 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/2JcrztS8y3c) · IG scheduled | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | - |
 | 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/hYO2YTR4WLs) · IG scheduled | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | - |
@@ -42,10 +42,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Wed 09 Dec 08:00 PM IST · EP6 Divine Weapons With Faces (live)
 - Thu 10 Dec 07:00 AM IST · EP7 Ram Spared This Demon (live)
 - Thu 10 Dec 01:00 PM IST · EP8 How Ganga Came Down From Heaven (live)
-- Thu 10 Dec 08:00 PM IST · EP9 She Did Not Turn to Stone (scheduled)
+- Thu 10 Dec 08:00 PM IST · EP9 She Did Not Turn to Stone (live)
 - Fri 11 Dec 07:00 AM IST · EP10 Shiva's Bow and the Girl in the Furrow (scheduled)
 - Fri 11 Dec 01:00 PM IST · EP11 The Bow Breaks and Four Weddings (scheduled)
 - Fri 11 Dec 08:00 PM IST · EP12 Parashurama Challenges Ram (scheduled)
@@ -64,9 +63,12 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## What works (music style vs stats)
 
-- cinematic: 1 episodes, avg 114 views
-- devotional: 4 episodes, avg 375 views
-- sitar: 1 episodes, avg 133 views
+- bansuri: 1 episodes, avg 145 views
+- cinematic: 1 episodes, avg 115 views
+- devotional: 4 episodes, avg 377 views
+- piano: 1 episodes, avg 120 views
+- santoor: 1 episodes, avg 157 views
+- sitar: 1 episodes, avg 148 views
 
 ## Scripts
 
@@ -260,7 +262,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Part nine.
 
 </details>
-<details><summary><b>EP9 · She Did Not Turn to Stone</b> (scheduled, music: piano)</summary>
+<details><summary><b>EP9 · She Did Not Turn to Stone</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/1mN3jBQMN-4/mqdefault.jpg)<br>
 **Hook:** Most people think Ahalya turned to stone. Valmiki says something stranger.
