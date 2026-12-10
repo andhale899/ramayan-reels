@@ -18,3 +18,4 @@
 - 2026-12-09: New bio on IG and first line of YT description: "🏹 Valmiki's Ramayan, retold in 60 seconds. Follow for a new episode daily 👇" (Pankaj's pick).
 
 - 2026-12-09: Episode thumbnails = style B "Cinematic" on every post (A "Comic burst" kept as backup) (promo/covers, tools/covers.mjs). Every new episode gets one.
+- 2026-12-10: Pankaj chose STANDALONE reels: no "Part N" in voice/screen/title, each reel understandable alone, secret/power hook; story order kept. From EP25 (EP13-24 already scheduled). Rule in docs/EPISODE_WRITER_BRIEF.md. Why: only EP4 (standalone secret hook) broke out; EP7-9 secret hooks inside Part framing stalled at ~120-156 IG views.
