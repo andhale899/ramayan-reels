@@ -1,0 +1,111 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 4.08 s: Two quivers that never run out of arrows. A sage gave them to Raam.
+voiced 4.88 s: Raam, a prince in exile, reached the hermitage of the great sage Ugustya.
+voiced 2.56 s: Ugustya welcomed them like honored guests.
+voiced 1.84 s: Then he brought out gifts of the gods.
+voiced 3.56 s: First, a mighty bow that once belonged to Vishnu.
+voiced 2.34 s: Then a golden arrow, given by Brumha.
+voiced 2.43 s: Two quivers from Indrra, king of the gods.
+voiced 3.35 s: However many arrows Raam shot, they never ran empty.
+voiced 1.72 s: And a sword in a golden sheath.
+voiced 2.77 s: Ugustya placed them in Raam's hands.
+voiced 2.67 s: Use them, Raam, and defeat your enemies.
+voiced 2.42 s: Raam bowed to the sage with folded hands.
+voiced 4.66 s: Then Ugustya pointed them toward Punchavatee, by the Godaavuree river.
+voiced 3.71 s: A lovely place, he said, where Seeta will be happy.
+voiced 1.99 s: Raam thanked him, and they set off.
+voiced 1.72 s: They walked beneath a golden sky.
+voiced 2.71 s: Suddenly, a giant bird blocked their path.
+voiced 1.55 s: Friend, or enemy?
+voiced 3.11 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 153 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 4.08 s: Two quivers that never run out of arrows. A sage gave them to Raam.
+voiced 4.88 s: Raam, a prince in exile, reached the hermitage of the great sage Ugustya.
+voiced 2.56 s: Ugustya welcomed them like honored guests.
+voiced 1.84 s: Then he brought out gifts of the gods.
+voiced 3.56 s: First, a mighty bow that once belonged to Vishnu.
+voiced 2.34 s: Then a golden arrow, given by Brumha.
+voiced 2.43 s: Two quivers from Indrra, king of the gods.
+voiced 3.35 s: However many arrows Raam shot, they never ran empty.
+voiced 1.72 s: And a sword in a golden sheath.
+voiced 2.77 s: Ugustya placed them in Raam's hands.
+voiced 2.67 s: Use them, Raam, and defeat your enemies.
+voiced 2.42 s: Raam bowed to the sage with folded hands.
+voiced 4.66 s: Then Ugustya pointed them toward Punchavatee, by the Godaavuree river.
+voiced 3.71 s: A lovely place, he said, where Seeta will be happy.
+voiced 1.99 s: Raam thanked him, and they set off.
+voiced 1.72 s: They walked beneath a golden sky.
+voiced 2.71 s: Suddenly, a giant bird blocked their path.
+voiced 1.55 s: Friend, or enemy?
+voiced 3.11 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 153 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   3%|▎         | 34/1000 [00:05<02:35,  6.23it/s]
+Sampling:   4%|▎         | 35/1000 [00:05<02:35,  6.21it/s]
+Sampling:   4%|▎         | 36/1000 [00:05<02:37,  6.13it/s]
+Sampling:   4%|▎         | 37/1000 [00:05<02:36,  6.16it/s]
+Sampling:   4%|▍         | 38/1000 [00:06<02:35,  6.19it/s]
+Sampling:   4%|▍         | 39/1000 [00:06<02:34,  6.23it/s]
+Sampling:   4%|▍         | 40/1000 [00:06<02:33,  6.24it/s]
+Sampling:   4%|▍         | 41/1000 [00:06<02:33,  6.25it/s]
+Sampling:   4%|▍         | 42/1000 [00:06<02:36,  6.10it/s]
+Sampling:   4%|▍         | 43/1000 [00:06<02:35,  6.14it/s]
+Sampling:   4%|▍         | 44/1000 [00:07<02:35,  6.17it/s]
+Sampling:   4%|▍         | 45/1000 [00:07<02:34,  6.19it/s]
+Sampling:   5%|▍         | 46/1000 [00:07<02:33,  6.20it/s]
+Sampling:   5%|▍         | 47/1000 [00:07<02:33,  6.21it/s]
+Sampling:   5%|▍         | 48/1000 [00:07<02:33,  6.21it/s]
+Sampling:   5%|▍         | 49/1000 [00:07<02:35,  6.10it/s]
+Sampling:   5%|▌         | 50/1000 [00:08<02:34,  6.14it/s]
+Sampling:   5%|▌         | 51/1000 [00:08<02:33,  6.17it/s]
+Sampling:   5%|▌         | 52/1000 [00:08<02:32,  6.20it/s]
+Sampling:   5%|▌         | 53/1000 [00:08<02:32,  6.21it/s]
+Sampling:   5%|▌         | 54/1000 [00:08<02:32,  6.21it/s]
+Sampling:   6%|▌         | 55/1000 [00:08<02:35,  6.09it/s]
+Sampling:   6%|▌         | 56/1000 [00:09<02:34,  6.13it/s]
+Sampling:   6%|▌         | 57/1000 [00:09<02:33,  6.16it/s]
+Sampling:   6%|▌         | 58/1000 [00:09<02:32,  6.16it/s]
+Sampling:   6%|▌         | 59/1000 [00:09<02:32,  6.18it/s]
+Sampling:   6%|▌         | 60/1000 [00:09<02:32,  6.16it/s]
+Sampling:   6%|▌         | 61/1000 [00:09<02:32,  6.17it/s]
+Sampling:   6%|▌         | 62/1000 [00:09<02:36,  6.01it/s]
+Sampling:   6%|▋         | 63/1000 [00:10<02:34,  6.06it/s]
+Sampling:   6%|▋         | 64/1000 [00:10<02:33,  6.10it/s]
+Sampling:   6%|▋         | 65/1000 [00:10<02:32,  6.14it/s]
+Sampling:   7%|▋         | 66/1000 [00:10<02:32,  6.13it/s]
+Sampling:   7%|▋         | 67/1000 [00:10<02:31,  6.14it/s]
+Sampling:   7%|▋         | 68/1000 [00:10<02:34,  6.02it/s]
+Sampling:   7%|▋         | 69/1000 [00:11<02:33,  6.07it/s]
+Sampling:   7%|▋         | 70/1000 [00:11<02:32,  6.11it/s]
+Sampling:   7%|▋         | 71/1000 [00:11<02:31,  6.12it/s]
+Sampling:   7%|▋         | 72/1000 [00:11<02:31,  6.13it/s]
+Sampling:   7%|▋         | 73/1000 [00:11<02:30,  6.14it/s]
+Sampling:   7%|▋         | 74/1000 [00:11<02:31,  6.10it/s]
+Sampling:   8%|▊         | 75/1000 [00:12<02:34,  6.01it/s]
+Sampling:   8%|▊         | 76/1000 [00:12<02:33,  6.04it/s]
+Sampling:   8%|▊         | 77/1000 [00:12<02:32,  6.05it/s]
+Sampling:   8%|▊         | 78/1000 [00:12<02:32,  6.04it/s]
+Sampling:   8%|▊         | 79/1000 [00:12<02:32,  6.06it/s]
+Sampling:   8%|▊         | 80/1000 [00:12<02:31,  6.07it/s]
+Sampling:   8%|▊         | 81/1000 [00:13<02:34,  5.95it/s]
+Sampling:   8%|▊         | 82/1000 [00:13<02:33,  5.99it/s]
+Sampling:   8%|▊         | 82/1000 [00:13<02:28,  6.17it/s]
+
+done in 950 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
