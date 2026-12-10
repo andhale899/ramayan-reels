@@ -1,0 +1,156 @@
+{
+  "title": "The False Sage",
+  "episode": 44,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Maricha": "Maareecha",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunkaa",
+    "Jatayu": "Jutaayu",
+    "Jatayu's": "Jutaayu's",
+    "Ha": "Haa",
+    "Panchavati": "Punchavatee"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 46-48 (Ravan as a mendicant; Sita's hospitality; the ten-headed reveal; Sita's refusal)"
+  ],
+  "lines": [
+    {
+      "text": "The most dangerous guest in history came dressed as a holy man.",
+      "caps": "THE MOST *DANGEROUS GUEST | IN HISTORY"
+    },
+    {
+      "text": "Sita, wife of Ram, was alone in the forest hut.",
+      "caps": "SITA WAS *ALONE"
+    },
+    {
+      "text": "A wandering monk stopped at her door.",
+      "caps": "A *MONK AT HER DOOR"
+    },
+    {
+      "text": "She welcomed him, as guests are honored.",
+      "caps": "SHE *WELCOMED HIM"
+    },
+    {
+      "text": "She gave him water, a seat, and fruit.",
+      "caps": "WATER, A SEAT, *FRUIT"
+    },
+    {
+      "text": "Then he asked, why does a queen live in a forest?",
+      "caps": "*WHY A QUEEN | IN A FOREST?"
+    },
+    {
+      "text": "She told him of Ram's exile, and his promise.",
+      "caps": "RAM'S *EXILE"
+    },
+    {
+      "text": "The monk praised her beauty, a little too much.",
+      "caps": "*TOO MUCH PRAISE"
+    },
+    {
+      "text": "Sita felt a chill.",
+      "caps": "SITA FELT A *CHILL"
+    },
+    {
+      "text": "Then he laughed, and the saffron robes began to shake.",
+      "caps": "THE ROBES *SHOOK"
+    },
+    {
+      "text": "Ten heads rose behind him, crowned and glaring.",
+      "caps": "*TEN HEADS"
+    },
+    {
+      "text": "I am Ravan, king of Lanka, he said.",
+      "caps": "I AM *RAVAN"
+    },
+    {
+      "text": "Be my queen, and rule the golden city.",
+      "caps": "*BE MY QUEEN"
+    },
+    {
+      "text": "Sita trembled, but she did not bow.",
+      "caps": "SHE DID *NOT BOW"
+    },
+    {
+      "text": "Ram is a lion, she said. You are a jackal.",
+      "caps": "RAM IS A *LION | YOU ARE A *JACKAL"
+    },
+    {
+      "text": "Ravan's face turned dark with rage.",
+      "caps": "*RAVAN'S RAGE"
+    },
+    {
+      "text": "He seized her, and the ground shook.",
+      "caps": "THE *GROUND SHOOK"
+    },
+    {
+      "text": "His flying chariot rose from the trees.",
+      "caps": "THE *FLYING CHARIOT | ROSE"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 4444,
+    "tempo": 0.9
+  },
+  "music_style": "sitar",
+  "approved": true
+}
