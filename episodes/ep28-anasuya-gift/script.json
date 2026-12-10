@@ -1,0 +1,146 @@
+{
+  "title": "Anasuya's Gift to Sita",
+  "episode": 28,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Ravan": "Raavun",
+    "Ramayan": "Raamaayun",
+    "Brahma's": "Brahmaa's",
+    "Brahma": "Brahmaa",
+    "Anasuya's": "Unusooyaa's",
+    "Anasuya": "Unusooyaa",
+    "Atri": "Utri",
+    "Dandaka": "Dundukaa"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 117-119 (the hermitage of Atri; Anasuya gives Sita the divine garland, cloth, ornaments and cream; Sita tells of her birth from the furrow)"
+  ],
+  "lines": [
+    {
+      "text": "One gift never fades. A holy woman gave it to a queen in exile.",
+      "caps": "ONE GIFT *NEVER FADES | A HOLY WOMAN | GAVE IT TO A *QUEEN"
+    },
+    {
+      "text": "Sita and her husband Ram, a prince, were sent into the forest.",
+      "caps": "*SITA AND *RAM | SENT INTO THE *FOREST"
+    },
+    {
+      "text": "They reached the hermitage of the sage Atri.",
+      "caps": "THE HERMITAGE OF *ATRI"
+    },
+    {
+      "text": "His wife, Anasuya, was famous for her prayer.",
+      "caps": "HIS WIFE *ANASUYA | FAMOUS FOR HER *PRAYER"
+    },
+    {
+      "text": "In a drought, her prayer brought a river and fruit.",
+      "caps": "IN A *DROUGHT | HER PRAYER BROUGHT A *RIVER"
+    },
+    {
+      "text": "Sita bowed. Anasuya's eyes filled with love.",
+      "caps": "SITA *BOWED | ANASUYA'S EYES FILLED WITH *LOVE"
+    },
+    {
+      "text": "You chose hardship over a palace.",
+      "caps": "YOU CHOSE *HARDSHIP | OVER A *PALACE"
+    },
+    {
+      "text": "Then she gave Sita a gift.",
+      "caps": "THEN SHE GAVE A *GIFT"
+    },
+    {
+      "text": "A divine garland, jewels, and a cream.",
+      "caps": "A *GARLAND | *JEWELS | AND A *CREAM"
+    },
+    {
+      "text": "None of it would ever fade.",
+      "caps": "NONE OF IT | WOULD EVER *FADE"
+    },
+    {
+      "text": "Wear them, and shine beside Ram.",
+      "caps": "WEAR THEM | AND *SHINE"
+    },
+    {
+      "text": "She asked for Sita's story.",
+      "caps": "SHE ASKED FOR *SITA'S STORY"
+    },
+    {
+      "text": "Sita said a king found her in a furrow.",
+      "caps": "A KING FOUND HER | IN A *FURROW"
+    },
+    {
+      "text": "A baby, lifted from the earth.",
+      "caps": "A *BABY | LIFTED FROM THE *EARTH"
+    },
+    {
+      "text": "She was raised as a king's daughter.",
+      "caps": "RAISED AS A *KING'S DAUGHTER"
+    },
+    {
+      "text": "Anasuya listened, and smiled.",
+      "caps": "ANASUYA *LISTENED | AND *SMILED"
+    },
+    {
+      "text": "At dawn the sages blessed them, and warned of beasts.",
+      "caps": "THE SAGES *BLESSED THEM | *WARNED OF BEASTS"
+    },
+    {
+      "text": "They entered the Dandaka forest, where something waited in the trees.",
+      "caps": "INTO THE *DANDAKA FOREST | SOMETHING *WAITING"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "FOLLOW FOR THE *NEXT SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "epic"
+    },
+    {
+      "line": 7,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 2828,
+    "tempo": 0.9
+  },
+  "music_style": "bansuri",
+  "approved": true
+}

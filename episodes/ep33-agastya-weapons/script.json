@@ -1,0 +1,158 @@
+{
+  "title": "Weapons of the Gods",
+  "episode": 33,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brumha",
+    "Indra": "Indrra",
+    "Agastya": "Ugustya",
+    "Agastya's": "Ugustya's",
+    "Ilvala": "Ilvaalaa",
+    "Vatapi": "Vaataapi",
+    "Panchavati": "Punchavatee",
+    "Godavari": "Godaavuree",
+    "Ilvala's": "Ilvaalaa's",
+    "Vindhya": "Vindhya"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 12-13 (Agastya gives Vishnu's bow, Brahma's arrow, Indra's two quivers and a sword; sends Ram to Panchavati)"
+  ],
+  "lines": [
+    {
+      "text": "Two quivers that never run out of arrows. A sage gave them to Ram.",
+      "caps": "*TWO QUIVERS | THAT NEVER RUN *EMPTY"
+    },
+    {
+      "text": "Ram, a prince in exile, reached the hermitage of the great sage Agastya.",
+      "caps": "RAM, A *PRINCE IN EXILE | MET SAGE *AGASTYA"
+    },
+    {
+      "text": "Agastya welcomed them like honored guests.",
+      "caps": "AGASTYA *WELCOMED | THEM"
+    },
+    {
+      "text": "Then he brought out gifts of the gods.",
+      "caps": "GIFTS OF THE *GODS"
+    },
+    {
+      "text": "First, a mighty bow that once belonged to Vishnu.",
+      "caps": "A BOW OF *VISHNU"
+    },
+    {
+      "text": "Then a golden arrow, given by Brahma.",
+      "caps": "BRAHMA'S *ARROW"
+    },
+    {
+      "text": "Two quivers from Indra, king of the gods.",
+      "caps": "*INDRA'S QUIVERS"
+    },
+    {
+      "text": "However many arrows Ram shot, they never ran empty.",
+      "caps": "THEY NEVER RAN *EMPTY"
+    },
+    {
+      "text": "And a sword in a golden sheath.",
+      "caps": "A *GOLDEN SWORD"
+    },
+    {
+      "text": "Agastya placed them in Ram's hands.",
+      "caps": "IN *RAM'S HANDS"
+    },
+    {
+      "text": "Use them, Ram, and defeat your enemies.",
+      "caps": "USE THEM | DEFEAT YOUR *ENEMIES"
+    },
+    {
+      "text": "Ram bowed to the sage with folded hands.",
+      "caps": "RAM *BOWED | WITH FOLDED HANDS"
+    },
+    {
+      "text": "Then Agastya pointed them toward Panchavati, by the Godavari river.",
+      "caps": "TO *PANCHAVATI | BY THE *GODAVARI"
+    },
+    {
+      "text": "A lovely place, he said, where Sita will be happy.",
+      "caps": "WHERE *SITA | WILL BE *HAPPY"
+    },
+    {
+      "text": "Ram thanked him, and they set off.",
+      "caps": "THEY *SET OFF"
+    },
+    {
+      "text": "They walked beneath a golden sky.",
+      "caps": "BENEATH A *GOLDEN SKY"
+    },
+    {
+      "text": "Suddenly, a giant bird blocked their path.",
+      "caps": "A *GIANT BIRD | BLOCKED THEIR *PATH"
+    },
+    {
+      "text": "Friend, or enemy?",
+      "caps": "*FRIEND | OR *ENEMY?"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3333,
+    "tempo": 0.9
+  },
+  "music_style": "cinematic",
+  "approved": true
+}

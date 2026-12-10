@@ -1,0 +1,140 @@
+{
+  "title": "The Sage Who Waited for Ram",
+  "episode": 30,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Ravan": "Raavun",
+    "Ramayan": "Raamaayun",
+    "Brahma's": "Brahmaa's",
+    "Brahma": "Brahmaa",
+    "Sharabhanga": "Shurubhungaa",
+    "Indra": "Indra"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 5 (Sharabhanga's hermitage; Indra's chariot; the sage waits only for Ram, enters the fire and rises to Brahma's world; the hermits ask Ram for protection)"
+  ],
+  "lines": [
+    {
+      "text": "The king of the gods came to his door, and he waited for someone else.",
+      "caps": "THE *KING OF THE GODS | CAME TO HIS DOOR | HE WAITED FOR *SOMEONE ELSE"
+    },
+    {
+      "text": "Deep in the forest lived Sharabhanga, an old sage of great prayer.",
+      "caps": "SAGE *SHARABHANGA | OF GREAT *PRAYER"
+    },
+    {
+      "text": "Ram, a prince, came to the hermitage.",
+      "caps": "*RAM | CAME TO HIS *HERMITAGE"
+    },
+    {
+      "text": "They saw a blazing chariot waiting in the sky.",
+      "caps": "A *BLAZING CHARIOT | IN THE *SKY"
+    },
+    {
+      "text": "In it sat Indra, king of the gods.",
+      "caps": "*INDRA | KING OF THE GODS"
+    },
+    {
+      "text": "He came to take the sage to heaven.",
+      "caps": "TO TAKE HIM TO *HEAVEN"
+    },
+    {
+      "text": "But when Indra saw Ram, he stopped.",
+      "caps": "INDRA SAW *RAM | AND *STOPPED"
+    },
+    {
+      "text": "He said: not yet, Ram. First finish your work in the forest.",
+      "caps": "*NOT YET | FIRST FINISH YOUR *WORK"
+    },
+    {
+      "text": "The chariot vanished.",
+      "caps": "THE CHARIOT *VANISHED"
+    },
+    {
+      "text": "I refused heaven to see you first.",
+      "caps": "I *REFUSED HEAVEN | TO SEE *YOU FIRST"
+    },
+    {
+      "text": "Then the old sage lit a sacred fire.",
+      "caps": "HE LIT A *SACRED FIRE"
+    },
+    {
+      "text": "Calmly, he stepped into the flames.",
+      "caps": "*CALMLY | HE STEPPED INTO THE *FLAMES"
+    },
+    {
+      "text": "The fire did not burn him. It lifted him.",
+      "caps": "IT DID *NOT BURN HIM | IT *LIFTED HIM"
+    },
+    {
+      "text": "He rose, young and shining like gold.",
+      "caps": "*YOUNG | AND SHINING LIKE *GOLD"
+    },
+    {
+      "text": "He flew past the gods to Brahma's world.",
+      "caps": "PAST THE *GODS | TO *BRAHMA'S WORLD"
+    },
+    {
+      "text": "Then hermits begged Ram for help.",
+      "caps": "THEY *BEGGED | FOR RAM'S *HELP"
+    },
+    {
+      "text": "They would lead him to a hill, and it was not made of stone.",
+      "caps": "A *HILL | NOT MADE OF *STONE"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "FOLLOW FOR THE *NEXT SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3030,
+    "tempo": 0.9
+  },
+  "music_style": "sitar",
+  "approved": true
+}
