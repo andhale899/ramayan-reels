@@ -1,0 +1,109 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 4.02 s: Seeta warned Raam: carrying a weapon can quietly change your mind.
+voiced 4.56 s: Raam, a prince in exile, walked the forest with Seeta and Lukshmun.
+voiced 2.65 s: One day, hermits led them to a pale hill.
+voiced 1.32 s: It was a hill of bones.
+voiced 3.15 s: Demons had been hunting the forest sages for years.
+voiced 2.26 s: The hermits begged Raam for protection.
+voiced 2.15 s: Raam bowed his head, and gave his word.
+voiced 2.96 s: Later, by a quiet stream, Seeta spoke softly.
+voiced 3.36 s: She told him of a sage who kept a sword for safekeeping.
+voiced 3.91 s: He carried it everywhere. Slowly, the sword changed his heart.
+voiced 2.79 s: He grew quick to anger, and his peace was lost.
+voiced 2.92 s: A weapon makes a person look for a fight, she said.
+voiced 2.48 s: Raam, never strike without cause.
+voiced 1.9 s: Raam smiled, and thanked her.
+voiced 2.53 s: But a promise to the sages is a duty too.
+voiced 3.54 s: So they stayed, and ten years passed in the forest.
+voiced 2.97 s: Then they met a sage who swallowed a demon.
+voiced 2.31 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 159 words (Whisper heard 159)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 4.02 s: Seeta warned Raam: carrying a weapon can quietly change your mind.
+voiced 4.56 s: Raam, a prince in exile, walked the forest with Seeta and Lukshmun.
+voiced 2.65 s: One day, hermits led them to a pale hill.
+voiced 1.32 s: It was a hill of bones.
+voiced 3.15 s: Demons had been hunting the forest sages for years.
+voiced 2.26 s: The hermits begged Raam for protection.
+voiced 2.15 s: Raam bowed his head, and gave his word.
+voiced 2.96 s: Later, by a quiet stream, Seeta spoke softly.
+voiced 3.36 s: She told him of a sage who kept a sword for safekeeping.
+voiced 3.91 s: He carried it everywhere. Slowly, the sword changed his heart.
+voiced 2.79 s: He grew quick to anger, and his peace was lost.
+voiced 2.92 s: A weapon makes a person look for a fight, she said.
+voiced 2.48 s: Raam, never strike without cause.
+voiced 1.9 s: Raam smiled, and thanked her.
+voiced 2.53 s: But a promise to the sages is a duty too.
+voiced 3.54 s: So they stayed, and ten years passed in the forest.
+voiced 2.97 s: Then they met a sage who swallowed a demon.
+voiced 2.31 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 159 words (Whisper heard 159)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   2%|▏         | 17/1000 [00:03<03:11,  5.13it/s]
+Sampling:   2%|▏         | 18/1000 [00:03<03:10,  5.17it/s]
+Sampling:   2%|▏         | 19/1000 [00:03<03:08,  5.19it/s]
+Sampling:   2%|▏         | 20/1000 [00:03<03:07,  5.23it/s]
+Sampling:   2%|▏         | 21/1000 [00:04<03:07,  5.22it/s]
+Sampling:   2%|▏         | 22/1000 [00:04<03:07,  5.23it/s]
+Sampling:   2%|▏         | 23/1000 [00:04<03:09,  5.16it/s]
+Sampling:   2%|▏         | 24/1000 [00:04<03:08,  5.19it/s]
+Sampling:   2%|▎         | 25/1000 [00:04<03:07,  5.20it/s]
+Sampling:   3%|▎         | 26/1000 [00:04<03:06,  5.22it/s]
+Sampling:   3%|▎         | 27/1000 [00:05<03:05,  5.25it/s]
+Sampling:   3%|▎         | 28/1000 [00:05<03:07,  5.19it/s]
+Sampling:   3%|▎         | 29/1000 [00:05<03:07,  5.17it/s]
+Sampling:   3%|▎         | 30/1000 [00:05<03:06,  5.20it/s]
+Sampling:   3%|▎         | 31/1000 [00:05<03:05,  5.23it/s]
+Sampling:   3%|▎         | 32/1000 [00:06<03:04,  5.24it/s]
+Sampling:   3%|▎         | 33/1000 [00:06<03:04,  5.25it/s]
+Sampling:   3%|▎         | 34/1000 [00:06<03:07,  5.15it/s]
+Sampling:   4%|▎         | 35/1000 [00:06<03:06,  5.19it/s]
+Sampling:   4%|▎         | 36/1000 [00:06<03:05,  5.21it/s]
+Sampling:   4%|▎         | 37/1000 [00:07<03:04,  5.22it/s]
+Sampling:   4%|▍         | 38/1000 [00:07<03:04,  5.23it/s]
+Sampling:   4%|▍         | 39/1000 [00:07<03:03,  5.24it/s]
+Sampling:   4%|▍         | 40/1000 [00:07<03:06,  5.14it/s]
+Sampling:   4%|▍         | 41/1000 [00:07<03:05,  5.16it/s]
+Sampling:   4%|▍         | 42/1000 [00:08<03:04,  5.18it/s]
+Sampling:   4%|▍         | 43/1000 [00:08<03:04,  5.20it/s]
+Sampling:   4%|▍         | 44/1000 [00:08<03:03,  5.21it/s]
+Sampling:   4%|▍         | 45/1000 [00:08<03:04,  5.19it/s]
+Sampling:   5%|▍         | 46/1000 [00:08<03:06,  5.11it/s]
+Sampling:   5%|▍         | 47/1000 [00:09<03:05,  5.15it/s]
+Sampling:   5%|▍         | 48/1000 [00:09<03:03,  5.18it/s]
+Sampling:   5%|▍         | 49/1000 [00:09<03:03,  5.19it/s]
+Sampling:   5%|▌         | 50/1000 [00:09<03:02,  5.20it/s]
+Sampling:   5%|▌         | 51/1000 [00:09<03:04,  5.16it/s]
+Sampling:   5%|▌         | 52/1000 [00:10<03:05,  5.10it/s]
+Sampling:   5%|▌         | 53/1000 [00:10<03:04,  5.13it/s]
+Sampling:   5%|▌         | 54/1000 [00:10<03:03,  5.15it/s]
+Sampling:   6%|▌         | 55/1000 [00:10<03:02,  5.18it/s]
+Sampling:   6%|▌         | 56/1000 [00:10<03:03,  5.16it/s]
+Sampling:   6%|▌         | 57/1000 [00:10<03:06,  5.05it/s]
+Sampling:   6%|▌         | 58/1000 [00:11<03:04,  5.10it/s]
+Sampling:   6%|▌         | 59/1000 [00:11<03:02,  5.14it/s]
+Sampling:   6%|▌         | 60/1000 [00:11<03:01,  5.17it/s]
+Sampling:   6%|▌         | 61/1000 [00:11<03:01,  5.18it/s]
+Sampling:   6%|▌         | 62/1000 [00:11<03:00,  5.19it/s]
+Sampling:   6%|▋         | 63/1000 [00:12<03:03,  5.10it/s]
+Sampling:   6%|▋         | 64/1000 [00:12<03:02,  5.12it/s]
+Sampling:   6%|▋         | 65/1000 [00:12<03:01,  5.14it/s]
+Sampling:   6%|▋         | 65/1000 [00:12<03:00,  5.19it/s]
+
+done in 1168 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
