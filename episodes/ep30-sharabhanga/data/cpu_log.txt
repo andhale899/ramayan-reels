@@ -1,0 +1,109 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.67 s: The king of the gods came to his door, and he waited for someone else.
+voiced 4.14 s: Deep in the forest lived Shurubhungaa, an old sage of great prayer.
+voiced 3.22 s: Raam, a prince, came to the hermitage.
+voiced 2.52 s: They saw a blazing chariot waiting in the sky.
+voiced 2.46 s: In it sat Indra, king of the gods.
+voiced 1.95 s: He came to take the sage to heaven.
+voiced 2.55 s: But when Indra saw Raam, he stopped.
+voiced 4.01 s: He said: not yet, Raam. First finish your work in the forest.
+voiced 1.36 s: The chariot vanished.
+voiced 2.45 s: I refused heaven to see you first.
+voiced 2.41 s: Then the old sage lit a sacred fire.
+voiced 2.21 s: Calmly, he stepped into the flames.
+voiced 2.46 s: The fire did not burn him. It lifted him.
+voiced 2.86 s: He rose, young and shining like gold.
+voiced 2.49 s: He flew past the gods to Brahmaa's world.
+voiced 1.69 s: Then hermits begged Raam for help.
+voiced 2.96 s: They would lead him to a hill, and it was not made of stone.
+voiced 2.43 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 154 words (Whisper heard 154)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.67 s: The king of the gods came to his door, and he waited for someone else.
+voiced 4.14 s: Deep in the forest lived Shurubhungaa, an old sage of great prayer.
+voiced 3.22 s: Raam, a prince, came to the hermitage.
+voiced 2.52 s: They saw a blazing chariot waiting in the sky.
+voiced 2.46 s: In it sat Indra, king of the gods.
+voiced 1.95 s: He came to take the sage to heaven.
+voiced 2.55 s: But when Indra saw Raam, he stopped.
+voiced 4.01 s: He said: not yet, Raam. First finish your work in the forest.
+voiced 1.36 s: The chariot vanished.
+voiced 2.45 s: I refused heaven to see you first.
+voiced 2.41 s: Then the old sage lit a sacred fire.
+voiced 2.21 s: Calmly, he stepped into the flames.
+voiced 2.46 s: The fire did not burn him. It lifted him.
+voiced 2.86 s: He rose, young and shining like gold.
+voiced 2.49 s: He flew past the gods to Brahmaa's world.
+voiced 1.69 s: Then hermits begged Raam for help.
+voiced 2.96 s: They would lead him to a hill, and it was not made of stone.
+voiced 2.43 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 154 words (Whisper heard 154)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   2%|▏         | 17/1000 [00:02<02:44,  5.99it/s]
+Sampling:   2%|▏         | 18/1000 [00:03<02:44,  5.99it/s]
+Sampling:   2%|▏         | 19/1000 [00:03<02:48,  5.81it/s]
+Sampling:   2%|▏         | 20/1000 [00:03<02:46,  5.88it/s]
+Sampling:   2%|▏         | 21/1000 [00:03<02:44,  5.94it/s]
+Sampling:   2%|▏         | 22/1000 [00:03<02:44,  5.96it/s]
+Sampling:   2%|▏         | 23/1000 [00:03<02:44,  5.95it/s]
+Sampling:   2%|▏         | 24/1000 [00:04<02:42,  6.00it/s]
+Sampling:   2%|▎         | 25/1000 [00:04<02:46,  5.86it/s]
+Sampling:   3%|▎         | 26/1000 [00:04<02:44,  5.91it/s]
+Sampling:   3%|▎         | 27/1000 [00:04<02:42,  5.98it/s]
+Sampling:   3%|▎         | 28/1000 [00:04<02:41,  6.00it/s]
+Sampling:   3%|▎         | 29/1000 [00:04<02:42,  5.99it/s]
+Sampling:   3%|▎         | 30/1000 [00:05<02:41,  6.00it/s]
+Sampling:   3%|▎         | 31/1000 [00:05<02:41,  5.98it/s]
+Sampling:   3%|▎         | 32/1000 [00:05<02:46,  5.81it/s]
+Sampling:   3%|▎         | 33/1000 [00:05<02:44,  5.87it/s]
+Sampling:   3%|▎         | 34/1000 [00:05<02:44,  5.86it/s]
+Sampling:   4%|▎         | 35/1000 [00:05<02:44,  5.87it/s]
+Sampling:   4%|▎         | 36/1000 [00:06<02:43,  5.90it/s]
+Sampling:   4%|▎         | 37/1000 [00:06<02:43,  5.87it/s]
+Sampling:   4%|▍         | 38/1000 [00:06<02:48,  5.71it/s]
+Sampling:   4%|▍         | 39/1000 [00:06<02:47,  5.74it/s]
+Sampling:   4%|▍         | 40/1000 [00:06<02:45,  5.78it/s]
+Sampling:   4%|▍         | 41/1000 [00:07<02:45,  5.78it/s]
+Sampling:   4%|▍         | 42/1000 [00:07<02:45,  5.81it/s]
+Sampling:   4%|▍         | 43/1000 [00:07<02:44,  5.83it/s]
+Sampling:   4%|▍         | 44/1000 [00:07<02:45,  5.76it/s]
+Sampling:   4%|▍         | 45/1000 [00:07<02:49,  5.64it/s]
+Sampling:   5%|▍         | 46/1000 [00:07<02:47,  5.69it/s]
+Sampling:   5%|▍         | 47/1000 [00:08<02:46,  5.71it/s]
+Sampling:   5%|▍         | 48/1000 [00:08<02:46,  5.73it/s]
+Sampling:   5%|▍         | 49/1000 [00:08<02:45,  5.73it/s]
+Sampling:   5%|▌         | 50/1000 [00:08<02:46,  5.71it/s]
+Sampling:   5%|▌         | 51/1000 [00:08<02:51,  5.52it/s]
+Sampling:   5%|▌         | 52/1000 [00:08<02:49,  5.59it/s]
+Sampling:   5%|▌         | 53/1000 [00:09<02:47,  5.65it/s]
+Sampling:   5%|▌         | 54/1000 [00:09<02:45,  5.71it/s]
+Sampling:   6%|▌         | 55/1000 [00:09<02:44,  5.75it/s]
+Sampling:   6%|▌         | 56/1000 [00:09<02:43,  5.79it/s]
+Sampling:   6%|▌         | 57/1000 [00:09<02:49,  5.58it/s]
+Sampling:   6%|▌         | 58/1000 [00:10<02:46,  5.67it/s]
+Sampling:   6%|▌         | 59/1000 [00:10<02:44,  5.72it/s]
+Sampling:   6%|▌         | 60/1000 [00:10<02:42,  5.80it/s]
+Sampling:   6%|▌         | 61/1000 [00:10<02:40,  5.85it/s]
+Sampling:   6%|▌         | 62/1000 [00:10<02:38,  5.91it/s]
+Sampling:   6%|▋         | 63/1000 [00:10<02:40,  5.83it/s]
+Sampling:   6%|▋         | 64/1000 [00:11<02:43,  5.74it/s]
+Sampling:   6%|▋         | 65/1000 [00:11<02:41,  5.80it/s]
+Sampling:   6%|▋         | 65/1000 [00:11<02:41,  5.80it/s]
+
+done in 913 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
