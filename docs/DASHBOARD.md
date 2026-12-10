@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 10 Dec 2026, 04:30 AM IST (08:00 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 10 Dec 2026, 01:01 PM IST (04:31 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -21,8 +21,8 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras/script.json) · [post](../episodes/ep04-two-mantras/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Wed 09 Dec 06:00 AM IST<br>Tue 09:30 PM BA | [YT](https://youtube.com/shorts/BF2Zu65byIs) · IG by hand | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | ig_views 1128 / yt_views 0 / likes 16 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
 | 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka/script.json) · [post](../episodes/ep05-tataka/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Wed 09 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/TRUViF_pb44) · IG by hand | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | ig_views 114 / yt_views 0 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
 | 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons/script.json) · [post](../episodes/ep06-divine-weapons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 09 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/YuJTROprljI) · IG scheduled | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | ig_views 133 / yt_views 0 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared/script.json) · [post](../episodes/ep07-maricha-spared/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Thu 10 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/eThBwVS0D64) · IG scheduled | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | - |
-| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/mhqH-wWXly0) · IG scheduled | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | - |
+| 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared/script.json) · [post](../episodes/ep07-maricha-spared/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Thu 10 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/eThBwVS0D64) · IG scheduled | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | - |
+| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/mhqH-wWXly0) · IG scheduled | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | - |
 | 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya/script.json) · [post](../episodes/ep09-ahalya/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Thu 10 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/1mN3jBQMN-4) · IG scheduled | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | - |
 | 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/EiQSjSCU5z8) · IG scheduled | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | - |
 | 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/2JcrztS8y3c) · IG scheduled | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | - |
@@ -42,11 +42,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Wed 09 Dec 06:00 AM IST · EP4 Two Secret Words: Bala and Atibala (live)
-- Wed 09 Dec 01:00 PM IST · EP5 Tataka, the Giant Demoness (live)
 - Wed 09 Dec 08:00 PM IST · EP6 Divine Weapons With Faces (live)
-- Thu 10 Dec 07:00 AM IST · EP7 Ram Spared This Demon (scheduled)
-- Thu 10 Dec 01:00 PM IST · EP8 How Ganga Came Down From Heaven (scheduled)
+- Thu 10 Dec 07:00 AM IST · EP7 Ram Spared This Demon (live)
+- Thu 10 Dec 01:00 PM IST · EP8 How Ganga Came Down From Heaven (live)
 - Thu 10 Dec 08:00 PM IST · EP9 She Did Not Turn to Stone (scheduled)
 - Fri 11 Dec 07:00 AM IST · EP10 Shiva's Bow and the Girl in the Furrow (scheduled)
 - Fri 11 Dec 01:00 PM IST · EP11 The Bow Breaks and Four Weddings (scheduled)
@@ -216,7 +214,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > On the sixth night, the sky went red. Part seven.
 
 </details>
-<details><summary><b>EP7 · Ram Spared This Demon</b> (scheduled, music: bansuri)</summary>
+<details><summary><b>EP7 · Ram Spared This Demon</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/eThBwVS0D64/mqdefault.jpg)<br>
 **Hook:** Ram let this demon live, and years later it came back as a golden deer.
@@ -239,7 +237,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > There is a bow no king can even lift. Part eight.
 
 </details>
-<details><summary><b>EP8 · How Ganga Came Down From Heaven</b> (scheduled, music: santoor)</summary>
+<details><summary><b>EP8 · How Ganga Came Down From Heaven</b> (live, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/mhqH-wWXly0/mqdefault.jpg)<br>
 **Hook:** This river fell from heaven, and one god caught it in his hair.
