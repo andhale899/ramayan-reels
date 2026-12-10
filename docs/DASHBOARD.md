@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 03:26 AM IST (06:56 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 04:52 AM IST (08:22 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -39,6 +39,15 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
 | 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
+| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
+| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
+| 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
+| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
 
 ## Calendar (next posts)
 
@@ -601,5 +610,238 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Bharat ran ahead of everyone.
 > He fell at Ram's feet.
 > Bharat begged for one thing. Part twenty-five.
+
+</details>
+<details><summary><b>EP25 · The King Who Died of a Promise</b> (scripted, music: piano)</summary>
+
+
+**Hook:** A king can die of one broken promise. This one did.
+
+> A king can die of one broken promise. This one did.
+> Ram, a prince, lived in a forest hut.
+> His brother Bharat came, covered in dust.
+> Bharat could barely breathe.
+> Brother, our father is gone. King Dasharatha is dead.
+> Ram fell to the ground, as if struck.
+> Sita and Lakshman ran to him.
+> The old king died calling his son's name.
+> Ram left to keep his promise. He never saw him again.
+> Nobody in the hut spoke for a long time.
+> At last Ram walked to the river Mandakini.
+> He poured water for his father, again and again.
+> He had no rice, so he offered forest fruit.
+> The dark river carried his prayers away.
+> Bharat stood beside him, shaking.
+> Then he begged: come home, and be our king.
+> Ram looked at him for a long time.
+> And his answer broke Bharat's heart.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP26 · Ram Refuses the Throne</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** Fourteen years of hardship, just to keep a dead man's word.
+
+> Fourteen years of hardship, just to keep a dead man's word.
+> Bharat, a prince, begged his brother Ram to come home.
+> Ram, sent away by his father, lived in a forest hut.
+> Behind him stood the queens and the royal priest.
+> Sage Vashishtha said, The eldest son must rule.
+> Mother Kausalya cried, Do not leave us.
+> Bharat fell to the ground and begged.
+> Ram gently lifted him up.
+> Our father gave his word, he said.
+> A promise does not end when the man dies.
+> Bharat would not give up.
+> He lay on a mat before Ram's hut and refused food.
+> The whole crowd went silent.
+> Ram stayed gentle, and he stayed firm.
+> I will not break our father's word.
+> Bharat wept, then went still.
+> If not Ram, then who would rule?
+> Then he asked for something small.
+> Bharat asked for Ram's sandals.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP27 · The Sandals That Ruled a Kingdom</b> (scripted, music: santoor)</summary>
+
+
+**Hook:** For fourteen years, a pair of sandals ruled a kingdom.
+
+> For fourteen years, a pair of sandals ruled a kingdom.
+> Ram, a prince in exile, handed Bharat his golden sandals.
+> Let these rule in my place.
+> Bharat lifted them to his head, in tears.
+> He walked toward Ayodhya, but never entered the palace.
+> He stopped at a village called Nandigram.
+> There he took off his royal clothes.
+> He wore bark, like a hermit.
+> The sandals sat on the golden throne.
+> Every law was signed in their name.
+> Bharat held the royal umbrella over the empty seat.
+> Day after day, he waited for one man.
+> He counted every single day.
+> Then he made a terrible vow.
+> If Ram is even one day late, I will walk into fire.
+> At Chitrakoot, visitors from the city kept finding Ram.
+> So Ram, Sita and Lakshman left for the deep forest.
+> And a sage's wife had a gift waiting for Sita.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP28 · Anasuya's Gift to Sita</b> (scripted, music: bansuri)</summary>
+
+
+**Hook:** One gift never fades. A holy woman gave it to a queen in exile.
+
+> One gift never fades. A holy woman gave it to a queen in exile.
+> Sita and her husband Ram, a prince, were sent into the forest.
+> They reached the hermitage of the sage Atri.
+> His wife, Anasuya, was famous for her prayer.
+> In a drought, her prayer brought a river and fruit.
+> Sita bowed. Anasuya's eyes filled with love.
+> You chose hardship over a palace.
+> Then she gave Sita a gift.
+> A divine garland, jewels, and a cream.
+> None of it would ever fade.
+> Wear them, and shine beside Ram.
+> She asked for Sita's story.
+> Sita said a king found her in a furrow.
+> A baby, lifted from the earth.
+> She was raised as a king's daughter.
+> Anasuya listened, and smiled.
+> At dawn the sages blessed them, and warned of beasts.
+> They entered the Dandaka forest, where something waited in the trees.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP29 · Viradha, the Giant No Weapon Could Kill</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** No weapon could kill this giant, so they buried him.
+
+> No weapon could kill this giant, so they buried him.
+> Ram, a prince in exile, walked the forest with Lakshman and Sita.
+> Suddenly a roar shook the trees.
+> A giant named Viradha, tall as a hill, came crashing out.
+> He grabbed Sita like a doll.
+> The giant laughed. Brahma's boon protects me from every weapon.
+> Ram and Lakshman drew their bows anyway.
+> He dropped Sita.
+> He snatched both brothers onto his shoulders.
+> They broke his arms, and he fell with a crash.
+> Ram thought: a weapon cannot kill him, but a grave can.
+> Dig a pit, Lakshman!
+> The giant cried out: wait, I know who you are!
+> I was a heavenly singer, cursed to be a demon.
+> Only Ram could free me.
+> They buried him in the pit.
+> A shining figure rose to the sky.
+> Free, he pointed them to a sage about to walk into fire.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP30 · The Sage Who Waited for Ram</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** The king of the gods came to his door, and he waited for someone else.
+
+> The king of the gods came to his door, and he waited for someone else.
+> Deep in the forest lived Sharabhanga, an old sage of great prayer.
+> Ram, a prince, came to the hermitage.
+> They saw a blazing chariot waiting in the sky.
+> In it sat Indra, king of the gods.
+> He came to take the sage to heaven.
+> But when Indra saw Ram, he stopped.
+> He said: not yet, Ram. First finish your work in the forest.
+> The chariot vanished.
+> I refused heaven to see you first.
+> Then the old sage lit a sacred fire.
+> Calmly, he stepped into the flames.
+> The fire did not burn him. It lifted him.
+> He rose, young and shining like gold.
+> He flew past the gods to Brahma's world.
+> Then hermits begged Ram for help.
+> They would lead him to a hill, and it was not made of stone.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP31 · The Hill of Bones</b> (scripted, music: piano)</summary>
+
+
+**Hook:** Sita warned Ram: carrying a weapon can quietly change your mind.
+
+> Sita warned Ram: carrying a weapon can quietly change your mind.
+> Ram, a prince in exile, walked the forest with Sita and Lakshman.
+> One day, hermits led them to a pale hill.
+> It was a hill of bones.
+> Demons had been hunting the forest sages for years.
+> The hermits begged Ram for protection.
+> Ram bowed his head, and gave his word.
+> Later, by a quiet stream, Sita spoke softly.
+> She told him of a sage who kept a sword for safekeeping.
+> He carried it everywhere. Slowly, the sword changed his heart.
+> He grew quick to anger, and his peace was lost.
+> A weapon makes a person look for a fight, she said.
+> Ram, never strike without cause.
+> Ram smiled, and thanked her.
+> But a promise to the sages is a duty too.
+> So they stayed, and ten years passed in the forest.
+> Then they met a sage who swallowed a demon.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP32 · The Sage Who Ate a Demon</b> (scripted, music: santoor)</summary>
+
+
+**Hook:** One sage ate a demon, and the demon never came back out.
+
+> One sage ate a demon, and the demon never came back out.
+> Long ago, two demon brothers lived in the forest, Ilvala and Vatapi.
+> They hated holy men.
+> Ilvala invited a sage to a grand feast.
+> The main dish was his own brother, Vatapi, who could change shape.
+> The sage ate. Then Ilvala shouted, Vatapi, come out!
+> Vatapi always came roaring back, and no sage survived.
+> So many sages were lost this way.
+> Then the great sage Agastya was invited.
+> Agastya sat down calmly, and ate every bite.
+> Ilvala shouted, Vatapi, come out!
+> Nothing came. Only a rumble.
+> Agastya patted his belly. He is digested.
+> Ilvala charged in rage, but the sage's glance turned him to ash.
+> The forest was safe again.
+> Years later, Ram, a prince in forest clothes, came to his hermitage.
+> Agastya looked at Ram, and smiled.
+> He said, I have kept something for you.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP33 · Weapons of the Gods</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** Two quivers that never run out of arrows. A sage gave them to Ram.
+
+> Two quivers that never run out of arrows. A sage gave them to Ram.
+> Ram, a prince in exile, reached the hermitage of the great sage Agastya.
+> Agastya welcomed them like honored guests.
+> Then he brought out gifts of the gods.
+> First, a mighty bow that once belonged to Vishnu.
+> Then a golden arrow, given by Brahma.
+> Two quivers from Indra, king of the gods.
+> However many arrows Ram shot, they never ran empty.
+> And a sword in a golden sheath.
+> Agastya placed them in Ram's hands.
+> Use them, Ram, and defeat your enemies.
+> Ram bowed to the sage with folded hands.
+> Then Agastya pointed them toward Panchavati, by the Godavari river.
+> A lovely place, he said, where Sita will be happy.
+> Ram thanked him, and they set off.
+> They walked beneath a golden sky.
+> Suddenly, a giant bird blocked their path.
+> Friend, or enemy?
+> Follow for the next secret of the Ramayan.
 
 </details>
