@@ -1,0 +1,111 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 4.08 s: One gift never fades. A holy woman gave it to a queen in exile.
+voiced 3.89 s: Seeta and her husband Raam, a prince, were sent into the forest.
+voiced 2.26 s: They reached the hermitage of the sage Utri.
+voiced 3.38 s: His wife, Unusooyaa, was famous for her prayer.
+voiced 2.63 s: In a drought, her prayer brought a river and fruit.
+voiced 3.67 s: Seeta bowed. Unusooyaa's eyes filled with love.
+voiced 2.12 s: You chose hardship over a palace.
+voiced 1.79 s: Then she gave Seeta a gift.
+voiced 2.36 s: A divine garland, jewels, and a cream.
+voiced 1.59 s: None of it would ever fade.
+voiced 2.44 s: Wear them, and shine beside Raam.
+voiced 1.4 s: She asked for Seeta's story.
+voiced 2.25 s: Seeta said a king found her in a furrow.
+voiced 2.17 s: A baby, lifted from the earth.
+voiced 1.89 s: She was raised as a king's daughter.
+voiced 3.62 s: Unusooyaa listened, and smiled.
+voiced 3.19 s: At dawn the sages blessed them, and warned of beasts.
+voiced 4.38 s: They entered the Dundukaa forest, where something waited in the trees.
+voiced 3.26 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 150 words (Whisper heard 150)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 4.08 s: One gift never fades. A holy woman gave it to a queen in exile.
+voiced 3.89 s: Seeta and her husband Raam, a prince, were sent into the forest.
+voiced 2.26 s: They reached the hermitage of the sage Utri.
+voiced 3.38 s: His wife, Unusooyaa, was famous for her prayer.
+voiced 2.63 s: In a drought, her prayer brought a river and fruit.
+voiced 3.67 s: Seeta bowed. Unusooyaa's eyes filled with love.
+voiced 2.12 s: You chose hardship over a palace.
+voiced 1.79 s: Then she gave Seeta a gift.
+voiced 2.36 s: A divine garland, jewels, and a cream.
+voiced 1.59 s: None of it would ever fade.
+voiced 2.44 s: Wear them, and shine beside Raam.
+voiced 1.4 s: She asked for Seeta's story.
+voiced 2.25 s: Seeta said a king found her in a furrow.
+voiced 2.17 s: A baby, lifted from the earth.
+voiced 1.89 s: She was raised as a king's daughter.
+voiced 3.62 s: Unusooyaa listened, and smiled.
+voiced 3.19 s: At dawn the sages blessed them, and warned of beasts.
+voiced 4.38 s: They entered the Dundukaa forest, where something waited in the trees.
+voiced 3.26 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 150 words (Whisper heard 150)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   4%|▍         | 39/1000 [00:08<03:31,  4.54it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:30,  4.56it/s]
+Sampling:   4%|▍         | 41/1000 [00:08<03:29,  4.58it/s]
+Sampling:   4%|▍         | 42/1000 [00:09<03:28,  4.59it/s]
+Sampling:   4%|▍         | 43/1000 [00:09<03:28,  4.60it/s]
+Sampling:   4%|▍         | 44/1000 [00:09<03:30,  4.53it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:29,  4.55it/s]
+Sampling:   5%|▍         | 46/1000 [00:10<03:28,  4.57it/s]
+Sampling:   5%|▍         | 47/1000 [00:10<03:28,  4.58it/s]
+Sampling:   5%|▍         | 48/1000 [00:10<03:27,  4.59it/s]
+Sampling:   5%|▍         | 49/1000 [00:10<03:30,  4.53it/s]
+Sampling:   5%|▌         | 50/1000 [00:10<03:28,  4.55it/s]
+Sampling:   5%|▌         | 51/1000 [00:11<03:27,  4.57it/s]
+Sampling:   5%|▌         | 52/1000 [00:11<03:26,  4.59it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:26,  4.59it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:29,  4.53it/s]
+Sampling:   6%|▌         | 55/1000 [00:12<03:27,  4.55it/s]
+Sampling:   6%|▌         | 56/1000 [00:12<03:26,  4.57it/s]
+Sampling:   6%|▌         | 57/1000 [00:12<03:25,  4.58it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:25,  4.58it/s]
+Sampling:   6%|▌         | 59/1000 [00:12<03:28,  4.52it/s]
+Sampling:   6%|▌         | 60/1000 [00:13<03:27,  4.54it/s]
+Sampling:   6%|▌         | 61/1000 [00:13<03:25,  4.56it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:24,  4.58it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:24,  4.58it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:27,  4.52it/s]
+Sampling:   6%|▋         | 65/1000 [00:14<03:25,  4.55it/s]
+Sampling:   7%|▋         | 66/1000 [00:14<03:24,  4.56it/s]
+Sampling:   7%|▋         | 67/1000 [00:14<03:24,  4.57it/s]
+Sampling:   7%|▋         | 68/1000 [00:14<03:23,  4.57it/s]
+Sampling:   7%|▋         | 69/1000 [00:15<03:26,  4.50it/s]
+Sampling:   7%|▋         | 70/1000 [00:15<03:25,  4.53it/s]
+Sampling:   7%|▋         | 71/1000 [00:15<03:24,  4.54it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:23,  4.55it/s]
+Sampling:   7%|▋         | 73/1000 [00:15<03:23,  4.55it/s]
+Sampling:   7%|▋         | 74/1000 [00:16<03:25,  4.50it/s]
+Sampling:   8%|▊         | 75/1000 [00:16<03:24,  4.53it/s]
+Sampling:   8%|▊         | 76/1000 [00:16<03:23,  4.54it/s]
+Sampling:   8%|▊         | 77/1000 [00:16<03:22,  4.55it/s]
+Sampling:   8%|▊         | 78/1000 [00:17<03:22,  4.55it/s]
+Sampling:   8%|▊         | 79/1000 [00:17<03:25,  4.48it/s]
+Sampling:   8%|▊         | 80/1000 [00:17<03:23,  4.51it/s]
+Sampling:   8%|▊         | 81/1000 [00:17<03:22,  4.53it/s]
+Sampling:   8%|▊         | 82/1000 [00:17<03:21,  4.55it/s]
+Sampling:   8%|▊         | 83/1000 [00:18<03:21,  4.55it/s]
+Sampling:   8%|▊         | 84/1000 [00:18<03:23,  4.50it/s]
+Sampling:   8%|▊         | 85/1000 [00:18<03:22,  4.52it/s]
+Sampling:   9%|▊         | 86/1000 [00:18<03:21,  4.54it/s]
+Sampling:   9%|▊         | 87/1000 [00:19<03:20,  4.55it/s]
+Sampling:   9%|▊         | 87/1000 [00:19<03:20,  4.56it/s]
+
+done in 1155 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
