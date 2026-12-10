@@ -1,0 +1,147 @@
+{
+  "title": "The Sandals That Ruled a Kingdom",
+  "episode": 27,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram": "Raam",
+    "Bharat": "Bhurut",
+    "Lakshman": "Lukshmun",
+    "Sita": "Seeta",
+    "Ayodhya": "Ayodhyaa",
+    "Nandigram": "Nundeegraam",
+    "Ramayan": "Raamaayun"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 112-115 (Ram gives his paduka; Bharat rules from Nandigram in bark clothes with the sandals on the throne; his vow to enter fire if Ram is late). Ram leaving Chitrakoot is sarga 116."
+  ],
+  "lines": [
+    {
+      "text": "For fourteen years, a pair of sandals ruled a kingdom.",
+      "caps": "FOR *FOURTEEN YEARS, A | PAIR OF *SANDALS RULED | A *KINGDOM."
+    },
+    {
+      "text": "Ram, a prince in exile, handed Bharat his golden sandals.",
+      "caps": "RAM, A *PRINCE IN | EXILE, *HANDED BHARAT HIS | GOLDEN *SANDALS."
+    },
+    {
+      "text": "Let these rule in my place.",
+      "caps": "LET *THESE RULE | IN MY *PLACE."
+    },
+    {
+      "text": "Bharat lifted them to his head, in tears.",
+      "caps": "*BHARAT LIFTED THEM TO | HIS HEAD, IN *TEARS."
+    },
+    {
+      "text": "He walked toward Ayodhya, but never entered the palace.",
+      "caps": "HE WALKED TOWARD *AYODHYA, | BUT NEVER *ENTERED THE | *PALACE."
+    },
+    {
+      "text": "He stopped at a village called Nandigram.",
+      "caps": "HE *STOPPED AT | A VILLAGE CALLED *NANDIGRAM."
+    },
+    {
+      "text": "There he took off his royal clothes.",
+      "caps": "*THERE HE TOOK | OFF HIS ROYAL *CLOTHES."
+    },
+    {
+      "text": "He wore bark, like a hermit.",
+      "caps": "HE *WORE BARK, | LIKE A *HERMIT."
+    },
+    {
+      "text": "The sandals sat on the golden throne.",
+      "caps": "THE *SANDALS SAT | ON THE *GOLDEN THRONE."
+    },
+    {
+      "text": "Every law was signed in their name.",
+      "caps": "*EVERY LAW WAS | *SIGNED IN THEIR NAME."
+    },
+    {
+      "text": "Bharat held the royal umbrella over the empty seat.",
+      "caps": "*BHARAT HELD THE ROYAL | *UMBRELLA OVER THE EMPTY | *SEAT."
+    },
+    {
+      "text": "Day after day, he waited for one man.",
+      "caps": "DAY *AFTER DAY, HE | *WAITED FOR ONE MAN."
+    },
+    {
+      "text": "He counted every single day.",
+      "caps": "HE *COUNTED | EVERY *SINGLE DAY."
+    },
+    {
+      "text": "Then he made a terrible vow.",
+      "caps": "*THEN HE MADE | A *TERRIBLE VOW."
+    },
+    {
+      "text": "If Ram is even one day late, I will walk into fire.",
+      "caps": "IF RAM IS *EVEN ONE | DAY *LATE, I WILL WALK | *INTO FIRE."
+    },
+    {
+      "text": "At Chitrakoot, visitors from the city kept finding Ram.",
+      "caps": "AT *CHITRAKOOT, VISITORS FROM | THE CITY KEPT *FINDING | *RAM."
+    },
+    {
+      "text": "So Ram, Sita and Lakshman left for the deep forest.",
+      "caps": "SO RAM, *SITA AND | *LAKSHMAN LEFT FOR THE | DEEP *FOREST."
+    },
+    {
+      "text": "And a sage's wife had a gift waiting for Sita.",
+      "caps": "AND A *SAGE'S WIFE | HAD A GIFT *WAITING | FOR *SITA."
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE NEXT | SECRET OF THE *RAMAYAN."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 2703,
+    "tempo": 0.9
+  },
+  "music_style": "santoor",
+  "approved": true
+}

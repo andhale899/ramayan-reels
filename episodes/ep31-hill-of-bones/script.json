@@ -1,0 +1,158 @@
+{
+  "title": "The Hill of Bones",
+  "episode": 31,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brumha",
+    "Indra": "Indrra",
+    "Agastya": "Ugustya",
+    "Agastya's": "Ugustya's",
+    "Ilvala": "Ilvaalaa",
+    "Vatapi": "Vaataapi",
+    "Panchavati": "Punchavatee",
+    "Godavari": "Godaavuree",
+    "Ilvala's": "Ilvaalaa's",
+    "Vindhya": "Vindhya"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 6 and 9-10 (the sages show the bones; Sita's warning and the story of the sage and the sword; Ram keeps his promise)"
+  ],
+  "lines": [
+    {
+      "text": "Sita warned Ram: carrying a weapon can quietly change your mind.",
+      "caps": "*SITA WARNED RAM | A *WEAPON CAN CHANGE | YOUR *MIND"
+    },
+    {
+      "text": "Ram, a prince in exile, walked the forest with Sita and Lakshman.",
+      "caps": "RAM, A *PRINCE IN EXILE | WALKED THE *FOREST"
+    },
+    {
+      "text": "One day, hermits led them to a pale hill.",
+      "caps": "HERMITS LED THEM | TO A *PALE HILL"
+    },
+    {
+      "text": "It was a hill of bones.",
+      "caps": "A HILL OF *BONES"
+    },
+    {
+      "text": "Demons had been hunting the forest sages for years.",
+      "caps": "*DEMONS HUNTED | THE FOREST *SAGES"
+    },
+    {
+      "text": "The hermits begged Ram for protection.",
+      "caps": "THEY *BEGGED | FOR *PROTECTION"
+    },
+    {
+      "text": "Ram bowed his head, and gave his word.",
+      "caps": "RAM *GAVE | HIS *WORD"
+    },
+    {
+      "text": "Later, by a quiet stream, Sita spoke softly.",
+      "caps": "BY A QUIET *STREAM | SITA *SPOKE SOFTLY"
+    },
+    {
+      "text": "She told him of a sage who kept a sword for safekeeping.",
+      "caps": "A SAGE KEPT A *SWORD | FOR *SAFEKEEPING"
+    },
+    {
+      "text": "He carried it everywhere. Slowly, the sword changed his heart.",
+      "caps": "HE CARRIED IT *EVERYWHERE | IT CHANGED HIS *HEART"
+    },
+    {
+      "text": "He grew quick to anger, and his peace was lost.",
+      "caps": "QUICK TO *ANGER | HIS *PEACE WAS LOST"
+    },
+    {
+      "text": "A weapon makes a person look for a fight, she said.",
+      "caps": "A WEAPON MAKES YOU | LOOK FOR A *FIGHT"
+    },
+    {
+      "text": "Ram, never strike without cause.",
+      "caps": "NEVER STRIKE | WITHOUT *CAUSE"
+    },
+    {
+      "text": "Ram smiled, and thanked her.",
+      "caps": "RAM *SMILED | AND THANKED *HER"
+    },
+    {
+      "text": "But a promise to the sages is a duty too.",
+      "caps": "A *PROMISE | IS A *DUTY TOO"
+    },
+    {
+      "text": "So they stayed, and ten years passed in the forest.",
+      "caps": "*TEN YEARS | PASSED IN THE *FOREST"
+    },
+    {
+      "text": "Then they met a sage who swallowed a demon.",
+      "caps": "THEN A SAGE WHO | *SWALLOWED A *DEMON"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 16,
+      "mood": "epic"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3131,
+    "tempo": 0.9
+  },
+  "music_style": "piano",
+  "approved": true
+}

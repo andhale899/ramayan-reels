@@ -1,0 +1,146 @@
+{
+  "title": "Ram Refuses the Throne",
+  "episode": 26,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Bharat": "Bhurut",
+    "Kausalya": "Kowshulyaa",
+    "Vashishtha": "Vushishtha",
+    "Ramayan": "Raamaayun"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 105-111 (Bharat, the queens and Vashishtha plead; Bharat threatens to fast; Ram holds to his father's word). Bharat's request for the sandals is from sarga 112."
+  ],
+  "lines": [
+    {
+      "text": "Fourteen years of hardship, just to keep a dead man's word.",
+      "caps": "*FOURTEEN YEARS OF HARDSHIP, | *JUST TO KEEP A | *DEAD MAN'S WORD."
+    },
+    {
+      "text": "Bharat, a prince, begged his brother Ram to come home.",
+      "caps": "*BHARAT, A PRINCE, BEGGED | HIS *BROTHER RAM TO | *COME HOME."
+    },
+    {
+      "text": "Ram, sent away by his father, lived in a forest hut.",
+      "caps": "RAM, *SENT AWAY BY | HIS *FATHER, LIVED IN | A *FOREST HUT."
+    },
+    {
+      "text": "Behind him stood the queens and the royal priest.",
+      "caps": "*BEHIND HIM STOOD THE | *QUEENS AND THE ROYAL | *PRIEST."
+    },
+    {
+      "text": "Sage Vashishtha said, The eldest son must rule.",
+      "caps": "SAGE *VASHISHTHA SAID, THE | *ELDEST SON MUST RULE."
+    },
+    {
+      "text": "Mother Kausalya cried, Do not leave us.",
+      "caps": "MOTHER *KAUSALYA CRIED, | DO NOT *LEAVE US."
+    },
+    {
+      "text": "Bharat fell to the ground and begged.",
+      "caps": "*BHARAT FELL TO | THE *GROUND AND BEGGED."
+    },
+    {
+      "text": "Ram gently lifted him up.",
+      "caps": "RAM *GENTLY | *LIFTED HIM UP."
+    },
+    {
+      "text": "Our father gave his word, he said.",
+      "caps": "OUR *FATHER GAVE | HIS *WORD, HE SAID."
+    },
+    {
+      "text": "A promise does not end when the man dies.",
+      "caps": "A *PROMISE DOES NOT | END *WHEN THE MAN | *DIES."
+    },
+    {
+      "text": "Bharat would not give up.",
+      "caps": "*BHARAT WOULD | NOT *GIVE UP."
+    },
+    {
+      "text": "He lay on a mat before Ram's hut and refused food.",
+      "caps": "HE *LAY ON A | MAT *BEFORE RAM'S HUT | AND *REFUSED FOOD."
+    },
+    {
+      "text": "The whole crowd went silent.",
+      "caps": "THE *WHOLE | CROWD WENT *SILENT."
+    },
+    {
+      "text": "Ram stayed gentle, and he stayed firm.",
+      "caps": "RAM *STAYED GENTLE, | AND HE *STAYED FIRM."
+    },
+    {
+      "text": "I will not break our father's word.",
+      "caps": "I *WILL NOT | BREAK OUR *FATHER'S WORD."
+    },
+    {
+      "text": "Bharat wept, then went still.",
+      "caps": "*BHARAT WEPT, | THEN WENT *STILL."
+    },
+    {
+      "text": "If not Ram, then who would rule?",
+      "caps": "IF *NOT RAM, | THEN WHO *WOULD RULE?"
+    },
+    {
+      "text": "Then he asked for something small.",
+      "caps": "THEN HE *ASKED | FOR *SOMETHING SMALL."
+    },
+    {
+      "text": "Bharat asked for Ram's sandals.",
+      "caps": "*BHARAT ASKED | FOR RAM'S *SANDALS."
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE NEXT | SECRET OF THE *RAMAYAN."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 2602,
+    "tempo": 0.9
+  },
+  "music_style": "sitar",
+  "approved": true
+}

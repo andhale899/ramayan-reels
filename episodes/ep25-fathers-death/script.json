@@ -1,0 +1,140 @@
+{
+  "title": "The King Who Died of a Promise",
+  "episode": 25,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram": "Raam",
+    "Bharat's": "Bhurut's",
+    "Bharat": "Bhurut",
+    "Lakshman": "Lukshmun",
+    "Sita": "Seeta",
+    "Dasharatha": "Dusharuth",
+    "Mandakini": "Mundaakinee",
+    "Ramayan": "Raamaayun"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 99-104 (Bharat tells Ram of Dasharatha's death; Ram's grief; the water and pinda offering on the Mandakini with ingudi fruit pulp; Bharat asks him to return). Floating lamps are a visual flourish."
+  ],
+  "lines": [
+    {
+      "text": "A king can die of one broken promise. This one did.",
+      "caps": "A *KING CAN DIE | OF ONE BROKEN *PROMISE. | *THIS ONE DID."
+    },
+    {
+      "text": "Ram, a prince, lived in a forest hut.",
+      "caps": "RAM, A *PRINCE, LIVED | IN A *FOREST HUT."
+    },
+    {
+      "text": "His brother Bharat came, covered in dust.",
+      "caps": "HIS *BROTHER BHARAT | CAME, *COVERED IN DUST."
+    },
+    {
+      "text": "Bharat could barely breathe.",
+      "caps": "*BHARAT COULD | BARELY *BREATHE."
+    },
+    {
+      "text": "Brother, our father is gone. King Dasharatha is dead.",
+      "caps": "*BROTHER, OUR FATHER IS | GONE. KING *DASHARATHA IS | *DEAD."
+    },
+    {
+      "text": "Ram fell to the ground, as if struck.",
+      "caps": "RAM *FELL TO THE | *GROUND, AS IF STRUCK."
+    },
+    {
+      "text": "Sita and Lakshman ran to him.",
+      "caps": "SITA AND *LAKSHMAN | *RAN TO HIM."
+    },
+    {
+      "text": "The old king died calling his son's name.",
+      "caps": "THE OLD *KING DIED | *CALLING HIS SON'S NAME."
+    },
+    {
+      "text": "Ram left to keep his promise. He never saw him again.",
+      "caps": "RAM *LEFT TO KEEP | HIS *PROMISE. HE NEVER | SAW HIM *AGAIN."
+    },
+    {
+      "text": "Nobody in the hut spoke for a long time.",
+      "caps": "*NOBODY IN THE HUT | *SPOKE FOR A LONG | *TIME."
+    },
+    {
+      "text": "At last Ram walked to the river Mandakini.",
+      "caps": "AT LAST RAM *WALKED | TO THE RIVER *MANDAKINI."
+    },
+    {
+      "text": "He poured water for his father, again and again.",
+      "caps": "HE *POURED WATER FOR | HIS *FATHER, AGAIN AND | *AGAIN."
+    },
+    {
+      "text": "He had no rice, so he offered forest fruit.",
+      "caps": "HE HAD NO *RICE, | SO HE *OFFERED FOREST | *FRUIT."
+    },
+    {
+      "text": "The dark river carried his prayers away.",
+      "caps": "THE DARK *RIVER | *CARRIED HIS PRAYERS AWAY."
+    },
+    {
+      "text": "Bharat stood beside him, shaking.",
+      "caps": "*BHARAT STOOD | BESIDE HIM, *SHAKING."
+    },
+    {
+      "text": "Then he begged: come home, and be our king.",
+      "caps": "THEN HE *BEGGED: COME | *HOME, AND BE OUR | *KING."
+    },
+    {
+      "text": "Ram looked at him for a long time.",
+      "caps": "RAM *LOOKED AT HIM | FOR A *LONG TIME."
+    },
+    {
+      "text": "And his answer broke Bharat's heart.",
+      "caps": "AND HIS *ANSWER | BROKE *BHARAT'S HEART."
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE NEXT | SECRET OF THE *RAMAYAN."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 2501,
+    "tempo": 0.9
+  },
+  "music_style": "piano",
+  "approved": true
+}

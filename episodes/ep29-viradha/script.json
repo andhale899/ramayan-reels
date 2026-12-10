@@ -1,0 +1,143 @@
+{
+  "title": "Viradha, the Giant No Weapon Could Kill",
+  "episode": 29,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Ravan": "Raavun",
+    "Ramayan": "Raamaayun",
+    "Brahma's": "Brahmaa's",
+    "Brahma": "Brahmaa",
+    "Viradha": "Viraadhaa"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 2-4 (Viradha seizes Sita; his boon of invulnerability to weapons; the brothers break his arms and bury him; he is a gandharva freed from a curse and directs them to Sharabhanga)"
+  ],
+  "lines": [
+    {
+      "text": "No weapon could kill this giant, so they buried him.",
+      "caps": "NO *WEAPON COULD KILL HIM | SO THEY *BURIED HIM"
+    },
+    {
+      "text": "Ram, a prince in exile, walked the forest with Lakshman and Sita.",
+      "caps": "*RAM, A PRINCE IN EXILE | IN THE *FOREST"
+    },
+    {
+      "text": "Suddenly a roar shook the trees.",
+      "caps": "A *ROAR | SHOOK THE *TREES"
+    },
+    {
+      "text": "A giant named Viradha, tall as a hill, came crashing out.",
+      "caps": "VIRADHA | TALL AS A *HILL"
+    },
+    {
+      "text": "He grabbed Sita like a doll.",
+      "caps": "HE *GRABBED SITA"
+    },
+    {
+      "text": "The giant laughed. Brahma's boon protects me from every weapon.",
+      "caps": "*BRAHMA'S BOON | PROTECTS ME FROM *EVERY WEAPON"
+    },
+    {
+      "text": "Ram and Lakshman drew their bows anyway.",
+      "caps": "THEY DREW THEIR *BOWS | *ANYWAY"
+    },
+    {
+      "text": "He dropped Sita.",
+      "caps": "HE *DROPPED SITA"
+    },
+    {
+      "text": "He snatched both brothers onto his shoulders.",
+      "caps": "HE TOOK THE *BROTHERS"
+    },
+    {
+      "text": "They broke his arms, and he fell with a crash.",
+      "caps": "THEY *BROKE HIS ARMS | HE *FELL"
+    },
+    {
+      "text": "Ram thought: a weapon cannot kill him, but a grave can.",
+      "caps": "A WEAPON *CANNOT | BUT A *GRAVE CAN"
+    },
+    {
+      "text": "Dig a pit, Lakshman!",
+      "caps": "*DIG A PIT"
+    },
+    {
+      "text": "The giant cried out: wait, I know who you are!",
+      "caps": "WAIT | I KNOW *WHO YOU ARE"
+    },
+    {
+      "text": "I was a heavenly singer, cursed to be a demon.",
+      "caps": "A HEAVENLY *SINGER | *CURSED"
+    },
+    {
+      "text": "Only Ram could free me.",
+      "caps": "ONLY *RAM | COULD *FREE ME"
+    },
+    {
+      "text": "They buried him in the pit.",
+      "caps": "BURIED IN THE *PIT"
+    },
+    {
+      "text": "A shining figure rose to the sky.",
+      "caps": "A *SHINING FIGURE | *ROSE"
+    },
+    {
+      "text": "Free, he pointed them to a sage about to walk into fire.",
+      "caps": "HE *POINTED THE WAY | TO A SAGE | ABOUT TO ENTER *FIRE"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "FOLLOW FOR THE *NEXT SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 2929,
+    "tempo": 0.9
+  },
+  "music_style": "cinematic",
+  "approved": true
+}
