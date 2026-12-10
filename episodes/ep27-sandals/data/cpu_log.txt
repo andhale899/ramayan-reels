@@ -1,0 +1,111 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.61 s: For fourteen years, a pair of sandals ruled a kingdom.
+voiced 3.76 s: Raam, a prince in exile, handed Bhurut his golden sandals.
+voiced 1.94 s: Let these rule in my place.
+voiced 2.75 s: Bhurut lifted them to his head, in tears.
+voiced 2.9 s: He walked toward Ayodhyaa, but never entered the palace.
+voiced 2.37 s: He stopped at a village called Nundeegraam.
+voiced 1.97 s: There he took off his royal clothes.
+voiced 1.67 s: He wore bark, like a hermit.
+voiced 2.16 s: The sandals sat on the golden throne.
+voiced 1.76 s: Every law was signed in their name.
+voiced 2.77 s: Bhurut held the royal umbrella over the empty seat.
+voiced 2.6 s: Day after day, he waited for one man.
+voiced 2.17 s: He counted every single day.
+voiced 1.62 s: Then he made a terrible vow.
+voiced 3.55 s: If Raam is even one day late, I will walk into fire.
+voiced 3.23 s: At Chitrakoot, visitors from the city kept finding Raam.
+voiced 3.66 s: So Raam, Seeta and Lukshmun left for the deep forest.
+voiced 2.54 s: And a sage's wife had a gift waiting for Seeta.
+voiced 2.75 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 154 words (Whisper heard 154)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.61 s: For fourteen years, a pair of sandals ruled a kingdom.
+voiced 3.76 s: Raam, a prince in exile, handed Bhurut his golden sandals.
+voiced 1.94 s: Let these rule in my place.
+voiced 2.75 s: Bhurut lifted them to his head, in tears.
+voiced 2.9 s: He walked toward Ayodhyaa, but never entered the palace.
+voiced 2.37 s: He stopped at a village called Nundeegraam.
+voiced 1.97 s: There he took off his royal clothes.
+voiced 1.67 s: He wore bark, like a hermit.
+voiced 2.16 s: The sandals sat on the golden throne.
+voiced 1.76 s: Every law was signed in their name.
+voiced 2.77 s: Bhurut held the royal umbrella over the empty seat.
+voiced 2.6 s: Day after day, he waited for one man.
+voiced 2.17 s: He counted every single day.
+voiced 1.62 s: Then he made a terrible vow.
+voiced 3.55 s: If Raam is even one day late, I will walk into fire.
+voiced 3.23 s: At Chitrakoot, visitors from the city kept finding Raam.
+voiced 3.66 s: So Raam, Seeta and Lukshmun left for the deep forest.
+voiced 2.54 s: And a sage's wife had a gift waiting for Seeta.
+voiced 2.75 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 154 words (Whisper heard 154)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   3%|▎         | 28/1000 [00:05<03:25,  4.74it/s]
+Sampling:   3%|▎         | 29/1000 [00:06<03:26,  4.70it/s]
+Sampling:   3%|▎         | 30/1000 [00:06<03:27,  4.68it/s]
+Sampling:   3%|▎         | 31/1000 [00:06<03:26,  4.70it/s]
+Sampling:   3%|▎         | 32/1000 [00:06<03:25,  4.71it/s]
+Sampling:   3%|▎         | 33/1000 [00:06<03:24,  4.73it/s]
+Sampling:   3%|▎         | 34/1000 [00:07<03:24,  4.73it/s]
+Sampling:   4%|▎         | 35/1000 [00:07<03:25,  4.70it/s]
+Sampling:   4%|▎         | 36/1000 [00:07<03:22,  4.75it/s]
+Sampling:   4%|▎         | 37/1000 [00:07<03:23,  4.73it/s]
+Sampling:   4%|▍         | 38/1000 [00:08<03:24,  4.70it/s]
+Sampling:   4%|▍         | 39/1000 [00:08<03:23,  4.72it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:25,  4.67it/s]
+Sampling:   4%|▍         | 41/1000 [00:08<03:24,  4.70it/s]
+Sampling:   4%|▍         | 42/1000 [00:08<03:23,  4.70it/s]
+Sampling:   4%|▍         | 43/1000 [00:09<03:21,  4.75it/s]
+Sampling:   4%|▍         | 44/1000 [00:09<03:19,  4.80it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:21,  4.75it/s]
+Sampling:   5%|▍         | 46/1000 [00:09<03:19,  4.79it/s]
+Sampling:   5%|▍         | 47/1000 [00:09<03:17,  4.81it/s]
+Sampling:   5%|▍         | 48/1000 [00:10<03:17,  4.82it/s]
+Sampling:   5%|▍         | 49/1000 [00:10<03:16,  4.84it/s]
+Sampling:   5%|▌         | 50/1000 [00:10<03:17,  4.81it/s]
+Sampling:   5%|▌         | 51/1000 [00:10<03:21,  4.72it/s]
+Sampling:   5%|▌         | 52/1000 [00:10<03:18,  4.77it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:17,  4.79it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:16,  4.81it/s]
+Sampling:   6%|▌         | 55/1000 [00:11<03:16,  4.80it/s]
+Sampling:   6%|▌         | 56/1000 [00:11<03:18,  4.75it/s]
+Sampling:   6%|▌         | 57/1000 [00:12<03:16,  4.79it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:15,  4.83it/s]
+Sampling:   6%|▌         | 59/1000 [00:12<03:14,  4.84it/s]
+Sampling:   6%|▌         | 60/1000 [00:12<03:14,  4.84it/s]
+Sampling:   6%|▌         | 61/1000 [00:12<03:17,  4.75it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:16,  4.77it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:17,  4.75it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:16,  4.77it/s]
+Sampling:   6%|▋         | 65/1000 [00:13<03:15,  4.78it/s]
+Sampling:   7%|▋         | 66/1000 [00:13<03:17,  4.74it/s]
+Sampling:   7%|▋         | 67/1000 [00:14<03:16,  4.74it/s]
+Sampling:   7%|▋         | 68/1000 [00:14<03:15,  4.76it/s]
+Sampling:   7%|▋         | 69/1000 [00:14<03:16,  4.73it/s]
+Sampling:   7%|▋         | 70/1000 [00:14<03:16,  4.72it/s]
+Sampling:   7%|▋         | 71/1000 [00:14<03:18,  4.68it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:18,  4.68it/s]
+Sampling:   7%|▋         | 73/1000 [00:15<03:16,  4.72it/s]
+Sampling:   7%|▋         | 74/1000 [00:15<03:15,  4.74it/s]
+Sampling:   8%|▊         | 75/1000 [00:15<03:14,  4.76it/s]
+Sampling:   8%|▊         | 76/1000 [00:16<03:13,  4.78it/s]
+Sampling:   8%|▊         | 76/1000 [00:16<03:14,  4.75it/s]
+
+done in 1209 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
