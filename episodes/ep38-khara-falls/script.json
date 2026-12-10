@@ -1,0 +1,161 @@
+{
+  "title": "He Beat an Army Before Lunch",
+  "episode": 38,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram": "Raam",
+    "Sita": "Seeta",
+    "Ramayan": "Raamaayun",
+    "Khara": "Kharaa",
+    "Dushana": "Dooshunaa",
+    "Trishira": "Trishiraa",
+    "Akampana": "Ukumpunaa",
+    "Lanka": "Lunkaa",
+    "Indra": "Indrra"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 25-30 (the army destroyed, Dushana, Trishira and Khara fall; Khara's chariot broken; Ram uses an arrow given by Indra; the battle lasts about one and a half muhurtas; sages bless Ram; Sita embraces him; Akampana escapes to Lanka)"
+  ],
+  "lines": [
+    {
+      "text": "One prince destroyed an army of fourteen thousand before lunch.",
+      "caps": "*14,000 DEMONS | BEFORE *LUNCH"
+    },
+    {
+      "text": "Ram, a prince sent to live in the forest, stood alone.",
+      "caps": "RAM STOOD *ALONE"
+    },
+    {
+      "text": "His arrows came so fast, they looked like one storm.",
+      "caps": "ARROWS LIKE A *STORM"
+    },
+    {
+      "text": "In under two hours, the army was gone.",
+      "caps": "*UNDER TWO | HOURS"
+    },
+    {
+      "text": "Khara, their king, roared and charged in his chariot.",
+      "caps": "KHARA *CHARGED"
+    },
+    {
+      "text": "Ram cut his flag, and then his bow.",
+      "caps": "CUT HIS *FLAG | AND HIS *BOW"
+    },
+    {
+      "text": "Dushana rushed in.",
+      "caps": "*DUSHANA | RUSHED IN"
+    },
+    {
+      "text": "Dushana fell, and fear spread.",
+      "caps": "*DUSHANA FELL"
+    },
+    {
+      "text": "Then Trishira, with three heads, came roaring.",
+      "caps": "*TRISHIRA | THREE HEADS"
+    },
+    {
+      "text": "Three arrows, and Trishira fell too.",
+      "caps": "*THREE ARROWS"
+    },
+    {
+      "text": "Now only Khara was left.",
+      "caps": "ONLY *KHARA | WAS LEFT"
+    },
+    {
+      "text": "His chariot broke, and he fought on foot with a mace.",
+      "caps": "HIS *CHARIOT *BROKE"
+    },
+    {
+      "text": "Ram took out a blazing arrow, a gift of Indra.",
+      "caps": "A BLAZING *ARROW | FROM *INDRA"
+    },
+    {
+      "text": "He loosed it, and Khara fell.",
+      "caps": "*KHARA FELL"
+    },
+    {
+      "text": "The sun rose over a silent field.",
+      "caps": "A *SILENT FIELD"
+    },
+    {
+      "text": "The sages came out and blessed him.",
+      "caps": "THE *SAGES | BLESSED HIM"
+    },
+    {
+      "text": "Sita ran to Ram and held him close.",
+      "caps": "SITA *HELD | HIM *CLOSE"
+    },
+    {
+      "text": "But one demon, Akampana, had escaped.",
+      "caps": "ONE *ESCAPED"
+    },
+    {
+      "text": "He flew to Lanka, straight to the ten-headed king.",
+      "caps": "TO THE *TEN-HEADED | KING"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "epic"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 14,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3838,
+    "tempo": 0.9
+  },
+  "music_style": "bansuri",
+  "approved": true
+}

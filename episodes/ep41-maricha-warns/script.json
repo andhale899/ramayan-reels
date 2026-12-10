@@ -1,0 +1,167 @@
+{
+  "title": "The Demon Who Became a Monk",
+  "episode": 41,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Lakshman's": "Lukshmun's",
+    "Ramayan": "Raamaayun",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunka",
+    "Shurpanakha": "Shoorpunakha",
+    "Shurpanakha's": "Shoorpunakha's",
+    "Maricha": "Maareecha",
+    "Maricha's": "Maareecha's",
+    "Pushpak": "Pushpuk",
+    "Vishwamitra": "Vishvaamitra",
+    "Vishwamitra's": "Vishvaamitra's",
+    "Panchavati": "Punchavatee",
+    "Dandaka": "Dundaka"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 35-40 (Ravan visits Maricha; Maricha recalls Ram's arrow at Vishwamitra's sacrifice and warns him; Ravan threatens him; Maricha yields)"
+  ],
+  "lines": [
+    {
+      "text": "This demon was so scared of Ram, he became a monk.",
+      "caps": "*SCARED OF RAM | HE BECAME A *MONK"
+    },
+    {
+      "text": "Ravan, the ten-headed king, landed his flying chariot in a quiet forest.",
+      "caps": "RAVAN *LANDED IN A QUIET FOREST"
+    },
+    {
+      "text": "There lived Maricha, a demon in bark clothes.",
+      "caps": "MARICHA, A DEMON IN *BARK"
+    },
+    {
+      "text": "He had given up his evil ways.",
+      "caps": "HE GAVE UP *EVIL"
+    },
+    {
+      "text": "Ravan said, help me steal Ram's wife, Sita.",
+      "caps": "*HELP ME STEAL *SITA"
+    },
+    {
+      "text": "Maricha turned pale.",
+      "caps": "MARICHA *TURNED PALE"
+    },
+    {
+      "text": "Long ago, he told Ravan, I attacked a sage's sacrifice.",
+      "caps": "LONG AGO HE *ATTACKED A SACRIFICE"
+    },
+    {
+      "text": "A boy named Ram shot a single arrow.",
+      "caps": "ONE BOY, ONE *ARROW"
+    },
+    {
+      "text": "It threw me a hundred yojanas, far out into the sea.",
+      "caps": "FLUNG *100 YOJANAS | INTO THE SEA"
+    },
+    {
+      "text": "I lived, but I never forgot.",
+      "caps": "I *NEVER FORGOT"
+    },
+    {
+      "text": "Even now, every tree whispers his name to me.",
+      "caps": "EVERY TREE *WHISPERS *RAM"
+    },
+    {
+      "text": "Maricha begged him, go home, Ravan.",
+      "caps": "*GO HOME, RAVAN"
+    },
+    {
+      "text": "Ram is not a man to fight.",
+      "caps": "RAM IS NOT A MAN TO *FIGHT"
+    },
+    {
+      "text": "Your whole kingdom will burn.",
+      "caps": "YOUR KINGDOM WILL *BURN"
+    },
+    {
+      "text": "Ravan's heads shook with rage.",
+      "caps": "*RAGE"
+    },
+    {
+      "text": "Help me, or die by my hand.",
+      "caps": "HELP ME, OR *DIE"
+    },
+    {
+      "text": "Maricha went silent for a long moment.",
+      "caps": "A *LONG SILENCE"
+    },
+    {
+      "text": "Then he bowed his head.",
+      "caps": "HE *BOWED HIS HEAD"
+    },
+    {
+      "text": "Better to die by Ram than by you, he said.",
+      "caps": "BETTER TO DIE BY *RAM | THAN BY *YOU"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "epic"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    },
+    {
+      "line": 14,
+      "mood": "epic"
+    },
+    {
+      "line": 16,
+      "mood": "calm"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 4141,
+    "tempo": 0.9
+  },
+  "music_style": "cinematic",
+  "approved": true
+}

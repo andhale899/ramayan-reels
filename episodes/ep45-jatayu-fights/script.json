@@ -1,0 +1,172 @@
+{
+  "title": "The Old Bird Who Fought Ravan",
+  "episode": 45,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Maricha": "Maareecha",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunkaa",
+    "Jatayu": "Jutaayu",
+    "Jatayu's": "Jutaayu's",
+    "Ha": "Haa",
+    "Panchavati": "Punchavatee"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 49-51 (Sita's cries; Jatayu confronts Ravan, breaks his chariot and bow; Ravan cuts his wings)"
+  ],
+  "lines": [
+    {
+      "text": "An old bird fought the ten-headed king, and almost won.",
+      "caps": "AN OLD BIRD *VS | THE TEN-HEADED KING"
+    },
+    {
+      "text": "Ravan had dragged Sita onto his flying chariot.",
+      "caps": "SITA, *TAKEN"
+    },
+    {
+      "text": "She cried out to the trees, the river, and every animal.",
+      "caps": "SHE CRIED TO *EVERY ANIMAL"
+    },
+    {
+      "text": "Tell Ram that Ravan has taken me!",
+      "caps": "*TELL RAM!"
+    },
+    {
+      "text": "Far below, an old vulture woke.",
+      "caps": "AN OLD *VULTURE WOKE"
+    },
+    {
+      "text": "Jatayu, a friend of Ram's father, saw the chariot.",
+      "caps": "*JATAYU SAW IT"
+    },
+    {
+      "text": "Stop, Ravan! he roared.",
+      "caps": "*STOP, RAVAN!"
+    },
+    {
+      "text": "Ravan only laughed at the old bird.",
+      "caps": "RAVAN *LAUGHED"
+    },
+    {
+      "text": "Jatayu was weak with age, but he did not fear.",
+      "caps": "*NO FEAR"
+    },
+    {
+      "text": "He dived at the chariot, claws first.",
+      "caps": "HE *DIVED"
+    },
+    {
+      "text": "Wings crashed against wood and gold.",
+      "caps": "*WINGS VS GOLD"
+    },
+    {
+      "text": "The chariot cracked, and Ravan's bow snapped.",
+      "caps": "THE *BOW SNAPPED"
+    },
+    {
+      "text": "For a moment, the ten-headed king stumbled.",
+      "caps": "RAVAN *STUMBLED"
+    },
+    {
+      "text": "Ravan lost his temper, and drew his sword.",
+      "caps": "HE DREW HIS *SWORD"
+    },
+    {
+      "text": "He struck Jatayu's wings.",
+      "caps": "*JATAYU'S WINGS"
+    },
+    {
+      "text": "Feathers drifted down like falling leaves.",
+      "caps": "*FEATHERS FALL"
+    },
+    {
+      "text": "The brave old bird fell to the earth.",
+      "caps": "THE BRAVE BIRD *FELL"
+    },
+    {
+      "text": "Sita dropped her jewels, to leave a trail.",
+      "caps": "SITA'S *JEWELS"
+    },
+    {
+      "text": "The chariot rose, carrying her away.",
+      "caps": "CARRIED *AWAY"
+    },
+    {
+      "text": "And on the ground, Ram was running home.",
+      "caps": "RAM WAS *RUNNING HOME"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    },
+    {
+      "line": 20,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 4545,
+    "tempo": 0.9
+  },
+  "music_style": "cinematic",
+  "approved": true
+}

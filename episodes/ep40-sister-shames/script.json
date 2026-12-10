@@ -1,0 +1,160 @@
+{
+  "title": "A Sister Shames the King",
+  "episode": 40,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Lakshman's": "Lukshmun's",
+    "Ramayan": "Raamaayun",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunka",
+    "Shurpanakha": "Shoorpunakha",
+    "Shurpanakha's": "Shoorpunakha's",
+    "Maricha": "Maareecha",
+    "Maricha's": "Maareecha's",
+    "Pushpak": "Pushpuk",
+    "Vishwamitra": "Vishvaamitra",
+    "Vishwamitra's": "Vishvaamitra's",
+    "Panchavati": "Punchavatee",
+    "Dandaka": "Dundaka"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 32-34 (Shurpanakha rebukes Ravan and describes Sita; Ravan resolves to act)",
+    "Pushpak departure for Maricha: Aranya Kanda sarga 35"
+  ],
+  "lines": [
+    {
+      "text": "A wounded sister turned the most powerful king into a thief.",
+      "caps": "*A WOUNDED SISTER | TURNED A KING INTO A *THIEF"
+    },
+    {
+      "text": "Ravan, ten-headed king of Lanka, sat in court.",
+      "caps": "*RAVAN, KING OF *LANKA"
+    },
+    {
+      "text": "His sister Shurpanakha burst in, shaking.",
+      "caps": "SHURPANAKHA *BURST IN"
+    },
+    {
+      "text": "She had tried to marry Ram, a forest prince.",
+      "caps": "SHE WANTED TO MARRY *RAM"
+    },
+    {
+      "text": "She was driven away in shame.",
+      "caps": "DRIVEN AWAY IN *SHAME"
+    },
+    {
+      "text": "She stood before the throne and did not bow.",
+      "caps": "SHE DID *NOT BOW"
+    },
+    {
+      "text": "You are a careless king, she said.",
+      "caps": "A *CARELESS KING"
+    },
+    {
+      "text": "Your spies sleep.",
+      "caps": "YOUR SPIES ARE *ASLEEP"
+    },
+    {
+      "text": "Fourteen thousand of our warriors fell, and you never knew.",
+      "caps": "*14,000 FELL | AND YOU *DID NOT KNOW"
+    },
+    {
+      "text": "A king who ignores his enemies will lose his throne.",
+      "caps": "IGNORE ENEMIES, LOSE THE *THRONE"
+    },
+    {
+      "text": "The whole court went silent.",
+      "caps": "THE COURT WENT *SILENT"
+    },
+    {
+      "text": "Ravan's ten heads turned toward her, one by one.",
+      "caps": "TEN HEADS *TURNED"
+    },
+    {
+      "text": "Then she told him about Sita, the wife of Ram.",
+      "caps": "THEN SHE SPOKE OF *SITA"
+    },
+    {
+      "text": "More radiant than anyone in the worlds.",
+      "caps": "MORE *RADIANT | THAN ANYONE"
+    },
+    {
+      "text": "Take her, brother. Make her your queen.",
+      "caps": "TAKE HER, *BROTHER"
+    },
+    {
+      "text": "A gleam came into Ravan's many eyes.",
+      "caps": "A *GLEAM IN HIS EYES"
+    },
+    {
+      "text": "A king chose to steal.",
+      "caps": "A KING CHOSE TO *STEAL"
+    },
+    {
+      "text": "He called for his flying chariot, the Pushpak.",
+      "caps": "THE FLYING *PUSHPAK"
+    },
+    {
+      "text": "It rose, toward a demon who had once met Ram's arrow.",
+      "caps": "TOWARD A DEMON WHO MET *RAM'S ARROW"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 4040,
+    "tempo": 0.9
+  },
+  "music_style": "piano",
+  "approved": true
+}

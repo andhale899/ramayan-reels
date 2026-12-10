@@ -1,0 +1,168 @@
+{
+  "title": "A Stolen Voice",
+  "episode": 43,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Maricha": "Maareecha",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunkaa",
+    "Jatayu": "Jutaayu",
+    "Jatayu's": "Jutaayu's",
+    "Ha": "Haa",
+    "Panchavati": "Punchavatee"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 44-45 (Maricha's dying cry in Ram's voice; Sita sends Lakshman; Lakshman leaves reluctantly)"
+  ],
+  "lines": [
+    {
+      "text": "A dying demon used one last trick: a stolen voice.",
+      "caps": "A DYING DEMON'S | *LAST TRICK"
+    },
+    {
+      "text": "Ram, a prince sent to the forest, had just shot a golden deer.",
+      "caps": "RAM'S ARROW *HIT | THE GOLDEN DEER"
+    },
+    {
+      "text": "It was really the demon Maricha, wearing a deer's shape.",
+      "caps": "IT WAS *MARICHA | IN DISGUISE"
+    },
+    {
+      "text": "As he fell, he copied Ram's voice perfectly.",
+      "caps": "HE COPIED *RAM'S VOICE"
+    },
+    {
+      "text": "Ha Sita! Ha Lakshman!",
+      "caps": "*HA SITA! | HA *LAKSHMAN!"
+    },
+    {
+      "text": "The cry echoed through the forest.",
+      "caps": "THE CRY *ECHOED"
+    },
+    {
+      "text": "In their hut, Sita froze.",
+      "caps": "SITA *FROZE"
+    },
+    {
+      "text": "Her husband was dying, she cried.",
+      "caps": "*HER HUSBAND | IS DYING!"
+    },
+    {
+      "text": "Go to him, Lakshman!",
+      "caps": "*GO TO HIM!"
+    },
+    {
+      "text": "Lakshman, Ram's younger brother, stayed calm.",
+      "caps": "LAKSHMAN *STAYED CALM"
+    },
+    {
+      "text": "No one on earth can harm Ram, he said.",
+      "caps": "NO ONE CAN *HARM RAM"
+    },
+    {
+      "text": "This is a demon's trick.",
+      "caps": "A *DEMON'S TRICK"
+    },
+    {
+      "text": "Sita would not listen.",
+      "caps": "SITA *WOULD NOT LISTEN"
+    },
+    {
+      "text": "But fear made her cruel.",
+      "caps": "FEAR MADE HER *CRUEL"
+    },
+    {
+      "text": "She accused him of wanting her for himself.",
+      "caps": "SHE *ACCUSED HIM"
+    },
+    {
+      "text": "Lakshman went pale, as if struck by a blow.",
+      "caps": "LAKSHMAN WENT *PALE"
+    },
+    {
+      "text": "He folded his hands, and turned away in pain.",
+      "caps": "HE *TURNED AWAY"
+    },
+    {
+      "text": "He prayed the forest gods would keep her safe.",
+      "caps": "*KEEP HER SAFE"
+    },
+    {
+      "text": "Now Sita was alone, and the hut stood silent.",
+      "caps": "SITA WAS *ALONE"
+    },
+    {
+      "text": "Then a holy man walked up to the door.",
+      "caps": "A *HOLY MAN | AT THE DOOR"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "epic"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    },
+    {
+      "line": 19,
+      "mood": "tense"
+    },
+    {
+      "line": 20,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 4343,
+    "tempo": 0.9
+  },
+  "music_style": "piano",
+  "approved": true
+}

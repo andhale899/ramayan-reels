@@ -1,0 +1,156 @@
+{
+  "title": "One Rejected Proposal",
+  "episode": 35,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunka",
+    "Shurpanakha": "Shoorpunukhaa",
+    "Shurpanakha's": "Shoorpunukhaa's",
+    "Khara": "Khuraa"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 17-18 (Shurpanakha's proposal; Lakshman sends her away; she runs to Khara). Told without violence, as a blade flash."
+  ],
+  "lines": [
+    {
+      "text": "One rejected proposal started the biggest war of the Ramayan.",
+      "caps": "ONE *PROPOSAL | ONE *WAR"
+    },
+    {
+      "text": "Ravan was the ten-headed demon king of Lanka.",
+      "caps": "RAVAN, *DEMON KING"
+    },
+    {
+      "text": "His sister, Shurpanakha, wandered into the forest.",
+      "caps": "HIS SISTER *SHURPANAKHA"
+    },
+    {
+      "text": "There she saw Ram, a handsome prince living in a hut.",
+      "caps": "SHE SAW *RAM"
+    },
+    {
+      "text": "She changed into a lovely young woman, to charm him.",
+      "caps": "A *LOVELY DISGUISE"
+    },
+    {
+      "text": "Marry me, she said sweetly.",
+      "caps": "*MARRY ME"
+    },
+    {
+      "text": "Ram smiled kindly. I already have a wife, Sita.",
+      "caps": "I HAVE *SITA"
+    },
+    {
+      "text": "Ask my brother Lakshman, he is alone.",
+      "caps": "ASK *LAKSHMAN"
+    },
+    {
+      "text": "Lakshman laughed. I am only Ram's servant.",
+      "caps": "ONLY A *SERVANT"
+    },
+    {
+      "text": "Shurpanakha's sweet face turned to anger.",
+      "caps": "*ANGER"
+    },
+    {
+      "text": "Her true demon form appeared.",
+      "caps": "HER *TRUE FORM"
+    },
+    {
+      "text": "She lunged at Sita, ready to harm her.",
+      "caps": "SHE *LUNGED AT SITA"
+    },
+    {
+      "text": "Ram cried out, Lakshman, stop her!",
+      "caps": "LAKSHMAN, *STOP HER"
+    },
+    {
+      "text": "Lakshman drew his sword, and a blade flashed.",
+      "caps": "A *BLADE FLASHED"
+    },
+    {
+      "text": "She covered her face and fled, screaming.",
+      "caps": "SHE *FLED"
+    },
+    {
+      "text": "She ran to her brother Khara, a fierce demon commander.",
+      "caps": "TO HER BROTHER *KHARA"
+    },
+    {
+      "text": "Bring me revenge, she wept.",
+      "caps": "*REVENGE"
+    },
+    {
+      "text": "Kill them all.",
+      "caps": "*KILL THEM ALL"
+    },
+    {
+      "text": "One insult had lit a fire that would burn all of Lanka.",
+      "caps": "A *FIRE BEGAN"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "tense"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3535,
+    "tempo": 0.9
+  },
+  "music_style": "sitar",
+  "approved": true
+}

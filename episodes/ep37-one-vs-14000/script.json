@@ -1,0 +1,158 @@
+{
+  "title": "One Man vs Fourteen Thousand",
+  "episode": 37,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram": "Raam",
+    "Sita": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Khara": "Kharaa",
+    "Dushana": "Dooshunaa"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 22-25 (Khara marches with fourteen thousand; omens; Ram sends Sita and Lakshman to a mountain cave; gods and sages gather to watch; the battle lasts about one and a half muhurtas, roughly two hours)"
+  ],
+  "lines": [
+    {
+      "text": "One man stood against fourteen thousand. The gods came down to watch.",
+      "caps": "*ONE MAN | VS *14,000"
+    },
+    {
+      "text": "Ram, a prince sent to the forest, had just beaten fourteen demons.",
+      "caps": "RAM, A *PRINCE IN EXILE | BEAT *14 DEMONS"
+    },
+    {
+      "text": "Their commander, the demon Khara, was furious.",
+      "caps": "KHARA WAS *FURIOUS"
+    },
+    {
+      "text": "He called his brother Dushana, and an army of fourteen thousand.",
+      "caps": "AN ARMY OF *14,000"
+    },
+    {
+      "text": "Fourteen thousand against one.",
+      "caps": "*14,000 | AGAINST *ONE"
+    },
+    {
+      "text": "The sky turned dark. Strange omens appeared.",
+      "caps": "*DARK OMENS | IN THE SKY"
+    },
+    {
+      "text": "Ram sent Lakshman and Sita to a mountain cave.",
+      "caps": "TO A *MOUNTAIN CAVE"
+    },
+    {
+      "text": "Guard her well, brother.",
+      "caps": "*GUARD HER | WELL"
+    },
+    {
+      "text": "Lakshman obeyed, and Ram stood alone.",
+      "caps": "RAM STOOD *ALONE"
+    },
+    {
+      "text": "He tied on his armor and took up his bow.",
+      "caps": "ARMOR ON, *BOW READY"
+    },
+    {
+      "text": "High in the clouds, gods and sages gathered to watch.",
+      "caps": "THE *GODS CAME | TO *WATCH"
+    },
+    {
+      "text": "They prayed for Ram.",
+      "caps": "THEY *PRAYED"
+    },
+    {
+      "text": "Then the demons came, roaring, like a dark sea.",
+      "caps": "A *DARK SEA | OF DEMONS"
+    },
+    {
+      "text": "Torches lit the whole forest.",
+      "caps": "*TORCHES | LIT THE FOREST"
+    },
+    {
+      "text": "Ram looked at them and did not move.",
+      "caps": "RAM *DID NOT | MOVE"
+    },
+    {
+      "text": "He drew his bow, and the string twanged like thunder.",
+      "caps": "THE STRING | TWANGED LIKE *THUNDER"
+    },
+    {
+      "text": "For a moment, the whole forest went silent.",
+      "caps": "*SILENCE"
+    },
+    {
+      "text": "Then the battle began, and in under two hours, it was over.",
+      "caps": "*UNDER TWO HOURS"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "epic"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3737,
+    "tempo": 0.9
+  },
+  "music_style": "santoor",
+  "approved": true
+}

@@ -1,0 +1,155 @@
+{
+  "title": "Jatayu Guards Sita",
+  "episode": 34,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Jatayu": "Jutaayu",
+    "Dasharatha": "Dusharuth",
+    "Dasharatha's": "Dusharuth's",
+    "Panchavati": "Punchavatee",
+    "Godavari": "Godaavuree"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 14-16 (Jatayu offers to guard Sita; Lakshman builds the hut at Panchavati; Shurpanakha appears)"
+  ],
+  "lines": [
+    {
+      "text": "This giant bird promised to guard Sita with his life. He kept it.",
+      "caps": "*GUARD SITA | WITH HIS *LIFE"
+    },
+    {
+      "text": "Ram, a prince sent to the forest, met a huge vulture on the road.",
+      "caps": "RAM MET A *HUGE VULTURE"
+    },
+    {
+      "text": "Ram raised his bow.",
+      "caps": "BOW *READY"
+    },
+    {
+      "text": "Do not fear, said the bird. I am Jatayu.",
+      "caps": "I AM *JATAYU"
+    },
+    {
+      "text": "I was your father Dasharatha's friend.",
+      "caps": "FRIEND OF *DASHARATHA"
+    },
+    {
+      "text": "Jatayu, king of vultures, bowed low.",
+      "caps": "KING OF *VULTURES"
+    },
+    {
+      "text": "I will guard Sita while you are away, he promised.",
+      "caps": "I WILL *GUARD SITA"
+    },
+    {
+      "text": "Ram embraced him like family.",
+      "caps": "LIKE *FAMILY"
+    },
+    {
+      "text": "Together they reached Panchavati, beside the Godavari river.",
+      "caps": "*PANCHAVATI | BY THE *RIVER"
+    },
+    {
+      "text": "Lakshman, Ram's brother, began to build.",
+      "caps": "LAKSHMAN *BUILDS"
+    },
+    {
+      "text": "He cut bamboo, and thatched a leafy roof.",
+      "caps": "BAMBOO AND *LEAVES"
+    },
+    {
+      "text": "In a few days, a beautiful hut stood among the trees.",
+      "caps": "A *BEAUTIFUL HUT"
+    },
+    {
+      "text": "Ram hugged his brother.",
+      "caps": "RAM WAS *PLEASED"
+    },
+    {
+      "text": "Sita lit a lamp at the door.",
+      "caps": "SITA LIT A *LAMP"
+    },
+    {
+      "text": "Deer played, and the river sang.",
+      "caps": "THE RIVER *SANG"
+    },
+    {
+      "text": "Autumn passed, then winter, in peace.",
+      "caps": "DAYS OF *PEACE"
+    },
+    {
+      "text": "Each morning, Jatayu watched from the sky.",
+      "caps": "*JATAYU WATCHED | FROM THE SKY"
+    },
+    {
+      "text": "One morning, a stranger walked out of the woods.",
+      "caps": "A *STRANGER | IN THE WOODS"
+    },
+    {
+      "text": "She saw Ram, and fell in love.",
+      "caps": "SHE *FELL IN LOVE"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3434,
+    "tempo": 0.9
+  },
+  "music_style": "bansuri",
+  "approved": true
+}

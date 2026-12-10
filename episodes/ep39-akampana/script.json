@@ -1,0 +1,154 @@
+{
+  "title": "The Spy's Dangerous Advice",
+  "episode": 39,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita": "Seeta",
+    "Ramayan": "Raamaayun",
+    "Ravan's": "Raavun's",
+    "Ravan": "Raavun",
+    "Khara": "Kharaa",
+    "Akampana": "Ukumpunaa",
+    "Lanka": "Lunkaa",
+    "Maricha": "Maareecha"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 31 (Akampana reports to Ravan and advises abducting Sita) and sargas 35-36 (Ravan visits Maricha, who warns him)"
+  ],
+  "lines": [
+    {
+      "text": "One spy told the demon king how to beat Ram without a fight.",
+      "caps": "*BEAT RAM | WITHOUT A *FIGHT"
+    },
+    {
+      "text": "Akampana, a demon, had escaped Ram's arrows.",
+      "caps": "*AKAMPANA ESCAPED"
+    },
+    {
+      "text": "He flew to Lanka, the golden island of King Ravan.",
+      "caps": "TO *LANKA | THE GOLDEN ISLAND"
+    },
+    {
+      "text": "Ravan, the king, had ten heads.",
+      "caps": "RAVAN, THE *TEN-HEADED | KING"
+    },
+    {
+      "text": "Akampana fell at his feet, shaking.",
+      "caps": "*AKAMPANA | TREMBLED"
+    },
+    {
+      "text": "Khara is dead, he said. Fourteen thousand are gone.",
+      "caps": "*14,000 GONE"
+    },
+    {
+      "text": "Ravan's ten faces turned dark with rage.",
+      "caps": "TEN FACES, *ONE RAGE"
+    },
+    {
+      "text": "He wanted to march out and crush Ram at once.",
+      "caps": "*CRUSH RAM | AT ONCE"
+    },
+    {
+      "text": "But Akampana warned him. Ram cannot be beaten in battle.",
+      "caps": "RAM CANNOT BE *BEATEN"
+    },
+    {
+      "text": "Then, he whispered, there is another way.",
+      "caps": "ANOTHER *WAY"
+    },
+    {
+      "text": "Ram's wife Sita is the most beautiful woman alive.",
+      "caps": "SITA, THE *MOST BEAUTIFUL"
+    },
+    {
+      "text": "Steal her, and Ram will lose his will to live.",
+      "caps": "*STEAL HER"
+    },
+    {
+      "text": "Ravan smiled slowly.",
+      "caps": "RAVAN *SMILED"
+    },
+    {
+      "text": "He flew to Maricha, a demon turned hermit.",
+      "caps": "TO *MARICHA | THE HERMIT"
+    },
+    {
+      "text": "Maricha begged him to stay away from Ram.",
+      "caps": "*STAY AWAY | FROM RAM"
+    },
+    {
+      "text": "Ravan went home, but he never forgot the plan.",
+      "caps": "HE *NEVER FORGOT"
+    },
+    {
+      "text": "Then his sister arrived at court, and she was not alone in her rage.",
+      "caps": "*HIS SISTER | ARRIVED"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "epic"
+    },
+    {
+      "line": 8,
+      "mood": "tense"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3939,
+    "tempo": 0.9
+  },
+  "music_style": "sitar",
+  "approved": true
+}
