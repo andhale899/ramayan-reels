@@ -28,6 +28,14 @@
 6. Reply in under 150 words: word count, estimated seconds, CHECK result, and any new place/prop/character the build
    thread should add to the kit (one line each).
 
+## Standalone rule (Pankaj, 2026-12-10, from stats)
+Every reel must make sense to someone who has never seen another episode.
+- No "Part N" in the voice-over, on screen or in the title. Keep the episode number only in the caption (e.g. "Ramayan in order, ep 25") and the playlist.
+- Line 0 = a secret, power or surprising fact a stranger wants (EP4 pattern), not "last time..." or story setup.
+- Name who people are in a few words ("Ram, a prince sent to the forest") instead of assuming the viewer knows.
+- End with a soft follow CTA ("Follow for the next secret of the Ramayan"), not "Continue in Part N".
+- Story order of uploads stays the same. Applies to new scripts/renders (EP25+); EP13-24 are already rendered and scheduled.
+
 ## Hook rule (2026-12-09, from stats)
 EP4 broke out on Instagram (496 views in 2 h vs ~120 for EP1-3). Its line 0 is one concrete, surprising payoff, stated
 as a fact: "Two secret words, and these boys never felt hunger or tiredness again." Write line 0 like that: a specific
