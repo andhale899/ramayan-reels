@@ -3,7 +3,7 @@
   "episodes": {
     "ep01-first-poem": {
       "ig_views": 117,
-      "yt_views": 10,
+      "yt_views": 12,
       "likes": 0,
       "comments": 1,
       "saves": 0,
@@ -11,7 +11,7 @@
       "follows": 0,
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-10T22:05Z"
+      "updated": "2026-12-11T19:40Z"
     },
     "ep02-ravan-boon": {
       "ig_views": 127,
@@ -22,90 +22,120 @@
       "follows": 0,
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-10T22:05Z",
+      "updated": "2026-12-11T19:40Z",
       "comments": 0
     },
     "ep03-four-princes": {
       "ig_views": 119,
-      "yt_views": 3,
+      "yt_views": 5,
       "likes": 1,
       "saves": 0,
       "shares": 0,
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-10T22:05Z",
+      "updated": "2026-12-11T19:40Z",
       "note": "YT = English channel Studio list",
       "comments": 0
     },
     "ep04-two-mantras": {
       "ig_views": 1130,
       "ig_viewers": 990,
-      "yt_views": 4,
+      "yt_views": 9,
       "likes": 16,
       "saves": 1,
       "shares": 0,
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-10T22:05Z",
+      "updated": "2026-12-11T19:40Z",
       "note": "YT = English channel Studio list",
       "comments": 0
     },
     "ep05-tataka": {
       "ig_views": 114,
       "ig_viewers": 106,
-      "yt_views": 1,
+      "yt_views": 4,
       "likes": 0,
       "saves": 0,
       "shares": 0,
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-10T22:05Z",
+      "updated": "2026-12-11T19:40Z",
       "note": "YT = English channel Studio list",
       "comments": 0
     },
     "ep06-divine-weapons": {
       "ig_views": 143,
       "ig_viewers": 48,
-      "yt_views": 5,
+      "yt_views": 8,
       "likes": 4,
       "saves": 0,
       "shares": 0,
       "follows": 0,
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-10T22:05Z",
+      "updated": "2026-12-11T19:40Z",
       "comments": 0
     },
     "ep07-maricha-spared": {
       "ig_views": 143,
       "likes": 1,
       "comments": 0,
-      "yt_views": 2,
+      "yt_views": 6,
       "shares": 0,
-      "updated": "2026-12-10T22:05Z",
+      "updated": "2026-12-11T19:40Z",
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: not read this check"
     },
     "ep08-ganga-falls": {
-      "ig_views": 156,
+      "ig_views": 173,
       "likes": 4,
       "comments": 0,
-      "yt_views": 1,
+      "yt_views": 7,
       "shares": 0,
-      "updated": "2026-12-10T22:05Z",
+      "updated": "2026-12-11T19:40Z",
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: not read this check"
     },
     "ep09-ahalya": {
-      "ig_views": 115,
+      "ig_views": 121,
       "likes": 3,
       "comments": 0,
-      "yt_views": 5,
+      "yt_views": 16,
       "shares": 0,
-      "updated": "2026-12-10T22:05Z",
+      "updated": "2026-12-11T19:40Z",
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: not read this check",
       "note": "live ~7.5 h at check"
+    },
+    "ep10-shiva-bow": {
+      "ig_views": 137,
+      "likes": 1,
+      "comments": 0,
+      "yt_views": 13,
+      "shares": 0,
+      "updated": "2026-12-11T19:40Z",
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "note": "payoff-first caption (PR 67)"
+    },
+    "ep11-bow-breaks": {
+      "ig_views": 144,
+      "likes": 2,
+      "comments": 0,
+      "yt_views": 8,
+      "shares": 0,
+      "updated": "2026-12-11T19:40Z",
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "note": "payoff-first caption (PR 67)"
+    },
+    "ep12-parashurama": {
+      "ig_views": 127,
+      "likes": 2,
+      "comments": 0,
+      "yt_views": 2,
+      "shares": 0,
+      "updated": "2026-12-11T19:40Z",
+      "avg_watch": "IG: phone app only; YT: no data on new uploads",
+      "note": "payoff-first caption (PR 67); live ~5 h at check"
     }
   }
 }
