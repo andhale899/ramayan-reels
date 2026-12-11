@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 07:24 AM IST (10:54 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 07:27 AM IST (10:57 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -9,12 +9,6 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
-- EP26: YouTube not uploaded yet (slot Wed 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP32: YouTube not uploaded yet (slot Fri 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP33: YouTube not uploaded yet (slot Fri 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP34: YouTube not uploaded yet (slot Sat 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP35: YouTube not uploaded yet (slot Sat 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP36: YouTube not uploaded yet (slot Sat 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
 - EP37: YouTube not uploaded yet (slot Sun 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
 - EP38: YouTube not uploaded yet (slot Sun 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
 - EP39: YouTube not uploaded yet (slot Sun 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
@@ -54,17 +48,17 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
 | 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · [IG](https://instagram.com/reel/todo-chrome) | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
-| 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP26-ram-refuses.mp4](../videos/EP26-ram-refuses.mp4) | - |
+| 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/tHx2hBLBoHE) · [IG](https://instagram.com/reel/todo-chrome) | [EP26-ram-refuses.mp4](../videos/EP26-ram-refuses.mp4) | - |
 | 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Wed 16 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/FOi8aPzfRrs) · [IG](https://instagram.com/reel/todo-chrome) | [EP27-sandals.mp4](../videos/EP27-sandals.mp4) | - |
 | 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Thu 17 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/CBEaRVUWW60) · [IG](https://instagram.com/reel/todo-chrome) | [EP28-anasuya-gift.mp4](../videos/EP28-anasuya-gift.mp4) | - |
 | 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/w3huP1Qd24M) · [IG](https://instagram.com/reel/todo-chrome) | [EP29-viradha.mp4](../videos/EP29-viradha.mp4) | - |
 | 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 17 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/MZ1Vs0n-dt8) · [IG](https://instagram.com/reel/todo-chrome) | [EP30-sharabhanga.mp4](../videos/EP30-sharabhanga.mp4) | - |
 | 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Fri 18 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/t16QfJKVu0I) · [IG](https://instagram.com/reel/todo-chrome) | [EP31-hill-of-bones.mp4](../videos/EP31-hill-of-bones.mp4) | - |
-| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP32-agastya-vatapi.mp4](../videos/EP32-agastya-vatapi.mp4) | - |
-| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 18 Dec 08:00 PM IST<br>Fri 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP33-agastya-weapons.mp4](../videos/EP33-agastya-weapons.mp4) | - |
-| 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP34-jatayu-panchavati.mp4](../videos/EP34-jatayu-panchavati.mp4) | - |
-| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP35-shurpanakha.mp4](../videos/EP35-shurpanakha.mp4) | - |
-| 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sat 19 Dec 08:00 PM IST<br>Sat 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP36-fourteen-demons.mp4](../videos/EP36-fourteen-demons.mp4) | - |
+| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/SeJ193ASA-8) · [IG](https://instagram.com/reel/todo-chrome) | [EP32-agastya-vatapi.mp4](../videos/EP32-agastya-vatapi.mp4) | - |
+| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 18 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/k1eKqJWFB0E) · [IG](https://instagram.com/reel/todo-chrome) | [EP33-agastya-weapons.mp4](../videos/EP33-agastya-weapons.mp4) | - |
+| 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/kb_w80cP9WI) · [IG](https://instagram.com/reel/todo-chrome) | [EP34-jatayu-panchavati.mp4](../videos/EP34-jatayu-panchavati.mp4) | - |
+| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/2j__JHPeZZ4) · [IG](https://instagram.com/reel/todo-chrome) | [EP35-shurpanakha.mp4](../videos/EP35-shurpanakha.mp4) | - |
+| 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sat 19 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/1kj_xKt0Mjg) · [IG](https://instagram.com/reel/todo-chrome) | [EP36-fourteen-demons.mp4](../videos/EP36-fourteen-demons.mp4) | - |
 | 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP37-one-vs-14000.mp4](../videos/EP37-one-vs-14000.mp4) | - |
 | 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
 | 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
@@ -686,7 +680,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP26 · Ram Refuses the Throne</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/tHx2hBLBoHE/mqdefault.jpg)<br>
 **Hook:** Fourteen years of hardship, just to keep a dead man's word.
 
 > Fourteen years of hardship, just to keep a dead man's word.
@@ -841,7 +835,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP32 · The Sage Who Ate a Demon</b> (scheduled, music: santoor)</summary>
 
-
+![](https://i.ytimg.com/vi/SeJ193ASA-8/mqdefault.jpg)<br>
 **Hook:** One sage ate a demon, and the demon never came back out.
 
 > One sage ate a demon, and the demon never came back out.
@@ -867,7 +861,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP33 · Weapons of the Gods</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/k1eKqJWFB0E/mqdefault.jpg)<br>
 **Hook:** Two quivers that never run out of arrows. A sage gave them to Ram.
 
 > Two quivers that never run out of arrows. A sage gave them to Ram.
@@ -893,7 +887,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP34 · Jatayu Guards Sita</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/kb_w80cP9WI/mqdefault.jpg)<br>
 **Hook:** This giant bird promised to guard Sita with his life. He kept it.
 
 > This giant bird promised to guard Sita with his life. He kept it.
@@ -920,7 +914,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP35 · One Rejected Proposal</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/2j__JHPeZZ4/mqdefault.jpg)<br>
 **Hook:** One rejected proposal started the biggest war of the Ramayan.
 
 > One rejected proposal started the biggest war of the Ramayan.
@@ -947,7 +941,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP36 · Fourteen Arrows</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/1kj_xKt0Mjg/mqdefault.jpg)<br>
 **Hook:** Fourteen demons attacked. Ram needed exactly fourteen arrows.
 
 > Fourteen demons attacked. Ram needed exactly fourteen arrows.
