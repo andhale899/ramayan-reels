@@ -1,0 +1,113 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.27 s: Fourteen years of hardship, just to keep a dead man's word.
+voiced 3.67 s: Bhurut, a prince, begged his brother Raam to come home.
+voiced 2.97 s: Raam, sent away by his father, lived in a forest hut.
+voiced 2.46 s: Behind him stood the queens and the royal priest.
+voiced 3.57 s: Sage Vushishtha said, The eldest son must rule.
+voiced 2.29 s: Mother Kowshulyaa cried, Do not leave us.
+voiced 2.18 s: Bhurut fell to the ground and begged.
+voiced 1.54 s: Raam gently lifted him up.
+voiced 1.9 s: Our father gave his word, he said.
+voiced 2.09 s: A promise does not end when the man dies.
+voiced 1.95 s: Bhurut would not give up.
+voiced 3.02 s: He lay on a mat before Raam's hut and refused food.
+voiced 1.9 s: The whole crowd went silent.
+voiced 2.45 s: Raam stayed gentle, and he stayed firm.
+voiced 2.82 s: I will not break our father's word.
+voiced 2.03 s: Bhurut wept, then went still.
+voiced 2.06 s: If not Raam, then who would rule?
+voiced 1.96 s: Then he asked for something small.
+voiced 2.11 s: Bhurut asked for Raam's sandals.
+voiced 2.89 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 150 words (Whisper heard 149)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.27 s: Fourteen years of hardship, just to keep a dead man's word.
+voiced 3.67 s: Bhurut, a prince, begged his brother Raam to come home.
+voiced 2.97 s: Raam, sent away by his father, lived in a forest hut.
+voiced 2.46 s: Behind him stood the queens and the royal priest.
+voiced 3.57 s: Sage Vushishtha said, The eldest son must rule.
+voiced 2.29 s: Mother Kowshulyaa cried, Do not leave us.
+voiced 2.18 s: Bhurut fell to the ground and begged.
+voiced 1.54 s: Raam gently lifted him up.
+voiced 1.9 s: Our father gave his word, he said.
+voiced 2.09 s: A promise does not end when the man dies.
+voiced 1.95 s: Bhurut would not give up.
+voiced 3.02 s: He lay on a mat before Raam's hut and refused food.
+voiced 1.9 s: The whole crowd went silent.
+voiced 2.45 s: Raam stayed gentle, and he stayed firm.
+voiced 2.82 s: I will not break our father's word.
+voiced 2.03 s: Bhurut wept, then went still.
+voiced 2.06 s: If not Raam, then who would rule?
+voiced 1.96 s: Then he asked for something small.
+voiced 2.11 s: Bhurut asked for Raam's sandals.
+voiced 2.89 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 150 words (Whisper heard 149)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   3%|▎         | 28/1000 [00:04<02:53,  5.60it/s]
+Sampling:   3%|▎         | 29/1000 [00:05<03:01,  5.34it/s]
+Sampling:   3%|▎         | 30/1000 [00:05<02:56,  5.49it/s]
+Sampling:   3%|▎         | 31/1000 [00:05<02:52,  5.61it/s]
+Sampling:   3%|▎         | 32/1000 [00:05<02:50,  5.68it/s]
+Sampling:   3%|▎         | 33/1000 [00:05<02:47,  5.76it/s]
+Sampling:   3%|▎         | 34/1000 [00:05<02:50,  5.65it/s]
+Sampling:   4%|▎         | 35/1000 [00:06<02:48,  5.72it/s]
+Sampling:   4%|▎         | 36/1000 [00:06<02:46,  5.78it/s]
+Sampling:   4%|▎         | 37/1000 [00:06<02:45,  5.83it/s]
+Sampling:   4%|▍         | 38/1000 [00:06<02:43,  5.87it/s]
+Sampling:   4%|▍         | 39/1000 [00:06<02:44,  5.84it/s]
+Sampling:   4%|▍         | 40/1000 [00:07<02:46,  5.77it/s]
+Sampling:   4%|▍         | 41/1000 [00:07<02:49,  5.66it/s]
+Sampling:   4%|▍         | 42/1000 [00:07<02:46,  5.74it/s]
+Sampling:   4%|▍         | 43/1000 [00:07<02:45,  5.79it/s]
+Sampling:   4%|▍         | 44/1000 [00:07<02:43,  5.83it/s]
+Sampling:   4%|▍         | 45/1000 [00:07<02:43,  5.85it/s]
+Sampling:   5%|▍         | 46/1000 [00:08<02:42,  5.86it/s]
+Sampling:   5%|▍         | 47/1000 [00:08<02:42,  5.85it/s]
+Sampling:   5%|▍         | 48/1000 [00:08<02:42,  5.85it/s]
+Sampling:   5%|▍         | 49/1000 [00:08<02:42,  5.85it/s]
+Sampling:   5%|▌         | 50/1000 [00:08<02:41,  5.87it/s]
+Sampling:   5%|▌         | 51/1000 [00:08<02:41,  5.87it/s]
+Sampling:   5%|▌         | 52/1000 [00:09<02:41,  5.87it/s]
+Sampling:   5%|▌         | 53/1000 [00:09<02:41,  5.88it/s]
+Sampling:   5%|▌         | 54/1000 [00:09<02:40,  5.88it/s]
+Sampling:   6%|▌         | 55/1000 [00:09<02:41,  5.87it/s]
+Sampling:   6%|▌         | 56/1000 [00:09<02:40,  5.88it/s]
+Sampling:   6%|▌         | 57/1000 [00:09<02:39,  5.90it/s]
+Sampling:   6%|▌         | 58/1000 [00:10<02:39,  5.89it/s]
+Sampling:   6%|▌         | 59/1000 [00:10<02:42,  5.80it/s]
+Sampling:   6%|▌         | 60/1000 [00:10<02:45,  5.69it/s]
+Sampling:   6%|▌         | 61/1000 [00:10<02:45,  5.66it/s]
+Sampling:   6%|▌         | 62/1000 [00:10<02:45,  5.68it/s]
+Sampling:   6%|▋         | 63/1000 [00:10<02:44,  5.70it/s]
+Sampling:   6%|▋         | 64/1000 [00:11<02:42,  5.75it/s]
+Sampling:   6%|▋         | 65/1000 [00:11<02:42,  5.76it/s]
+Sampling:   7%|▋         | 66/1000 [00:11<02:41,  5.77it/s]
+Sampling:   7%|▋         | 67/1000 [00:11<02:41,  5.78it/s]
+Sampling:   7%|▋         | 68/1000 [00:11<02:41,  5.79it/s]
+Sampling:   7%|▋         | 69/1000 [00:12<02:40,  5.80it/s]
+Sampling:   7%|▋         | 70/1000 [00:12<02:39,  5.82it/s]
+Sampling:   7%|▋         | 71/1000 [00:12<02:38,  5.84it/s]
+Sampling:   7%|▋         | 72/1000 [00:12<02:40,  5.78it/s]
+Sampling:   7%|▋         | 73/1000 [00:12<02:42,  5.69it/s]
+Sampling:   7%|▋         | 74/1000 [00:12<02:41,  5.73it/s]
+Sampling:   8%|▊         | 75/1000 [00:13<02:40,  5.75it/s]
+Sampling:   8%|▊         | 76/1000 [00:13<02:39,  5.79it/s]
+Sampling:   8%|▊         | 76/1000 [00:13<02:40,  5.75it/s]
+
+done in 607 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
