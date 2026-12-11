@@ -1,0 +1,111 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.99 s: The most dangerous guest in history came dressed as a holy man.
+voiced 3.95 s: Seeta, wife of Raam, was alone in the forest hut.
+voiced 1.95 s: A wandering monk stopped at her door.
+voiced 2.61 s: She welcomed him, as guests are honored.
+voiced 2.87 s: She gave him water, a seat, and fruit.
+voiced 2.67 s: Then he asked, why does a queen live in a forest?
+voiced 3.25 s: She told him of Raam's exile, and his promise.
+voiced 2.57 s: The monk praised her beauty, a little too much.
+voiced 1.43 s: Seeta felt a chill.
+voiced 3.15 s: Then he laughed, and the saffron robes began to shake.
+voiced 2.97 s: Ten heads rose behind him, crowned and glaring.
+voiced 2.97 s: I am Raavun, king of Lunkaa, he said.
+voiced 3.09 s: Be my queen, and rule the golden city.
+voiced 2.7 s: Seeta trembled, but she did not bow.
+voiced 3.6 s: Raam is a lion, she said. You are a jackal.
+voiced 2.16 s: Raavun's face turned dark with rage.
+voiced 2.37 s: He seized her, and the ground shook.
+voiced 2.29 s: His flying chariot rose from the trees.
+voiced 2.62 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.99 s: The most dangerous guest in history came dressed as a holy man.
+voiced 3.95 s: Seeta, wife of Raam, was alone in the forest hut.
+voiced 1.95 s: A wandering monk stopped at her door.
+voiced 2.61 s: She welcomed him, as guests are honored.
+voiced 2.87 s: She gave him water, a seat, and fruit.
+voiced 2.67 s: Then he asked, why does a queen live in a forest?
+voiced 3.25 s: She told him of Raam's exile, and his promise.
+voiced 2.57 s: The monk praised her beauty, a little too much.
+voiced 1.43 s: Seeta felt a chill.
+voiced 3.15 s: Then he laughed, and the saffron robes began to shake.
+voiced 2.97 s: Ten heads rose behind him, crowned and glaring.
+voiced 2.97 s: I am Raavun, king of Lunkaa, he said.
+voiced 3.09 s: Be my queen, and rule the golden city.
+voiced 2.7 s: Seeta trembled, but she did not bow.
+voiced 3.6 s: Raam is a lion, she said. You are a jackal.
+voiced 2.16 s: Raavun's face turned dark with rage.
+voiced 2.37 s: He seized her, and the ground shook.
+voiced 2.29 s: His flying chariot rose from the trees.
+voiced 2.62 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   3%|▎         | 26/1000 [00:05<03:14,  5.02it/s]
+Sampling:   3%|▎         | 27/1000 [00:05<03:14,  5.01it/s]
+Sampling:   3%|▎         | 28/1000 [00:05<03:16,  4.94it/s]
+Sampling:   3%|▎         | 29/1000 [00:05<03:15,  4.96it/s]
+Sampling:   3%|▎         | 30/1000 [00:06<03:14,  4.99it/s]
+Sampling:   3%|▎         | 31/1000 [00:06<03:13,  5.01it/s]
+Sampling:   3%|▎         | 32/1000 [00:06<03:14,  4.97it/s]
+Sampling:   3%|▎         | 33/1000 [00:06<03:16,  4.92it/s]
+Sampling:   3%|▎         | 34/1000 [00:06<03:15,  4.94it/s]
+Sampling:   4%|▎         | 35/1000 [00:07<03:14,  4.96it/s]
+Sampling:   4%|▎         | 36/1000 [00:07<03:15,  4.92it/s]
+Sampling:   4%|▎         | 37/1000 [00:07<03:20,  4.80it/s]
+Sampling:   4%|▍         | 38/1000 [00:07<03:23,  4.72it/s]
+Sampling:   4%|▍         | 39/1000 [00:07<03:26,  4.65it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:26,  4.65it/s]
+Sampling:   4%|▍         | 41/1000 [00:08<03:28,  4.60it/s]
+Sampling:   4%|▍         | 42/1000 [00:08<03:27,  4.62it/s]
+Sampling:   4%|▍         | 43/1000 [00:08<03:24,  4.68it/s]
+Sampling:   4%|▍         | 44/1000 [00:08<03:23,  4.70it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:19,  4.79it/s]
+Sampling:   5%|▍         | 46/1000 [00:09<03:16,  4.84it/s]
+Sampling:   5%|▍         | 47/1000 [00:09<03:16,  4.85it/s]
+Sampling:   5%|▍         | 48/1000 [00:09<03:15,  4.87it/s]
+Sampling:   5%|▍         | 49/1000 [00:09<03:17,  4.81it/s]
+Sampling:   5%|▌         | 50/1000 [00:10<03:16,  4.84it/s]
+Sampling:   5%|▌         | 51/1000 [00:10<03:14,  4.88it/s]
+Sampling:   5%|▌         | 52/1000 [00:10<03:13,  4.91it/s]
+Sampling:   5%|▌         | 53/1000 [00:10<03:11,  4.93it/s]
+Sampling:   5%|▌         | 54/1000 [00:10<03:11,  4.93it/s]
+Sampling:   6%|▌         | 55/1000 [00:11<03:10,  4.96it/s]
+Sampling:   6%|▌         | 56/1000 [00:11<03:10,  4.96it/s]
+Sampling:   6%|▌         | 57/1000 [00:11<03:09,  4.97it/s]
+Sampling:   6%|▌         | 58/1000 [00:11<03:09,  4.98it/s]
+Sampling:   6%|▌         | 59/1000 [00:11<03:07,  5.01it/s]
+Sampling:   6%|▌         | 60/1000 [00:12<03:10,  4.93it/s]
+Sampling:   6%|▌         | 61/1000 [00:12<03:09,  4.95it/s]
+Sampling:   6%|▌         | 62/1000 [00:12<03:08,  4.97it/s]
+Sampling:   6%|▋         | 63/1000 [00:12<03:07,  5.00it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:07,  4.99it/s]
+Sampling:   6%|▋         | 65/1000 [00:13<03:08,  4.95it/s]
+Sampling:   7%|▋         | 66/1000 [00:13<03:10,  4.91it/s]
+Sampling:   7%|▋         | 67/1000 [00:13<03:10,  4.90it/s]
+Sampling:   7%|▋         | 68/1000 [00:13<03:09,  4.93it/s]
+Sampling:   7%|▋         | 69/1000 [00:14<03:09,  4.92it/s]
+Sampling:   7%|▋         | 70/1000 [00:14<03:08,  4.94it/s]
+Sampling:   7%|▋         | 71/1000 [00:14<03:07,  4.95it/s]
+Sampling:   7%|▋         | 72/1000 [00:14<03:07,  4.95it/s]
+Sampling:   7%|▋         | 73/1000 [00:14<03:06,  4.96it/s]
+Sampling:   7%|▋         | 74/1000 [00:15<03:06,  4.96it/s]
+Sampling:   7%|▋         | 74/1000 [00:15<03:08,  4.92it/s]
+
+done in 791 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
