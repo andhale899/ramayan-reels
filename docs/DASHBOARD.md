@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 04:52 AM IST (08:22 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 05:59 AM IST (09:29 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -39,15 +39,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
 | 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
-| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | piano | - | - · - | - | - |
 | 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
-| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
-| 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
-| 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
-| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
-| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | santoor | - | - · - | - | - |
+| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | bansuri | - | - · - | - | - |
+| 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | cinematic | - | - · - | - | - |
+| 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | sitar | - | - · - | - | - |
+| 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | piano | - | - · - | - | - |
+| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | santoor | - | - · - | - | - |
+| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | cinematic | - | - · - | - | - |
+| 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
+| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
+| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
+| 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
+| 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
 
 ## Calendar (next posts)
 
@@ -612,7 +624,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Bharat begged for one thing. Part twenty-five.
 
 </details>
-<details><summary><b>EP25 · The King Who Died of a Promise</b> (scripted, music: piano)</summary>
+<details><summary><b>EP25 · The King Who Died of a Promise</b> (voiced, music: piano)</summary>
 
 
 **Hook:** A king can die of one broken promise. This one did.
@@ -665,7 +677,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP27 · The Sandals That Ruled a Kingdom</b> (scripted, music: santoor)</summary>
+<details><summary><b>EP27 · The Sandals That Ruled a Kingdom</b> (voiced, music: santoor)</summary>
 
 
 **Hook:** For fourteen years, a pair of sandals ruled a kingdom.
@@ -691,7 +703,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP28 · Anasuya's Gift to Sita</b> (scripted, music: bansuri)</summary>
+<details><summary><b>EP28 · Anasuya's Gift to Sita</b> (voiced, music: bansuri)</summary>
 
 
 **Hook:** One gift never fades. A holy woman gave it to a queen in exile.
@@ -717,7 +729,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP29 · Viradha, the Giant No Weapon Could Kill</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP29 · Viradha, the Giant No Weapon Could Kill</b> (voiced, music: cinematic)</summary>
 
 
 **Hook:** No weapon could kill this giant, so they buried him.
@@ -743,7 +755,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP30 · The Sage Who Waited for Ram</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP30 · The Sage Who Waited for Ram</b> (voiced, music: sitar)</summary>
 
 
 **Hook:** The king of the gods came to his door, and he waited for someone else.
@@ -768,7 +780,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP31 · The Hill of Bones</b> (scripted, music: piano)</summary>
+<details><summary><b>EP31 · The Hill of Bones</b> (voiced, music: piano)</summary>
 
 
 **Hook:** Sita warned Ram: carrying a weapon can quietly change your mind.
@@ -793,7 +805,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP32 · The Sage Who Ate a Demon</b> (scripted, music: santoor)</summary>
+<details><summary><b>EP32 · The Sage Who Ate a Demon</b> (voiced, music: santoor)</summary>
 
 
 **Hook:** One sage ate a demon, and the demon never came back out.
@@ -819,7 +831,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP33 · Weapons of the Gods</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP33 · Weapons of the Gods</b> (voiced, music: cinematic)</summary>
 
 
 **Hook:** Two quivers that never run out of arrows. A sage gave them to Ram.
@@ -842,6 +854,330 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > They walked beneath a golden sky.
 > Suddenly, a giant bird blocked their path.
 > Friend, or enemy?
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP34 · Jatayu Guards Sita</b> (scripted, music: bansuri)</summary>
+
+
+**Hook:** This giant bird promised to guard Sita with his life. He kept it.
+
+> This giant bird promised to guard Sita with his life. He kept it.
+> Ram, a prince sent to the forest, met a huge vulture on the road.
+> Ram raised his bow.
+> Do not fear, said the bird. I am Jatayu.
+> I was your father Dasharatha's friend.
+> Jatayu, king of vultures, bowed low.
+> I will guard Sita while you are away, he promised.
+> Ram embraced him like family.
+> Together they reached Panchavati, beside the Godavari river.
+> Lakshman, Ram's brother, began to build.
+> He cut bamboo, and thatched a leafy roof.
+> In a few days, a beautiful hut stood among the trees.
+> Ram hugged his brother.
+> Sita lit a lamp at the door.
+> Deer played, and the river sang.
+> Autumn passed, then winter, in peace.
+> Each morning, Jatayu watched from the sky.
+> One morning, a stranger walked out of the woods.
+> She saw Ram, and fell in love.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP35 · One Rejected Proposal</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** One rejected proposal started the biggest war of the Ramayan.
+
+> One rejected proposal started the biggest war of the Ramayan.
+> Ravan was the ten-headed demon king of Lanka.
+> His sister, Shurpanakha, wandered into the forest.
+> There she saw Ram, a handsome prince living in a hut.
+> She changed into a lovely young woman, to charm him.
+> Marry me, she said sweetly.
+> Ram smiled kindly. I already have a wife, Sita.
+> Ask my brother Lakshman, he is alone.
+> Lakshman laughed. I am only Ram's servant.
+> Shurpanakha's sweet face turned to anger.
+> Her true demon form appeared.
+> She lunged at Sita, ready to harm her.
+> Ram cried out, Lakshman, stop her!
+> Lakshman drew his sword, and a blade flashed.
+> She covered her face and fled, screaming.
+> She ran to her brother Khara, a fierce demon commander.
+> Bring me revenge, she wept.
+> Kill them all.
+> One insult had lit a fire that would burn all of Lanka.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP36 · Fourteen Arrows</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** Fourteen demons attacked. Ram needed exactly fourteen arrows.
+
+> Fourteen demons attacked. Ram needed exactly fourteen arrows.
+> Shurpanakha, a demon princess, begged her brother Khara for revenge.
+> Khara sent fourteen of his strongest demons.
+> Each was a giant.
+> They stormed toward Ram's forest hut, with spears and clubs.
+> Ram, a prince in exile, stood alone at the door, bow in hand.
+> Leave now, he warned them, or face my arrows.
+> They laughed, and rushed forward.
+> Ram stayed calm, his hand steady.
+> Ram drew one arrow, bright as fire.
+> It flew, and the first demon fell.
+> Then a second. Then a third.
+> Arrow after arrow lit up the dusk.
+> Four. Five. Six. Seven.
+> Eight. Nine. Ten.
+> Eleven. Twelve.
+> Thirteen. And fourteen.
+> Not one arrow missed.
+> Not one demon was left standing.
+> Shurpanakha saw it all, and ran screaming back to Khara.
+> Khara rose with his brother Dushana, and an army of fourteen thousand.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP37 · One Man vs Fourteen Thousand</b> (scripted, music: santoor)</summary>
+
+
+**Hook:** One man stood against fourteen thousand. The gods came down to watch.
+
+> One man stood against fourteen thousand. The gods came down to watch.
+> Ram, a prince sent to the forest, had just beaten fourteen demons.
+> Their commander, the demon Khara, was furious.
+> He called his brother Dushana, and an army of fourteen thousand.
+> Fourteen thousand against one.
+> The sky turned dark. Strange omens appeared.
+> Ram sent Lakshman and Sita to a mountain cave.
+> Guard her well, brother.
+> Lakshman obeyed, and Ram stood alone.
+> He tied on his armor and took up his bow.
+> High in the clouds, gods and sages gathered to watch.
+> They prayed for Ram.
+> Then the demons came, roaring, like a dark sea.
+> Torches lit the whole forest.
+> Ram looked at them and did not move.
+> He drew his bow, and the string twanged like thunder.
+> For a moment, the whole forest went silent.
+> Then the battle began, and in under two hours, it was over.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP38 · He Beat an Army Before Lunch</b> (scripted, music: bansuri)</summary>
+
+
+**Hook:** One prince destroyed an army of fourteen thousand before lunch.
+
+> One prince destroyed an army of fourteen thousand before lunch.
+> Ram, a prince sent to live in the forest, stood alone.
+> His arrows came so fast, they looked like one storm.
+> In under two hours, the army was gone.
+> Khara, their king, roared and charged in his chariot.
+> Ram cut his flag, and then his bow.
+> Dushana rushed in.
+> Dushana fell, and fear spread.
+> Then Trishira, with three heads, came roaring.
+> Three arrows, and Trishira fell too.
+> Now only Khara was left.
+> His chariot broke, and he fought on foot with a mace.
+> Ram took out a blazing arrow, a gift of Indra.
+> He loosed it, and Khara fell.
+> The sun rose over a silent field.
+> The sages came out and blessed him.
+> Sita ran to Ram and held him close.
+> But one demon, Akampana, had escaped.
+> He flew to Lanka, straight to the ten-headed king.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP39 · The Spy's Dangerous Advice</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** One spy told the demon king how to beat Ram without a fight.
+
+> One spy told the demon king how to beat Ram without a fight.
+> Akampana, a demon, had escaped Ram's arrows.
+> He flew to Lanka, the golden island of King Ravan.
+> Ravan, the king, had ten heads.
+> Akampana fell at his feet, shaking.
+> Khara is dead, he said. Fourteen thousand are gone.
+> Ravan's ten faces turned dark with rage.
+> He wanted to march out and crush Ram at once.
+> But Akampana warned him. Ram cannot be beaten in battle.
+> Then, he whispered, there is another way.
+> Ram's wife Sita is the most beautiful woman alive.
+> Steal her, and Ram will lose his will to live.
+> Ravan smiled slowly.
+> He flew to Maricha, a demon turned hermit.
+> Maricha begged him to stay away from Ram.
+> Ravan went home, but he never forgot the plan.
+> Then his sister arrived at court, and she was not alone in her rage.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP40 · A Sister Shames the King</b> (scripted, music: piano)</summary>
+
+
+**Hook:** A wounded sister turned the most powerful king into a thief.
+
+> A wounded sister turned the most powerful king into a thief.
+> Ravan, ten-headed king of Lanka, sat in court.
+> His sister Shurpanakha burst in, shaking.
+> She had tried to marry Ram, a forest prince.
+> She was driven away in shame.
+> She stood before the throne and did not bow.
+> You are a careless king, she said.
+> Your spies sleep.
+> Fourteen thousand of our warriors fell, and you never knew.
+> A king who ignores his enemies will lose his throne.
+> The whole court went silent.
+> Ravan's ten heads turned toward her, one by one.
+> Then she told him about Sita, the wife of Ram.
+> More radiant than anyone in the worlds.
+> Take her, brother. Make her your queen.
+> A gleam came into Ravan's many eyes.
+> A king chose to steal.
+> He called for his flying chariot, the Pushpak.
+> It rose, toward a demon who had once met Ram's arrow.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP41 · The Demon Who Became a Monk</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** This demon was so scared of Ram, he became a monk.
+
+> This demon was so scared of Ram, he became a monk.
+> Ravan, the ten-headed king, landed his flying chariot in a quiet forest.
+> There lived Maricha, a demon in bark clothes.
+> He had given up his evil ways.
+> Ravan said, help me steal Ram's wife, Sita.
+> Maricha turned pale.
+> Long ago, he told Ravan, I attacked a sage's sacrifice.
+> A boy named Ram shot a single arrow.
+> It threw me a hundred yojanas, far out into the sea.
+> I lived, but I never forgot.
+> Even now, every tree whispers his name to me.
+> Maricha begged him, go home, Ravan.
+> Ram is not a man to fight.
+> Your whole kingdom will burn.
+> Ravan's heads shook with rage.
+> Help me, or die by my hand.
+> Maricha went silent for a long moment.
+> Then he bowed his head.
+> Better to die by Ram than by you, he said.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP42 · The Golden Deer</b> (scripted, music: santoor)</summary>
+
+
+**Hook:** This golden deer was not a deer at all.
+
+> This golden deer was not a deer at all.
+> Ram and Sita lived in a hut in the forest.
+> One morning, something shimmered between the trees.
+> A deer of pure gold, with silver spots and horns of jewels.
+> Sita had never seen anything so beautiful.
+> Husband, she said, please catch it for me.
+> Lakshman, Ram's younger brother, frowned.
+> No deer is gold, he warned.
+> This is Maricha, the demon, playing a trick.
+> But Sita only wanted the deer.
+> Ram smiled. If it is a demon, I will end it.
+> If it is a real deer, we will keep it.
+> Lakshman, guard Sita with your life, said Ram.
+> He took his bow and followed.
+> The deer leapt away.
+> It flashed through the leaves.
+> It stopped, then ran.
+> It was luring him away.
+> Ram chased it deep into the forest, and the deer began to run away from the hut.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP43 · A Stolen Voice</b> (scripted, music: piano)</summary>
+
+
+**Hook:** A dying demon used one last trick: a stolen voice.
+
+> A dying demon used one last trick: a stolen voice.
+> Ram, a prince sent to the forest, had just shot a golden deer.
+> It was really the demon Maricha, wearing a deer's shape.
+> As he fell, he copied Ram's voice perfectly.
+> Ha Sita! Ha Lakshman!
+> The cry echoed through the forest.
+> In their hut, Sita froze.
+> Her husband was dying, she cried.
+> Go to him, Lakshman!
+> Lakshman, Ram's younger brother, stayed calm.
+> No one on earth can harm Ram, he said.
+> This is a demon's trick.
+> Sita would not listen.
+> But fear made her cruel.
+> She accused him of wanting her for himself.
+> Lakshman went pale, as if struck by a blow.
+> He folded his hands, and turned away in pain.
+> He prayed the forest gods would keep her safe.
+> Now Sita was alone, and the hut stood silent.
+> Then a holy man walked up to the door.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP44 · The False Sage</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** The most dangerous guest in history came dressed as a holy man.
+
+> The most dangerous guest in history came dressed as a holy man.
+> Sita, wife of Ram, was alone in the forest hut.
+> A wandering monk stopped at her door.
+> She welcomed him, as guests are honored.
+> She gave him water, a seat, and fruit.
+> Then he asked, why does a queen live in a forest?
+> She told him of Ram's exile, and his promise.
+> The monk praised her beauty, a little too much.
+> Sita felt a chill.
+> Then he laughed, and the saffron robes began to shake.
+> Ten heads rose behind him, crowned and glaring.
+> I am Ravan, king of Lanka, he said.
+> Be my queen, and rule the golden city.
+> Sita trembled, but she did not bow.
+> Ram is a lion, she said. You are a jackal.
+> Ravan's face turned dark with rage.
+> He seized her, and the ground shook.
+> His flying chariot rose from the trees.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP45 · The Old Bird Who Fought Ravan</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** An old bird fought the ten-headed king, and almost won.
+
+> An old bird fought the ten-headed king, and almost won.
+> Ravan had dragged Sita onto his flying chariot.
+> She cried out to the trees, the river, and every animal.
+> Tell Ram that Ravan has taken me!
+> Far below, an old vulture woke.
+> Jatayu, a friend of Ram's father, saw the chariot.
+> Stop, Ravan! he roared.
+> Ravan only laughed at the old bird.
+> Jatayu was weak with age, but he did not fear.
+> He dived at the chariot, claws first.
+> Wings crashed against wood and gold.
+> The chariot cracked, and Ravan's bow snapped.
+> For a moment, the ten-headed king stumbled.
+> Ravan lost his temper, and drew his sword.
+> He struck Jatayu's wings.
+> Feathers drifted down like falling leaves.
+> The brave old bird fell to the earth.
+> Sita dropped her jewels, to leave a trail.
+> The chariot rose, carrying her away.
+> And on the ground, Ram was running home.
 > Follow for the next secret of the Ramayan.
 
 </details>

@@ -27,7 +27,7 @@ jobs:
           python3 kaggle/build_kernel.py "${{ matrix.episode }}" local --voice 1 --music 0
           W=$PWD/work; mkdir -p $W
           sed -e "s#/kaggle/working#$W#g" -e "s#device='cuda'#device='cpu'#g" -e "s#torch.cuda.empty_cache()#pass#g" build/kernel/audio_job.py > $W/job.py
-          sudo apt-get install -y -qq ffmpeg > /dev/null
+          sudo apt-get update -qq > /dev/null && sudo apt-get install -y -qq ffmpeg > /dev/null || { sleep 30; sudo apt-get update -qq > /dev/null; sudo apt-get install -y -qq ffmpeg > /dev/null; }
       - name: Voice on CPU
         run: cd work && python3 job.py
       - name: Commit
