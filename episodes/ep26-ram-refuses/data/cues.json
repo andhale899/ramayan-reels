@@ -1,0 +1,115 @@
+{
+ "duration": 62.907,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 3.54,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 8.54,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 11.92,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 15.18,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 19.22,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 21.58,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 22.68,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 25.04,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 26.68,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 28.6,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 31.18,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 34.12,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 37.74,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 40.32,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 43.12,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 46.04,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 49,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 51.62,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 53.56,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 53.76,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 56.26,
+   "type": "whoosh",
+   "gain": 0.35
+  }
+ ]
+}
