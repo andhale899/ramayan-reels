@@ -1,0 +1,111 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.89 s: One man stood against fourteen thousand. The gods came down to watch.
+voiced 4.37 s: Raam, a prince sent to the forest, had just beaten fourteen demons.
+voiced 3.77 s: Their commander, the demon Kharaa, was furious.
+voiced 4.08 s: He called his brother Dooshunaa, and an army of fourteen thousand.
+voiced 1.91 s: Fourteen thousand against one.
+voiced 2.94 s: The sky turned dark. Strange omens appeared.
+voiced 2.95 s: Raam sent Lukshmun and Seeta to a mountain cave.
+voiced 1.18 s: Guard her well, brother.
+voiced 2.35 s: Lukshmun obeyed, and Raam stood alone.
+voiced 2.17 s: He tied on his armor and took up his bow.
+voiced 4.17 s: High in the clouds, gods and sages gathered to watch.
+voiced 1.45 s: They prayed for Raam.
+voiced 3.37 s: Then the demons came, roaring, like a dark sea.
+voiced 1.7 s: Torches lit the whole forest.
+voiced 2.56 s: Raam looked at them and did not move.
+voiced 3.47 s: He drew his bow, and the string twanged like thunder.
+voiced 2.35 s: For a moment, the whole forest went silent.
+voiced 3.36 s: Then the battle began, and in under two hours, it was over.
+voiced 2.75 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.89 s: One man stood against fourteen thousand. The gods came down to watch.
+voiced 4.37 s: Raam, a prince sent to the forest, had just beaten fourteen demons.
+voiced 3.77 s: Their commander, the demon Kharaa, was furious.
+voiced 4.08 s: He called his brother Dooshunaa, and an army of fourteen thousand.
+voiced 1.91 s: Fourteen thousand against one.
+voiced 2.94 s: The sky turned dark. Strange omens appeared.
+voiced 2.95 s: Raam sent Lukshmun and Seeta to a mountain cave.
+voiced 1.18 s: Guard her well, brother.
+voiced 2.35 s: Lukshmun obeyed, and Raam stood alone.
+voiced 2.17 s: He tied on his armor and took up his bow.
+voiced 4.17 s: High in the clouds, gods and sages gathered to watch.
+voiced 1.45 s: They prayed for Raam.
+voiced 3.37 s: Then the demons came, roaring, like a dark sea.
+voiced 1.7 s: Torches lit the whole forest.
+voiced 2.56 s: Raam looked at them and did not move.
+voiced 3.47 s: He drew his bow, and the string twanged like thunder.
+voiced 2.35 s: For a moment, the whole forest went silent.
+voiced 3.36 s: Then the battle began, and in under two hours, it was over.
+voiced 2.75 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   2%|▏         | 24/1000 [00:04<03:15,  5.00it/s]
+Sampling:   2%|▎         | 25/1000 [00:05<03:14,  5.01it/s]
+Sampling:   3%|▎         | 26/1000 [00:05<03:14,  5.02it/s]
+Sampling:   3%|▎         | 27/1000 [00:05<03:13,  5.04it/s]
+Sampling:   3%|▎         | 28/1000 [00:05<03:14,  4.99it/s]
+Sampling:   3%|▎         | 29/1000 [00:05<03:15,  4.96it/s]
+Sampling:   3%|▎         | 30/1000 [00:06<03:15,  4.97it/s]
+Sampling:   3%|▎         | 31/1000 [00:06<03:14,  4.99it/s]
+Sampling:   3%|▎         | 32/1000 [00:06<03:13,  5.00it/s]
+Sampling:   3%|▎         | 33/1000 [00:06<03:13,  5.00it/s]
+Sampling:   3%|▎         | 34/1000 [00:06<03:13,  4.99it/s]
+Sampling:   4%|▎         | 35/1000 [00:07<03:13,  4.98it/s]
+Sampling:   4%|▎         | 36/1000 [00:07<03:14,  4.96it/s]
+Sampling:   4%|▎         | 37/1000 [00:07<03:13,  4.97it/s]
+Sampling:   4%|▍         | 38/1000 [00:07<03:13,  4.98it/s]
+Sampling:   4%|▍         | 39/1000 [00:07<03:13,  4.97it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:12,  4.98it/s]
+Sampling:   4%|▍         | 41/1000 [00:08<03:13,  4.96it/s]
+Sampling:   4%|▍         | 42/1000 [00:08<03:12,  4.97it/s]
+Sampling:   4%|▍         | 43/1000 [00:08<03:12,  4.98it/s]
+Sampling:   4%|▍         | 44/1000 [00:08<03:11,  4.99it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:12,  4.97it/s]
+Sampling:   5%|▍         | 46/1000 [00:09<03:13,  4.94it/s]
+Sampling:   5%|▍         | 47/1000 [00:09<03:13,  4.92it/s]
+Sampling:   5%|▍         | 48/1000 [00:09<03:14,  4.90it/s]
+Sampling:   5%|▍         | 49/1000 [00:09<03:16,  4.85it/s]
+Sampling:   5%|▌         | 50/1000 [00:10<03:20,  4.74it/s]
+Sampling:   5%|▌         | 51/1000 [00:10<03:21,  4.70it/s]
+Sampling:   5%|▌         | 52/1000 [00:10<03:21,  4.71it/s]
+Sampling:   5%|▌         | 53/1000 [00:10<03:20,  4.72it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:20,  4.71it/s]
+Sampling:   6%|▌         | 55/1000 [00:11<03:20,  4.71it/s]
+Sampling:   6%|▌         | 56/1000 [00:11<03:19,  4.73it/s]
+Sampling:   6%|▌         | 57/1000 [00:11<03:16,  4.80it/s]
+Sampling:   6%|▌         | 58/1000 [00:11<03:14,  4.84it/s]
+Sampling:   6%|▌         | 59/1000 [00:12<03:12,  4.88it/s]
+Sampling:   6%|▌         | 60/1000 [00:12<03:11,  4.90it/s]
+Sampling:   6%|▌         | 61/1000 [00:12<03:11,  4.91it/s]
+Sampling:   6%|▌         | 62/1000 [00:12<03:10,  4.92it/s]
+Sampling:   6%|▋         | 63/1000 [00:12<03:09,  4.94it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:09,  4.95it/s]
+Sampling:   6%|▋         | 65/1000 [00:13<03:09,  4.93it/s]
+Sampling:   7%|▋         | 66/1000 [00:13<03:12,  4.85it/s]
+Sampling:   7%|▋         | 67/1000 [00:13<03:11,  4.88it/s]
+Sampling:   7%|▋         | 68/1000 [00:13<03:10,  4.89it/s]
+Sampling:   7%|▋         | 69/1000 [00:14<03:10,  4.90it/s]
+Sampling:   7%|▋         | 70/1000 [00:14<03:10,  4.89it/s]
+Sampling:   7%|▋         | 71/1000 [00:14<03:09,  4.91it/s]
+Sampling:   7%|▋         | 72/1000 [00:14<03:08,  4.92it/s]
+Sampling:   7%|▋         | 72/1000 [00:14<03:09,  4.89it/s]
+
+done in 809 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
