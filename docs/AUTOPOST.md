@@ -5,8 +5,6 @@
 Status 2026-12-07: **YouTube works end to end** (test upload from the Action succeeded). **Instagram API is NOT set up**: Meta's developer registration rejected every email Pankaj tried ("This email address can't be used"), so he chose to drop it for now. (Instagram is no longer done by hand: since 2026-12-09 it ALWAYS goes through the Chrome JS method above, `tools/ig-web/README.md`.) Retry idea: a brand-new email on Meta for Developers, then follow "Instagram later" below. Pankaj wants no public link between the accounts and his personal Facebook: no Facebook Page, no mention of his Facebook name in the repo.
 
 ## How it works
-**Since 2026-12-11 the live autopost runs in the public repo `andhale899/studio-runner` (see `docs/RUNNER.md`); its secrets live there. The copy below in this repo has its schedule off.**
-
 - `schedule/autopost.json`: queue. Each item: `{ "id": "ep13-manthara", "slot": "2026-12-09T00:30:00Z", "video": "EP13-manthara.mp4" }` (slot in UTC; 6 AM IST = 00:30Z, 6 PM IST = 12:30Z). `yt` / `ig` get filled with the YouTube video id / Instagram media id once done. EP1-12 are scheduled by hand and are NOT in the queue.
 - Video files go in `videos/` in this repo (commit via PR; GitHub releases are blocked for agents). Caption, title and description come from `episodes/<id>/post.md`.
 - `.github/workflows/autopost.yml` runs every 15 min. YouTube: uploads (in slot order, stops when the daily quota runs out and resumes after it resets) as private with `publishAt = slot`, so YouTube flips it public on time. Instagram: publishes at the slot (up to 6 h late) once the secrets below exist. State is committed back to `schedule/autopost.json`.

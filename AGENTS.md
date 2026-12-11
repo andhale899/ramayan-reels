@@ -12,7 +12,7 @@ Owner: Pankaj. He wants low token use, questions asked as short multiple-choice 
 5. `docs/DASHBOARD.md`: Pankaj's one-page view of every episode (status, music, slot, links, stats, open asks). Auto-built by `tools/dashboard.py` via the `dashboard` Action; never edit it by hand. To feed it: slots/ids in `schedule/autopost.json` (EP1 in `schedule/extra.json`), stats in `schedule/stats.json`, open asks for him in `schedule/needs-pankaj.md`.
 
 ## Pipeline
-**All GitHub Actions now run in the public repo `andhale899/studio-runner` (free minutes); see `docs/RUNNER.md`. Dispatch kaggle-audio / cpu-voice / autopost there, not here.**
+Repo made PUBLIC 2026-12-11 (Pankaj) so GitHub Actions minutes are free. Never commit secrets, tokens or passwords; Actions logs are public too.
 
 | step | where | command |
 |---|---|---|
