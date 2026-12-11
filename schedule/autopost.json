@@ -316,7 +316,9 @@
       "video": "EP32-agastya-vatapi-v2.mp4",
       "ig": "scheduled",
       "ytOld": "SeJ193ASA-8",
-      "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)"
+      "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
+      "yt": "Z8JaYEUm4pE",
+      "thumb": true
     },
     {
       "id": "ep33-agastya-weapons",
@@ -356,7 +358,9 @@
       "video": "EP37-one-vs-14000-v2.mp4",
       "ig": "scheduled",
       "ytOld": "B-nR6nyBsNA",
-      "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)"
+      "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
+      "yt": "BByLnbLycEg",
+      "thumb": true
     },
     {
       "id": "ep38-khara-falls",
@@ -396,25 +400,33 @@
       "video": "EP42-golden-deer-v2.mp4",
       "ig": "scheduled",
       "ytOld": "TAATPueoyDA",
-      "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)"
+      "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
+      "yt": "3E0kSV84GQc",
+      "thumb": true
     },
     {
       "id": "ep43-voice-in-forest",
       "slot": "2026-12-22T01:30:00Z",
       "video": "EP43-voice-in-forest.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "ggLG49AKhVo",
+      "thumb": true
     },
     {
       "id": "ep44-false-sage",
       "slot": "2026-12-22T07:30:00Z",
       "video": "EP44-false-sage.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "P6SlRsjARTo",
+      "thumb": true
     },
     {
       "id": "ep45-jatayu-fights",
       "slot": "2026-12-22T14:30:00Z",
       "video": "EP45-jatayu-fights.mp4",
-      "ig": "scheduled"
+      "ig": "scheduled",
+      "yt": "m8nYGs1ZkWw",
+      "thumb": true
     }
   ],
   "extraThumbs": {
