@@ -8,3 +8,9 @@ Same look as reel cover style B: scene from `src/kit/places.js`, cast from `src/
 - Captions: `CAPTIONS.md`. Copies for Pankaj: project files `reels/posts/`.
 - Status 2026-12-11: 5 SAMPLES only, nothing posted. Pankaj picks which styles to keep.
 - Hooks follow the EP4 pattern: a concrete secret or power, never a vague teaser. Stick to Valmiki's text.
+
+## Posting (learned 2026-12-11)
+- **Instagram**: same Chrome JS trick as reels (tools/ig-web), Browser 2. The github.com popup fetches `promo/posts/out/<file>.png` (several files = carousel, sent as one array), IG tab sets them on `input[type=file]`.
+  Then Select Crop > **4:5**, Next, Next, paste caption (ClipboardEvent), 2nd `[role=switch]` = Schedule, date via calendar (JS clicks), time via real clicks + ArrowUp/Down on the spinbuttons (Browser 2 shows Buenos Aires time: 5 PM IST = 8:30 AM). Verify at instagram.com/scheduled_content/.
+- **YouTube community posts** (channel page > Posts, Browser 1): composer has Image, Image poll, Text poll, Quiz, Video, and a Scheduled tab.
+  Setting an image by JS did NOT work (DataTransfer on the file inputs, drop, paste all ignored); the Image button opens a native file picker. raw.githubusercontent.com fetch from youtube.com works (status 200).
