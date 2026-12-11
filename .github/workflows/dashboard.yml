@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ['episodes/**/script.json', 'schedule/**', 'docs/MUSIC_LOG.md', 'videos/**', 'tools/dashboard.py']
   workflow_run: { workflows: [autopost], types: [completed] }
-  schedule: [{ cron: '7 */6 * * *' }]
+  schedule: [{ cron: '7 * * * *' }]
   workflow_dispatch:
 permissions: { contents: write }
 concurrency: dashboard
