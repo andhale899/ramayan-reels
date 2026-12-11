@@ -159,3 +159,25 @@ Read:
 - Also dropped "Episode/Part N" from captions (standalone rule) and swapped hashtags to 5 broad (#ramayan #ramayana #hinduism #sanatandharma #mythology) + 2 episode tags.
 - Applied: YT Studio edit pages (Browser 1, JS) for all 15; IG scheduled posts edited in place at instagram.com/scheduled_content/ (Browser 2; JS paste into the caption, then a real click on Save, a JS click on Save does NOT save). EP10 was changed ~5 min before it went live.
 - Copy lives in episodes/<id>/post.md. Compare EP10-24 views/likes/shares against EP5-9 (old fact-style first lines) at the next daily check.
+
+## 2026-12-11 19:40 UTC · Daily check EP1-12 + payoff-caption test (IG media/info JSON in Browser 2, YT Studio list in Browser 1, text only)
+| ep | caption style | IG views | IG likes / comments / shares | YT views |
+|---|---|---|---|---|
+| EP1 | old | 117 | 0 / 1 / 0 | 12 |
+| EP2 v2 | old | 127 | 2 / 0 / 0 | 1 |
+| EP3 v2 | old | 119 | 1 / 0 / 0 | 5 |
+| EP4 v2 | old | **1,130** | 16 / 0 / 0 | 9 |
+| EP5 v3 | fact-first | 114 | 0 / 0 / 0 | 4 |
+| EP6 v3 | fact-first | 143 | 4 / 0 / 0 | 8 |
+| EP7 v3 | fact-first | 143 | 1 / 0 / 0 | 6 |
+| EP8 v3 | fact-first | 173 | 4 / 0 / 0 | 7 |
+| EP9 v3 | fact-first | 121 | 3 / 0 / 0 | 16 |
+| EP10 v3 | **payoff-first** | 137 | 1 / 0 / 0 | 13 |
+| EP11 v3 | **payoff-first** | 144 | 2 / 0 / 0 | 8 |
+| EP12 v3 (5 h) | **payoff-first** | 127 | 2 / 0 / 0 | 2 |
+Teaser: 189 IG / 5 YT. Totals: IG ~2,780 views, 36 likes, 0 shares, **1 follower**. YT: 96 views on 12 Shorts + teaser, **4 subscribers**, 57 views in 28 days.
+
+Read:
+- Payoff-first captions did NOT change IG reach: EP10-11 average 140 vs EP5-9 average 139. Every reel except EP4 still stops at IG's first test batch (114-173) and gets no second push.
+- On YT, EP9 (16) and EP10 (13) are the top two Shorts; the new YT titles may help a little, but numbers are too small to call.
+- Still 0 shares on all 13 reels. Caption text is not the bottleneck; the reel itself (first 1-2 seconds, 2 s avg watch on EP1) is the likely limiter. Next test should change the video opening, not the copy.
