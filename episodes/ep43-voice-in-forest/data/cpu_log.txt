@@ -1,0 +1,117 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.77 s: A dying demon used one last trick: a stolen voice.
+voiced 4.07 s: Raam, a prince sent to the forest, had just shot a golden deer.
+voiced 3.39 s: It was really the demon Maareecha, wearing a deer's shape.
+voiced 2.41 s: As he fell, he copied Raam's voice perfectly.
+voiced 2.28 s: Haa Seeta! Haa Lukshmun!
+voiced 2.04 s: The cry echoed through the forest.
+voiced 1.92 s: In their hut, Seeta froze.
+voiced 2.18 s: Her husband was dying, she cried.
+voiced 1.01 s: Go to him, Lukshmun!
+voiced 2.57 s: Lukshmun, Raam's younger brother, stayed calm.
+voiced 2.31 s: No one on earth can harm Raam, he said.
+voiced 1.32 s: This is a demon's trick.
+voiced 1.6 s: Seeta would not listen.
+voiced 1.65 s: But fear made her cruel.
+voiced 2.07 s: She accused him of wanting her for himself.
+voiced 2.84 s: Lukshmun went pale, as if struck by a blow.
+voiced 2.91 s: He folded his hands, and turned away in pain.
+voiced 2.49 s: He prayed the forest gods would keep her safe.
+voiced 2.87 s: Now Seeta was alone, and the hut stood silent.
+voiced 2.01 s: Then a holy man walked up to the door.
+voiced 3.15 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.77 s: A dying demon used one last trick: a stolen voice.
+voiced 4.07 s: Raam, a prince sent to the forest, had just shot a golden deer.
+voiced 3.39 s: It was really the demon Maareecha, wearing a deer's shape.
+voiced 2.41 s: As he fell, he copied Raam's voice perfectly.
+voiced 2.28 s: Haa Seeta! Haa Lukshmun!
+voiced 2.04 s: The cry echoed through the forest.
+voiced 1.92 s: In their hut, Seeta froze.
+voiced 2.18 s: Her husband was dying, she cried.
+voiced 1.01 s: Go to him, Lukshmun!
+voiced 2.57 s: Lukshmun, Raam's younger brother, stayed calm.
+voiced 2.31 s: No one on earth can harm Raam, he said.
+voiced 1.32 s: This is a demon's trick.
+voiced 1.6 s: Seeta would not listen.
+voiced 1.65 s: But fear made her cruel.
+voiced 2.07 s: She accused him of wanting her for himself.
+voiced 2.84 s: Lukshmun went pale, as if struck by a blow.
+voiced 2.91 s: He folded his hands, and turned away in pain.
+voiced 2.49 s: He prayed the forest gods would keep her safe.
+voiced 2.87 s: Now Seeta was alone, and the hut stood silent.
+voiced 2.01 s: Then a holy man walked up to the door.
+voiced 3.15 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ g:   5%|▌         | 52/1000 [00:04<01:22, 11.46it/s]
+Sampling:   5%|▌         | 54/1000 [00:04<01:22, 11.48it/s]
+Sampling:   6%|▌         | 56/1000 [00:04<01:22, 11.48it/s]
+Sampling:   6%|▌         | 58/1000 [00:05<01:22, 11.48it/s]
+Sampling:   6%|▌         | 58/1000 [00:05<01:21, 11.56it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 2/1000 [00:00<01:22, 12.08it/s]
+Sampling:   0%|          | 4/1000 [00:00<01:23, 11.99it/s]
+Sampling:   1%|          | 6/1000 [00:00<01:23, 11.94it/s]
+Sampling:   1%|          | 8/1000 [00:00<01:23, 11.94it/s]
+Sampling:   1%|          | 10/1000 [00:00<01:24, 11.78it/s]
+Sampling:   1%|          | 12/1000 [00:01<01:23, 11.86it/s]
+Sampling:   1%|▏         | 14/1000 [00:01<01:22, 11.96it/s]
+Sampling:   2%|▏         | 16/1000 [00:01<01:22, 11.99it/s]
+Sampling:   2%|▏         | 18/1000 [00:01<01:21, 11.99it/s]
+Sampling:   2%|▏         | 20/1000 [00:01<01:21, 11.96it/s]
+Sampling:   2%|▏         | 22/1000 [00:01<01:22, 11.86it/s]
+Sampling:   2%|▏         | 24/1000 [00:02<01:22, 11.76it/s]
+Sampling:   3%|▎         | 26/1000 [00:02<01:22, 11.80it/s]
+Sampling:   3%|▎         | 28/1000 [00:02<01:22, 11.81it/s]
+Sampling:   3%|▎         | 30/1000 [00:02<01:21, 11.83it/s]
+Sampling:   3%|▎         | 32/1000 [00:02<01:21, 11.85it/s]
+Sampling:   3%|▎         | 34/1000 [00:02<01:21, 11.85it/s]
+Sampling:   4%|▎         | 36/1000 [00:03<01:22, 11.72it/s]
+Sampling:   4%|▍         | 38/1000 [00:03<01:21, 11.79it/s]
+Sampling:   4%|▍         | 40/1000 [00:03<01:21, 11.78it/s]
+Sampling:   4%|▍         | 42/1000 [00:03<01:21, 11.78it/s]
+Sampling:   4%|▍         | 44/1000 [00:03<01:21, 11.77it/s]
+Sampling:   5%|▍         | 46/1000 [00:03<01:21, 11.76it/s]
+Sampling:   5%|▍         | 48/1000 [00:04<01:21, 11.64it/s]
+Sampling:   5%|▌         | 50/1000 [00:04<01:21, 11.71it/s]
+Sampling:   5%|▌         | 52/1000 [00:04<01:20, 11.73it/s]
+Sampling:   5%|▌         | 54/1000 [00:04<01:20, 11.74it/s]
+Sampling:   6%|▌         | 56/1000 [00:04<01:20, 11.72it/s]
+Sampling:   6%|▌         | 58/1000 [00:04<01:20, 11.69it/s]
+Sampling:   6%|▌         | 60/1000 [00:05<01:21, 11.59it/s]
+Sampling:   6%|▌         | 62/1000 [00:05<01:20, 11.59it/s]
+Sampling:   6%|▋         | 64/1000 [00:05<01:20, 11.60it/s]
+Sampling:   7%|▋         | 66/1000 [00:05<01:20, 11.59it/s]
+Sampling:   7%|▋         | 68/1000 [00:05<01:20, 11.59it/s]
+Sampling:   7%|▋         | 70/1000 [00:05<01:20, 11.58it/s]
+Sampling:   7%|▋         | 72/1000 [00:06<01:20, 11.51it/s]
+Sampling:   7%|▋         | 74/1000 [00:06<01:20, 11.56it/s]
+Sampling:   8%|▊         | 76/1000 [00:06<01:19, 11.58it/s]
+Sampling:   8%|▊         | 78/1000 [00:06<01:19, 11.59it/s]
+Sampling:   8%|▊         | 80/1000 [00:06<01:19, 11.59it/s]
+Sampling:   8%|▊         | 82/1000 [00:06<01:19, 11.57it/s]
+Sampling:   8%|▊         | 84/1000 [00:07<01:19, 11.47it/s]
+Sampling:   8%|▊         | 85/1000 [00:07<01:18, 11.72it/s]
+
+done in 485 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
