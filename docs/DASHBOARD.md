@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 06:23 AM IST (09:53 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 06:26 AM IST (09:56 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -9,13 +9,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
-- EP25: YouTube not uploaded yet (slot Wed 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
 - EP26: YouTube not uploaded yet (slot Wed 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP27: YouTube not uploaded yet (slot Wed 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP28: YouTube not uploaded yet (slot Thu 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP29: YouTube not uploaded yet (slot Thu 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP30: YouTube not uploaded yet (slot Thu 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP31: YouTube not uploaded yet (slot Fri 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
 - EP32: YouTube not uploaded yet (slot Fri 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
 - EP33: YouTube not uploaded yet (slot Fri 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
 - EP34: YouTube not uploaded yet (slot Sat 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
@@ -59,13 +53,13 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
 | 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
-| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
+| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · [IG](https://instagram.com/reel/todo-chrome) | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
 | 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP26-ram-refuses.mp4](../videos/EP26-ram-refuses.mp4) | - |
-| 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Wed 16 Dec 08:00 PM IST<br>Wed 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP27-sandals.mp4](../videos/EP27-sandals.mp4) | - |
-| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Thu 17 Dec 07:00 AM IST<br>Wed 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP28-anasuya-gift.mp4](../videos/EP28-anasuya-gift.mp4) | - |
-| 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP29-viradha.mp4](../videos/EP29-viradha.mp4) | - |
-| 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 17 Dec 08:00 PM IST<br>Thu 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP30-sharabhanga.mp4](../videos/EP30-sharabhanga.mp4) | - |
-| 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Fri 18 Dec 07:00 AM IST<br>Thu 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP31-hill-of-bones.mp4](../videos/EP31-hill-of-bones.mp4) | - |
+| 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Wed 16 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/FOi8aPzfRrs) · [IG](https://instagram.com/reel/todo-chrome) | [EP27-sandals.mp4](../videos/EP27-sandals.mp4) | - |
+| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Thu 17 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/CBEaRVUWW60) · [IG](https://instagram.com/reel/todo-chrome) | [EP28-anasuya-gift.mp4](../videos/EP28-anasuya-gift.mp4) | - |
+| 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/w3huP1Qd24M) · [IG](https://instagram.com/reel/todo-chrome) | [EP29-viradha.mp4](../videos/EP29-viradha.mp4) | - |
+| 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 17 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/MZ1Vs0n-dt8) · [IG](https://instagram.com/reel/todo-chrome) | [EP30-sharabhanga.mp4](../videos/EP30-sharabhanga.mp4) | - |
+| 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Fri 18 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/t16QfJKVu0I) · [IG](https://instagram.com/reel/todo-chrome) | [EP31-hill-of-bones.mp4](../videos/EP31-hill-of-bones.mp4) | - |
 | 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP32-agastya-vatapi.mp4](../videos/EP32-agastya-vatapi.mp4) | - |
 | 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 18 Dec 08:00 PM IST<br>Fri 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP33-agastya-weapons.mp4](../videos/EP33-agastya-weapons.mp4) | - |
 | 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP34-jatayu-panchavati.mp4](../videos/EP34-jatayu-panchavati.mp4) | - |
@@ -667,7 +661,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP25 · The King Who Died of a Promise</b> (scheduled, music: piano)</summary>
 
-
+![](https://i.ytimg.com/vi/K1CFQEz5rbM/mqdefault.jpg)<br>
 **Hook:** A king can die of one broken promise. This one did.
 
 > A king can die of one broken promise. This one did.
@@ -720,7 +714,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP27 · The Sandals That Ruled a Kingdom</b> (scheduled, music: santoor)</summary>
 
-
+![](https://i.ytimg.com/vi/FOi8aPzfRrs/mqdefault.jpg)<br>
 **Hook:** For fourteen years, a pair of sandals ruled a kingdom.
 
 > For fourteen years, a pair of sandals ruled a kingdom.
@@ -746,7 +740,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP28 · Anasuya's Gift to Sita</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/CBEaRVUWW60/mqdefault.jpg)<br>
 **Hook:** One gift never fades. A holy woman gave it to a queen in exile.
 
 > One gift never fades. A holy woman gave it to a queen in exile.
@@ -772,7 +766,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP29 · Viradha, the Giant No Weapon Could Kill</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/w3huP1Qd24M/mqdefault.jpg)<br>
 **Hook:** No weapon could kill this giant, so they buried him.
 
 > No weapon could kill this giant, so they buried him.
@@ -798,7 +792,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP30 · The Sage Who Waited for Ram</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/MZ1Vs0n-dt8/mqdefault.jpg)<br>
 **Hook:** The king of the gods came to his door, and he waited for someone else.
 
 > The king of the gods came to his door, and he waited for someone else.
@@ -823,7 +817,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP31 · The Hill of Bones</b> (scheduled, music: piano)</summary>
 
-
+![](https://i.ytimg.com/vi/t16QfJKVu0I/mqdefault.jpg)<br>
 **Hook:** Sita warned Ram: carrying a weapon can quietly change your mind.
 
 > Sita warned Ram: carrying a weapon can quietly change your mind.
