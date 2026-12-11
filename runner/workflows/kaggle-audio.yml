@@ -1,0 +1,105 @@
+# Runs an episode's audio job on Kaggle's free GPU and commits results to episodes/<id>/data/ in the private repo.
+name: kaggle-audio
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: 'episode folder(s), comma-separated, run back to back', required: true, default: 'ep00-test' }
+      voice: { description: 'make narration (1/0)', default: '1' }
+      music: { description: 'make music (1/0)', default: '1' }
+      download_only: { description: 'skip the run, just fetch the last outputs (1/0)', default: '0' }
+permissions: { contents: read, actions: write }
+concurrency: { group: kaggle-gpu, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { list: "${{ steps.l.outputs.list }}" }
+    steps:
+      - id: l
+        env: { E: "${{ inputs.episode }}" }
+        run: echo "list=$(python3 -c 'import os,json;print(json.dumps([e.strip() for e in os.environ["E"].split(",") if e.strip()]))')" >> "$GITHUB_OUTPUT"
+  audio:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy: { max-parallel: 1, fail-fast: false, matrix: { episode: "${{ fromJSON(needs.plan.outputs.list) }}" } }
+    timeout-minutes: 140
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      EP: ${{ matrix.episode }}
+      DL: ${{ inputs.download_only }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: '${{ secrets.PRIVATE_REPO }}', token: '${{ secrets.PRIVATE_REPO_TOKEN }}', ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q "kaggle>=1.8.0" six
+      - name: Find Kaggle username (masked)
+        id: who
+        env: { KU: "${{ secrets.KAGGLE_USERNAME }}" }
+        run: |
+          U=$(python - <<'P' 2>/dev/null
+          from kaggle.api.kaggle_api_extended import KaggleApi
+          a = KaggleApi(); a.authenticate()
+          u = ''
+          for get in (lambda: a.get_config_value('username'), lambda: getattr(a, 'config_values', {}).get('username'), lambda: a.get_current_user().user_name if hasattr(a, 'get_current_user') else ''):
+              try:
+                  u = u or (get() or '')
+              except Exception:
+                  pass
+          print(u)
+          P
+          )
+          U="${U:-$KU}"; test -n "$U" || { echo "::error::no Kaggle username"; exit 1; }
+          echo "::add-mask::$U"
+          echo "user=$U" >> "$GITHUB_OUTPUT"
+      - name: Build and push kernel
+        id: push
+        env: { V: "${{ inputs.voice }}", M: "${{ inputs.music }}" }
+        run: |
+          REF=$(python kaggle/build_kernel.py "$EP" "${{ steps.who.outputs.user }}" --voice "$V" --music "$M")
+          echo "ref=$REF" >> "$GITHUB_OUTPUT"
+          if [ "$DL" != "1" ]; then
+            sleep 150
+            for t in $(seq 1 40); do
+              kaggle kernels push -p build/kernel > push.log 2>&1
+              if grep -qi "session count" push.log; then echo "GPU busy, retry $t/40"; sleep 60; continue; fi
+              break
+            done
+            if grep -qi "error" push.log; then echo "::error::Kaggle refused the push"; exit 1; fi
+            echo "pushed"
+          fi
+      - name: Wait for the kernel (watchdog re-pushes if stuck queued)
+        id: wait
+        env: { GH_TOKEN: "${{ github.token }}", REF: "${{ steps.push.outputs.ref }}" }
+        run: |
+          Q=0; RETRY=0
+          for i in $(seq 1 200); do
+            S=$(kaggle kernels status "$REF" 2>&1 | tail -1 | grep -oiE 'COMPLETE|ERROR|CANCEL[A-Z_]*|QUEUED|RUNNING' | head -1); echo "$(date +%T) ${S:-?}"
+            case "$S" in COMPLETE|complete) exit 0;; ERROR|error) exit 0;; CANCEL*) echo "::error::kernel was cancelled"; exit 1;; esac
+            case "$S" in QUEUED|queued) Q=$((Q+1));; *) Q=0;; esac
+            if [ "$Q" -ge 10 ] && [ "$DL" != "1" ]; then
+              if [ "$RETRY" -ge 3 ]; then echo "still queued after 3 re-pushes"; break; fi
+              Q=0; echo "watchdog: re-push"
+              kaggle kernels push -p build/kernel > push.log 2>&1
+              if grep -qi "session count" push.log; then echo "GPU cap; keep waiting"; sleep 30; continue; fi
+              if grep -qi "error" push.log; then echo "::error::re-push refused"; exit 1; fi
+              RETRY=$((RETRY+1))
+            fi
+            sleep 30
+          done
+          echo "::warning::Kaggle GPU still queued; starting cpu-voice"
+          gh workflow run cpu-voice.yml -R "$GITHUB_REPOSITORY" -f episode="$EP" && echo "skip=1" >> "$GITHUB_OUTPUT" && exit 0
+          echo "timed out"; exit 1
+      - name: Download outputs and commit
+        if: steps.wait.outputs.skip != '1'
+        env: { REF: "${{ steps.push.outputs.ref }}" }
+        run: |
+          mkdir -p kout && kaggle kernels output "$REF" -p kout > /dev/null 2>&1 || true
+          D="episodes/$EP/data"; mkdir -p "$D"
+          for f in narration.wav narration_raw.wav lines.json words.json log.txt; do
+            P=$(find kout -name "$f" | head -1); [ -n "$P" ] && cp "$P" "$D/$( [ "$f" = log.txt ] && echo kaggle_log.txt || echo $f )"
+          done
+          find kout -name 'music_*.mp3' -exec cp {} "$D/" \;
+          echo "files: $(ls "$D" | wc -l)"
+          git config user.name "kaggle-audio bot"; git config user.email "actions@users.noreply.github.com"
+          git add "$D"; git commit -qm "Kaggle audio for $EP" || echo "nothing new"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((i*7)); done

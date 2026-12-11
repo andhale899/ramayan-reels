@@ -1,3 +1,4 @@
+# MOVED (2026-12-11): dispatch this workflow in andhale899/studio-runner instead (free minutes). Kept here as reference.
 # Runs an episode's audio job on Kaggle's free GPU (Chatterbox voice + Whisper timing + ACE-Step music)
 # and commits the results to episodes/<id>/data/. Start it from the Actions tab or the API (workflow_dispatch).
 name: kaggle-audio

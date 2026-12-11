@@ -1,7 +1,7 @@
 name: autopost
 # Every 15 min: uploads due episodes to YouTube (private + publishAt) and publishes to Instagram at the slot time.
+# MOVED (2026-12-11): the live copy runs in the public runner repo andhale899/studio-runner (free minutes). Schedule off here.
 on:
-  schedule: [{ cron: '*/15 * * * *' }]
   workflow_dispatch:
     inputs:
       test: { description: 'test-yt (private YouTube upload) or test-ig (REAL Instagram post) or empty', default: '' }

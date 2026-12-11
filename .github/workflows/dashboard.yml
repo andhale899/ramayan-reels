@@ -1,11 +1,7 @@
 name: dashboard
 # Rebuilds docs/DASHBOARD.md from repo data. Runs after every autopost run, on data pushes, hourly, or by hand.
+# MOVED (2026-12-11): the live copy runs in andhale899/studio-runner. Only manual runs here.
 on:
-  push:
-    branches: [main]
-    paths: ['episodes/**/script.json', 'schedule/**', 'docs/MUSIC_LOG.md', 'videos/**', 'tools/dashboard.py']
-  workflow_run: { workflows: [autopost], types: [completed] }
-  schedule: [{ cron: '7 * * * *' }]
   workflow_dispatch:
 permissions: { contents: write }
 concurrency: dashboard
