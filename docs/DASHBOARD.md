@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 05:59 AM IST (09:29 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 06:23 AM IST (09:53 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -9,7 +9,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
-- Nothing automatic is waiting.
+- EP25: YouTube not uploaded yet (slot Wed 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP26: YouTube not uploaded yet (slot Wed 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP27: YouTube not uploaded yet (slot Wed 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP28: YouTube not uploaded yet (slot Thu 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP29: YouTube not uploaded yet (slot Thu 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP30: YouTube not uploaded yet (slot Thu 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP31: YouTube not uploaded yet (slot Fri 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP32: YouTube not uploaded yet (slot Fri 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP33: YouTube not uploaded yet (slot Fri 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP34: YouTube not uploaded yet (slot Sat 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP35: YouTube not uploaded yet (slot Sat 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP36: YouTube not uploaded yet (slot Sat 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP37: YouTube not uploaded yet (slot Sun 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP38: YouTube not uploaded yet (slot Sun 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP39: YouTube not uploaded yet (slot Sun 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP40: YouTube not uploaded yet (slot Mon 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP41: YouTube not uploaded yet (slot Mon 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP42: YouTube not uploaded yet (slot Mon 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP43: YouTube not uploaded yet (slot Tue 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- EP44: YouTube not uploaded yet (slot Tue 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP45: YouTube not uploaded yet (slot Tue 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
 
 ## Episodes
 
@@ -39,27 +59,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
 | 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
-| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | piano | - | - · - | - | - |
-| 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | santoor | - | - · - | - | - |
-| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | bansuri | - | - · - | - | - |
-| 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | cinematic | - | - · - | - | - |
-| 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | sitar | - | - · - | - | - |
-| 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | piano | - | - · - | - | - |
-| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | santoor | - | - · - | - | - |
-| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | cinematic | - | - · - | - | - |
-| 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
-| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
-| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
-| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
-| 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
-| 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
-| 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
-| 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
-| 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
+| 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP26-ram-refuses.mp4](../videos/EP26-ram-refuses.mp4) | - |
+| 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Wed 16 Dec 08:00 PM IST<br>Wed 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP27-sandals.mp4](../videos/EP27-sandals.mp4) | - |
+| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Thu 17 Dec 07:00 AM IST<br>Wed 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP28-anasuya-gift.mp4](../videos/EP28-anasuya-gift.mp4) | - |
+| 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP29-viradha.mp4](../videos/EP29-viradha.mp4) | - |
+| 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 17 Dec 08:00 PM IST<br>Thu 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP30-sharabhanga.mp4](../videos/EP30-sharabhanga.mp4) | - |
+| 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Fri 18 Dec 07:00 AM IST<br>Thu 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP31-hill-of-bones.mp4](../videos/EP31-hill-of-bones.mp4) | - |
+| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP32-agastya-vatapi.mp4](../videos/EP32-agastya-vatapi.mp4) | - |
+| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 18 Dec 08:00 PM IST<br>Fri 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP33-agastya-weapons.mp4](../videos/EP33-agastya-weapons.mp4) | - |
+| 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP34-jatayu-panchavati.mp4](../videos/EP34-jatayu-panchavati.mp4) | - |
+| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP35-shurpanakha.mp4](../videos/EP35-shurpanakha.mp4) | - |
+| 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sat 19 Dec 08:00 PM IST<br>Sat 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP36-fourteen-demons.mp4](../videos/EP36-fourteen-demons.mp4) | - |
+| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP37-one-vs-14000.mp4](../videos/EP37-one-vs-14000.mp4) | - |
+| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
+| 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
+| 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Mon 21 Dec 07:00 AM IST<br>Sun 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP40-sister-shames.mp4](../videos/EP40-sister-shames.mp4) | - |
+| 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 21 Dec 01:00 PM IST<br>Mon 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP41-maricha-warns.mp4](../videos/EP41-maricha-warns.mp4) | - |
+| 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Mon 21 Dec 08:00 PM IST<br>Mon 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP42-golden-deer.mp4](../videos/EP42-golden-deer.mp4) | - |
+| 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 22 Dec 07:00 AM IST<br>Mon 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP43-voice-in-forest.mp4](../videos/EP43-voice-in-forest.mp4) | - |
+| 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP44-false-sage.mp4](../videos/EP44-false-sage.mp4) | - |
+| 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/todo-chrome) | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
 
 ## Calendar (next posts)
 
@@ -81,6 +101,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - Tue 15 Dec 07:00 AM IST · EP22 Dasharatha's Curse (scheduled)
 - Tue 15 Dec 01:00 PM IST · EP23 Bharat Returns (scheduled)
 - Tue 15 Dec 08:00 PM IST · EP24 The Army at Chitrakoot (scheduled)
+- Wed 16 Dec 07:00 AM IST · EP25 The King Who Died of a Promise (scheduled)
+- Wed 16 Dec 01:00 PM IST · EP26 Ram Refuses the Throne (scheduled)
+- Wed 16 Dec 08:00 PM IST · EP27 The Sandals That Ruled a Kingdom (scheduled)
+- Thu 17 Dec 07:00 AM IST · EP28 Anasuya's Gift to Sita (scheduled)
+- Thu 17 Dec 01:00 PM IST · EP29 Viradha, the Giant No Weapon Could Kill (scheduled)
+- Thu 17 Dec 08:00 PM IST · EP30 The Sage Who Waited for Ram (scheduled)
+- Fri 18 Dec 07:00 AM IST · EP31 The Hill of Bones (scheduled)
+- Fri 18 Dec 01:00 PM IST · EP32 The Sage Who Ate a Demon (scheduled)
+- Fri 18 Dec 08:00 PM IST · EP33 Weapons of the Gods (scheduled)
+- Sat 19 Dec 07:00 AM IST · EP34 Jatayu Guards Sita (scheduled)
+- Sat 19 Dec 01:00 PM IST · EP35 One Rejected Proposal (scheduled)
+- Sat 19 Dec 08:00 PM IST · EP36 Fourteen Arrows (scheduled)
+- Sun 20 Dec 07:00 AM IST · EP37 One Man vs Fourteen Thousand (scheduled)
+- Sun 20 Dec 01:00 PM IST · EP38 He Beat an Army Before Lunch (scheduled)
+- Sun 20 Dec 08:00 PM IST · EP39 The Spy's Dangerous Advice (scheduled)
+- Mon 21 Dec 07:00 AM IST · EP40 A Sister Shames the King (scheduled)
+- Mon 21 Dec 01:00 PM IST · EP41 The Demon Who Became a Monk (scheduled)
+- Mon 21 Dec 08:00 PM IST · EP42 The Golden Deer (scheduled)
+- Tue 22 Dec 07:00 AM IST · EP43 A Stolen Voice (scheduled)
+- Tue 22 Dec 01:00 PM IST · EP44 The False Sage (scheduled)
+- Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (scheduled)
 
 ## What works (music style vs stats)
 
@@ -624,7 +665,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Bharat begged for one thing. Part twenty-five.
 
 </details>
-<details><summary><b>EP25 · The King Who Died of a Promise</b> (voiced, music: piano)</summary>
+<details><summary><b>EP25 · The King Who Died of a Promise</b> (scheduled, music: piano)</summary>
 
 
 **Hook:** A king can die of one broken promise. This one did.
@@ -650,7 +691,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP26 · Ram Refuses the Throne</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP26 · Ram Refuses the Throne</b> (scheduled, music: sitar)</summary>
 
 
 **Hook:** Fourteen years of hardship, just to keep a dead man's word.
@@ -677,7 +718,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP27 · The Sandals That Ruled a Kingdom</b> (voiced, music: santoor)</summary>
+<details><summary><b>EP27 · The Sandals That Ruled a Kingdom</b> (scheduled, music: santoor)</summary>
 
 
 **Hook:** For fourteen years, a pair of sandals ruled a kingdom.
@@ -703,7 +744,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP28 · Anasuya's Gift to Sita</b> (voiced, music: bansuri)</summary>
+<details><summary><b>EP28 · Anasuya's Gift to Sita</b> (scheduled, music: bansuri)</summary>
 
 
 **Hook:** One gift never fades. A holy woman gave it to a queen in exile.
@@ -729,7 +770,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP29 · Viradha, the Giant No Weapon Could Kill</b> (voiced, music: cinematic)</summary>
+<details><summary><b>EP29 · Viradha, the Giant No Weapon Could Kill</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** No weapon could kill this giant, so they buried him.
@@ -755,7 +796,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP30 · The Sage Who Waited for Ram</b> (voiced, music: sitar)</summary>
+<details><summary><b>EP30 · The Sage Who Waited for Ram</b> (scheduled, music: sitar)</summary>
 
 
 **Hook:** The king of the gods came to his door, and he waited for someone else.
@@ -780,7 +821,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP31 · The Hill of Bones</b> (voiced, music: piano)</summary>
+<details><summary><b>EP31 · The Hill of Bones</b> (scheduled, music: piano)</summary>
 
 
 **Hook:** Sita warned Ram: carrying a weapon can quietly change your mind.
@@ -805,7 +846,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP32 · The Sage Who Ate a Demon</b> (voiced, music: santoor)</summary>
+<details><summary><b>EP32 · The Sage Who Ate a Demon</b> (scheduled, music: santoor)</summary>
 
 
 **Hook:** One sage ate a demon, and the demon never came back out.
@@ -831,7 +872,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP33 · Weapons of the Gods</b> (voiced, music: cinematic)</summary>
+<details><summary><b>EP33 · Weapons of the Gods</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** Two quivers that never run out of arrows. A sage gave them to Ram.
@@ -857,7 +898,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP34 · Jatayu Guards Sita</b> (scripted, music: bansuri)</summary>
+<details><summary><b>EP34 · Jatayu Guards Sita</b> (scheduled, music: bansuri)</summary>
 
 
 **Hook:** This giant bird promised to guard Sita with his life. He kept it.
@@ -884,7 +925,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP35 · One Rejected Proposal</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP35 · One Rejected Proposal</b> (scheduled, music: sitar)</summary>
 
 
 **Hook:** One rejected proposal started the biggest war of the Ramayan.
@@ -911,7 +952,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP36 · Fourteen Arrows</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP36 · Fourteen Arrows</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** Fourteen demons attacked. Ram needed exactly fourteen arrows.
@@ -940,7 +981,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP37 · One Man vs Fourteen Thousand</b> (scripted, music: santoor)</summary>
+<details><summary><b>EP37 · One Man vs Fourteen Thousand</b> (scheduled, music: santoor)</summary>
 
 
 **Hook:** One man stood against fourteen thousand. The gods came down to watch.
@@ -966,7 +1007,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP38 · He Beat an Army Before Lunch</b> (scripted, music: bansuri)</summary>
+<details><summary><b>EP38 · He Beat an Army Before Lunch</b> (scheduled, music: bansuri)</summary>
 
 
 **Hook:** One prince destroyed an army of fourteen thousand before lunch.
@@ -993,7 +1034,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP39 · The Spy's Dangerous Advice</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP39 · The Spy's Dangerous Advice</b> (scheduled, music: sitar)</summary>
 
 
 **Hook:** One spy told the demon king how to beat Ram without a fight.
@@ -1018,7 +1059,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP40 · A Sister Shames the King</b> (scripted, music: piano)</summary>
+<details><summary><b>EP40 · A Sister Shames the King</b> (scheduled, music: piano)</summary>
 
 
 **Hook:** A wounded sister turned the most powerful king into a thief.
@@ -1045,7 +1086,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP41 · The Demon Who Became a Monk</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP41 · The Demon Who Became a Monk</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** This demon was so scared of Ram, he became a monk.
@@ -1072,7 +1113,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP42 · The Golden Deer</b> (scripted, music: santoor)</summary>
+<details><summary><b>EP42 · The Golden Deer</b> (scheduled, music: santoor)</summary>
 
 
 **Hook:** This golden deer was not a deer at all.
@@ -1099,7 +1140,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP43 · A Stolen Voice</b> (scripted, music: piano)</summary>
+<details><summary><b>EP43 · A Stolen Voice</b> (scheduled, music: piano)</summary>
 
 
 **Hook:** A dying demon used one last trick: a stolen voice.
@@ -1127,7 +1168,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP44 · The False Sage</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP44 · The False Sage</b> (scheduled, music: sitar)</summary>
 
 
 **Hook:** The most dangerous guest in history came dressed as a holy man.
@@ -1153,7 +1194,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP45 · The Old Bird Who Fought Ravan</b> (scripted, music: cinematic)</summary>
+<details><summary><b>EP45 · The Old Bird Who Fought Ravan</b> (scheduled, music: cinematic)</summary>
 
 
 **Hook:** An old bird fought the ten-headed king, and almost won.
