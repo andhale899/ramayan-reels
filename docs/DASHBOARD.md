@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 06:26 AM IST (09:56 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 07:24 AM IST (10:54 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -38,7 +38,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared/script.json) · [post](../episodes/ep07-maricha-spared/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Thu 10 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/eThBwVS0D64) · IG scheduled | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | ig_views 143 / yt_views 2 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
 | 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/mhqH-wWXly0) · IG scheduled | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | ig_views 156 / yt_views 1 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
 | 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya/script.json) · [post](../episodes/ep09-ahalya/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Thu 10 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/1mN3jBQMN-4) · IG scheduled | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | ig_views 115 / yt_views 5 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
-| 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/EiQSjSCU5z8) · IG scheduled | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | - |
+| 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/EiQSjSCU5z8) · IG scheduled | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | - |
 | 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/2JcrztS8y3c) · IG scheduled | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | - |
 | 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/hYO2YTR4WLs) · IG scheduled | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | - |
 | 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sat 12 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/wnZ3Mm32CME) · IG scheduled | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | - |
@@ -77,10 +77,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Thu 10 Dec 07:00 AM IST · EP7 Ram Spared This Demon (live)
 - Thu 10 Dec 01:00 PM IST · EP8 How Ganga Came Down From Heaven (live)
 - Thu 10 Dec 08:00 PM IST · EP9 She Did Not Turn to Stone (live)
-- Fri 11 Dec 07:00 AM IST · EP10 Shiva's Bow and the Girl in the Furrow (scheduled)
+- Fri 11 Dec 07:00 AM IST · EP10 Shiva's Bow and the Girl in the Furrow (live)
 - Fri 11 Dec 01:00 PM IST · EP11 The Bow Breaks and Four Weddings (scheduled)
 - Fri 11 Dec 08:00 PM IST · EP12 Parashurama Challenges Ram (scheduled)
 - Sat 12 Dec 07:00 AM IST · EP13 Manthara Poisons Kaikeyi (scheduled)
@@ -341,7 +340,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Next, a box that five thousand men pulled. Part ten.
 
 </details>
-<details><summary><b>EP10 · Shiva's Bow and the Girl in the Furrow</b> (scheduled, music: bansuri)</summary>
+<details><summary><b>EP10 · Shiva's Bow and the Girl in the Furrow</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/EiQSjSCU5z8/mqdefault.jpg)<br>
 **Hook:** It took five thousand men just to wheel this bow in.
