@@ -1,22 +1,22 @@
 # Episode 22: Dasharatha's Curse
 
 ## Instagram caption
-He shot at a sound in the dark, and it was a boy.
+He shot at a sound he could not see. One shot in the dark gave a king a curse for life.
 As Dasharatha lay grieving for Ram, he finally told Kausalya his oldest secret: a night hunt by the Sarayu river, a young hermit filling a water pot for his blind parents, and the curse that followed. You too will die grieving for your son.
 That night, the king whispered Ram's name one last time.
 Forgive or curse?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 63 to 64). Valmiki does not name the young hermit.
-Part 22 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #dasharatha #lordram #ramayanstory
+#ramayan #ramayana #hinduism #sanatandharma #mythology #dasharatha #curse
 
 ## YouTube Shorts title (under 70 chars)
-Dasharatha's Curse: The Secret He Hid for Years | Ramayana
+One Shot in the Dark, and a Curse That Came True | Ramayana
 
 ## YouTube description
-Ramayana story in under a minute: Dasharatha's night hunt by the Sarayu, the young hermit and his blind parents, and the curse that came true. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 63 to 64).
-Part 22 of the Ramayan in order. Follow for Part 23.
+He shot at a sound he could not see, and one shot in the dark gave a king a curse for life. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 63 to 64).
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #dasharatha
 
 ## Pinned comment idea

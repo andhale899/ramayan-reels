@@ -1,22 +1,22 @@
 # Episode 15: Ram Smiles
 
 ## Instagram caption
-He lost a kingdom in one sentence, and he smiled.
+How do you lose a kingdom in one sentence and still smile? He did it, with no anger at all.
 Summoned at dawn, Ram found his father weeping and Kaikeyi ready with two boons. Ram showed no anger. He set his crown aside, said he would leave that day, and bowed to both. Then Lakshman heard the news.
 Send this to someone who stays calm when life turns upside down.
 Calm or angry?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 14 to 19).
-Part 15 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #lordram #lakshman #dharma
+#ramayan #ramayana #hinduism #sanatandharma #mythology #lordram #dharma
 
 ## YouTube Shorts title (under 70 chars)
-Ram Loses His Kingdom and Smiles | Ramayana
+He Lost a Kingdom in One Sentence and Smiled | Ramayana
 
 ## YouTube description
-Ramayana story in 45 seconds: Ram hears Kaikeyi's two boons and accepts exile without anger, while Lakshman reaches for his bow. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 14 to 19).
-Part 15 of the Ramayan in order. Follow for Part 16.
+How do you lose a kingdom in one sentence and still smile? Ram did it, with no anger at all. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 14 to 19).
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #ram
 
 ## Pinned comment idea

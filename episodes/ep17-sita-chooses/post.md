@@ -1,22 +1,22 @@
 # Episode 17: Sita Chooses the Forest
 
 ## Instagram caption
-Ram said stay. Sita said no, and chose the forest.
+She gave up a palace for a forest, and her reason is the best love line in the Ramayan.
 Ram asked Sita to stay in the palace and serve the family. Sita answered that a wife's place is beside her husband, and a forest with him is better than a palace without him. She walked ahead of him. Lakshman begged to come too, and Ram agreed. Then they began giving away everything they owned, and a poor old man threw his stick.
 Send this to someone who would follow you anywhere.
 Stay or go?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 26 to 31).
-Part 17 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #sita #lordram #ramayanstory
+#ramayan #ramayana #hinduism #sanatandharma #mythology #sita #lordram
 
 ## YouTube Shorts title (under 70 chars)
-He Told Sita to Stay. She Said No. | Ramayana Part 17
+She Gave Up a Palace for a Forest, and Here Is Why | Ramayana
 
 ## YouTube description
-Ramayana story in under a minute: Ram asks Sita to stay, and she chooses the forest. Lakshman insists on coming too. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 26 to 31). The final lines point ahead to the poor old man and his stick.
-Part 17 of the Ramayan in order. Follow for Part 18.
+She gave up a palace for a forest, and her reason is the best love line in the Ramayan. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 26 to 31). The final lines point ahead to the poor old man and his stick.
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #sita
 
 ## Pinned comment idea

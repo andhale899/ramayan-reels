@@ -153,3 +153,9 @@ Read:
 - Small sign: likes per view improved on EP6-9 (~2-3%) vs EP1-3 (~1%), and EP8 (river from heaven) is the best non-EP4 reel.
 - Zero shares and 1 follower after 10 reels. Nothing in the reels asks for or earns a share.
 - YouTube Shorts feed is not testing the English re-uploads at all (1-5 views each). Two old stray drafts (EP01/EP02) and four duplicate drafts sit in Studio; harmless.
+
+## 2026-12-11 01:25 UTC · Copy test: "payoff first" captions and titles on EP10-24
+- Pankaj picked this on a card. Rewrote the IG caption first line + hashtags and the YT title + description first line for EP10-24 so each opens with a concrete secret, power, lesson or payoff (EP4 pattern), not a plot fact. Video, story order and times unchanged.
+- Also dropped "Episode/Part N" from captions (standalone rule) and swapped hashtags to 5 broad (#ramayan #ramayana #hinduism #sanatandharma #mythology) + 2 episode tags.
+- Applied: YT Studio edit pages (Browser 1, JS) for all 15; IG scheduled posts edited in place at instagram.com/scheduled_content/ (Browser 2; JS paste into the caption, then a real click on Save, a JS click on Save does NOT save). EP10 was changed ~5 min before it went live.
+- Copy lives in episodes/<id>/post.md. Compare EP10-24 views/likes/shares against EP5-9 (old fact-style first lines) at the next daily check.
