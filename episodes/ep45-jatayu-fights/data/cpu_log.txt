@@ -1,0 +1,115 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.31 s: An old bird fought the ten-headed king, and almost won.
+voiced 3.15 s: Raavun had dragged Seeta onto his flying chariot.
+voiced 3.34 s: She cried out to the trees, the river, and every animal.
+voiced 2.35 s: Tell Raam that Raavun has taken me!
+voiced 2.03 s: Far below, an old vulture woke.
+voiced 2.92 s: Jutaayu, a friend of Raam's father, saw the chariot.
+voiced 1.82 s: Stop, Raavun! he roared.
+voiced 2.24 s: Raavun only laughed at the old bird.
+voiced 2.25 s: Jutaayu was weak with age, but he did not fear.
+voiced 2.29 s: He dived at the chariot, claws first.
+voiced 2.09 s: Wings crashed against wood and gold.
+voiced 2.82 s: The chariot cracked, and Raavun's bow snapped.
+voiced 2.72 s: For a moment, the ten-headed king stumbled.
+voiced 2.9 s: Raavun lost his temper, and drew his sword.
+voiced 1.53 s: He struck Jutaayu's wings.
+voiced 2.19 s: Feathers drifted down like falling leaves.
+voiced 1.93 s: The brave old bird fell to the earth.
+voiced 2.46 s: Seeta dropped her jewels, to leave a trail.
+voiced 2.2 s: The chariot rose, carrying her away.
+voiced 2.24 s: And on the ground, Raam was running home.
+voiced 2.55 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 155 words (Whisper heard 157)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.31 s: An old bird fought the ten-headed king, and almost won.
+voiced 3.15 s: Raavun had dragged Seeta onto his flying chariot.
+voiced 3.34 s: She cried out to the trees, the river, and every animal.
+voiced 2.35 s: Tell Raam that Raavun has taken me!
+voiced 2.03 s: Far below, an old vulture woke.
+voiced 2.92 s: Jutaayu, a friend of Raam's father, saw the chariot.
+voiced 1.82 s: Stop, Raavun! he roared.
+voiced 2.24 s: Raavun only laughed at the old bird.
+voiced 2.25 s: Jutaayu was weak with age, but he did not fear.
+voiced 2.29 s: He dived at the chariot, claws first.
+voiced 2.09 s: Wings crashed against wood and gold.
+voiced 2.82 s: The chariot cracked, and Raavun's bow snapped.
+voiced 2.72 s: For a moment, the ten-headed king stumbled.
+voiced 2.9 s: Raavun lost his temper, and drew his sword.
+voiced 1.53 s: He struck Jutaayu's wings.
+voiced 2.19 s: Feathers drifted down like falling leaves.
+voiced 1.93 s: The brave old bird fell to the earth.
+voiced 2.46 s: Seeta dropped her jewels, to leave a trail.
+voiced 2.2 s: The chariot rose, carrying her away.
+voiced 2.24 s: And on the ground, Raam was running home.
+voiced 2.55 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 155 words (Whisper heard 157)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   2%|▏         | 24/1000 [00:05<03:26,  4.72it/s]
+Sampling:   2%|▎         | 25/1000 [00:05<03:27,  4.70it/s]
+Sampling:   3%|▎         | 26/1000 [00:05<03:28,  4.67it/s]
+Sampling:   3%|▎         | 27/1000 [00:05<03:31,  4.59it/s]
+Sampling:   3%|▎         | 28/1000 [00:05<03:34,  4.54it/s]
+Sampling:   3%|▎         | 29/1000 [00:06<03:34,  4.53it/s]
+Sampling:   3%|▎         | 30/1000 [00:06<03:32,  4.55it/s]
+Sampling:   3%|▎         | 31/1000 [00:06<03:31,  4.59it/s]
+Sampling:   3%|▎         | 32/1000 [00:06<03:28,  4.64it/s]
+Sampling:   3%|▎         | 33/1000 [00:07<03:27,  4.67it/s]
+Sampling:   3%|▎         | 34/1000 [00:07<03:25,  4.69it/s]
+Sampling:   4%|▎         | 35/1000 [00:07<03:24,  4.72it/s]
+Sampling:   4%|▎         | 36/1000 [00:07<03:23,  4.73it/s]
+Sampling:   4%|▎         | 37/1000 [00:07<03:26,  4.66it/s]
+Sampling:   4%|▍         | 38/1000 [00:08<03:31,  4.54it/s]
+Sampling:   4%|▍         | 39/1000 [00:08<03:31,  4.55it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:28,  4.60it/s]
+Sampling:   4%|▍         | 41/1000 [00:08<03:26,  4.64it/s]
+Sampling:   4%|▍         | 42/1000 [00:08<03:25,  4.66it/s]
+Sampling:   4%|▍         | 43/1000 [00:09<03:25,  4.66it/s]
+Sampling:   4%|▍         | 44/1000 [00:09<03:23,  4.69it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:22,  4.72it/s]
+Sampling:   5%|▍         | 46/1000 [00:09<03:21,  4.74it/s]
+Sampling:   5%|▍         | 47/1000 [00:10<03:23,  4.68it/s]
+Sampling:   5%|▍         | 48/1000 [00:10<03:23,  4.68it/s]
+Sampling:   5%|▍         | 49/1000 [00:10<03:22,  4.70it/s]
+Sampling:   5%|▌         | 50/1000 [00:10<03:21,  4.71it/s]
+Sampling:   5%|▌         | 51/1000 [00:10<03:23,  4.67it/s]
+Sampling:   5%|▌         | 52/1000 [00:11<03:24,  4.64it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:23,  4.66it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:25,  4.61it/s]
+Sampling:   6%|▌         | 55/1000 [00:11<03:23,  4.65it/s]
+Sampling:   6%|▌         | 56/1000 [00:11<03:21,  4.69it/s]
+Sampling:   6%|▌         | 57/1000 [00:12<03:21,  4.68it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:20,  4.69it/s]
+Sampling:   6%|▌         | 59/1000 [00:12<03:20,  4.68it/s]
+Sampling:   6%|▌         | 60/1000 [00:12<03:20,  4.69it/s]
+Sampling:   6%|▌         | 61/1000 [00:13<03:19,  4.70it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:22,  4.63it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:24,  4.58it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:27,  4.51it/s]
+Sampling:   6%|▋         | 65/1000 [00:13<03:28,  4.49it/s]
+Sampling:   7%|▋         | 66/1000 [00:14<03:32,  4.40it/s]
+Sampling:   7%|▋         | 67/1000 [00:14<03:36,  4.31it/s]
+Sampling:   7%|▋         | 68/1000 [00:14<03:35,  4.32it/s]
+Sampling:   7%|▋         | 69/1000 [00:14<03:33,  4.36it/s]
+Sampling:   7%|▋         | 70/1000 [00:15<03:32,  4.37it/s]
+Sampling:   7%|▋         | 71/1000 [00:15<03:33,  4.36it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:36,  4.28it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:20,  4.62it/s]
+
+done in 819 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
