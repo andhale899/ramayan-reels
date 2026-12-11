@@ -1,21 +1,21 @@
 # Episode 13: One Whisper from Manthara
 
 ## Instagram caption
-One whisper from this maid cost Ram fourteen years.
+One whisper from a bitter maid turned a kingdom's happiest night into its worst. Watch how.
 Ayodhya was ready for Ram's coronation. Then the old maid Manthara watched from a rooftop, ran to Queen Kaikeyi, and turned her joy into fear. By night, Kaikeyi was on the floor of the anger room.
 Manthara or Kaikeyi? Who is more to blame?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 1 to 9).
-Part 13 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #manthara #kaikeyi #lordram
+#ramayan #ramayana #hinduism #sanatandharma #mythology #manthara #kaikeyi
 
 ## YouTube Shorts title (under 70 chars)
-Manthara's Whisper That Changed Ram's Fate | Ramayana
+One Whisper Turned a Happy Night Into Fear | Ramayana
 
 ## YouTube description
-Ramayana story in 45 seconds: the coronation of Ram is announced, Ayodhya lights every lamp, and the maid Manthara poisons Queen Kaikeyi's mind. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 1 to 9).
-Part 13 of the Ramayan in order. Follow for Part 14.
+One whisper from a bitter person turned a kingdom's happiest night into fear. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 1 to 9).
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #ram
 
 ## Pinned comment idea

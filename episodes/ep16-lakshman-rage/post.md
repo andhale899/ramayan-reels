@@ -1,21 +1,21 @@
 # Episode 16: Lakshman's Rage
 
 ## Instagram caption
-Lakshman was ready to fight his own father.
+One raised hand stopped a furious warrior from attacking his own king. Here is what Ram said.
 When Ram told his mother Kausalya about the exile, she collapsed. Lakshman's eyes burned red and he gripped his bow. Ram raised one hand: it was fate and father's word, not Kaikeyi's fault. Lakshman cooled, Kausalya blessed Ram, and he went to say goodbye to Sita. But she had an answer he did not expect.
 Fury or calm?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 20 to 25).
-Part 16 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #lakshman #lordram #ramayanstory
+#ramayan #ramayana #hinduism #sanatandharma #mythology #lakshman #lordram
 
 ## YouTube Shorts title (under 70 chars)
-Lakshman Ready to Fight His Father | Ramayana Part 16
+One Raised Hand Stopped a Warrior's Rage | Ramayana
 
 ## YouTube description
-Ramayana story in under a minute: Ram tells Kausalya about the exile, Lakshman's fury, and Ram's calm answer. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 20 to 25). The final lines point ahead to Sita's answer.
-Part 16 of the Ramayan in order. Follow for Part 17.
+One raised hand stopped a furious warrior from fighting his own king. Here is what Ram said to calm him. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 20 to 25). The final lines point ahead to Sita's answer.
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #ram
 
 ## Pinned comment idea

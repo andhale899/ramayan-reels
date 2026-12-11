@@ -1,22 +1,22 @@
 # Episode 10: Shiva's Bow and the Girl in the Furrow
 
 ## Instagram caption
-It took five thousand men just to wheel this bow in.
+One test no king on Earth could pass: lift a bow that took 5,000 men to move.
 King Janaka found baby Sita in a ploughed furrow, and promised her hand to whoever could string Shiva's mighty bow. Kings could not even lift it, and they besieged Mithila for a year.
 Then Ram stepped forward...
 Would you have dared to touch that bow?
 
 Based on Valmiki Ramayana (Bala Kanda). Sita glowing as a baby is a popular-retelling touch; Valmiki says only that Janaka found her in the furrow.
-Part 10 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #sita #janaka #shivadhanush
+#ramayan #ramayana #hinduism #sanatandharma #mythology #shivadhanush #sita
 
 ## YouTube Shorts title (under 70 chars)
-Shiva's Bow: 5,000 Men to Move It | Ramayana Explained
+The Bow 5,000 Men Dragged In, and Only One Could Lift | Ramayana
 
 ## YouTube description
-Ramayana story in 60 seconds: how King Janaka found Sita in a furrow, why her hand was promised to whoever could string Shiva's bow, how the kings besieged Mithila, and the iron chest that took 5,000 men to move. Based on Valmiki Ramayana, Bala Kanda (sargas 66 and 67).
-Part 10 of the Ramayan in order. Follow for Part 11.
+One test no king on Earth could pass: lift a bow that took 5,000 men to move. Based on Valmiki Ramayana, Bala Kanda (sargas 66 and 67).
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #ram
 
 ## Pinned comment idea

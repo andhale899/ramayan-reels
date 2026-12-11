@@ -1,22 +1,22 @@
 # Episode 23: Bharat Returns
 
 ## Instagram caption
-He came home to be king, and he cursed his own mother.
+He was handed a whole kingdom for free, and he refused it. His reason will make you think.
 Dasharatha was gone and nobody told Bharat. Riders raced to far Kekaya, Bharat had terrible dreams, and he rode home to a silent city with no lamps and no Ram. Kaikeyi told him everything, and Bharat turned on her. Then he refused the crown.
 Send this to someone who would give up a throne for family.
 Throne or family?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 65 to 74).
-Part 23 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #bharat #lordram #ramayanstory
+#ramayan #ramayana #hinduism #sanatandharma #mythology #bharat #lordram
 
 ## YouTube Shorts title (under 70 chars)
-Bharat Returns to a Silent Ayodhya | Ramayana
+He Was Handed a Kingdom for Free and Said No | Ramayana
 
 ## YouTube description
-Ramayana story in under a minute: Bharat's dreams, the silent city, Kaikeyi's news and Bharat's refusal of the throne. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 65 to 74).
-Part 23 of the Ramayan in order. Follow for Part 24.
+He was handed a whole kingdom for free, and he refused it. His reason will make you think. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 65 to 74).
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #bharat
 
 ## Pinned comment idea

@@ -1,22 +1,22 @@
 # Episode 20: A Hunter King Offers Ram His Kingdom
 
 ## Instagram caption
-A hunter king offered Ram his whole kingdom.
+A king offered him his whole kingdom. He asked only for forest food and a patch of grass.
 Guha, king of the Nishadas, met Ram at the Ganga with food and honey. Ram slept on bare grass while Lakshman stayed awake all night with his bow. At dawn they crossed the river by boat, and Sumantra turned home with an empty chariot.
 Sleep or guard?
 Send this to someone who would stay awake for you.
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 50 to 52).
-Part 20 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #lordram #lakshman #ramayanstory
+#ramayan #ramayana #hinduism #sanatandharma #mythology #guha #lakshman
 
 ## YouTube Shorts title (under 70 chars)
-Guha Offers Ram His Kingdom | Ramayana Part 20
+A King Offered Everything, He Asked for Forest Food | Ramayana
 
 ## YouTube description
-Ramayana story in 45 seconds: Guha, king of the Nishadas, offers Ram his kingdom at the Ganga, Lakshman keeps watch all night, and the princes cross the river at dawn. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 50 to 52). The last lines point ahead to Sumantra's journey home.
-Part 20 of the Ramayan in order. Follow for Part 21.
+A king offered him his whole kingdom. He asked only for forest food and a patch of grass. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 50 to 52). The last lines point ahead to Sumantra's journey home.
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #ram
 
 ## Pinned comment idea

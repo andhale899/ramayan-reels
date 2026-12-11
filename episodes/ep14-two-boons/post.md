@@ -1,21 +1,21 @@
 # Episode 14: The Two Boons
 
 ## Instagram caption
-She once saved the king's life. Tonight, she named her price.
+He swore to give her anything before hearing what she wanted. That one oath broke his family.
 Dasharatha found Kaikeyi on the floor, swore a promise he did not understand, and then heard her two boons: crown Bharat, and send Ram to the forest for fourteen years. The king fell senseless. At dawn, Ram was summoned.
 Promise or son?
 
 Based on Valmiki Ramayana, Ayodhya Kanda (sargas 10 to 13).
-Part 14 of the Ramayan in order. Follow @ramayan.retold
+The Ramayan in order, one story at a time. Follow @ramayan.retold
 
-#ramayan #ramayana #kaikeyi #dasharatha #lordram
+#ramayan #ramayana #hinduism #sanatandharma #mythology #kaikeyi #dasharatha
 
 ## YouTube Shorts title (under 70 chars)
-Kaikeyi's Two Boons: Why Ram Went to the Forest | Ramayana
+Never Swear Before You Listen: A King's Costly Oath | Ramayana
 
 ## YouTube description
-Ramayana story in 45 seconds: Kaikeyi reminds Dasharatha of the war where she saved his life and asks for the two boons he promised. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 10 to 13).
-Part 14 of the Ramayan in order. Follow for Part 15.
+He swore to give her anything before hearing what she wanted, and that one oath broke his family. Based on Valmiki Ramayana, Ayodhya Kanda (sargas 10 to 13).
+The Ramayan in order, one story at a time. Subscribe for the next story.
 #shorts #ramayana #ram
 
 ## Pinned comment idea
