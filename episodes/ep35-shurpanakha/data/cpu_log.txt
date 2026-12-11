@@ -1,0 +1,113 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 4.46 s: One rejected proposal started the biggest war of the Raamaayun.
+voiced 3.33 s: Raavun was the ten-headed demon king of Lunka.
+voiced 3.5 s: His sister, Shoorpunukhaa, wandered into the forest.
+voiced 3.25 s: There she saw Raam, a handsome prince living in a hut.
+voiced 2.79 s: She changed into a lovely young woman, to charm him.
+voiced 2.16 s: Marry me, she said sweetly.
+voiced 2.7 s: Raam smiled kindly. I already have a wife, Seeta.
+voiced 2.11 s: Ask my brother Lukshmun, he is alone.
+voiced 3.37 s: Lukshmun laughed. I am only Raam's servant.
+voiced 2.82 s: Shoorpunukhaa's sweet face turned to anger.
+voiced 1.83 s: Her true demon form appeared.
+voiced 2.41 s: She lunged at Seeta, ready to harm her.
+voiced 2.19 s: Raam cried out, Lukshmun, stop her!
+voiced 2.45 s: Lukshmun drew his sword, and a blade flashed.
+voiced 2.39 s: She covered her face and fled, screaming.
+voiced 4.25 s: She ran to her brother Khuraa, a fierce demon commander.
+voiced 2.47 s: Bring me revenge, she wept.
+voiced 0.86 s: Kill them all.
+voiced 3.24 s: One insult had lit a fire that would burn all of Lunka.
+voiced 2.56 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 152 words (Whisper heard 155)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 4.46 s: One rejected proposal started the biggest war of the Raamaayun.
+voiced 3.33 s: Raavun was the ten-headed demon king of Lunka.
+voiced 3.5 s: His sister, Shoorpunukhaa, wandered into the forest.
+voiced 3.25 s: There she saw Raam, a handsome prince living in a hut.
+voiced 2.79 s: She changed into a lovely young woman, to charm him.
+voiced 2.16 s: Marry me, she said sweetly.
+voiced 2.7 s: Raam smiled kindly. I already have a wife, Seeta.
+voiced 2.11 s: Ask my brother Lukshmun, he is alone.
+voiced 3.37 s: Lukshmun laughed. I am only Raam's servant.
+voiced 2.82 s: Shoorpunukhaa's sweet face turned to anger.
+voiced 1.83 s: Her true demon form appeared.
+voiced 2.41 s: She lunged at Seeta, ready to harm her.
+voiced 2.19 s: Raam cried out, Lukshmun, stop her!
+voiced 2.45 s: Lukshmun drew his sword, and a blade flashed.
+voiced 2.39 s: She covered her face and fled, screaming.
+voiced 4.25 s: She ran to her brother Khuraa, a fierce demon commander.
+voiced 2.47 s: Bring me revenge, she wept.
+voiced 0.86 s: Kill them all.
+voiced 3.24 s: One insult had lit a fire that would burn all of Lunka.
+voiced 2.56 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 152 words (Whisper heard 155)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   2%|▏         | 21/1000 [00:04<03:33,  4.58it/s]
+Sampling:   2%|▏         | 22/1000 [00:04<03:39,  4.46it/s]
+Sampling:   2%|▏         | 23/1000 [00:05<03:37,  4.49it/s]
+Sampling:   2%|▏         | 24/1000 [00:05<03:35,  4.53it/s]
+Sampling:   2%|▎         | 25/1000 [00:05<03:36,  4.51it/s]
+Sampling:   3%|▎         | 26/1000 [00:05<03:36,  4.50it/s]
+Sampling:   3%|▎         | 27/1000 [00:05<03:41,  4.40it/s]
+Sampling:   3%|▎         | 28/1000 [00:06<03:39,  4.43it/s]
+Sampling:   3%|▎         | 29/1000 [00:06<03:37,  4.46it/s]
+Sampling:   3%|▎         | 30/1000 [00:06<03:36,  4.49it/s]
+Sampling:   3%|▎         | 31/1000 [00:06<03:34,  4.52it/s]
+Sampling:   3%|▎         | 32/1000 [00:07<03:34,  4.52it/s]
+Sampling:   3%|▎         | 33/1000 [00:07<03:33,  4.52it/s]
+Sampling:   3%|▎         | 34/1000 [00:07<03:32,  4.54it/s]
+Sampling:   4%|▎         | 35/1000 [00:07<03:32,  4.54it/s]
+Sampling:   4%|▎         | 36/1000 [00:07<03:31,  4.55it/s]
+Sampling:   4%|▎         | 37/1000 [00:08<03:32,  4.54it/s]
+Sampling:   4%|▍         | 38/1000 [00:08<03:31,  4.56it/s]
+Sampling:   4%|▍         | 39/1000 [00:08<03:30,  4.56it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:29,  4.59it/s]
+Sampling:   4%|▍         | 41/1000 [00:09<03:27,  4.61it/s]
+Sampling:   4%|▍         | 42/1000 [00:09<03:34,  4.47it/s]
+Sampling:   4%|▍         | 43/1000 [00:09<03:36,  4.43it/s]
+Sampling:   4%|▍         | 44/1000 [00:09<03:33,  4.48it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:33,  4.47it/s]
+Sampling:   5%|▍         | 46/1000 [00:10<03:32,  4.50it/s]
+Sampling:   5%|▍         | 47/1000 [00:10<03:38,  4.36it/s]
+Sampling:   5%|▍         | 48/1000 [00:10<03:35,  4.41it/s]
+Sampling:   5%|▍         | 49/1000 [00:10<03:33,  4.45it/s]
+Sampling:   5%|▌         | 50/1000 [00:11<03:32,  4.47it/s]
+Sampling:   5%|▌         | 51/1000 [00:11<03:32,  4.47it/s]
+Sampling:   5%|▌         | 52/1000 [00:11<03:38,  4.34it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:35,  4.39it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:31,  4.47it/s]
+Sampling:   6%|▌         | 55/1000 [00:12<03:29,  4.51it/s]
+Sampling:   6%|▌         | 56/1000 [00:12<03:28,  4.54it/s]
+Sampling:   6%|▌         | 57/1000 [00:12<03:27,  4.54it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:27,  4.55it/s]
+Sampling:   6%|▌         | 59/1000 [00:13<03:26,  4.56it/s]
+Sampling:   6%|▌         | 60/1000 [00:13<03:24,  4.59it/s]
+Sampling:   6%|▌         | 61/1000 [00:13<03:24,  4.60it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:24,  4.58it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:24,  4.58it/s]
+Sampling:   6%|▋         | 64/1000 [00:14<03:24,  4.57it/s]
+Sampling:   6%|▋         | 65/1000 [00:14<03:24,  4.57it/s]
+Sampling:   7%|▋         | 66/1000 [00:14<03:23,  4.58it/s]
+Sampling:   7%|▋         | 67/1000 [00:14<03:24,  4.57it/s]
+Sampling:   7%|▋         | 68/1000 [00:15<03:23,  4.58it/s]
+Sampling:   7%|▋         | 69/1000 [00:15<03:23,  4.58it/s]
+Sampling:   7%|▋         | 69/1000 [00:15<03:25,  4.52it/s]
+
+done in 779 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
