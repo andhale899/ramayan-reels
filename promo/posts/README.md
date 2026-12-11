@@ -14,3 +14,6 @@ Same look as reel cover style B: scene from `src/kit/places.js`, cast from `src/
   Then Select Crop > **4:5**, Next, Next, paste caption (ClipboardEvent), 2nd `[role=switch]` = Schedule, date via calendar (JS clicks), time via real clicks + ArrowUp/Down on the spinbuttons (Browser 2 shows Buenos Aires time: 5 PM IST = 8:30 AM). Verify at instagram.com/scheduled_content/.
 - **YouTube community posts** (channel page > Posts, Browser 1): composer has Image, Image poll, Text poll, Quiz, Video, and a Scheduled tab.
   Setting an image by JS did NOT work (DataTransfer on the file inputs, drop, paste all ignored); the Image button opens a native file picker. raw.githubusercontent.com fetch from youtube.com works (status 200).
+- **YouTube (works, 2026-12-11)**: Pankaj chose text posts + native Quiz posts (no images) for YT. Flow on the channel Posts tab: click the composer, type with real keystrokes
+  (JS insertText is ignored), Action menu (arrow next to Post) > "Schedule post", date dropdown + day cell and time list item ("8:30 AM", local GMT-3 = 5 PM IST) accept JS clicks, then the "Schedule" button.
+  Quiz: Quiz button, question, answers (Answer 1 is marked correct by default; click another answer's check circle to change), optional explanation. Verify in the Scheduled tab.
