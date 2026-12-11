@@ -1,0 +1,115 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 2.64 s: This golden deer was not a deer at all.
+voiced 2.5 s: Raam and Seeta lived in a hut in the forest.
+voiced 2.88 s: One morning, something shimmered between the trees.
+voiced 4.52 s: A deer of pure gold, with silver spots and horns of jewels.
+voiced 2.69 s: Seeta had never seen anything so beautiful.
+voiced 2.31 s: Husband, she said, please catch it for me.
+voiced 1.9 s: Lukshmun, Raam's younger brother, frowned.
+voiced 2.41 s: No deer is gold, he warned.
+voiced 2.73 s: This is Maareecha, the demon, playing a trick.
+voiced 2.27 s: But Seeta only wanted the deer.
+voiced 3.5 s: Raam smiled. If it is a demon, I will end it.
+voiced 2.16 s: If it is a real deer, we will keep it.
+voiced 3.28 s: Lukshmun, guard Seeta with your life, said Raam.
+voiced 1.97 s: He took his bow and followed.
+voiced 1.34 s: The deer leapt away.
+voiced 1.32 s: It flashed through the leaves.
+voiced 1.85 s: It stopped, then ran.
+voiced 1.68 s: It was luring him away.
+voiced 4.51 s: Raam chased it deep into the forest, and the deer began to run away from the hut.
+voiced 2.7 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 2.64 s: This golden deer was not a deer at all.
+voiced 2.5 s: Raam and Seeta lived in a hut in the forest.
+voiced 2.88 s: One morning, something shimmered between the trees.
+voiced 4.52 s: A deer of pure gold, with silver spots and horns of jewels.
+voiced 2.69 s: Seeta had never seen anything so beautiful.
+voiced 2.31 s: Husband, she said, please catch it for me.
+voiced 1.9 s: Lukshmun, Raam's younger brother, frowned.
+voiced 2.41 s: No deer is gold, he warned.
+voiced 2.73 s: This is Maareecha, the demon, playing a trick.
+voiced 2.27 s: But Seeta only wanted the deer.
+voiced 3.5 s: Raam smiled. If it is a demon, I will end it.
+voiced 2.16 s: If it is a real deer, we will keep it.
+voiced 3.28 s: Lukshmun, guard Seeta with your life, said Raam.
+voiced 1.97 s: He took his bow and followed.
+voiced 1.34 s: The deer leapt away.
+voiced 1.32 s: It flashed through the leaves.
+voiced 1.85 s: It stopped, then ran.
+voiced 1.68 s: It was luring him away.
+voiced 4.51 s: Raam chased it deep into the forest, and the deer began to run away from the hut.
+voiced 2.7 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 156 words (Whisper heard 156)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ █         | 106/1000 [00:09<01:23, 10.74it/s]
+Sampling:  11%|█         | 108/1000 [00:09<01:22, 10.75it/s]
+Sampling:  11%|█         | 110/1000 [00:09<01:22, 10.75it/s]
+Sampling:  11%|█         | 112/1000 [00:10<01:22, 10.75it/s]
+Sampling:  11%|█▏        | 114/1000 [00:10<01:22, 10.73it/s]
+Sampling:  12%|█▏        | 116/1000 [00:10<01:22, 10.71it/s]
+Sampling:  12%|█▏        | 118/1000 [00:10<01:22, 10.63it/s]
+Sampling:  12%|█▏        | 119/1000 [00:10<01:20, 11.00it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 2/1000 [00:00<01:26, 11.56it/s]
+Sampling:   0%|          | 4/1000 [00:00<01:27, 11.39it/s]
+Sampling:   1%|          | 6/1000 [00:00<01:26, 11.46it/s]
+Sampling:   1%|          | 8/1000 [00:00<01:26, 11.44it/s]
+Sampling:   1%|          | 10/1000 [00:00<01:29, 11.12it/s]
+Sampling:   1%|          | 12/1000 [00:01<01:30, 10.91it/s]
+Sampling:   1%|▏         | 14/1000 [00:01<01:29, 11.01it/s]
+Sampling:   2%|▏         | 16/1000 [00:01<01:28, 11.06it/s]
+Sampling:   2%|▏         | 18/1000 [00:01<01:27, 11.20it/s]
+Sampling:   2%|▏         | 20/1000 [00:01<01:26, 11.32it/s]
+Sampling:   2%|▏         | 22/1000 [00:01<01:25, 11.40it/s]
+Sampling:   2%|▏         | 24/1000 [00:02<01:25, 11.42it/s]
+Sampling:   3%|▎         | 26/1000 [00:02<01:25, 11.42it/s]
+Sampling:   3%|▎         | 28/1000 [00:02<01:25, 11.32it/s]
+Sampling:   3%|▎         | 30/1000 [00:02<01:25, 11.39it/s]
+Sampling:   3%|▎         | 32/1000 [00:02<01:24, 11.42it/s]
+Sampling:   3%|▎         | 34/1000 [00:03<01:24, 11.43it/s]
+Sampling:   4%|▎         | 36/1000 [00:03<01:24, 11.43it/s]
+Sampling:   4%|▍         | 38/1000 [00:03<01:24, 11.45it/s]
+Sampling:   4%|▍         | 40/1000 [00:03<01:24, 11.34it/s]
+Sampling:   4%|▍         | 42/1000 [00:03<01:24, 11.36it/s]
+Sampling:   4%|▍         | 44/1000 [00:03<01:24, 11.36it/s]
+Sampling:   5%|▍         | 46/1000 [00:04<01:23, 11.37it/s]
+Sampling:   5%|▍         | 48/1000 [00:04<01:23, 11.39it/s]
+Sampling:   5%|▌         | 50/1000 [00:04<01:23, 11.41it/s]
+Sampling:   5%|▌         | 52/1000 [00:04<01:23, 11.29it/s]
+Sampling:   5%|▌         | 54/1000 [00:04<01:23, 11.32it/s]
+Sampling:   6%|▌         | 56/1000 [00:04<01:23, 11.33it/s]
+Sampling:   6%|▌         | 58/1000 [00:05<01:23, 11.33it/s]
+Sampling:   6%|▌         | 60/1000 [00:05<01:22, 11.33it/s]
+Sampling:   6%|▌         | 62/1000 [00:05<01:22, 11.32it/s]
+Sampling:   6%|▋         | 64/1000 [00:05<01:23, 11.20it/s]
+Sampling:   7%|▋         | 66/1000 [00:05<01:23, 11.22it/s]
+Sampling:   7%|▋         | 68/1000 [00:06<01:23, 11.22it/s]
+Sampling:   7%|▋         | 70/1000 [00:06<01:22, 11.23it/s]
+Sampling:   7%|▋         | 72/1000 [00:06<01:22, 11.23it/s]
+Sampling:   7%|▋         | 74/1000 [00:06<01:22, 11.23it/s]
+Sampling:   8%|▊         | 76/1000 [00:06<01:22, 11.13it/s]
+Sampling:   8%|▊         | 78/1000 [00:06<01:22, 11.16it/s]
+Sampling:   8%|▊         | 79/1000 [00:06<01:21, 11.29it/s]
+
+done in 448 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
