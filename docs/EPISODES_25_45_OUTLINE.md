@@ -41,3 +41,8 @@ Slots: EP25 = 2026-12-16 01:30Z (7 AM IST), then 07:30Z (1 PM IST), 14:30Z (8 PM
 ## Kit
 Have: RAM, LAKSHMAN, SITA, RAVAN (ten heads), SAGE (Ravan disguised), BHARAT, KAUSALYA, KAIKEYI, VASHISHTHA, deer, demonShadow, jatayu, chariotBack/Front (Pushpak), bow, arrow, bowl, staff;
 places panchavati (day/dusk/dark), forest, sky, lanka, redSky, hermitage. New (local in shots.js, spread an existing config): ANASUYA/ATRI, VIRADHA, SHARABHANGA, INDRA, AGASTYA, ILVALA/VATAPI, SHURPANAKHA, KHARA, DUSHANA, AKAMPANA, MARICHA (hermit), rakshasa army (small silhouettes).
+
+## Status (2026-12-11 02:00 UTC)
+All 21 written, voiced (cpu-voice), rendered (61-75 s), covers B (pill "SECRETS OF THE RAMAYAN", no number). IG: all 21 scheduled via Chrome JS.
+YT: autopost uploads them (EP25-36 done at this time, EP37-45 follow on the next cron runs). Upload copies: project files reels/upload-ep25-45/.
+Next batch starts at EP46: Ram finds the empty hut, Jatayu dying (Aranya 60-68).
