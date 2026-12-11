@@ -8,5 +8,5 @@ import { setCtx, FACES } from '../../src/core/lib.js';
 import { draw, POSTS } from './posts.js';
 const cv = document.getElementById('cv'); setCtx(cv.getContext('2d'));
 await document.fonts.load('900 100px Inter');
-window.POST = { posts: Object.fromEntries(Object.entries(POSTS).map(([k, v]) => [k, v.length])), render(id, i) { FACES.length = 0; draw(id, i); return cv.toDataURL('image/png'); }, ready: true };
+window.POST = { posts: Object.fromEntries(Object.entries(POSTS).map(([k, v]) => [k, v.slides.length])), render(id, i) { FACES.length = 0; draw(id, i); return cv.toDataURL('image/png'); }, ready: true };
 </script></body></html>
