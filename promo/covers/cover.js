@@ -70,7 +70,7 @@ function cinematic(e) {
   who(e.hero, 720, 820, 1.75, { flip: true, look: 0.3 });
   FX.sparkles(500, 470, 260, 0.3, 18, e.accent, 0.9);
   shade(1050, H, 'rgba(10,6,20,0)', 'rgba(10,6,20,0.95)');
-  FX.pill('EPISODE ' + e.n, 540, 1270, 46, RED, '#FFFFFF');
+  FX.pill(e.n >= 25 ? 'SECRETS OF THE RAMAYAN' : 'EPISODE ' + e.n, 540, 1270, 46, RED, '#FFFFFF');  // EP25+: standalone, no number (PR 58)
   e.words.forEach((w, i) => txt(w, 540, 1420 + i * 135, 140, i === e.hi ? e.accent : CREAM, { stroke: 0.12, glow: i === e.hi ? e.accent : null }));
   brand(540, 340, 0.9);
 }
