@@ -9,11 +9,11 @@ import { logo } from '../../src/kit/brand.js';
 const W = 1080, H = 1920, INK = '#140E1A', CREAM = '#FFF4DC', RED = '#D62839', YEL = '#FFD23F';
 const HEAD = 432;   // local y of a person's head centre above the feet (kid 0.2)
 
-function who(h, x, headY, s, extra = {}) {   // draw cast member h with its head centre at (x, headY)
+export function who(h, x, headY, s, extra = {}) {   // draw cast member h with its head centre at (x, headY)
   const o = { ...h.o, ...extra }; if (typeof o.armR === 'string') o.armR = K.ARM[o.armR];
   K.hero(K[h.c], { t: 0, armR: K.ARM.down, ...o, x, y: headY + HEAD * s, s });
 }
-function txt(str, x, y, size, fill, o = {}) {   // heavy outlined comic text, shrinks to fit maxW
+export function txt(str, x, y, size, fill, o = {}) {   // heavy outlined comic text, shrinks to fit maxW
   ctx.save(); ctx.font = `900 ${size}px Inter`; ctx.letterSpacing = (o.ls || 0) + 'px';
   const mw = o.maxW || 980, w = ctx.measureText(str).width; if (w > mw) { size *= mw / w; ctx.font = `900 ${size}px Inter`; }
   ctx.translate(x, y); ctx.rotate(o.rot || 0); ctx.textAlign = o.align || 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
@@ -22,7 +22,7 @@ function txt(str, x, y, size, fill, o = {}) {   // heavy outlined comic text, sh
   if (o.glow) { ctx.shadowColor = o.glow; ctx.shadowBlur = size * 0.4; }
   ctx.fillStyle = fill; ctx.fillText(str, 0, 0); ctx.restore(); ctx.letterSpacing = '0px';
 }
-function brand(x, y, s = 1, dark = true) {   // logo + RAMAYAN RETOLD pill
+export function brand(x, y, s = 1, dark = true) {   // logo + RAMAYAN RETOLD pill
   ctx.save(); ctx.font = `900 ${34 * s}px Inter`; ctx.letterSpacing = `${2 * s}px`;
   const w = ctx.measureText('RAMAYAN RETOLD').width + 110 * s;
   ctx.fillStyle = dark ? 'rgba(20,14,26,0.72)' : 'rgba(255,244,220,0.9)'; ctx.beginPath(); ctx.roundRect(x - w / 2, y - 36 * s, w, 72 * s, 36 * s); ctx.fill();
@@ -37,17 +37,17 @@ function epBadge(x, y, n, r = 92, bg = RED) {   // round "EP 4" sticker
   ctx.font = `900 ${r * 0.36}px Inter`; ctx.fillText('EP', 0, -r * 0.36); ctx.font = `900 ${r * 0.85}px Inter`; ctx.fillText(String(n), 0, r * 0.22);
   ctx.restore();
 }
-function rays(cx, cy, n, c1, c2, rot = 0) {   // comic sunburst
+export function rays(cx, cy, n, c1, c2, rot = 0) {   // comic sunburst
   ctx.save(); ctx.fillStyle = c1; ctx.fillRect(0, 0, W, H); ctx.fillStyle = c2;
   for (let i = 0; i < n; i++) { const a = rot + i / n * TAU, b = a + TAU / n / 2; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(a) * 3000, cy + Math.sin(a) * 3000); ctx.lineTo(cx + Math.cos(b) * 3000, cy + Math.sin(b) * 3000); ctx.closePath(); ctx.fill(); }
   ctx.restore();
 }
-function halftone(col, a, y0 = 0, y1 = H) {   // comic dot screen
+export function halftone(col, a, y0 = 0, y1 = H) {   // comic dot screen
   ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = col;
   for (let y = y0; y < y1; y += 26) for (let x = (y / 26) % 2 ? 13 : 0; x < W; x += 26) { const r = 3 + 5 * ((y - y0) / (y1 - y0)); ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.fill(); }
   ctx.restore();
 }
-function shade(y0, y1, c0, c1) { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, c0); g.addColorStop(1, c1); ctx.fillStyle = g; ctx.fillRect(0, y0, W, y1 - y0); }
+export function shade(y0, y1, c0, c1) { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, c0); g.addColorStop(1, c1); ctx.fillStyle = g; ctx.fillRect(0, y0, W, y1 - y0); }
 
 // A · COMIC BURST: red/saffron sunburst, giant face close-up, tilted yellow title, EP sticker.
 function comic(e) {
