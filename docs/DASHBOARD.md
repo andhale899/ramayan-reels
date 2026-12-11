@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 08:43 PM IST (12:13 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 11 Dec 2026, 09:18 PM IST (12:48 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -9,12 +9,6 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
-- EP37: YouTube not uploaded yet (slot Sun 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP38: YouTube not uploaded yet (slot Sun 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP39: YouTube not uploaded yet (slot Sun 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP40: YouTube not uploaded yet (slot Mon 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP41: YouTube not uploaded yet (slot Mon 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP42: YouTube not uploaded yet (slot Mon 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
 - EP43: YouTube not uploaded yet (slot Tue 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
 - EP44: YouTube not uploaded yet (slot Tue 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
 - EP45: YouTube not uploaded yet (slot Tue 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
@@ -59,12 +53,12 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/kb_w80cP9WI) · IG scheduled | [EP34-jatayu-panchavati.mp4](../videos/EP34-jatayu-panchavati.mp4) | - |
 | 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/2j__JHPeZZ4) · IG scheduled | [EP35-shurpanakha.mp4](../videos/EP35-shurpanakha.mp4) | - |
 | 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sat 19 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/1kj_xKt0Mjg) · IG scheduled | [EP36-fourteen-demons.mp4](../videos/EP36-fourteen-demons.mp4) | - |
-| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | YT pending · IG scheduled | [EP37-one-vs-14000.mp4](../videos/EP37-one-vs-14000.mp4) | - |
-| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | YT pending · IG scheduled | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
-| 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | YT pending · IG scheduled | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
-| 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Mon 21 Dec 07:00 AM IST<br>Sun 10:30 PM BA | YT pending · IG scheduled | [EP40-sister-shames.mp4](../videos/EP40-sister-shames.mp4) | - |
-| 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 21 Dec 01:00 PM IST<br>Mon 04:30 AM BA | YT pending · IG scheduled | [EP41-maricha-warns.mp4](../videos/EP41-maricha-warns.mp4) | - |
-| 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Mon 21 Dec 08:00 PM IST<br>Mon 11:30 AM BA | YT pending · IG scheduled | [EP42-golden-deer.mp4](../videos/EP42-golden-deer.mp4) | - |
+| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/B-nR6nyBsNA) · IG scheduled | [EP37-one-vs-14000.mp4](../videos/EP37-one-vs-14000.mp4) | - |
+| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/fgQwAa8dwvo) · IG scheduled | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
+| 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/kwz19TSfEso) · IG scheduled | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
+| 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Mon 21 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/6ysSGhoAFPw) · IG scheduled | [EP40-sister-shames.mp4](../videos/EP40-sister-shames.mp4) | - |
+| 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 21 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/uaIKftrXc24) · IG scheduled | [EP41-maricha-warns.mp4](../videos/EP41-maricha-warns.mp4) | - |
+| 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Mon 21 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/TAATPueoyDA) · IG scheduled | [EP42-golden-deer.mp4](../videos/EP42-golden-deer.mp4) | - |
 | 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 22 Dec 07:00 AM IST<br>Mon 10:30 PM BA | YT pending · IG scheduled | [EP43-voice-in-forest.mp4](../videos/EP43-voice-in-forest.mp4) | - |
 | 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | YT pending · IG scheduled | [EP44-false-sage.mp4](../videos/EP44-false-sage.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | YT pending · IG scheduled | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
@@ -968,7 +962,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP37 · One Man vs Fourteen Thousand</b> (scheduled, music: santoor)</summary>
 
-
+![](https://i.ytimg.com/vi/B-nR6nyBsNA/mqdefault.jpg)<br>
 **Hook:** One man stood against fourteen thousand. The gods came down to watch.
 
 > One man stood against fourteen thousand. The gods came down to watch.
@@ -994,7 +988,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP38 · He Beat an Army Before Lunch</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/fgQwAa8dwvo/mqdefault.jpg)<br>
 **Hook:** One prince destroyed an army of fourteen thousand before lunch.
 
 > One prince destroyed an army of fourteen thousand before lunch.
@@ -1021,7 +1015,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP39 · The Spy's Dangerous Advice</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/kwz19TSfEso/mqdefault.jpg)<br>
 **Hook:** One spy told the demon king how to beat Ram without a fight.
 
 > One spy told the demon king how to beat Ram without a fight.
@@ -1046,7 +1040,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP40 · A Sister Shames the King</b> (scheduled, music: piano)</summary>
 
-
+![](https://i.ytimg.com/vi/6ysSGhoAFPw/mqdefault.jpg)<br>
 **Hook:** A wounded sister turned the most powerful king into a thief.
 
 > A wounded sister turned the most powerful king into a thief.
@@ -1073,7 +1067,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP41 · The Demon Who Became a Monk</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/uaIKftrXc24/mqdefault.jpg)<br>
 **Hook:** This demon was so scared of Ram, he became a monk.
 
 > This demon was so scared of Ram, he became a monk.
@@ -1100,7 +1094,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP42 · The Golden Deer</b> (scheduled, music: santoor)</summary>
 
-
+![](https://i.ytimg.com/vi/TAATPueoyDA/mqdefault.jpg)<br>
 **Hook:** This golden deer was not a deer at all.
 
 > This golden deer was not a deer at all.
