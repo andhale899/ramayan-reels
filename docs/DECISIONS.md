@@ -19,3 +19,4 @@
 
 - 2026-12-09: Episode thumbnails = style B "Cinematic" on every post (A "Comic burst" kept as backup) (promo/covers, tools/covers.mjs). Every new episode gets one.
 - 2026-12-10: Pankaj chose STANDALONE reels: no "Part N" in voice/screen/title, each reel understandable alone, secret/power hook; story order kept. From EP25 (EP13-24 already scheduled). Rule in docs/EPISODE_WRITER_BRIEF.md. Why: only EP4 (standalone secret hook) broke out; EP7-9 secret hooks inside Part framing stalled at ~120-156 IG views.
+- 2026-12-11: Pankaj: focus on YouTube (it pays), leave Instagram aside for now. **Test every change on a small sample first (2-3 sample reels), never bulk re-render or swap scheduled posts unless he asks**, to save tokens and resources. Opening v2 + ending v2 tried as 3 sample reels only (EP32, EP37, EP42 copies in episodes/test-*); scheduled posts untouched. Waiting on his review.

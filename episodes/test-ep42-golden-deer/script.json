@@ -1,0 +1,167 @@
+{
+  "title": "The Golden Deer",
+  "episode": 42,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Lakshman's": "Lukshmun's",
+    "Ramayan": "Raamaayun",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunka",
+    "Shurpanakha": "Shoorpunakha",
+    "Shurpanakha's": "Shoorpunakha's",
+    "Maricha": "Maareecha",
+    "Maricha's": "Maareecha's",
+    "Pushpak": "Pushpuk",
+    "Vishwamitra": "Vishvaamitra",
+    "Vishwamitra's": "Vishvaamitra's",
+    "Panchavati": "Punchavatee",
+    "Dandaka": "Dundaka"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 42-43 (golden deer; Sita's wish; Lakshman's warning; Ram goes, asking Lakshman to guard Sita)"
+  ],
+  "lines": [
+    {
+      "text": "This golden deer was not a deer at all.",
+      "caps": "THIS DEER WAS *NOT A DEER"
+    },
+    {
+      "text": "Ram and Sita lived in a hut in the forest.",
+      "caps": "RAM AND *SITA IN THE *FOREST"
+    },
+    {
+      "text": "One morning, something shimmered between the trees.",
+      "caps": "SOMETHING *SHIMMERED"
+    },
+    {
+      "text": "A deer of pure gold, with silver spots and horns of jewels.",
+      "caps": "GOLD, *SILVER SPOTS, *JEWELLED HORNS"
+    },
+    {
+      "text": "Sita had never seen anything so beautiful.",
+      "caps": "THE MOST *BEAUTIFUL CREATURE"
+    },
+    {
+      "text": "Husband, she said, please catch it for me.",
+      "caps": "*CATCH IT FOR ME"
+    },
+    {
+      "text": "Lakshman, Ram's younger brother, frowned.",
+      "caps": "LAKSHMAN *FROWNED"
+    },
+    {
+      "text": "No deer is gold, he warned.",
+      "caps": "NO DEER IS *GOLD"
+    },
+    {
+      "text": "This is Maricha, the demon, playing a trick.",
+      "caps": "IT IS *MARICHA"
+    },
+    {
+      "text": "But Sita only wanted the deer.",
+      "caps": "SITA *LONGED FOR IT"
+    },
+    {
+      "text": "Ram smiled. If it is a demon, I will end it.",
+      "caps": "IF IT IS A DEMON, I WILL *END IT"
+    },
+    {
+      "text": "If it is a real deer, we will keep it.",
+      "caps": "IF REAL, WE *KEEP IT"
+    },
+    {
+      "text": "Lakshman, guard Sita with your life, said Ram.",
+      "caps": "*GUARD SITA"
+    },
+    {
+      "text": "He took his bow and followed.",
+      "caps": "RAM *WALKED IN"
+    },
+    {
+      "text": "The deer leapt away.",
+      "caps": "THE DEER *LEAPT"
+    },
+    {
+      "text": "It flashed through the leaves.",
+      "caps": "LIKE A *SPARK"
+    },
+    {
+      "text": "It stopped, then ran.",
+      "caps": "IT *STOPPED, THEN *RAN"
+    },
+    {
+      "text": "It was luring him away.",
+      "caps": "*LURING HIM AWAY"
+    },
+    {
+      "text": "Ram chased it deep into the forest, and the deer began to run away from the hut.",
+      "caps": "DEEPER, AND *FARTHER FROM THE HUT"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 4242,
+    "tempo": 0.9
+  },
+  "music_style": "santoor",
+  "approved": true,
+  "opening": {
+    "next": "NEXT: A DYING DEMON'S | *LAST TRICK"
+  },
+  "test": "Opening v2 + ending v2 sample (2026-12-11), not scheduled"
+}
