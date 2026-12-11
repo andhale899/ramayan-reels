@@ -1,3 +1,4 @@
+# MOVED (2026-12-11): dispatch this workflow in andhale899/studio-runner instead (free minutes). Kept here as reference.
 name: cpu-voice
 # Fallback when Kaggle's GPU queue is stuck: Chatterbox voice + Whisper timing on a GitHub CPU runner (slow but free).
 # Music is copied from a donor episode (same devotional mood tracks). One job per episode, all in parallel.

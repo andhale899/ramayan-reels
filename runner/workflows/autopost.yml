@@ -1,0 +1,41 @@
+name: autopost
+on:
+  schedule: [{ cron: '*/15 * * * *' }]
+  workflow_dispatch:
+    inputs:
+      test: { description: 'test-yt or test-ig or empty', default: '' }
+      file: { description: 'file in videos/ for the test', default: 'test.mp4' }
+permissions: { contents: read }
+concurrency: autopost
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: '${{ secrets.PRIVATE_REPO }}', token: '${{ secrets.PRIVATE_REPO_TOKEN }}', ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Run
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          T: ${{ inputs.test }}
+          F: ${{ inputs.file }}
+        # Full output goes to schedule/autopost-last.log in the private repo; the public log shows only counts.
+        run: |
+          set +e
+          if [ -n "$T" ]; then node tools/autopost/run.mjs "$T" "videos/$F" > ../ap.log 2>&1; else node tools/autopost/run.mjs > ../ap.log 2>&1; fi
+          rc=$?
+          echo "exit=$rc lines=$(wc -l < ../ap.log) ok=$(grep -cE 'scheduled|published|thumbnail set' ../ap.log) errors=$(grep -ciE 'error|fail|WRONG' ../ap.log)"
+          cp ../ap.log schedule/autopost-last.log
+          exit $rc
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name autopost; git config user.email autopost@users.noreply.github.com
+          git add schedule/autopost.json schedule/autopost-last.log
+          git diff --cached --quiet -- schedule/autopost.json && { echo "no state change"; exit 0; }
+          git commit -qm "autopost: update state" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*5)); done
