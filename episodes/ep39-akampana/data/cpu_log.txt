@@ -1,0 +1,110 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 4.19 s: One spy told the demon king how to beat Raam without a fight.
+voiced 3.26 s: Ukumpunaa, a demon, had escaped Raam's arrows.
+voiced 3.41 s: He flew to Lunkaa, the golden island of King Raavun.
+voiced 2.93 s: Raavun, the king, had ten heads.
+voiced 2.49 s: Ukumpunaa fell at his feet, shaking.
+voiced 3.82 s: Kharaa is dead, he said. Fourteen thousand are gone.
+voiced 2.96 s: Raavun's ten faces turned dark with rage.
+voiced 3.58 s: He wanted to march out and crush Raam at once.
+voiced 4.03 s: But Ukumpunaa warned him. Raam cannot be beaten in battle.
+voiced 2.38 s: Then, he whispered, there is another way.
+voiced 3.22 s: Raam's wife Seeta is the most beautiful woman alive.
+voiced 2.75 s: Steal her, and Raam will lose his will to live.
+voiced 2.99 s: Raavun smiled slowly.
+voiced 3.12 s: He flew to Maareecha, a demon turned hermit.
+voiced 2.66 s: Maareecha begged him to stay away from Raam.
+voiced 3.15 s: Raavun went home, but he never forgot the plan.
+voiced 3.64 s: Then his sister arrived at court, and she was not alone in her rage.
+voiced 2.73 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 154 words (Whisper heard 157)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 4.19 s: One spy told the demon king how to beat Raam without a fight.
+voiced 3.26 s: Ukumpunaa, a demon, had escaped Raam's arrows.
+voiced 3.41 s: He flew to Lunkaa, the golden island of King Raavun.
+voiced 2.93 s: Raavun, the king, had ten heads.
+voiced 2.49 s: Ukumpunaa fell at his feet, shaking.
+voiced 3.82 s: Kharaa is dead, he said. Fourteen thousand are gone.
+voiced 2.96 s: Raavun's ten faces turned dark with rage.
+voiced 3.58 s: He wanted to march out and crush Raam at once.
+voiced 4.03 s: But Ukumpunaa warned him. Raam cannot be beaten in battle.
+voiced 2.38 s: Then, he whispered, there is another way.
+voiced 3.22 s: Raam's wife Seeta is the most beautiful woman alive.
+voiced 2.75 s: Steal her, and Raam will lose his will to live.
+voiced 2.99 s: Raavun smiled slowly.
+voiced 3.12 s: He flew to Maareecha, a demon turned hermit.
+voiced 2.66 s: Maareecha begged him to stay away from Raam.
+voiced 3.15 s: Raavun went home, but he never forgot the plan.
+voiced 3.64 s: Then his sister arrived at court, and she was not alone in her rage.
+voiced 2.73 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 154 words (Whisper heard 157)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ /s]
+Sampling:   0%|          | 2/1000 [00:00<01:37, 10.27it/s]
+Sampling:   0%|          | 4/1000 [00:00<01:38, 10.16it/s]
+Sampling:   1%|          | 6/1000 [00:00<01:38, 10.08it/s]
+Sampling:   1%|          | 8/1000 [00:00<01:37, 10.22it/s]
+Sampling:   1%|          | 10/1000 [00:00<01:36, 10.24it/s]
+Sampling:   1%|          | 12/1000 [00:01<01:36, 10.19it/s]
+Sampling:   1%|▏         | 14/1000 [00:01<01:37, 10.12it/s]
+Sampling:   2%|▏         | 16/1000 [00:01<01:37, 10.11it/s]
+Sampling:   2%|▏         | 18/1000 [00:01<01:37, 10.09it/s]
+Sampling:   2%|▏         | 20/1000 [00:01<01:37, 10.10it/s]
+Sampling:   2%|▏         | 22/1000 [00:02<01:36, 10.15it/s]
+Sampling:   2%|▏         | 24/1000 [00:02<01:36, 10.14it/s]
+Sampling:   3%|▎         | 26/1000 [00:02<01:37, 10.02it/s]
+Sampling:   3%|▎         | 28/1000 [00:02<01:37,  9.95it/s]
+Sampling:   3%|▎         | 30/1000 [00:02<01:36, 10.03it/s]
+Sampling:   3%|▎         | 32/1000 [00:03<01:36, 10.05it/s]
+Sampling:   3%|▎         | 34/1000 [00:03<01:36, 10.04it/s]
+Sampling:   4%|▎         | 36/1000 [00:03<01:36, 10.02it/s]
+Sampling:   4%|▍         | 38/1000 [00:03<01:37,  9.91it/s]
+Sampling:   4%|▍         | 40/1000 [00:03<01:36,  9.95it/s]
+Sampling:   4%|▍         | 42/1000 [00:04<01:35, 10.00it/s]
+Sampling:   4%|▍         | 44/1000 [00:04<01:36,  9.95it/s]
+Sampling:   5%|▍         | 46/1000 [00:04<01:36,  9.94it/s]
+Sampling:   5%|▍         | 47/1000 [00:04<01:36,  9.86it/s]
+Sampling:   5%|▍         | 48/1000 [00:04<01:37,  9.76it/s]
+Sampling:   5%|▍         | 49/1000 [00:04<01:38,  9.68it/s]
+Sampling:   5%|▌         | 50/1000 [00:04<01:37,  9.70it/s]
+Sampling:   5%|▌         | 51/1000 [00:05<01:37,  9.69it/s]
+Sampling:   5%|▌         | 52/1000 [00:05<01:38,  9.67it/s]
+Sampling:   5%|▌         | 53/1000 [00:05<01:38,  9.65it/s]
+Sampling:   5%|▌         | 54/1000 [00:05<01:38,  9.62it/s]
+Sampling:   6%|▌         | 55/1000 [00:05<01:38,  9.59it/s]
+Sampling:   6%|▌         | 56/1000 [00:05<01:38,  9.56it/s]
+Sampling:   6%|▌         | 57/1000 [00:05<01:38,  9.55it/s]
+Sampling:   6%|▌         | 58/1000 [00:05<01:39,  9.49it/s]
+Sampling:   6%|▌         | 59/1000 [00:05<01:38,  9.52it/s]
+Sampling:   6%|▌         | 60/1000 [00:06<01:38,  9.58it/s]
+Sampling:   6%|▌         | 61/1000 [00:06<01:37,  9.61it/s]
+Sampling:   6%|▌         | 62/1000 [00:06<01:36,  9.71it/s]
+Sampling:   6%|▋         | 63/1000 [00:06<01:36,  9.76it/s]
+Sampling:   6%|▋         | 64/1000 [00:06<01:35,  9.78it/s]
+Sampling:   6%|▋         | 65/1000 [00:06<01:35,  9.81it/s]
+Sampling:   7%|▋         | 66/1000 [00:06<01:34,  9.84it/s]
+Sampling:   7%|▋         | 67/1000 [00:06<01:35,  9.81it/s]
+Sampling:   7%|▋         | 68/1000 [00:06<01:35,  9.80it/s]
+Sampling:   7%|▋         | 69/1000 [00:06<01:35,  9.74it/s]
+Sampling:   7%|▋         | 70/1000 [00:07<01:35,  9.78it/s]
+Sampling:   7%|▋         | 71/1000 [00:07<01:34,  9.81it/s]
+Sampling:   7%|▋         | 72/1000 [00:07<01:34,  9.80it/s]
+Sampling:   7%|▋         | 72/1000 [00:07<01:33,  9.91it/s]
+
+done in 548 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
