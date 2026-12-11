@@ -1,0 +1,162 @@
+{
+  "title": "The Sage Who Ate a Demon",
+  "episode": 32,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Vishnu": "Vishnu",
+    "Brahma": "Brumha",
+    "Indra": "Indrra",
+    "Agastya": "Ugustya",
+    "Agastya's": "Ugustya's",
+    "Ilvala": "Ilvaalaa",
+    "Vatapi": "Vaataapi",
+    "Panchavati": "Punchavatee",
+    "Godavari": "Godaavuree",
+    "Ilvala's": "Ilvaalaa's",
+    "Vindhya": "Vindhya"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 11 (Ilvala and Vatapi; Agastya digests Vatapi). Popular-retelling softening: Ilvala's end is shown as ash, no gore."
+  ],
+  "lines": [
+    {
+      "text": "One sage ate a demon, and the demon never came back out.",
+      "caps": "ONE SAGE *ATE A DEMON | HE NEVER CAME *BACK"
+    },
+    {
+      "text": "Long ago, two demon brothers lived in the forest, Ilvala and Vatapi.",
+      "caps": "TWO *DEMON BROTHERS | *ILVALA AND *VATAPI"
+    },
+    {
+      "text": "They hated holy men.",
+      "caps": "THEY HATED *HOLY MEN"
+    },
+    {
+      "text": "Ilvala invited a sage to a grand feast.",
+      "caps": "A GRAND *FEAST"
+    },
+    {
+      "text": "The main dish was his own brother, Vatapi, who could change shape.",
+      "caps": "THE DISH WAS *VATAPI | WHO COULD *CHANGE SHAPE"
+    },
+    {
+      "text": "The sage ate. Then Ilvala shouted, Vatapi, come out!",
+      "caps": "*VATAPI | COME *OUT!"
+    },
+    {
+      "text": "Vatapi always came roaring back, and no sage survived.",
+      "caps": "HE ALWAYS CAME *BACK | NO SAGE *SURVIVED"
+    },
+    {
+      "text": "So many sages were lost this way.",
+      "caps": "*MANY SAGES | WERE LOST"
+    },
+    {
+      "text": "Then the great sage Agastya was invited.",
+      "caps": "THE GREAT SAGE | *AGASTYA"
+    },
+    {
+      "text": "Agastya sat down calmly, and ate every bite.",
+      "caps": "HE ATE *EVERY BITE"
+    },
+    {
+      "text": "Ilvala shouted, Vatapi, come out!",
+      "caps": "*VATAPI | COME *OUT!"
+    },
+    {
+      "text": "Nothing came. Only a rumble.",
+      "caps": "*NOTHING CAME | ONLY A *RUMBLE"
+    },
+    {
+      "text": "Agastya patted his belly. He is digested.",
+      "caps": "HE IS *DIGESTED"
+    },
+    {
+      "text": "Ilvala charged in rage, but the sage's glance turned him to ash.",
+      "caps": "ILVALA *CHARGED | THE SAGE'S *GLANCE"
+    },
+    {
+      "text": "The forest was safe again.",
+      "caps": "THE FOREST WAS *SAFE"
+    },
+    {
+      "text": "Years later, Ram, a prince in forest clothes, came to his hermitage.",
+      "caps": "RAM, A *PRINCE | CAME TO HIS *HERMITAGE"
+    },
+    {
+      "text": "Agastya looked at Ram, and smiled.",
+      "caps": "AGASTYA *SMILED"
+    },
+    {
+      "text": "He said, I have kept something for you.",
+      "caps": "I HAVE KEPT *SOMETHING | FOR *YOU"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 3232,
+    "tempo": 0.9
+  },
+  "music_style": "santoor",
+  "approved": true,
+  "opening": {
+    "next": "NEXT: *TWO QUIVERS | THAT NEVER RUN *EMPTY"
+  },
+  "test": "Opening v2 + ending v2 sample (2026-12-11), not scheduled"
+}

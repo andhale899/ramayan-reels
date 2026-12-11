@@ -48,12 +48,7 @@ function drawRecutOverlays(tf) {
   }
 }
 
-function draw(tf) {
-  let t = tf, cutLt = null;
-  if (RC.on) { tf = clamp(tf, 0, RC.dur - 1e-4); const m = srcTime(tf); t = m.t; cutLt = m.cut; }
-  t = clamp(t, 0, T.dur - 1e-4);
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.letterSpacing = '0px'; FACES.length = 0;
-  ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
+function scene(t, tf, cutLt) {   // draw the shot at time t with its own camera; returns { i, lt }
   const S = OP._shots; let i = S.length - 1; while (i > 0 && S[i].at > t) i--;
   const sh = S[i], end = i < S.length - 1 ? S[i + 1].at : T.dur, d = end - sh.at, lt = t - sh.at;
   // camera per shot: punch (cut punch-in, default 0.13) · zoom (push over the shot) · pan [dx0, dy0, dx1, dy1] (px, eased)
@@ -71,9 +66,89 @@ function draw(tf) {
   ctx.save(); ctx.translate(cx - px + sx, cy - py + sy); ctx.scale(punch * drift, punch * drift); ctx.translate(-cx, -cy);
   sh.draw(lt, d, t);
   ctx.restore();
+  return { i, lt };
+}
+
+// Opening v2 + ending v2 (2026-12-11 reach test, docs/REACH_DIAGNOSIS.md). Only when script.json has "opening".
+// Opening (0 s to the end of line 0, max 2.6 s): frame 1 is a moving close-up of the biggest face (fast push-in + shake),
+// a hard re-frame at ~1 s, ONE big hook text block (no bottom caption, no brand). Ending (from the last line):
+// the scene dims, a "next" tease + FOLLOW button + share nudge, and the last 0.5 s dissolve into frame 1 so the reel loops.
+//   "opening": { "hook": "TEXT *YELLOW | LINE 2", "next": "NEXT: ...", "share": "SEND THIS TO ..." }
+const OPEN = {
+  until: 0, cut: 1.0, faces: {}, endAt: Infinity,
+  on(tf) { return OP.script.opening && !RC.on && tf < this.until; },
+  ending(t) { return OP.script.opening && !RC.on && t >= this.endAt; },
+};
+function bigFace(skip) {
+  const fs = FACES.filter((f) => f !== skip).sort((a, b) => b.r - a.r);
+  return fs[0] ? { x: fs[0].x, y: fs[0].y, r: fs[0].r } : null;
+}
+function drawOpening(t, tf) {
+  const ph = tf < OPEN.cut ? 0 : 1;
+  if (!OPEN.faces[ph]) {   // probe once per phase (fixed time, so every frame of the phase uses the same framing)
+    const pt = ph ? OPEN.cut + 0.05 : 0.05;
+    FACES.length = 0; scene(pt, pt, pt); const a = bigFace();
+    OPEN.faces[ph] = (ph && OPEN.faces[0] && a && Math.hypot(a.x - OPEN.faces[0].x, a.y - OPEN.faces[0].y) < 40 && bigFace(FACES.find((f) => f.x === a.x))) || a || { x: 540, y: 820, r: 120 };
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
+  }
+  const f = OPEN.faces[ph], lt = ph ? tf - OPEN.cut : tf;
+  // zoom so the face fills ~40% of the width in phase 0, ~28% in phase 1; always cover the frame
+  const want = ph ? 300 : 430, s = clamp(want / (2 * f.r), 1.25, 2.6) * (ph ? 1 + 0.05 * lt : (1.18 - 0.18 * eo(clamp(lt / 0.35))) * (1 + 0.04 * lt));
+  const ty = 700;
+  const fx = clamp(f.x, 540 / s, W - 540 / s), fy = clamp(f.y, ty / s, H - (H - ty) / s);
+  const amp = ph ? 6 * (1 - clamp(lt / 0.3)) : 18 * (1 - clamp(lt / 0.45)), sx = amp * Math.sin(t * 61), sy = amp * Math.cos(t * 47);
+  ctx.save(); ctx.translate(540 + sx, ty + sy); ctx.scale(s, s); ctx.translate(-fx, -fy);
+  const r = scene(t, tf, tf); ctx.restore(); return r;
+}
+function drawOpeningText(tf) {
+  const op = OP.script.opening; let hook = op.hook || (T.lines[0] && OP.script.lines[0].caps) || '';
+  if (!hook.includes('|')) { const w = hook.split(/\s+/); if (w.length > 3) { const h = Math.ceil(w.length / 2); hook = w.slice(0, h).join(' ') + ' | ' + w.slice(h).join(' '); } }
+  const n = hook.split('|').length, pop = tf < 0.18 ? 0.8 + 0.2 * eo(tf / 0.18) : 1, out = 1 - clamp((tf - (OPEN.until - 0.15)) / 0.15);
+  let y = 1300; if (hitsFace(0, y - 150, W, y + n * 130)) y = 330;
+  ctx.save(); ctx.globalAlpha = out; ctx.translate(540, y); ctx.scale(pop, pop); ctx.translate(-540, -y);
+  richText(hook, y - (n - 1) * 65, 132, 1000); ctx.restore();
+}
+function drawEnding(t, dur) {
+  const op = OP.script.opening, lt = t - OPEN.endAt, k = eo(clamp(lt / 0.6));
+  ctx.fillStyle = `rgba(8,4,6,${0.62 * k})`; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.globalAlpha = k; ctx.translate(0, (1 - k) * 30);
+  if (op.next) richText(op.next, 700 - (op.next.split('|').length - 1) * 50, 96, 960);
+  const bk = eo(clamp((lt - 0.5) / 0.4)), pulse = 1 + 0.045 * Math.sin(Math.max(0, lt - 0.9) * 5.5);
+  ctx.globalAlpha = k * bk; ctx.translate(540, 1300); ctx.scale(pulse, pulse);
+  ctx.fillStyle = '#FFD23F'; ctx.beginPath(); ctx.roundRect(-250, -62, 500, 124, 62); ctx.fill();
+  ctx.lineWidth = 8; ctx.strokeStyle = '#140A0C'; ctx.stroke();
+  ctx.font = '900 64px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#140A0C'; ctx.fillText('+ FOLLOW', 0, 4);
+  ctx.setTransform(1, 0, 0, 1, 0, (1 - k) * 30);
+  ctx.font = '700 46px Inter'; ctx.fillStyle = '#FFF4DC'; ctx.fillText((OP.script.brand || {}).handle || '@ramayan.retold', 540, 1420);
+  const sk = clamp((lt - 1.2) / 0.5); ctx.globalAlpha = k * sk;
+  if (op.share !== '') richText(op.share || 'SEND THIS TO A | *RAMAYAN LOVER', 1590, 64, 900);
+  ctx.restore();
+  const lp = clamp((t - (dur - 0.5)) / 0.5);   // dissolve into frame 1 for a seamless loop
+  if (lp > 0) {
+    const cv2 = OPEN.first || (OPEN.first = (() => { const c = document.createElement('canvas'); c.width = W; c.height = H; return c; })());
+    if (!OPEN.firstDone) { const keep = ctx.getImageData(0, 0, W, H); ctx.setTransform(1, 0, 0, 1, 0, 0); FACES.length = 0; drawOpening(0, 0); drawOpeningText(0); cv2.getContext('2d').drawImage(cv, 0, 0); ctx.putImageData(keep, 0, 0); OPEN.firstDone = true; }
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = eio(lp); ctx.drawImage(cv2, 0, 0); ctx.globalAlpha = 1;
+  }
+}
+
+function draw(tf) {
+  let t = tf, cutLt = null;
+  if (RC.on) { tf = clamp(tf, 0, RC.dur - 1e-4); const m = srcTime(tf); t = m.t; cutLt = m.cut; }
+  t = clamp(t, 0, T.dur - 1e-4);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.letterSpacing = '0px'; FACES.length = 0;
+  ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
+  let i, lt;
+  if (OPEN.on(tf)) ({ i, lt } = drawOpening(t, tf));
+  else ({ i, lt } = scene(t, tf, cutLt));
   ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
   const flashLt = RC.on ? Math.min(lt, cutLt) : lt;
-  if ((i > 0 || (RC.on && tf > 0.2)) && flashLt < 0.12) { const lt = flashLt; ctx.fillStyle = '#FFFFFF'; ctx.globalAlpha = 0.55 * (1 - lt / 0.12); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  const opening = OPEN.on(tf), opCut = OP.script.opening && !RC.on && tf >= OPEN.cut && tf < OPEN.cut + 0.1;
+  if (((i > 0 || (RC.on && tf > 0.2)) && flashLt < 0.12 && !opening) || opCut) { const lt = opCut ? tf - OPEN.cut : flashLt; ctx.fillStyle = '#FFFFFF'; ctx.globalAlpha = 0.55 * (1 - lt / 0.12); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  if (OP.script.opening && !RC.on) {   // opening v2: no fade-in, hook replaces caption + brand; ending v2 replaces the black fade
+    if (opening) { drawOpeningText(tf); return; }
+    if (OPEN.ending(t)) { drawEnding(t, T.dur); return; }
+    drawCaption(t); drawBrand(t - OPEN.until, T.dur, OP.script); return;
+  }
   // fade to black at the end (re-cut: no fade-in, the first frame is the picture)
   const fade = RC.on ? clamp((RC.dur - tf) / 0.35) : Math.min(clamp(t / 0.25), clamp((T.dur - t) / 0.35));
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
@@ -99,6 +174,7 @@ function draw(tf) {
       const j = await r.json(); Object.assign(RC, { on: true, segs: j.segments, dur: j.duration, askAt: null });
       let acc = 0; for (const [a, b] of j.segments) { if (j.askAt >= a && j.askAt < b) RC.askAt = acc + (j.askAt - a); acc += b - a; }
     }
+    if (script.opening) { const l0 = T.lines[0]; OPEN.until = Math.min(2.6, Math.max(1.6, l0 ? l0.end + 0.05 : 2)); OPEN.cut = Math.min(1.0, OPEN.until / 2); OPEN.endAt = T.lines[T.lines.length - 1].start; }
     OP.duration = () => (RC.on ? RC.dur : T.dur);
     OP.draw = draw;
     OP.frame = (t, q = 0.92) => { draw(t); return cv.toDataURL('image/jpeg', q); };

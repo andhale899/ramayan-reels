@@ -1,0 +1,195 @@
+{
+ "duration": 65.471,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 1.4,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 3.4,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 4.82,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 6.22,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 7.68,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 9.7,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 12.14,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 15.28,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 17.38,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 18.3,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 19.88,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 21.2,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 22.98,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 23.5,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 25.7,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 25.98,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 26.84,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 29.84,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 30.96,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 32.76,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 35.78,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 36.7,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 38.66,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 39.48,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 40.4,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 43.26,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 45.8,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 46.42,
+   "type": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 47.5,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 47.8,
+   "type": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 49.26,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 49.54,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 51.64,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 52.02,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 53.78,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 58.44,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 59.32,
+   "type": "whoosh",
+   "gain": 0.4
+  }
+ ]
+}

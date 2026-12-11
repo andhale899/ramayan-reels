@@ -89,3 +89,12 @@ problem; the video opening and the "why would I share this" are.
 Sources: IG ranking signals (watch time, likes per reach, sends per reach):
 https://www.socialpilot.co/blog/instagram-reels-algorithm ,
 https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri
+
+## Update 2026-12-11: Opening v2 built, tried on 3 samples only
+Pankaj chose a small test, not a bulk re-render. `src/main.js` now has Opening v2 + ending v2, switched on per episode by
+`"opening": { "hook"?, "next", "share"? }` in script.json (no new voice needed): moving face close-up from frame 1 with a
+push-in + shake, a hard re-frame at ~1 s, one big hook text (no caption/brand) until line 0 ends; at the last line the
+scene dims to a "NEXT: ..." tease (the next episode's hook), a pulsing + FOLLOW button, "SEND THIS TO A RAMAYAN LOVER",
+and the last 0.5 s dissolve into frame 1 so the reel loops. Samples: `episodes/test-ep32-agastya-vatapi`,
+`test-ep37-one-vs-14000`, `test-ep42-golden-deer` (renders in the project files folder reels/samples-opening-v2/).
+Not scheduled anywhere. Next step only after Pankaj reviews them.
