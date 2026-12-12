@@ -1,0 +1,152 @@
+{
+  "title": "The Monkey Who Carried Two Princes",
+  "episode": 53,
+  "voice": "bm_george",
+  "speed": 1.0,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Maricha": "Maareecha",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunkaa",
+    "Jatayu": "Jutaayu",
+    "Jatayu's": "Jutaayu's",
+    "Ha": "Haa",
+    "Panchavati": "Punchavatee",
+    "Hanuman": "Hunumaan",
+    "Sugriva": "Soogreeva",
+    "Vali": "Vaalee",
+    "Hanuman's": "Hunumaan's"
+  },
+  "sources": [
+    "Valmiki Ramayana, Kishkindha Kanda, sargas 3-6 (Hanuman meets Ram and Lakshman, carries them to Rishyamuka, the fire-witnessed friendship; Sugriva shows the jewels Sita dropped; Lakshman knows only the anklets)"
+  ],
+  "lines": [
+    {
+      "text": "A monkey carried two armed princes up a mountain, one on each shoulder.",
+      "caps": "A MONKEY CARRIED *TWO PRINCES"
+    },
+    {
+      "text": "His name was Hanuman, and he served an exiled monkey king.",
+      "caps": "*HANUMAN | AND HIS KING"
+    },
+    {
+      "text": "That king, Sugriva, was hiding on a hill from his own brother, Vali.",
+      "caps": "*SUGRIVA, HIDING | FROM HIS BROTHER"
+    },
+    {
+      "text": "Ram, a prince who had lost his wife, was searching for her.",
+      "caps": "RAM *SEARCHES | FOR SITA"
+    },
+    {
+      "text": "Hanuman, disguised as a beggar, heard Ram's calm voice, and knew these were no spies.",
+      "caps": "NO *SPIES"
+    },
+    {
+      "text": "So he lifted both brothers onto his shoulders, and climbed.",
+      "caps": "*CLIMBING"
+    },
+    {
+      "text": "At the top, Sugriva stood waiting, afraid and hopeful.",
+      "caps": "AFRAID AND *HOPEFUL"
+    },
+    {
+      "text": "Hanuman lit a fire between them.",
+      "caps": "A *FIRE | BETWEEN THEM"
+    },
+    {
+      "text": "Ram and Sugriva clasped hands before the flames.",
+      "caps": "*HANDS CLASPED"
+    },
+    {
+      "text": "Your friend is my friend. Your enemy is my enemy.",
+      "caps": "*FRIEND | *ENEMY"
+    },
+    {
+      "text": "Then Sugriva brought out a bundle wrapped in cloth.",
+      "caps": "A *BUNDLE IN CLOTH"
+    },
+    {
+      "text": "Inside were jewels that a woman had dropped from the sky.",
+      "caps": "*JEWELS FROM THE SKY"
+    },
+    {
+      "text": "Ram looked at them, and could not speak.",
+      "caps": "RAM *COULD NOT SPEAK"
+    },
+    {
+      "text": "He asked Lakshman if he knew them.",
+      "caps": "DO YOU *KNOW THEM?"
+    },
+    {
+      "text": "Lakshman said, I only know her anklets. I bowed at her feet every day.",
+      "caps": "*ONLY HER ANKLETS"
+    },
+    {
+      "text": "Ram wept, but now he had a friend, and a clue.",
+      "caps": "A *FRIEND, A *CLUE"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "epic"
+    },
+    {
+      "line": 8,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    },
+    {
+      "line": 14,
+      "mood": "calm"
+    },
+    {
+      "line": 16,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 5353,
+    "tempo": 0.9
+  },
+  "music_style": "bansuri",
+  "approved": true
+}
