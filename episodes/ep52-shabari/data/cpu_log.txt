@@ -1,0 +1,113 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.05 s: She waited her whole life for one guest. He came.
+voiced 3.98 s: Shubaree was an old forest woman, a student of sage Mutunga.
+voiced 2.05 s: Her teacher had long since left.
+voiced 2.87 s: Before he went, he told her: Raam will come.
+voiced 2.0 s: So every day, she swept the path.
+voiced 1.84 s: She gathered fruit, and waited.
+voiced 2.37 s: Years passed, and her hair turned white.
+voiced 2.74 s: One morning, two travelers walked from the trees.
+voiced 4.13 s: Raam, a prince, and Lukshmun, searching for his lost wife.
+voiced 2.25 s: Shubaree's eyes filled with tears.
+voiced 3.1 s: She bowed, and offered wild berries from her basket.
+voiced 3.32 s: Some say she tasted each first, to find the sweetest.
+voiced 1.53 s: Raam ate them with joy.
+voiced 2.26 s: She showed them where her teachers had prayed.
+voiced 2.48 s: Her wish was done, and she chose to leave.
+voiced 3.14 s: She stepped into the sacred fire, and rose as light.
+voiced 3.17 s: She told Raam to seek Soogreeva, at Lake Pumpaa.
+voiced 2.2 s: Raam walked toward a king hiding in the hills.
+voiced 2.69 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 155 words (Whisper heard 155)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.05 s: She waited her whole life for one guest. He came.
+voiced 3.98 s: Shubaree was an old forest woman, a student of sage Mutunga.
+voiced 2.05 s: Her teacher had long since left.
+voiced 2.87 s: Before he went, he told her: Raam will come.
+voiced 2.0 s: So every day, she swept the path.
+voiced 1.84 s: She gathered fruit, and waited.
+voiced 2.37 s: Years passed, and her hair turned white.
+voiced 2.74 s: One morning, two travelers walked from the trees.
+voiced 4.13 s: Raam, a prince, and Lukshmun, searching for his lost wife.
+voiced 2.25 s: Shubaree's eyes filled with tears.
+voiced 3.1 s: She bowed, and offered wild berries from her basket.
+voiced 3.32 s: Some say she tasted each first, to find the sweetest.
+voiced 1.53 s: Raam ate them with joy.
+voiced 2.26 s: She showed them where her teachers had prayed.
+voiced 2.48 s: Her wish was done, and she chose to leave.
+voiced 3.14 s: She stepped into the sacred fire, and rose as light.
+voiced 3.17 s: She told Raam to seek Soogreeva, at Lake Pumpaa.
+voiced 2.2 s: Raam walked toward a king hiding in the hills.
+voiced 2.69 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 155 words (Whisper heard 155)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ g:   4%|▍         | 44/1000 [00:03<01:22, 11.52it/s]
+Sampling:   5%|▍         | 46/1000 [00:03<01:22, 11.53it/s]
+Sampling:   5%|▍         | 48/1000 [00:04<01:22, 11.52it/s]
+Sampling:   5%|▌         | 50/1000 [00:04<01:22, 11.56it/s]
+Sampling:   5%|▌         | 52/1000 [00:04<01:21, 11.57it/s]
+Sampling:   5%|▌         | 54/1000 [00:04<01:22, 11.53it/s]
+Sampling:   6%|▌         | 56/1000 [00:04<01:22, 11.43it/s]
+Sampling:   6%|▌         | 58/1000 [00:04<01:22, 11.45it/s]
+Sampling:   6%|▌         | 60/1000 [00:05<01:22, 11.45it/s]
+Sampling:   6%|▌         | 62/1000 [00:05<01:21, 11.45it/s]
+Sampling:   6%|▌         | 62/1000 [00:05<01:20, 11.61it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 2/1000 [00:00<01:24, 11.74it/s]
+Sampling:   0%|          | 4/1000 [00:00<01:24, 11.80it/s]
+Sampling:   1%|          | 6/1000 [00:00<01:23, 11.85it/s]
+Sampling:   1%|          | 8/1000 [00:00<01:23, 11.88it/s]
+Sampling:   1%|          | 10/1000 [00:00<01:23, 11.79it/s]
+Sampling:   1%|          | 12/1000 [00:01<01:23, 11.82it/s]
+Sampling:   1%|▏         | 14/1000 [00:01<01:23, 11.85it/s]
+Sampling:   2%|▏         | 16/1000 [00:01<01:22, 11.88it/s]
+Sampling:   2%|▏         | 18/1000 [00:01<01:22, 11.90it/s]
+Sampling:   2%|▏         | 20/1000 [00:01<01:22, 11.92it/s]
+Sampling:   2%|▏         | 22/1000 [00:01<01:22, 11.80it/s]
+Sampling:   2%|▏         | 24/1000 [00:02<01:23, 11.75it/s]
+Sampling:   3%|▎         | 26/1000 [00:02<01:23, 11.71it/s]
+Sampling:   3%|▎         | 28/1000 [00:02<01:23, 11.70it/s]
+Sampling:   3%|▎         | 30/1000 [00:02<01:22, 11.69it/s]
+Sampling:   3%|▎         | 32/1000 [00:02<01:23, 11.64it/s]
+Sampling:   3%|▎         | 34/1000 [00:02<01:23, 11.52it/s]
+Sampling:   4%|▎         | 36/1000 [00:03<01:23, 11.57it/s]
+Sampling:   4%|▍         | 38/1000 [00:03<01:23, 11.56it/s]
+Sampling:   4%|▍         | 40/1000 [00:03<01:23, 11.53it/s]
+Sampling:   4%|▍         | 42/1000 [00:03<01:23, 11.50it/s]
+Sampling:   4%|▍         | 44/1000 [00:03<01:22, 11.53it/s]
+Sampling:   5%|▍         | 46/1000 [00:03<01:23, 11.40it/s]
+Sampling:   5%|▍         | 48/1000 [00:04<01:23, 11.41it/s]
+Sampling:   5%|▌         | 50/1000 [00:04<01:22, 11.45it/s]
+Sampling:   5%|▌         | 52/1000 [00:04<01:22, 11.49it/s]
+Sampling:   5%|▌         | 54/1000 [00:04<01:22, 11.46it/s]
+Sampling:   6%|▌         | 56/1000 [00:04<01:22, 11.43it/s]
+Sampling:   6%|▌         | 58/1000 [00:04<01:23, 11.32it/s]
+Sampling:   6%|▌         | 60/1000 [00:05<01:22, 11.41it/s]
+Sampling:   6%|▌         | 62/1000 [00:05<01:21, 11.45it/s]
+Sampling:   6%|▋         | 64/1000 [00:05<01:21, 11.48it/s]
+Sampling:   7%|▋         | 66/1000 [00:05<01:21, 11.50it/s]
+Sampling:   7%|▋         | 68/1000 [00:05<01:20, 11.53it/s]
+Sampling:   7%|▋         | 70/1000 [00:06<01:21, 11.38it/s]
+Sampling:   7%|▋         | 72/1000 [00:06<01:21, 11.43it/s]
+Sampling:   7%|▋         | 73/1000 [00:06<01:20, 11.58it/s]
+
+done in 417 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
