@@ -212,3 +212,8 @@ Totals: YT ~132 views (+21 in 6 h, incl. 5 on the EP1 teaser), **4 subscribers**
 Read:
 - YT gains are small and spread over the newest Shorts (EP12-14); nothing is taking off.
 - IG needs Chrome Browser 2 online for the media/info JSON method.
+
+### 17:20 UTC addendum · Instagram (media/info JSON in Browser 2, text only)
+- EP4-14: every reel exactly the same as 10:15Z (EP4 1,130; EP13 113; EP14 137; rest 114-173). EP1-3 not in the loaded grid, assumed unchanged.
+- EP15 (2.8 h): 126 views, 4 likes, 0 comments, 0 shares. Same ~110-140 first-batch band.
+- Totals: IG ~3,160 views (+126, all EP15), 0 shares, **1 follower**.
