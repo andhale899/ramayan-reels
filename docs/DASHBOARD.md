@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sat 12 Dec 2026, 10:49 PM IST (02:19 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sat 12 Dec 2026, 11:55 PM IST (03:25 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -60,6 +60,13 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 22 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/ggLG49AKhVo) · IG scheduled | [EP43-voice-in-forest.mp4](../videos/EP43-voice-in-forest.mp4) | - |
 | 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/P6SlRsjARTo) · IG scheduled | [EP44-false-sage.mp4](../videos/EP44-false-sage.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/m8nYGs1ZkWw) · IG scheduled | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
+| 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | santoor | - | - · - | - | - |
+| 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
 
 ## Calendar (next posts)
 
@@ -1193,6 +1200,187 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Sita dropped her jewels, to leave a trail.
 > The chariot rose, carrying her away.
 > And on the ground, Ram was running home.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP46 · The Empty Hut</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** Ram ran home, and the silence told him everything.
+
+> Ram ran home, and the silence told him everything.
+> Ram, a prince, lived in the forest with his wife, Sita.
+> He had just killed a demon who cried out in his voice.
+> Jackals howled on his left, and birds screamed.
+> On the road, he met his brother Lakshman.
+> Why did you leave her alone? Ram asked.
+> Lakshman bowed his head.
+> He told Ram that Sita herself had sent him away.
+> Ram knew the cry was a trick, but it was too late.
+> They ran back through the dark trees.
+> The hut stood quiet at the end of the path.
+> The door was open.
+> The garden was trampled, and flowers lay scattered.
+> "Sita!" Ram called.
+> The hut was empty.
+> Ram's hands began to shake.
+> The strongest man in the forest could not stand.
+> Then he turned to the trees, and began to ask them.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP47 · Ram Asks the Trees</b> (scripted, music: piano)</summary>
+
+
+**Hook:** Grief can make even the strongest man talk to trees.
+
+> Grief can make even the strongest man talk to trees.
+> Ram, a prince of Ayodhya, had lost his wife, Sita.
+> He ran into the forest.
+> "Kadamba tree, have you seen her?" he cried.
+> "Ashoka tree, take my sorrow away."
+> He asked the river, the hills, and the flowers.
+> No one spoke.
+> Then he saw the deer, standing in a line.
+> They looked up at Ram, and turned south.
+> On the ground lay flowers. Sita's flowers.
+> Beside them, a giant's footprints and a broken bow.
+> A smashed chariot lay in pieces.
+> Ram's sorrow turned into rage.
+> "I will burn the whole world!" he roared.
+> The trees shook, and the birds flew up.
+> His brother Lakshman held his hands.
+> "Be calm, brother. Anger will not bring her back."
+> Ram breathed, and lowered his bow.
+> Then, on the ground ahead, a huge shape lay breathing.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP48 · Jatayu's Last Words</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** This bird stayed alive just long enough to say one name.
+
+> This bird stayed alive just long enough to say one name.
+> Ram and his brother Lakshman were searching for Sita.
+> In the forest, they saw a huge shape on the red earth.
+> Ram thought it was a demon in disguise.
+> He raised his bow.
+> "Who are you?" he asked.
+> It was Jatayu, the old vulture king.
+> His wings were cut.
+> Ram feared this bird had harmed Sita.
+> But Jatayu whispered one name: Ravan.
+> The demon king of Lanka had carried her south.
+> "I fought him, but he cut my wings."
+> Ram dropped his bow.
+> He knelt, and held the dying bird.
+> But his breath was leaving him.
+> He had waited only to say that name.
+> The old bird closed his eyes, in Ram's arms.
+> Ram wept as if for his own father.
+> Then he did something no prince ever did for a bird.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (scripted, music: santoor)</summary>
+
+
+**Hook:** A king's son did for a bird what sons do for their fathers.
+
+> A king's son did for a bird what sons do for their fathers.
+> Ram, a prince in exile, had just lost his wife Sita.
+> The demon king Ravan had stolen her.
+> The old vulture Jatayu had died trying to save her.
+> Ram held him close, and wept like a son.
+> He said, this bird is as dear to me as my father.
+> So Ram built the funeral pyre with his own hands.
+> Gently, he lifted the great bird onto it.
+> A prince bowed to a bird.
+> He lit the fire, and smoke rose into the golden sky.
+> Then he poured water for the bird's spirit.
+> That is what a son does.
+> Go, noble friend, to the highest worlds.
+> And a bird of light rose from the flames.
+> Ram wiped his tears.
+> Then he and his brother Lakshman turned south.
+> Ahead lay a dark forest, where trees seemed to grab at them.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP50 · The Giant With No Head</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** This monster had no head, and his mouth was in his stomach.
+
+> This monster had no head, and his mouth was in his stomach.
+> Ram, a prince in exile, was hunting for his stolen wife, Sita.
+> With his brother Lakshman, he walked into a dark, silent forest.
+> Suddenly, two huge arms swung out of the trees.
+> Each arm stretched for miles.
+> It was Kabandha, a giant with no head.
+> One glowing eye shone in his chest.
+> A mouth gaped in his belly.
+> He seized both brothers, and dragged them toward his mouth.
+> Lakshman cried out, but Ram stayed calm.
+> Brother, he said, we must cut his arms.
+> Two swords flashed in the dark.
+> The giant's arms fell away like shadows.
+> Who are you, brave ones? he gasped.
+> Ram told him his name, and his quest.
+> A curse had once made him this way.
+> Burn my body, he whispered, and I will tell you who can find Sita.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** A monster's dying words gave Ram the key to finding Sita.
+
+> A monster's dying words gave Ram the key to finding Sita.
+> Ram, a prince in exile, had defeated a headless giant.
+> Kabandha, the giant, made a strange request.
+> Burn my body, and I will be free.
+> Once, he was a gandharva, a heavenly singer.
+> But he frightened sages, and was cursed into a monster.
+> So Ram lit the fire, and Kabandha burned.
+> A shining figure rose from the fire, in a chariot.
+> Free at last, he glowed like the sun.
+> Now listen, Ram, he said.
+> Go to Sugriva, a monkey king banished by his brother.
+> He hides on Rishyamuka hill, beside Lake Pampa.
+> Be his friend, and he will find Sita.
+> His monkeys search the whole earth.
+> He pointed to a far hill, and rose into the sky.
+> Ram looked up, and hope returned.
+> First, an old woman had waited her whole life for him.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP52 · The Woman Who Waited for Ram</b> (scripted, music: bansuri)</summary>
+
+
+**Hook:** She waited her whole life for one guest. He came.
+
+> She waited her whole life for one guest. He came.
+> Shabari was an old forest woman, a student of sage Matanga.
+> Her teacher had long since left.
+> Before he went, he told her: Ram will come.
+> So every day, she swept the path.
+> She gathered fruit, and waited.
+> Years passed, and her hair turned white.
+> One morning, two travelers walked from the trees.
+> Ram, a prince, and Lakshman, searching for his lost wife.
+> Shabari's eyes filled with tears.
+> She bowed, and offered wild berries from her basket.
+> Some say she tasted each first, to find the sweetest.
+> Ram ate them with joy.
+> She showed them where her teachers had prayed.
+> Her wish was done, and she chose to leave.
+> She stepped into the sacred fire, and rose as light.
+> She told Ram to seek Sugriva, at Lake Pampa.
+> Ram walked toward a king hiding in the hills.
 > Follow for the next secret of the Ramayan.
 
 </details>
