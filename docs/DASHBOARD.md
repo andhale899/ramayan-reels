@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sat 12 Dec 2026, 05:11 AM IST (08:41 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sat 12 Dec 2026, 01:16 PM IST (04:46 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -27,8 +27,8 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/EiQSjSCU5z8) · IG scheduled | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | ig_views 137 / yt_views 13 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
 | 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/2JcrztS8y3c) · IG scheduled | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | ig_views 144 / yt_views 8 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
 | 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/hYO2YTR4WLs) · IG scheduled | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | ig_views 127 / yt_views 2 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sat 12 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/wnZ3Mm32CME) · IG scheduled | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | - |
-| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 12 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/isCNDM7Cn_A) · IG scheduled | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | - |
+| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sat 12 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/wnZ3Mm32CME) · IG scheduled | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | - |
+| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 12 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/isCNDM7Cn_A) · IG scheduled | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | - |
 | 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 12 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/ZfAJS7svIsE) · IG scheduled | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | - |
 | 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/o2cPyLnsQ3Q) · IG scheduled | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | - |
 | 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/KTzZ4PZJXc8) · IG scheduled | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | - |
@@ -63,11 +63,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Fri 11 Dec 07:00 AM IST · EP10 Shiva's Bow and the Girl in the Furrow (live)
-- Fri 11 Dec 01:00 PM IST · EP11 The Bow Breaks and Four Weddings (live)
 - Fri 11 Dec 08:00 PM IST · EP12 Parashurama Challenges Ram (live)
-- Sat 12 Dec 07:00 AM IST · EP13 Manthara Poisons Kaikeyi (scheduled)
-- Sat 12 Dec 01:00 PM IST · EP14 Kaikeyi Asks for Two Boons (scheduled)
+- Sat 12 Dec 07:00 AM IST · EP13 Manthara Poisons Kaikeyi (live)
+- Sat 12 Dec 01:00 PM IST · EP14 Kaikeyi Asks for Two Boons (live)
 - Sat 12 Dec 08:00 PM IST · EP15 Ram Accepts Exile (scheduled)
 - Sun 13 Dec 07:00 AM IST · EP16 Lakshman's Rage (scheduled)
 - Sun 13 Dec 01:00 PM IST · EP17 Sita Chooses the Forest (scheduled)
@@ -393,7 +391,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > but one maid in the palace was not smiling. Part thirteen.
 
 </details>
-<details><summary><b>EP13 · Manthara Poisons Kaikeyi</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP13 · Manthara Poisons Kaikeyi</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/wnZ3Mm32CME/mqdefault.jpg)<br>
 **Hook:** One whisper from this maid cost Ram fourteen years.
@@ -414,7 +412,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > By night, the king would pay. Part fourteen.
 
 </details>
-<details><summary><b>EP14 · Kaikeyi Asks for Two Boons</b> (scheduled, music: sitar)</summary>
+<details><summary><b>EP14 · Kaikeyi Asks for Two Boons</b> (live, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/isCNDM7Cn_A/mqdefault.jpg)<br>
 **Hook:** She once saved the king's life. Tonight, she named her price.
