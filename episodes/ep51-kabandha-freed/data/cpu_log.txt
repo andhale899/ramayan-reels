@@ -1,0 +1,111 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.18 s: A monster's dying words gave Raam the key to finding Seeta.
+voiced 3.42 s: Raam, a prince in exile, had defeated a headless giant.
+voiced 3.8 s: Kubundha, the giant, made a strange request.
+voiced 2.6 s: Burn my body, and I will be free.
+voiced 3.04 s: Once, he was a gundharva, a heavenly singer.
+voiced 2.93 s: But he frightened sages, and was cursed into a monster.
+voiced 2.9 s: So Raam lit the fire, and Kubundha burned.
+voiced 2.95 s: A shining figure rose from the fire, in a chariot.
+voiced 3.24 s: Free at last, he glowed like the sun.
+voiced 2.7 s: Now listen, Raam, he said.
+voiced 3.27 s: Go to Soogreeva, a monkey king banished by his brother.
+voiced 3.41 s: He hides on Rishyamookha hill, beside Lake Pumpaa.
+voiced 2.96 s: Be his friend, and he will find Seeta.
+voiced 2.05 s: His monkeys search the whole earth.
+voiced 2.85 s: He pointed to a far hill, and rose into the sky.
+voiced 3.1 s: Raam looked up, and hope returned.
+voiced 3.2 s: First, an old woman had waited her whole life for him.
+voiced 2.5 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 153 words (Whisper heard 161)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.18 s: A monster's dying words gave Raam the key to finding Seeta.
+voiced 3.42 s: Raam, a prince in exile, had defeated a headless giant.
+voiced 3.8 s: Kubundha, the giant, made a strange request.
+voiced 2.6 s: Burn my body, and I will be free.
+voiced 3.04 s: Once, he was a gundharva, a heavenly singer.
+voiced 2.93 s: But he frightened sages, and was cursed into a monster.
+voiced 2.9 s: So Raam lit the fire, and Kubundha burned.
+voiced 2.95 s: A shining figure rose from the fire, in a chariot.
+voiced 3.24 s: Free at last, he glowed like the sun.
+voiced 2.7 s: Now listen, Raam, he said.
+voiced 3.27 s: Go to Soogreeva, a monkey king banished by his brother.
+voiced 3.41 s: He hides on Rishyamookha hill, beside Lake Pumpaa.
+voiced 2.96 s: Be his friend, and he will find Seeta.
+voiced 2.05 s: His monkeys search the whole earth.
+voiced 2.85 s: He pointed to a far hill, and rose into the sky.
+voiced 3.1 s: Raam looked up, and hope returned.
+voiced 3.2 s: First, an old woman had waited her whole life for him.
+voiced 2.5 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 153 words (Whisper heard 161)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ g:   6%|▋         | 64/1000 [00:05<01:19, 11.71it/s]
+Sampling:   7%|▋         | 66/1000 [00:05<01:19, 11.70it/s]
+Sampling:   7%|▋         | 68/1000 [00:05<01:19, 11.69it/s]
+Sampling:   7%|▋         | 70/1000 [00:05<01:20, 11.61it/s]
+Sampling:   7%|▋         | 72/1000 [00:06<01:19, 11.63it/s]
+Sampling:   7%|▋         | 74/1000 [00:06<01:19, 11.65it/s]
+Sampling:   8%|▊         | 76/1000 [00:06<01:19, 11.65it/s]
+Sampling:   8%|▊         | 78/1000 [00:06<01:19, 11.64it/s]
+Sampling:   8%|▊         | 80/1000 [00:06<01:19, 11.60it/s]
+Sampling:   8%|▊         | 82/1000 [00:06<01:19, 11.50it/s]
+Sampling:   8%|▊         | 84/1000 [00:07<01:19, 11.53it/s]
+Sampling:   9%|▊         | 86/1000 [00:07<01:19, 11.52it/s]
+Sampling:   9%|▊         | 86/1000 [00:07<01:17, 11.76it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 2/1000 [00:00<01:26, 11.50it/s]
+Sampling:   0%|          | 4/1000 [00:00<01:24, 11.80it/s]
+Sampling:   1%|          | 6/1000 [00:00<01:23, 11.91it/s]
+Sampling:   1%|          | 8/1000 [00:00<01:22, 11.97it/s]
+Sampling:   1%|          | 10/1000 [00:00<01:22, 11.99it/s]
+Sampling:   1%|          | 12/1000 [00:01<01:22, 12.04it/s]
+Sampling:   1%|▏         | 14/1000 [00:01<01:22, 11.96it/s]
+Sampling:   2%|▏         | 16/1000 [00:01<01:22, 11.91it/s]
+Sampling:   2%|▏         | 18/1000 [00:01<01:22, 11.95it/s]
+Sampling:   2%|▏         | 20/1000 [00:01<01:21, 11.97it/s]
+Sampling:   2%|▏         | 22/1000 [00:01<01:21, 11.98it/s]
+Sampling:   2%|▏         | 24/1000 [00:02<01:21, 12.00it/s]
+Sampling:   3%|▎         | 26/1000 [00:02<01:21, 11.99it/s]
+Sampling:   3%|▎         | 28/1000 [00:02<01:22, 11.84it/s]
+Sampling:   3%|▎         | 30/1000 [00:02<01:21, 11.88it/s]
+Sampling:   3%|▎         | 32/1000 [00:02<01:21, 11.82it/s]
+Sampling:   3%|▎         | 34/1000 [00:02<01:21, 11.80it/s]
+Sampling:   4%|▎         | 36/1000 [00:03<01:21, 11.80it/s]
+Sampling:   4%|▍         | 38/1000 [00:03<01:21, 11.76it/s]
+Sampling:   4%|▍         | 40/1000 [00:03<01:22, 11.63it/s]
+Sampling:   4%|▍         | 42/1000 [00:03<01:21, 11.69it/s]
+Sampling:   4%|▍         | 44/1000 [00:03<01:21, 11.71it/s]
+Sampling:   5%|▍         | 46/1000 [00:03<01:21, 11.75it/s]
+Sampling:   5%|▍         | 48/1000 [00:04<01:21, 11.73it/s]
+Sampling:   5%|▌         | 50/1000 [00:04<01:21, 11.65it/s]
+Sampling:   5%|▌         | 52/1000 [00:04<01:22, 11.54it/s]
+Sampling:   5%|▌         | 54/1000 [00:04<01:21, 11.58it/s]
+Sampling:   6%|▌         | 56/1000 [00:04<01:21, 11.58it/s]
+Sampling:   6%|▌         | 58/1000 [00:04<01:21, 11.62it/s]
+Sampling:   6%|▌         | 60/1000 [00:05<01:20, 11.66it/s]
+Sampling:   6%|▌         | 62/1000 [00:05<01:20, 11.69it/s]
+Sampling:   6%|▋         | 64/1000 [00:05<01:20, 11.56it/s]
+Sampling:   7%|▋         | 66/1000 [00:05<01:20, 11.60it/s]
+Sampling:   7%|▋         | 68/1000 [00:05<01:20, 11.62it/s]
+Sampling:   7%|▋         | 68/1000 [00:05<01:19, 11.76it/s]
+
+done in 410 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
