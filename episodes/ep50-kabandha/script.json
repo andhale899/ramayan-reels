@@ -1,0 +1,162 @@
+{
+  "title": "The Giant With No Head",
+  "episode": 50,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Maricha": "Maareecha",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunkaa",
+    "Jatayu": "Jutaayu",
+    "Jatayu's": "Jutaayu's",
+    "Ha": "Haa",
+    "Panchavati": "Punchavatee",
+    "Dasharatha": "Dusharuth",
+    "Kabandha": "Kubundha"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 69-70 (Kabandha: huge headless giant, eye in his chest, mouth in his belly, arms a yojana long; the brothers cut off his arms; he asks to be burned and promises to help; curse told in sarga 71)"
+  ],
+  "lines": [
+    {
+      "text": "This monster had no head, and his mouth was in his stomach.",
+      "caps": "NO HEAD, *MOUTH IN HIS BELLY"
+    },
+    {
+      "text": "Ram, a prince in exile, was hunting for his stolen wife, Sita.",
+      "caps": "HUNTING FOR *SITA"
+    },
+    {
+      "text": "With his brother Lakshman, he walked into a dark, silent forest.",
+      "caps": "A *DARK FOREST"
+    },
+    {
+      "text": "Suddenly, two huge arms swung out of the trees.",
+      "caps": "*HUGE ARMS"
+    },
+    {
+      "text": "Each arm stretched for miles.",
+      "caps": "*MILES LONG"
+    },
+    {
+      "text": "It was Kabandha, a giant with no head.",
+      "caps": "*KABANDHA"
+    },
+    {
+      "text": "One glowing eye shone in his chest.",
+      "caps": "ONE *GLOWING EYE"
+    },
+    {
+      "text": "A mouth gaped in his belly.",
+      "caps": "A *MOUTH IN HIS BELLY"
+    },
+    {
+      "text": "He seized both brothers, and dragged them toward his mouth.",
+      "caps": "*SEIZED THEM"
+    },
+    {
+      "text": "Lakshman cried out, but Ram stayed calm.",
+      "caps": "RAM *STAYED CALM"
+    },
+    {
+      "text": "Brother, he said, we must cut his arms.",
+      "caps": "CUT HIS *ARMS"
+    },
+    {
+      "text": "Two swords flashed in the dark.",
+      "caps": "*TWO SWORDS"
+    },
+    {
+      "text": "The giant's arms fell away like shadows.",
+      "caps": "ARMS *FELL AWAY"
+    },
+    {
+      "text": "Who are you, brave ones? he gasped.",
+      "caps": "*WHO ARE YOU?"
+    },
+    {
+      "text": "Ram told him his name, and his quest.",
+      "caps": "RAM *TOLD HIM"
+    },
+    {
+      "text": "A curse had once made him this way.",
+      "caps": "A *CURSE"
+    },
+    {
+      "text": "Burn my body, he whispered, and I will tell you who can find Sita.",
+      "caps": "*BURN MY BODY"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "epic"
+    },
+    {
+      "line": 9,
+      "mood": "tense"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 5050,
+    "tempo": 0.9
+  },
+  "music_style": "cinematic",
+  "approved": true
+}
