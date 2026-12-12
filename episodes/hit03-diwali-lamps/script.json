@@ -1,0 +1,105 @@
+{
+  "voice": "bm_george",
+  "speed": 1.0,
+  "lead": 0,
+  "outro": 1.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 5353,
+    "tempo": 0.9
+  },
+  "approved": true,
+  "title": "Why We Light Lamps on Diwali",
+  "variant": "hit-30s",
+  "music_style": "bansuri",
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Maricha": "Maareecha",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunkaa",
+    "Jatayu": "Jutaayu",
+    "Jatayu's": "Jutaayu's",
+    "Ha": "Haa",
+    "Panchavati": "Punchavatee",
+    "Hanuman": "Hunumaan",
+    "Sugriva": "Soogreeva",
+    "Vali": "Vaalee",
+    "Hanuman's": "Hunumaan's",
+    "Bharat": "Bhurut",
+    "Bharat's": "Bhurut's",
+    "Valmiki's": "Vaalmeeki's",
+    "Valmiki": "Vaalmeeki",
+    "Diwali": "Deevaalee",
+    "Ayodhya": "Uyodhyaa",
+    "Jambavan": "Jaambuvaan"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sarga 112 (Ram's sandals on the throne; Bharat's vow to enter fire if Ram is not back when fourteen years end)",
+    "Yuddha Kanda, sargas 125-127 (Hanuman sent ahead to Bharat; Ayodhya prepares for Ram)",
+    "Lamps on a moonless night as the origin of Diwali: popular tradition, said as 'tradition says' (not in Valmiki)"
+  ],
+  "opening": {
+    "hook": "ONE DAY LATE, AND HIS BROTHER DIES",
+    "next": "NEXT: THE GOD WHO FORGOT HIS STRENGTH"
+  },
+  "lines": [
+    {
+      "text": "If Ram had come home one day late, his brother would have walked into fire.",
+      "caps": "*ONE DAY LATE"
+    },
+    {
+      "text": "Bharat ruled for fourteen years, but never sat on the throne. Ram's sandals sat there.",
+      "caps": "*SANDALS | ON THE THRONE"
+    },
+    {
+      "text": "He swore: if my brother is not back the day the exile ends, I will not live.",
+      "caps": "I WILL *NOT LIVE"
+    },
+    {
+      "text": "On the last day, Hanuman flew ahead with the news: he is coming.",
+      "caps": "HE IS *COMING"
+    },
+    {
+      "text": "And tradition says a whole city lit lamps to guide him home on a moonless night.",
+      "caps": "A CITY OF *LAMPS"
+    },
+    {
+      "text": "That is why we light lamps on Diwali.",
+      "caps": "WHY WE LIGHT *LAMPS"
+    },
+    {
+      "text": "Who would you wait fourteen years for?",
+      "caps": "*FOURTEEN YEARS | FOR WHOM?"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    }
+  ]
+}
