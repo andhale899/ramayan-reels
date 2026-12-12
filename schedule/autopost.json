@@ -427,6 +427,41 @@
       "ig": "scheduled",
       "yt": "m8nYGs1ZkWw",
       "thumb": true
+    },
+    {
+      "id": "ep46-empty-hut",
+      "slot": "2026-12-23T01:30:00Z",
+      "video": "EP46-empty-hut.mp4"
+    },
+    {
+      "id": "ep47-ram-asks-trees",
+      "slot": "2026-12-23T07:30:00Z",
+      "video": "EP47-ram-asks-trees.mp4"
+    },
+    {
+      "id": "ep48-jatayu-last-words",
+      "slot": "2026-12-23T14:30:00Z",
+      "video": "EP48-jatayu-last-words.mp4"
+    },
+    {
+      "id": "ep49-jatayu-funeral",
+      "slot": "2026-12-24T01:30:00Z",
+      "video": "EP49-jatayu-funeral.mp4"
+    },
+    {
+      "id": "ep50-kabandha",
+      "slot": "2026-12-24T07:30:00Z",
+      "video": "EP50-kabandha.mp4"
+    },
+    {
+      "id": "ep51-kabandha-freed",
+      "slot": "2026-12-24T14:30:00Z",
+      "video": "EP51-kabandha-freed.mp4"
+    },
+    {
+      "id": "ep52-shabari",
+      "slot": "2026-12-25T01:30:00Z",
+      "video": "EP52-shabari.mp4"
     }
   ],
   "extraThumbs": {
