@@ -3,7 +3,7 @@
   "episodes": {
     "ep01-first-poem": {
       "ig_views": 117,
-      "yt_views": 12,
+      "yt_views": 15,
       "likes": 0,
       "comments": 1,
       "saves": 0,
@@ -11,7 +11,8 @@
       "follows": 0,
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-12T10:15Z"
+      "updated": "2026-12-12T10:15Z",
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep02-ravan-boon": {
       "ig_views": 127,
@@ -23,7 +24,8 @@
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
       "updated": "2026-12-12T10:15Z",
-      "comments": 0
+      "comments": 0,
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep03-four-princes": {
       "ig_views": 119,
@@ -35,7 +37,8 @@
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
       "updated": "2026-12-12T10:15Z",
       "note": "YT = English channel Studio list",
-      "comments": 0
+      "comments": 0,
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep04-two-mantras": {
       "ig_views": 1130,
@@ -48,7 +51,8 @@
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
       "updated": "2026-12-12T10:15Z",
       "note": "YT = English channel Studio list",
-      "comments": 0
+      "comments": 0,
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep05-tataka": {
       "ig_views": 114,
@@ -61,7 +65,8 @@
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
       "updated": "2026-12-12T10:15Z",
       "note": "YT = English channel Studio list",
-      "comments": 0
+      "comments": 0,
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep06-divine-weapons": {
       "ig_views": 143,
@@ -74,7 +79,8 @@
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
       "updated": "2026-12-12T10:15Z",
-      "comments": 0
+      "comments": 0,
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep07-maricha-spared": {
       "ig_views": 143,
@@ -84,28 +90,31 @@
       "shares": 0,
       "updated": "2026-12-12T10:15Z",
       "follows": 0,
-      "avg_watch": "IG: phone app only; YT: not read this check"
+      "avg_watch": "IG: phone app only; YT: not read this check",
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep08-ganga-falls": {
       "ig_views": 173,
       "likes": 4,
       "comments": 0,
-      "yt_views": 7,
+      "yt_views": 10,
       "shares": 0,
       "updated": "2026-12-12T10:15Z",
       "follows": 0,
-      "avg_watch": "IG: phone app only; YT: not read this check"
+      "avg_watch": "IG: phone app only; YT: not read this check",
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep09-ahalya": {
       "ig_views": 121,
       "likes": 3,
       "comments": 0,
-      "yt_views": 20,
+      "yt_views": 21,
       "shares": 0,
       "updated": "2026-12-12T10:15Z",
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: not read this check",
-      "note": "live ~7.5 h at check"
+      "note": "live ~7.5 h at check",
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep10-shiva-bow": {
       "ig_views": 137,
@@ -115,7 +124,8 @@
       "shares": 0,
       "updated": "2026-12-12T10:15Z",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "note": "payoff-first caption (PR 67)"
+      "note": "payoff-first caption (PR 67)",
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep11-bow-breaks": {
       "ig_views": 144,
@@ -125,33 +135,41 @@
       "shares": 0,
       "updated": "2026-12-12T10:15Z",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "note": "payoff-first caption (PR 67)"
+      "note": "payoff-first caption (PR 67)",
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep12-parashurama": {
       "ig_views": 127,
       "likes": 2,
       "comments": 0,
-      "yt_views": 5,
+      "yt_views": 9,
       "shares": 0,
       "updated": "2026-12-12T10:15Z",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "note": "payoff-first caption (PR 67); live ~5 h at check"
+      "note": "payoff-first caption (PR 67); live ~5 h at check",
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep13-manthara": {
       "ig_views": 113,
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "yt_views": 1,
-      "updated": "2026-12-12T10:15Z"
+      "yt_views": 5,
+      "updated": "2026-12-12T10:15Z",
+      "yt_updated": "2026-12-12T16:30Z"
     },
     "ep14-two-boons": {
       "ig_views": 137,
       "likes": 1,
       "comments": 0,
       "shares": 0,
+      "yt_views": 6,
+      "updated": "2026-12-12T10:15Z",
+      "yt_updated": "2026-12-12T16:30Z"
+    },
+    "ep15-ram-smiles": {
       "yt_views": 1,
-      "updated": "2026-12-12T10:15Z"
+      "yt_updated": "2026-12-12T16:30Z"
     }
   }
 }

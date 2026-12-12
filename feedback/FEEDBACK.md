@@ -194,3 +194,21 @@ Read:
 - Every IG reel froze overnight at its first test batch; none of EP1-12 gained a single view in 15 h. EP13-14 landed in the same 110-140 band. Nothing new is breaking out.
 - YT still trickles on the "myth-busting" titles (EP9 Ahalya, EP10 bow) but EP13-14 got 1 view each so far.
 - Schedule on track: autopost Action green (07:52Z), EP13+EP14 live on both, EP15 on IG calendar for 14:30Z, 31 Shorts scheduled in Studio (EP15-45). Opening v2 YT test (EP32/37/42) still pending, earliest read Dec 19.
+
+## 2026-12-12 16:30 UTC · Afternoon check (YT public channel page, cloud browser, text only)
+Chrome (Browsers 1/2) was offline, so Instagram could not be read (logged-out IG shows only a login wall). YT read from the public Shorts list of @ramayan.retold.
+| ep | YT views 10:15Z → 16:30Z |
+|---|---|
+| EP1 | 12 → 15 |
+| EP8 | 7 → 10 |
+| EP9 | 20 → 21 |
+| EP12 | 5 → 9 |
+| EP13 | 1 → 5 |
+| EP14 | 1 → 6 |
+| EP15 (2 h) | new → 1 |
+| rest | unchanged |
+Totals: YT ~132 views (+21 in 6 h, incl. 5 on the EP1 teaser), **4 subscribers** (no change), 16 Shorts public. IG: not read this check (last: ~3,030 views, 1 follower, 0 shares).
+
+Read:
+- YT gains are small and spread over the newest Shorts (EP12-14); nothing is taking off.
+- IG needs Chrome Browser 2 online for the media/info JSON method.
