@@ -9,14 +9,6 @@
     "name": "RAMAYAN RETOLD",
     "handle": "@ramayan.retold"
   },
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 5353,
-    "tempo": 0.9
-  },
-  "approved": true,
   "title": "Why We Light Lamps on Diwali",
   "variant": "hit-30s",
   "music_style": "bansuri",
