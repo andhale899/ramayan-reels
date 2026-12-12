@@ -1,0 +1,115 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.1 s: This bird stayed alive just long enough to say one name.
+voiced 2.71 s: Raam and his brother Lukshmun were searching for Seeta.
+voiced 3.25 s: In the forest, they saw a huge shape on the red earth.
+voiced 2.62 s: Raam thought it was a demon in disguise.
+voiced 1.15 s: He raised his bow.
+voiced 1.55 s: "Who are you?" he asked.
+voiced 2.54 s: It was Jutaayu, the old vulture king.
+voiced 1.38 s: His wings were cut.
+voiced 2.57 s: Raam feared this bird had harmed Seeta.
+voiced 2.69 s: But Jutaayu whispered one name: Raavun.
+voiced 2.42 s: The demon king of Lunkaa had carried her south.
+voiced 1.86 s: "I fought him, but he cut my wings."
+voiced 1.35 s: Raam dropped his bow.
+voiced 2.55 s: He knelt, and held the dying bird.
+voiced 2.14 s: But his breath was leaving him.
+voiced 2.32 s: He had waited only to say that name.
+voiced 3.63 s: The old bird closed his eyes, in Raam's arms.
+voiced 2.31 s: Raam wept as if for his own father.
+voiced 3.13 s: Then he did something no prince ever did for a bird.
+voiced 2.73 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 151 words (Whisper heard 152)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.1 s: This bird stayed alive just long enough to say one name.
+voiced 2.71 s: Raam and his brother Lukshmun were searching for Seeta.
+voiced 3.25 s: In the forest, they saw a huge shape on the red earth.
+voiced 2.62 s: Raam thought it was a demon in disguise.
+voiced 1.15 s: He raised his bow.
+voiced 1.55 s: "Who are you?" he asked.
+voiced 2.54 s: It was Jutaayu, the old vulture king.
+voiced 1.38 s: His wings were cut.
+voiced 2.57 s: Raam feared this bird had harmed Seeta.
+voiced 2.69 s: But Jutaayu whispered one name: Raavun.
+voiced 2.42 s: The demon king of Lunkaa had carried her south.
+voiced 1.86 s: "I fought him, but he cut my wings."
+voiced 1.35 s: Raam dropped his bow.
+voiced 2.55 s: He knelt, and held the dying bird.
+voiced 2.14 s: But his breath was leaving him.
+voiced 2.32 s: He had waited only to say that name.
+voiced 3.63 s: The old bird closed his eyes, in Raam's arms.
+voiced 2.31 s: Raam wept as if for his own father.
+voiced 3.13 s: Then he did something no prince ever did for a bird.
+voiced 2.73 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 151 words (Whisper heard 152)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ ng:   7%|▋         | 68/1000 [00:06<01:28, 10.58it/s]
+Sampling:   7%|▋         | 70/1000 [00:06<01:27, 10.62it/s]
+Sampling:   7%|▋         | 72/1000 [00:06<01:27, 10.61it/s]
+Sampling:   7%|▋         | 74/1000 [00:06<01:27, 10.58it/s]
+Sampling:   8%|▊         | 76/1000 [00:07<01:27, 10.62it/s]
+Sampling:   8%|▊         | 78/1000 [00:07<01:26, 10.66it/s]
+Sampling:   8%|▊         | 80/1000 [00:07<01:27, 10.52it/s]
+Sampling:   8%|▊         | 82/1000 [00:07<01:27, 10.54it/s]
+Sampling:   8%|▊         | 84/1000 [00:07<01:26, 10.54it/s]
+Sampling:   8%|▊         | 85/1000 [00:07<01:24, 10.78it/s]
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 1/1000 [00:00<01:40,  9.97it/s]
+Sampling:   0%|          | 3/1000 [00:00<01:32, 10.80it/s]
+Sampling:   0%|          | 5/1000 [00:00<01:30, 10.98it/s]
+Sampling:   1%|          | 7/1000 [00:00<01:29, 11.04it/s]
+Sampling:   1%|          | 9/1000 [00:00<01:29, 11.06it/s]
+Sampling:   1%|          | 11/1000 [00:01<01:29, 11.06it/s]
+Sampling:   1%|▏         | 13/1000 [00:01<01:30, 10.85it/s]
+Sampling:   2%|▏         | 15/1000 [00:01<01:30, 10.92it/s]
+Sampling:   2%|▏         | 17/1000 [00:01<01:30, 10.92it/s]
+Sampling:   2%|▏         | 19/1000 [00:01<01:29, 10.97it/s]
+Sampling:   2%|▏         | 21/1000 [00:01<01:32, 10.55it/s]
+Sampling:   2%|▏         | 23/1000 [00:02<01:31, 10.68it/s]
+Sampling:   2%|▎         | 25/1000 [00:02<01:31, 10.62it/s]
+Sampling:   3%|▎         | 27/1000 [00:02<01:31, 10.66it/s]
+Sampling:   3%|▎         | 29/1000 [00:02<01:29, 10.82it/s]
+Sampling:   3%|▎         | 31/1000 [00:02<01:29, 10.88it/s]
+Sampling:   3%|▎         | 33/1000 [00:03<01:28, 10.89it/s]
+Sampling:   4%|▎         | 35/1000 [00:03<01:29, 10.77it/s]
+Sampling:   4%|▎         | 37/1000 [00:03<01:28, 10.88it/s]
+Sampling:   4%|▍         | 39/1000 [00:03<01:28, 10.92it/s]
+Sampling:   4%|▍         | 41/1000 [00:03<01:27, 10.94it/s]
+Sampling:   4%|▍         | 43/1000 [00:03<01:27, 10.97it/s]
+Sampling:   4%|▍         | 45/1000 [00:04<01:26, 10.98it/s]
+Sampling:   5%|▍         | 47/1000 [00:04<01:27, 10.84it/s]
+Sampling:   5%|▍         | 49/1000 [00:04<01:27, 10.84it/s]
+Sampling:   5%|▌         | 51/1000 [00:04<01:27, 10.88it/s]
+Sampling:   5%|▌         | 53/1000 [00:04<01:27, 10.85it/s]
+Sampling:   6%|▌         | 55/1000 [00:05<01:27, 10.84it/s]
+Sampling:   6%|▌         | 57/1000 [00:05<01:26, 10.85it/s]
+Sampling:   6%|▌         | 59/1000 [00:05<01:28, 10.64it/s]
+Sampling:   6%|▌         | 61/1000 [00:05<01:27, 10.70it/s]
+Sampling:   6%|▋         | 63/1000 [00:05<01:27, 10.73it/s]
+Sampling:   6%|▋         | 65/1000 [00:06<01:26, 10.77it/s]
+Sampling:   7%|▋         | 67/1000 [00:06<01:27, 10.70it/s]
+Sampling:   7%|▋         | 69/1000 [00:06<01:28, 10.58it/s]
+Sampling:   7%|▋         | 71/1000 [00:06<01:27, 10.61it/s]
+Sampling:   7%|▋         | 73/1000 [00:06<01:27, 10.64it/s]
+Sampling:   7%|▋         | 74/1000 [00:06<01:25, 10.80it/s]
+
+done in 518 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
