@@ -1,0 +1,108 @@
+{
+  "voice": "bm_george",
+  "speed": 1.0,
+  "lead": 0,
+  "outro": 1.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 5353,
+    "tempo": 0.9
+  },
+  "approved": true,
+  "title": "The Lakshman Rekha Is Not in the Original Ramayan",
+  "variant": "hit-30s",
+  "music_style": "sitar",
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Maricha": "Maareecha",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunkaa",
+    "Jatayu": "Jutaayu",
+    "Jatayu's": "Jutaayu's",
+    "Ha": "Haa",
+    "Panchavati": "Punchavatee",
+    "Hanuman": "Hunumaan",
+    "Sugriva": "Soogreeva",
+    "Vali": "Vaalee",
+    "Hanuman's": "Hunumaan's",
+    "Bharat": "Bhurut",
+    "Bharat's": "Bhurut's",
+    "Valmiki's": "Vaalmeeki's",
+    "Valmiki": "Vaalmeeki",
+    "Diwali": "Deevaalee",
+    "Ayodhya": "Uyodhyaa",
+    "Jambavan": "Jaambuvaan"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 45 (Sita's harsh words; Lakshman entrusts her to the forest deities and leaves; no line is drawn)",
+    "The Lakshman Rekha comes from later tellings and popular tradition (label it so; never present it as Valmiki)"
+  ],
+  "opening": {
+    "hook": "THIS LINE IS NOT IN THE RAMAYAN",
+    "next": "NEXT: WHY WE LIGHT LAMPS ON DIWALI"
+  },
+  "lines": [
+    {
+      "text": "The most famous line in the Ramayan is not in the original Ramayan.",
+      "caps": "NOT IN THE *ORIGINAL"
+    },
+    {
+      "text": "You know the story. Lakshman draws a line, and tells Sita: do not cross it.",
+      "caps": "*DO NOT CROSS"
+    },
+    {
+      "text": "But in Valmiki's telling, there is no line.",
+      "caps": "THERE IS *NO LINE"
+    },
+    {
+      "text": "Sita hears Ram's voice cry for help, and accuses Lakshman of the worst betrayal.",
+      "caps": "THE WORST *BETRAYAL"
+    },
+    {
+      "text": "Hurt, he bows, asks the forest to guard her, and walks away.",
+      "caps": "HE *WALKS AWAY"
+    },
+    {
+      "text": "The line appears only in later tellings, centuries on.",
+      "caps": "*CENTURIES LATER"
+    },
+    {
+      "text": "So what protected Sita: a line, or trust? Which version did you grow up with?",
+      "caps": "A *LINE | OR *TRUST?"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "calm"
+    }
+  ]
+}

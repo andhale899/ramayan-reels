@@ -1,0 +1,109 @@
+{
+  "voice": "bm_george",
+  "speed": 1.0,
+  "lead": 0,
+  "outro": 1.5,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 5353,
+    "tempo": 0.9
+  },
+  "approved": true,
+  "title": "The God Who Forgot His Own Strength",
+  "variant": "hit-30s",
+  "music_style": "cinematic",
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Seeta": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Maricha": "Maareecha",
+    "Ravan": "Raavun",
+    "Ravan's": "Raavun's",
+    "Lanka": "Lunkaa",
+    "Jatayu": "Jutaayu",
+    "Jatayu's": "Jutaayu's",
+    "Ha": "Haa",
+    "Panchavati": "Punchavatee",
+    "Hanuman": "Hunumaan",
+    "Sugriva": "Soogreeva",
+    "Vali": "Vaalee",
+    "Hanuman's": "Hunumaan's",
+    "Bharat": "Bhurut",
+    "Bharat's": "Bhurut's",
+    "Valmiki's": "Vaalmeeki's",
+    "Valmiki": "Vaalmeeki",
+    "Diwali": "Deevaalee",
+    "Ayodhya": "Uyodhyaa",
+    "Jambavan": "Jaambuvaan"
+  },
+  "sources": [
+    "Valmiki Ramayana, Kishkindha Kanda, sargas 65-67 (no one can cross the hundred-yojana sea; Jambavan reminds Hanuman of his power; Hanuman grows on Mount Mahendra)",
+    "Sundara Kanda, sarga 1 (the leap)",
+    "The childhood curse of forgetting his strength: Uttara Kanda, sarga 36 (later book of the Valmiki tradition)"
+  ],
+  "opening": {
+    "hook": "HE FORGOT HIS OWN STRENGTH",
+    "next": "NEXT: THE LINE THAT WAS NEVER DRAWN"
+  },
+  "lines": [
+    {
+      "text": "The strongest being alive had forgotten his own strength.",
+      "caps": "HE *FORGOT | HIS OWN STRENGTH"
+    },
+    {
+      "text": "As a child, Hanuman was cursed: he would not know his power until someone reminded him.",
+      "caps": "*CURSED | TO FORGET"
+    },
+    {
+      "text": "Years later, an army stood at the ocean. Sita was a hundred leagues across it.",
+      "caps": "A *HUNDRED LEAGUES | OF SEA"
+    },
+    {
+      "text": "No one could jump that far. Hanuman sat silent.",
+      "caps": "HANUMAN SAT *SILENT"
+    },
+    {
+      "text": "Then an old bear said: you can. You always could.",
+      "caps": "YOU *ALWAYS COULD"
+    },
+    {
+      "text": "Hanuman grew, until the mountain cracked under his feet.",
+      "caps": "THE MOUNTAIN *CRACKED"
+    },
+    {
+      "text": "And he leapt across the sea.",
+      "caps": "HE *LEAPT"
+    },
+    {
+      "text": "Who reminded you of what you could do? Send this to them.",
+      "caps": "*SEND THIS | TO THEM"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "epic"
+    }
+  ]
+}
