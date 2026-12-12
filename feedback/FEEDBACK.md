@@ -181,3 +181,16 @@ Read:
 - Payoff-first captions did NOT change IG reach: EP10-11 average 140 vs EP5-9 average 139. Every reel except EP4 still stops at IG's first test batch (114-173) and gets no second push.
 - On YT, EP9 (16) and EP10 (13) are the top two Shorts; the new YT titles may help a little, but numbers are too small to call.
 - Still 0 shares on all 13 reels. Caption text is not the bottleneck; the reel itself (first 1-2 seconds, 2 s avg watch on EP1) is the likely limiter. Next test should change the video opening, not the copy.
+
+## 2026-12-12 10:15 UTC · Daily check EP1-14 (IG media/info JSON in Browser 2, YT Studio list in Browser 1, text only)
+| ep | IG views | IG likes / comments | YT views |
+|---|---|---|---|
+| EP1-12 | unchanged from Dec 11 (EP4 1,130; rest 114-173) | unchanged | EP4 9→10, EP9 16→20, EP10 13→17, EP12 2→5, rest same |
+| EP13 (8.5 h) | 113 | 0 / 0 | 1 |
+| EP14 (2.5 h) | 137 | 1 / 0 | 1 |
+Totals: IG ~3,030 views (+250, all from EP13-14), 0 shares, **1 follower**. YT ~111 views (+15), **4 subscribers**, 0.2 h watch time in 28 days.
+
+Read:
+- Every IG reel froze overnight at its first test batch; none of EP1-12 gained a single view in 15 h. EP13-14 landed in the same 110-140 band. Nothing new is breaking out.
+- YT still trickles on the "myth-busting" titles (EP9 Ahalya, EP10 bow) but EP13-14 got 1 view each so far.
+- Schedule on track: autopost Action green (07:52Z), EP13+EP14 live on both, EP15 on IG calendar for 14:30Z, 31 Shorts scheduled in Studio (EP15-45). Opening v2 YT test (EP32/37/42) still pending, earliest read Dec 19.

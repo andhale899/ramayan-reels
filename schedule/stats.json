@@ -11,7 +11,7 @@
       "follows": 0,
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-11T19:40Z"
+      "updated": "2026-12-12T10:15Z"
     },
     "ep02-ravan-boon": {
       "ig_views": 127,
@@ -22,7 +22,7 @@
       "follows": 0,
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "comments": 0
     },
     "ep03-four-princes": {
@@ -33,20 +33,20 @@
       "shares": 0,
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "note": "YT = English channel Studio list",
       "comments": 0
     },
     "ep04-two-mantras": {
       "ig_views": 1130,
       "ig_viewers": 990,
-      "yt_views": 9,
+      "yt_views": 10,
       "likes": 16,
       "saves": 1,
       "shares": 0,
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "note": "YT = English channel Studio list",
       "comments": 0
     },
@@ -59,7 +59,7 @@
       "shares": 0,
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "note": "YT = English channel Studio list",
       "comments": 0
     },
@@ -73,16 +73,16 @@
       "follows": 0,
       "note": "YT = English channel Studio list",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "comments": 0
     },
     "ep07-maricha-spared": {
       "ig_views": 143,
       "likes": 1,
       "comments": 0,
-      "yt_views": 6,
+      "yt_views": 7,
       "shares": 0,
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: not read this check"
     },
@@ -92,7 +92,7 @@
       "comments": 0,
       "yt_views": 7,
       "shares": 0,
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: not read this check"
     },
@@ -100,9 +100,9 @@
       "ig_views": 121,
       "likes": 3,
       "comments": 0,
-      "yt_views": 16,
+      "yt_views": 20,
       "shares": 0,
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "follows": 0,
       "avg_watch": "IG: phone app only; YT: not read this check",
       "note": "live ~7.5 h at check"
@@ -111,9 +111,9 @@
       "ig_views": 137,
       "likes": 1,
       "comments": 0,
-      "yt_views": 13,
+      "yt_views": 17,
       "shares": 0,
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
       "note": "payoff-first caption (PR 67)"
     },
@@ -123,7 +123,7 @@
       "comments": 0,
       "yt_views": 8,
       "shares": 0,
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
       "note": "payoff-first caption (PR 67)"
     },
@@ -131,11 +131,27 @@
       "ig_views": 127,
       "likes": 2,
       "comments": 0,
-      "yt_views": 2,
+      "yt_views": 5,
       "shares": 0,
-      "updated": "2026-12-11T19:40Z",
+      "updated": "2026-12-12T10:15Z",
       "avg_watch": "IG: phone app only; YT: no data on new uploads",
       "note": "payoff-first caption (PR 67); live ~5 h at check"
+    },
+    "ep13-manthara": {
+      "ig_views": 113,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "yt_views": 1,
+      "updated": "2026-12-12T10:15Z"
+    },
+    "ep14-two-boons": {
+      "ig_views": 137,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "yt_views": 1,
+      "updated": "2026-12-12T10:15Z"
     }
   }
 }
