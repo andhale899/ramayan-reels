@@ -5,8 +5,8 @@ Rendering and posting can happen later, in a NEW short thread.
 
 Scripts (script.json + post.md, voice Kokoro bm_george, `"variant": "hit-30s"`):
 - `episodes/hit01-hanuman-leap` (86 words)
-- `episodes/hit02-lakshman-rekha` (79 words)
-- `episodes/hit03-diwali-lamps` (86 words)
+- `episodes/hit02-lakshman-rekha` (86 words)
+- `episodes/hit03-diwali-lamps` (91 words)
 
 To do, in order:
 1. Write `shots.js` for each (copy the pattern from `episodes/ep53-sugriva-pact/shots.js`). Cut every 2-3 s, vary scale
