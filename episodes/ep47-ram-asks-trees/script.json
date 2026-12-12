@@ -1,0 +1,161 @@
+{
+  "title": "Ram Asks the Trees",
+  "episode": 47,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Ayodhya": "Uyodhyaa",
+    "Kadamba": "Kudumbu",
+    "Ashoka": "Ashoka"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 60-66 (Ram questions the trees, river and deer; the deer look south; Sita's flowers, the broken bow and chariot; Ram's rage; Lakshman calms him)"
+  ],
+  "lines": [
+    {
+      "text": "Grief can make even the strongest man talk to trees.",
+      "caps": "*GRIEF | TALKS TO *TREES"
+    },
+    {
+      "text": "Ram, a prince of Ayodhya, had lost his wife, Sita.",
+      "caps": "HE LOST *SITA"
+    },
+    {
+      "text": "He ran into the forest.",
+      "caps": "HE *RAN"
+    },
+    {
+      "text": "\"Kadamba tree, have you seen her?\" he cried.",
+      "caps": "\"HAVE YOU *SEEN HER?\""
+    },
+    {
+      "text": "\"Ashoka tree, take my sorrow away.\"",
+      "caps": "*ASHOKA TREE"
+    },
+    {
+      "text": "He asked the river, the hills, and the flowers.",
+      "caps": "HE ASKED *EVERYTHING"
+    },
+    {
+      "text": "No one spoke.",
+      "caps": "NO ONE *SPOKE"
+    },
+    {
+      "text": "Then he saw the deer, standing in a line.",
+      "caps": "THE *DEER"
+    },
+    {
+      "text": "They looked up at Ram, and turned south.",
+      "caps": "THEY LOOKED *SOUTH"
+    },
+    {
+      "text": "On the ground lay flowers. Sita's flowers.",
+      "caps": "SITA'S *FLOWERS"
+    },
+    {
+      "text": "Beside them, a giant's footprints and a broken bow.",
+      "caps": "A *BROKEN BOW"
+    },
+    {
+      "text": "A smashed chariot lay in pieces.",
+      "caps": "A *SMASHED CHARIOT"
+    },
+    {
+      "text": "Ram's sorrow turned into rage.",
+      "caps": "SORROW TO *RAGE"
+    },
+    {
+      "text": "\"I will burn the whole world!\" he roared.",
+      "caps": "*\"BURN THE WORLD!\""
+    },
+    {
+      "text": "The trees shook, and the birds flew up.",
+      "caps": "TREES *SHOOK"
+    },
+    {
+      "text": "His brother Lakshman held his hands.",
+      "caps": "*LAKSHMAN"
+    },
+    {
+      "text": "\"Be calm, brother. Anger will not bring her back.\"",
+      "caps": "\"BE *CALM\""
+    },
+    {
+      "text": "Ram breathed, and lowered his bow.",
+      "caps": "HE *LOWERED HIS BOW"
+    },
+    {
+      "text": "Then, on the ground ahead, a huge shape lay breathing.",
+      "caps": "*A HUGE SHAPE"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "tense"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 18,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 4747,
+    "tempo": 0.9
+  },
+  "music_style": "piano",
+  "approved": true,
+  "opening": {
+    "next": "NEXT: THE BIRD WHO | *WAITED TO DIE"
+  },
+  "test": "v3 group 2026-12-12: Opening v2 + emotion hook"
+}

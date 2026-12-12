@@ -1,0 +1,153 @@
+{
+  "title": "The Empty Hut",
+  "episode": 46,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita": "Seeta",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 57-60 (Ram kills Maricha, sees omens, meets Lakshman and scolds him; the empty hut)"
+  ],
+  "lines": [
+    {
+      "text": "Ram ran home, and the silence told him everything.",
+      "caps": "RAM RAN HOME | THE *SILENCE"
+    },
+    {
+      "text": "Ram, a prince, lived in the forest with his wife, Sita.",
+      "caps": "A PRINCE, *ALONE | IN THE FOREST"
+    },
+    {
+      "text": "He had just killed a demon who cried out in his voice.",
+      "caps": "A *FAKE CRY"
+    },
+    {
+      "text": "Jackals howled on his left, and birds screamed.",
+      "caps": "JACKALS *HOWL"
+    },
+    {
+      "text": "On the road, he met his brother Lakshman.",
+      "caps": "*LAKSHMAN, COMING"
+    },
+    {
+      "text": "Why did you leave her alone? Ram asked.",
+      "caps": "\"WHY *ALONE?\""
+    },
+    {
+      "text": "Lakshman bowed his head.",
+      "caps": "HE *BOWED HIS HEAD"
+    },
+    {
+      "text": "He told Ram that Sita herself had sent him away.",
+      "caps": "SITA *SENT HIM"
+    },
+    {
+      "text": "Ram knew the cry was a trick, but it was too late.",
+      "caps": "A *TRICK"
+    },
+    {
+      "text": "They ran back through the dark trees.",
+      "caps": "*RUN"
+    },
+    {
+      "text": "The hut stood quiet at the end of the path.",
+      "caps": "THE *HUT"
+    },
+    {
+      "text": "The door was open.",
+      "caps": "THE DOOR *OPEN"
+    },
+    {
+      "text": "The garden was trampled, and flowers lay scattered.",
+      "caps": "*FLOWERS SCATTERED"
+    },
+    {
+      "text": "\"Sita!\" Ram called.",
+      "caps": "*\"SITA!\""
+    },
+    {
+      "text": "The hut was empty.",
+      "caps": "*EMPTY"
+    },
+    {
+      "text": "Ram's hands began to shake.",
+      "caps": "HIS HANDS *SHOOK"
+    },
+    {
+      "text": "The strongest man in the forest could not stand.",
+      "caps": "COULD NOT *STAND"
+    },
+    {
+      "text": "Then he turned to the trees, and began to ask them.",
+      "caps": "HE ASKED THE *TREES"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "calm"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    },
+    {
+      "line": 16,
+      "mood": "calm"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 4646,
+    "tempo": 0.9
+  },
+  "music_style": "cinematic",
+  "approved": true
+}

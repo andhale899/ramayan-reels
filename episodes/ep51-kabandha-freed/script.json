@@ -1,0 +1,151 @@
+{
+  "title": "The Monster Who Showed Ram the Way",
+  "episode": 51,
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0,
+  "outro": 2.8,
+  "gap": 0.25,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold"
+  },
+  "pron": {
+    "Ram's": "Raam's",
+    "Ram": "Raam",
+    "Sita's": "Seeta's",
+    "Sita": "Seeta",
+    "Lakshman's": "Lukshmun's",
+    "Lakshman": "Lukshmun",
+    "Ramayan": "Raamaayun",
+    "Ayodhya": "Ayodhyaa",
+    "Kabandha": "Kubundha",
+    "Kabandha's": "Kubundha's",
+    "Sugriva": "Soogreeva",
+    "Sugriva's": "Soogreeva's",
+    "Rishyamuka": "Rishyamookha",
+    "Pampa": "Pumpaa",
+    "gandharva": "gundharva",
+    "Shabari": "Shubaree",
+    "Shabari's": "Shubaree's",
+    "Matanga": "Mutunga",
+    "Ravan": "Raavun"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 71-73 (Kabandha's curse and cremation, his shining form, advice to befriend Sugriva at Rishyamuka near Pampa, and to visit Shabari)"
+  ],
+  "lines": [
+    {
+      "text": "A monster's dying words gave Ram the key to finding Sita.",
+      "caps": "A MONSTER'S *LAST WORDS"
+    },
+    {
+      "text": "Ram, a prince in exile, had defeated a headless giant.",
+      "caps": "THE *HEADLESS GIANT"
+    },
+    {
+      "text": "Kabandha, the giant, made a strange request.",
+      "caps": "KABANDHA'S *REQUEST"
+    },
+    {
+      "text": "Burn my body, and I will be free.",
+      "caps": "*BURN MY BODY"
+    },
+    {
+      "text": "Once, he was a gandharva, a heavenly singer.",
+      "caps": "ONCE A *HEAVENLY SINGER"
+    },
+    {
+      "text": "But he frightened sages, and was cursed into a monster.",
+      "caps": "A *CURSE"
+    },
+    {
+      "text": "So Ram lit the fire, and Kabandha burned.",
+      "caps": "RAM *LIT THE FIRE"
+    },
+    {
+      "text": "A shining figure rose from the fire, in a chariot.",
+      "caps": "*RISING FROM FIRE"
+    },
+    {
+      "text": "Free at last, he glowed like the sun.",
+      "caps": "*FREE AT LAST"
+    },
+    {
+      "text": "Now listen, Ram, he said.",
+      "caps": "*LISTEN, RAM"
+    },
+    {
+      "text": "Go to Sugriva, a monkey king banished by his brother.",
+      "caps": "GO TO *SUGRIVA"
+    },
+    {
+      "text": "He hides on Rishyamuka hill, beside Lake Pampa.",
+      "caps": "*RISHYAMUKA HILL"
+    },
+    {
+      "text": "Be his friend, and he will find Sita.",
+      "caps": "BE HIS *FRIEND"
+    },
+    {
+      "text": "His monkeys search the whole earth.",
+      "caps": "EVERY *CORNER OF EARTH"
+    },
+    {
+      "text": "He pointed to a far hill, and rose into the sky.",
+      "caps": "*POINTING THE WAY"
+    },
+    {
+      "text": "Ram looked up, and hope returned.",
+      "caps": "*HOPE RETURNED"
+    },
+    {
+      "text": "First, an old woman had waited her whole life for him.",
+      "caps": "AN OLD WOMAN *WAITED"
+    },
+    {
+      "text": "Follow for the next secret of the Ramayan.",
+      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "epic"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 14,
+      "mood": "epic"
+    },
+    {
+      "line": 16,
+      "mood": "calm"
+    }
+  ],
+  "chatterbox": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.3,
+    "temperature": 0.8,
+    "seed": 5151,
+    "tempo": 0.9
+  },
+  "music_style": "sitar",
+  "approved": true
+}
