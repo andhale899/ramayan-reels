@@ -1,0 +1,111 @@
+$ pip install -q uv
+ 
+$ uv venv -q -p 3.11 /tmp/v_voice && uv pip install -q --python /tmp/v_voice/bin/python chatterbox-tts faster-whisper scipy
+ 
+$ /tmp/v_voice/bin/python /home/runner/work/ramayan-reels/ramayan-reels/work/job.py voice
+voice env GPU: False 2.6.0+cu124
+voiced 3.27 s: Raam ran home, and the silence told him everything.
+voiced 3.71 s: Raam, a prince, lived in the forest with his wife, Seeta.
+voiced 3.17 s: He had just killed a demon who cried out in his voice.
+voiced 2.69 s: Jackals howled on his left, and birds screamed.
+voiced 2.29 s: On the road, he met his brother Lukshmun.
+voiced 2.32 s: Why did you leave her alone? Raam asked.
+voiced 1.38 s: Lukshmun bowed his head.
+voiced 2.6 s: He told Raam that Seeta herself had sent him away.
+voiced 3.05 s: Raam knew the cry was a trick, but it was too late.
+voiced 1.79 s: They ran back through the dark trees.
+voiced 2.06 s: The hut stood quiet at the end of the path.
+voiced 1.08 s: The door was open.
+voiced 2.96 s: The garden was trampled, and flowers lay scattered.
+voiced 1.76 s: "Seeta!" Raam called.
+voiced 1.93 s: The hut was empty.
+voiced 1.66 s: Raam's hands began to shake.
+voiced 2.91 s: The strongest man in the forest could not stand.
+voiced 2.54 s: Then he turned to the trees, and began to ask them.
+voiced 2.84 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 151 words (Whisper heard 152)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+voice env GPU: False 2.6.0+cu124
+voiced 3.27 s: Raam ran home, and the silence told him everything.
+voiced 3.71 s: Raam, a prince, lived in the forest with his wife, Seeta.
+voiced 3.17 s: He had just killed a demon who cried out in his voice.
+voiced 2.69 s: Jackals howled on his left, and birds screamed.
+voiced 2.29 s: On the road, he met his brother Lukshmun.
+voiced 2.32 s: Why did you leave her alone? Raam asked.
+voiced 1.38 s: Lukshmun bowed his head.
+voiced 2.6 s: He told Raam that Seeta herself had sent him away.
+voiced 3.05 s: Raam knew the cry was a trick, but it was too late.
+voiced 1.79 s: They ran back through the dark trees.
+voiced 2.06 s: The hut stood quiet at the end of the path.
+voiced 1.08 s: The door was open.
+voiced 2.96 s: The garden was trampled, and flowers lay scattered.
+voiced 1.76 s: "Seeta!" Raam called.
+voiced 1.93 s: The hut was empty.
+voiced 1.66 s: Raam's hands began to shake.
+voiced 2.91 s: The strongest man in the forest could not stand.
+voiced 2.54 s: Then he turned to the trees, and began to ask them.
+voiced 2.84 s: Follow for the next secret of the Raamaayun.
+$ ffmpeg -v error -y -i /tmp/nr_fast.wav -filter:a atempo=0.9 /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+ 
+$ cd /home/runner/work/ramayan-reels/ramayan-reels/work && /tmp/v_voice/bin/python words.py /home/runner/work/ramayan-reels/ramayan-reels/work/proj --audio /home/runner/work/ramayan-reels/ramayan-reels/work/out/narration_raw.wav
+data/words.json: 151 words (Whisper heard 152)
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+voice done, words.py rc 0
+ Sampling:   3%|▎         | 29/1000 [00:06<03:22,  4.80it/s]
+Sampling:   3%|▎         | 30/1000 [00:06<03:24,  4.75it/s]
+Sampling:   3%|▎         | 31/1000 [00:06<03:25,  4.71it/s]
+Sampling:   3%|▎         | 32/1000 [00:06<03:25,  4.71it/s]
+Sampling:   3%|▎         | 33/1000 [00:06<03:25,  4.70it/s]
+Sampling:   3%|▎         | 34/1000 [00:07<03:25,  4.70it/s]
+Sampling:   4%|▎         | 35/1000 [00:07<03:24,  4.71it/s]
+Sampling:   4%|▎         | 36/1000 [00:07<03:27,  4.65it/s]
+Sampling:   4%|▎         | 37/1000 [00:07<03:25,  4.69it/s]
+Sampling:   4%|▍         | 38/1000 [00:08<03:24,  4.70it/s]
+Sampling:   4%|▍         | 39/1000 [00:08<03:23,  4.73it/s]
+Sampling:   4%|▍         | 40/1000 [00:08<03:22,  4.75it/s]
+Sampling:   4%|▍         | 41/1000 [00:08<03:24,  4.68it/s]
+Sampling:   4%|▍         | 42/1000 [00:08<03:24,  4.69it/s]
+Sampling:   4%|▍         | 43/1000 [00:09<03:24,  4.69it/s]
+Sampling:   4%|▍         | 44/1000 [00:09<03:22,  4.71it/s]
+Sampling:   4%|▍         | 45/1000 [00:09<03:21,  4.74it/s]
+Sampling:   5%|▍         | 46/1000 [00:09<03:22,  4.71it/s]
+Sampling:   5%|▍         | 47/1000 [00:09<03:22,  4.70it/s]
+Sampling:   5%|▍         | 48/1000 [00:10<03:22,  4.71it/s]
+Sampling:   5%|▍         | 49/1000 [00:10<03:20,  4.73it/s]
+Sampling:   5%|▌         | 50/1000 [00:10<03:19,  4.76it/s]
+Sampling:   5%|▌         | 51/1000 [00:10<03:21,  4.72it/s]
+Sampling:   5%|▌         | 52/1000 [00:11<03:20,  4.72it/s]
+Sampling:   5%|▌         | 53/1000 [00:11<03:19,  4.74it/s]
+Sampling:   5%|▌         | 54/1000 [00:11<03:21,  4.71it/s]
+Sampling:   6%|▌         | 55/1000 [00:11<03:21,  4.69it/s]
+Sampling:   6%|▌         | 56/1000 [00:11<03:22,  4.65it/s]
+Sampling:   6%|▌         | 57/1000 [00:12<03:24,  4.61it/s]
+Sampling:   6%|▌         | 58/1000 [00:12<03:24,  4.61it/s]
+Sampling:   6%|▌         | 59/1000 [00:12<03:22,  4.65it/s]
+Sampling:   6%|▌         | 60/1000 [00:12<03:21,  4.67it/s]
+Sampling:   6%|▌         | 61/1000 [00:12<03:20,  4.69it/s]
+Sampling:   6%|▌         | 62/1000 [00:13<03:21,  4.66it/s]
+Sampling:   6%|▋         | 63/1000 [00:13<03:19,  4.70it/s]
+Sampling:   6%|▋         | 64/1000 [00:13<03:17,  4.73it/s]
+Sampling:   6%|▋         | 65/1000 [00:13<03:17,  4.73it/s]
+Sampling:   7%|▋         | 66/1000 [00:14<03:18,  4.70it/s]
+Sampling:   7%|▋         | 67/1000 [00:14<03:22,  4.62it/s]
+Sampling:   7%|▋         | 68/1000 [00:14<03:20,  4.64it/s]
+Sampling:   7%|▋         | 69/1000 [00:14<03:21,  4.61it/s]
+Sampling:   7%|▋         | 70/1000 [00:14<03:24,  4.56it/s]
+Sampling:   7%|▋         | 71/1000 [00:15<03:23,  4.57it/s]
+Sampling:   7%|▋         | 72/1000 [00:15<03:27,  4.48it/s]
+Sampling:   7%|▋         | 73/1000 [00:15<03:26,  4.50it/s]
+Sampling:   7%|▋         | 74/1000 [00:15<03:24,  4.52it/s]
+Sampling:   8%|▊         | 75/1000 [00:15<03:23,  4.55it/s]
+Sampling:   8%|▊         | 76/1000 [00:16<03:21,  4.60it/s]
+Sampling:   8%|▊         | 77/1000 [00:16<03:20,  4.60it/s]
+Sampling:   8%|▊         | 77/1000 [00:16<03:16,  4.69it/s]
+
+done in 772 s; outputs: ['lines.json', 'log.txt', 'narration.wav', 'narration_raw.wav', 'words.json']
