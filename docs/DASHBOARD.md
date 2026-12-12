@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sat 12 Dec 2026, 09:57 PM IST (01:27 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sat 12 Dec 2026, 10:49 PM IST (02:19 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -29,7 +29,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/hYO2YTR4WLs) · IG scheduled | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | ig_views 127 / yt_views 9 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
 | 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sat 12 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/wnZ3Mm32CME) · IG scheduled | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | ig_views 113 / yt_views 5 / likes 0 / shares 0 |
 | 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 12 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/isCNDM7Cn_A) · IG scheduled | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | ig_views 137 / yt_views 6 / likes 1 / shares 0 |
-| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sat 12 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/ZfAJS7svIsE) · IG scheduled | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | yt_views 1 |
+| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sat 12 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/ZfAJS7svIsE) · IG scheduled | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | ig_views 126 / yt_views 1 / likes 4 / shares 0 |
 | 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/o2cPyLnsQ3Q) · IG scheduled | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | - |
 | 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/KTzZ4PZJXc8) · IG scheduled | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | - |
 | 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 13 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/aAK4n2n-uro) · IG scheduled | [EP18-bark-clothes.mp4](../videos/EP18-bark-clothes.mp4) | - |
@@ -99,7 +99,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## What works (music style vs stats)
 
-- bansuri: 3 episodes, avg 101 views
+- bansuri: 3 episodes, avg 143 views
 - cinematic: 3 episodes, avg 129 views
 - devotional: 4 episodes, avg 381 views
 - piano: 1 episodes, avg 142 views
