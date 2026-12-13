@@ -47,3 +47,14 @@ The Google account andhale998 owns TWO channels: English **Ramayan Retold** `UCX
 - `YT_REFRESH_TOKEN` = the old key, which belongs to the Hindi channel. Kept for month 2 (Hindi posts); not used now. When Hindi starts, add a separate queue/workflow that uses it with a guard on `UChUBWQw9a-ZUILid1BQTYmg`.
 - Both keys use the same `YT_CLIENT_ID` / `YT_CLIENT_SECRET` (Web client 1 in project ramayan-retold-uploader).
 - 2026-12-09 EP2-24 were uploaded to the English channel BY HAND in Studio (Chrome); their ids were then written into `yt` so the Action does not upload them again.
+
+## YouTube Analytics (read-only)
+- Code: `tools/ytanalytics.mjs`, Action `yt-analytics` (daily 03:20Z + by hand). Writes `schedule/yt-analytics.json` for the English channel: per video views, engagedViews, avg view duration and %, likes, shares, subs; traffic sources; daily views. The log prints each token's scopes (never values).
+- 2026-12-13 check: the existing keys (`YT_REFRESH_TOKEN_EN`, `YT_REFRESH_TOKEN`) are `youtube.upload` only. That scope cannot read Analytics (or delete/edit videos), so the Action does nothing until a new key exists.
+- **Making the read-only key (Pankaj, ~3 min, on the PC where andhale998 is signed in):**
+  1. https://console.cloud.google.com/apis/library/youtubeanalytics.googleapis.com?project=effective-pipe-517018-c7 > **Enable**.
+  2. https://developers.google.com/oauthplayground > gear > tick "Use your own OAuth credentials" > paste client id/secret of project ramayan-retold-uploader (same as `YT_CLIENT_ID`/`YT_CLIENT_SECRET`).
+  3. In "Input your own scopes" paste `https://www.googleapis.com/auth/yt-analytics.readonly` > Authorize APIs > andhale998 > pick **Ramayan Retold (English)**, not रामायण > Advanced > continue (unverified app, it is ours) > Allow.
+  4. "Exchange authorization code for tokens" > copy the **Refresh token**.
+  5. https://github.com/andhale899/ramayan-reels/settings/secrets/actions/new > Name `YT_ANALYTICS_TOKEN` > paste > Add secret.
+  6. Tell Claude; it runs the `yt-analytics` Action once to confirm.
