@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sun 13 Dec 2026, 05:20 AM IST (08:50 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sun 13 Dec 2026, 03:40 PM IST (07:10 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -30,8 +30,8 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sat 12 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/wnZ3Mm32CME) · IG scheduled | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | ig_views 113 / yt_views 5 / likes 0 / shares 0 |
 | 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 12 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/isCNDM7Cn_A) · IG scheduled | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | ig_views 137 / yt_views 6 / likes 1 / shares 0 |
 | 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sat 12 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/ZfAJS7svIsE) · IG scheduled | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | ig_views 126 / yt_views 1 / likes 4 / shares 0 |
-| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/o2cPyLnsQ3Q) · IG scheduled | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | - |
-| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/KTzZ4PZJXc8) · IG scheduled | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | - |
+| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/o2cPyLnsQ3Q) · IG scheduled | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | - |
+| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/KTzZ4PZJXc8) · IG scheduled | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | - |
 | 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 13 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/aAK4n2n-uro) · IG scheduled | [EP18-bark-clothes.mp4](../videos/EP18-bark-clothes.mp4) | - |
 | 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 14 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/KnvfiqRvuOI) · IG scheduled | [EP19-city-follows.mp4](../videos/EP19-city-follows.mp4) | - |
 | 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Mon 14 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/FdrEjBin9mE) · IG scheduled | [EP20-guha.mp4](../videos/EP20-guha.mp4) | - |
@@ -71,11 +71,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Sat 12 Dec 07:00 AM IST · EP13 Manthara Poisons Kaikeyi (live)
-- Sat 12 Dec 01:00 PM IST · EP14 Kaikeyi Asks for Two Boons (live)
 - Sat 12 Dec 08:00 PM IST · EP15 Ram Accepts Exile (live)
-- Sun 13 Dec 07:00 AM IST · EP16 Lakshman's Rage (scheduled)
-- Sun 13 Dec 01:00 PM IST · EP17 Sita Chooses the Forest (scheduled)
+- Sun 13 Dec 07:00 AM IST · EP16 Lakshman's Rage (live)
+- Sun 13 Dec 01:00 PM IST · EP17 Sita Chooses the Forest (live)
 - Sun 13 Dec 08:00 PM IST · EP18 Bark Clothes (scheduled)
 - Mon 14 Dec 07:00 AM IST · EP19 The City That Ran After One Chariot (scheduled)
 - Mon 14 Dec 01:00 PM IST · EP20 A Hunter King Offers Ram His Kingdom (scheduled)
@@ -467,7 +465,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Lakshman swore to fight the whole palace. Part sixteen.
 
 </details>
-<details><summary><b>EP16 · Lakshman's Rage</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP16 · Lakshman's Rage</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/o2cPyLnsQ3Q/mqdefault.jpg)<br>
 **Hook:** Lakshman was ready to fight his own father.
@@ -489,7 +487,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > but her answer stunned him. Part seventeen.
 
 </details>
-<details><summary><b>EP17 · Sita Chooses the Forest</b> (scheduled, music: piano)</summary>
+<details><summary><b>EP17 · Sita Chooses the Forest</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/KTzZ4PZJXc8/mqdefault.jpg)<br>
 **Hook:** Ram said stay. Sita said no, and chose the forest.
