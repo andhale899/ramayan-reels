@@ -1,3 +1,5 @@
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
+- (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
+- (Dec 13) Instagram app > Settings > Sharing to other apps (or Crossposting) > turn ON "Share your reels to Facebook" for future reels. Nothing new is rendered until the Opening v2 YouTube result is read on Dec 22.
