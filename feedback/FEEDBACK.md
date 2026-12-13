@@ -217,3 +217,20 @@ Read:
 - EP4-14: every reel exactly the same as 10:15Z (EP4 1,130; EP13 113; EP14 137; rest 114-173). EP1-3 not in the loaded grid, assumed unchanged.
 - EP15 (2.8 h): 126 views, 4 likes, 0 comments, 0 shares. Same ~110-140 first-batch band.
 - Totals: IG ~3,160 views (+126, all EP15), 0 shares, **1 follower**.
+
+## 2026-12-13 21:15 UTC · Daily check EP1-18 (IG media/info JSON, YT Studio list, text only)
+| ep | IG views (likes) | YT views |
+|---|---|---|
+| EP13 | 113 (0) | 10 |
+| EP14 | 137 (1) | 22 |
+| EP15 | 126 (4) | 15 |
+| EP16 | 139 (2) | 0 |
+| EP17 | 120 (0) | 3 |
+| EP18 (7 h) | 126 (3) | 0 |
+| EP1-12 | unchanged since Dec 12 (EP4 1,130; rest 113-173) | EP9 21, EP10 20, EP1 16, rest 1-13 |
+Totals: IG ~3,550 views incl. teaser (+390 vs Dec 12, all from EP16-18), **0 shares**, **0 followers** (was 1). YT ~190 views (+58 vs Dec 12 16:30Z), **4 subscribers**, 162 views / 0.3 h watch time in 28 days. Dec 10 baseline was IG ~2,350 / 1 follower, YT 32.
+
+Read:
+- IG: every reel stops at its ~115-140 first test batch; still only EP4 ever broke out. Lost the 1 follower.
+- YT is the only thing growing, slowly: EP14 "Never Swear Before You Listen" (22) and EP15 (15) are the new top Shorts; EP16-18 not picked up yet.
+- Opening v2 YT test (EP32) goes live Dec 18; EP46-52 v3 test reads Dec 26.
