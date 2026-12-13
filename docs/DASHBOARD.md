@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sun 13 Dec 2026, 03:40 PM IST (07:10 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sun 13 Dec 2026, 03:56 PM IST (07:26 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -9,7 +9,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - YouTube channel phone verification (needed to pin comments and add the related video). Ignore if already done.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
-- EP52: YouTube not uploaded yet (slot Fri 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- Nothing automatic is waiting.
 
 ## Episodes
 
@@ -66,7 +66,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/Mxfqa3kejfU) · IG scheduled | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 24 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/xiZ_wi202XY) · IG scheduled | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/GM3kwIMhJOg) · IG scheduled | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
-| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | YT pending · IG scheduled | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/Jjd837Xym-k) · IG scheduled | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
 
 ## Calendar (next posts)
@@ -1366,7 +1366,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP52 · The Woman Who Waited for Ram</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/Jjd837Xym-k/mqdefault.jpg)<br>
 **Hook:** She waited her whole life for one guest. He came.
 
 > She waited her whole life for one guest. He came.
