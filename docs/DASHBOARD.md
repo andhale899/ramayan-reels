@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Mon 14 Dec 2026, 03:03 AM IST (06:33 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Mon 14 Dec 2026, 07:28 AM IST (10:58 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -35,7 +35,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/o2cPyLnsQ3Q) · IG scheduled | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | ig_views 139 / yt_views 0 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
 | 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/KTzZ4PZJXc8) · IG scheduled | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | ig_views 120 / yt_views 3 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
 | 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Sun 13 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/aAK4n2n-uro) · IG scheduled | [EP18-bark-clothes.mp4](../videos/EP18-bark-clothes.mp4) | ig_views 126 / yt_views 0 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
-| 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 14 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/KnvfiqRvuOI) · IG scheduled | [EP19-city-follows.mp4](../videos/EP19-city-follows.mp4) | - |
+| 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 14 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/KnvfiqRvuOI) · IG scheduled | [EP19-city-follows.mp4](../videos/EP19-city-follows.mp4) | - |
 | 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Mon 14 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/FdrEjBin9mE) · IG scheduled | [EP20-guha.mp4](../videos/EP20-guha.mp4) | - |
 | 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot/script.json) · [post](../episodes/ep21-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Mon 14 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/F110dcbeu_Q) · IG scheduled | [EP21-chitrakoot.mp4](../videos/EP21-chitrakoot.mp4) | - |
 | 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
@@ -73,10 +73,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Sun 13 Dec 07:00 AM IST · EP16 Lakshman's Rage (live)
 - Sun 13 Dec 01:00 PM IST · EP17 Sita Chooses the Forest (live)
 - Sun 13 Dec 08:00 PM IST · EP18 Bark Clothes (live)
-- Mon 14 Dec 07:00 AM IST · EP19 The City That Ran After One Chariot (scheduled)
+- Mon 14 Dec 07:00 AM IST · EP19 The City That Ran After One Chariot (live)
 - Mon 14 Dec 01:00 PM IST · EP20 A Hunter King Offers Ram His Kingdom (scheduled)
 - Mon 14 Dec 08:00 PM IST · EP21 Crossing the Yamuna on a Raft (scheduled)
 - Tue 15 Dec 07:00 AM IST · EP22 Dasharatha's Curse (scheduled)
@@ -530,7 +529,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > and the whole city ran after it. Part nineteen.
 
 </details>
-<details><summary><b>EP19 · The City That Ran After One Chariot</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP19 · The City That Ran After One Chariot</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/KnvfiqRvuOI/mqdefault.jpg)<br>
 **Hook:** An entire city ran behind one chariot.
