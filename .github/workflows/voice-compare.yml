@@ -19,7 +19,7 @@ jobs:
           - { engine: chatterbox, pkgs: "chatterbox-tts" }
           - { engine: piper, pkgs: "piper-tts numpy" }
           - { engine: parler, pkgs: "git+https://github.com/huggingface/parler-tts.git numpy" }
-          - { engine: xtts, pkgs: "coqui-tts" }
+          - { engine: xtts, pkgs: "coqui-tts torch==2.5.1 torchaudio==2.5.1" }
           - { engine: f5, pkgs: "f5-tts" }
     steps:
       - uses: actions/checkout@v4

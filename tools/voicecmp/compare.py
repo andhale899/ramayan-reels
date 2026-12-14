@@ -34,8 +34,6 @@ VOICES = [
     ('chatterbox_default', 'chatterbox', 'Chatterbox - built-in voice', 'Free, offline, commercial OK', 'phon'),
     ('piper_alan', 'piper', 'Piper - en_GB alan (UK male)', 'Free, offline, commercial OK', 'phon'),
     ('piper_ryan', 'piper', 'Piper - en_US ryan (US male)', 'Free, offline, commercial OK', 'phon'),
-    ('indicparler_male', 'parler', 'Indic Parler-TTS - Indian English male', 'Free, offline, commercial OK', 'plain'),
-    ('indicparler_female', 'parler', 'Indic Parler-TTS - Indian English female', 'Free, offline, commercial OK', 'plain'),
     ('parler_jon', 'parler', 'Parler-TTS mini - Jon (US male)', 'Free, offline, commercial OK', 'phon'),
     ('xtts_clone', 'xtts', 'XTTS v2 - clone of old narrator', 'Free, but NON-COMMERCIAL licence', 'phon'),
     ('f5_clone', 'f5', 'F5-TTS - clone of old narrator', 'Free, but NON-COMMERCIAL licence', 'phon'),
@@ -43,6 +41,9 @@ VOICES = [
 EDGE = {'edge_prabhat': 'en-IN-PrabhatNeural', 'edge_madhur': 'hi-IN-MadhurNeural', 'edge_neerja': 'en-IN-NeerjaNeural',
         'edge_andrew': 'en-US-AndrewMultilingualNeural', 'edge_christopher': 'en-US-ChristopherNeural',
         'edge_ryan': 'en-GB-RyanNeural'}
+
+
+BIN = Path(sys.executable).parent  # venv CLIs (edge-tts, f5-tts_infer-cli) live here
 
 
 def sh(c):
@@ -78,7 +79,7 @@ def gen(engine, v, path):
     key, t = v[0], text_for(v)
     if engine == 'edge':
         mp3 = path.with_suffix('.mp3')
-        sh(f'edge-tts --voice {EDGE[key]} --rate=-8% --text "{t}" --write-media {mp3}')
+        sh(f'{BIN}/edge-tts --voice {EDGE[key]} --rate=-8% --text "{t}" --write-media {mp3}')
         sh(f'ffmpeg -v error -y -i {mp3} -ar 24000 -ac 1 {path}')
     elif engine == 'kokoro':
         from kokoro import KPipeline
@@ -92,6 +93,11 @@ def gen(engine, v, path):
     elif engine == 'chatterbox':
         from chatterbox.tts import ChatterboxTTS
         import torch, torchaudio
+        import perth  # native watermarker missing on CPU runners -> None; use a no-op (same patch as kaggle/audio_job.py)
+        if getattr(perth, 'PerthImplicitWatermarker', None) is None:
+            class _NoWM:
+                def apply_watermark(self, wav, sample_rate=None, **k): return wav
+            perth.PerthImplicitWatermarker = getattr(perth, 'DummyWatermarker', None) or _NoWM
         torch.manual_seed(5252)
         if 'cb' not in _cache:
             _cache['cb'] = ChatterboxTTS.from_pretrained(device='cpu')
@@ -147,7 +153,7 @@ def gen(engine, v, path):
         tts = TTS('tts_models/multilingual/multi-dataset/xtts_v2')
         tts.tts_to_file(text=t, speaker_wav=str(REF), language='en', file_path=str(path), speed=0.95)
     elif engine == 'f5':
-        sh(f'f5-tts_infer-cli --ref_audio {REF} --ref_text "" --gen_text "{t}" '
+        sh(f'{BIN}/f5-tts_infer-cli --ref_audio {REF} --ref_text "" --gen_text "{t}" '
            f'--output_dir /tmp/f5 --output_file f5.wav --device cpu')
         sh(f'cp /tmp/f5/f5.wav {path}')
 
