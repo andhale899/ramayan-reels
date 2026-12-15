@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Tue 15 Dec 2026, 06:36 PM IST (10:06 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 03:01 AM IST (06:31 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -40,7 +40,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot/script.json) · [post](../episodes/ep21-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Mon 14 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/F110dcbeu_Q) · IG scheduled | [EP21-chitrakoot.mp4](../videos/EP21-chitrakoot.mp4) | - |
 | 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
 | 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
-| 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
+| 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
 | 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · IG scheduled | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
 | 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/tHx2hBLBoHE) · IG scheduled | [EP26-ram-refuses.mp4](../videos/EP26-ram-refuses.mp4) | - |
 | 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Wed 16 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/FOi8aPzfRrs) · IG scheduled | [EP27-sandals.mp4](../videos/EP27-sandals.mp4) | - |
@@ -73,10 +73,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Mon 14 Dec 08:00 PM IST · EP21 Crossing the Yamuna on a Raft (live)
 - Tue 15 Dec 07:00 AM IST · EP22 Dasharatha's Curse (live)
 - Tue 15 Dec 01:00 PM IST · EP23 Bharat Returns (live)
-- Tue 15 Dec 08:00 PM IST · EP24 The Army at Chitrakoot (scheduled)
+- Tue 15 Dec 08:00 PM IST · EP24 The Army at Chitrakoot (live)
 - Wed 16 Dec 07:00 AM IST · EP25 The King Who Died of a Promise (scheduled)
 - Wed 16 Dec 01:00 PM IST · EP26 Ram Refuses the Throne (scheduled)
 - Wed 16 Dec 08:00 PM IST · EP27 The Sandals That Ruled a Kingdom (scheduled)
@@ -628,7 +627,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Bharat set out to bring Ram back. Part twenty-four.
 
 </details>
-<details><summary><b>EP24 · The Army at Chitrakoot</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP24 · The Army at Chitrakoot</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/sr3MGdwPZq0/mqdefault.jpg)<br>
 **Hook:** Lakshman saw his brother's army and reached for his bow.
