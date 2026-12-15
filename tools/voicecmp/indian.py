@@ -89,6 +89,24 @@ def indic_parler(out):
         write_wav(out / f'{key}.wav', np.concatenate(parts[:-1]), sr)
 
 
+OK = 'Free, offline, commercial OK'
+VOICES = [  # numbered 18+ so they don't clash with the Dec 14 video (1-17)
+    ('turbo_clone_qwen_indian', '', 'Chatterbox Turbo - Indian clone (Qwen voice) + emotion tags', OK, ''),
+    ('turbo_clone_hm_omega', '', 'Chatterbox Turbo - Indian clone (Kokoro omega) + emotion tags', OK, ''),
+    ('qwen_indian_male', '', 'Qwen3 VoiceDesign - Indian male, mood per line', OK, ''),
+    ('qwen_indian_male_calm', '', 'Qwen3 VoiceDesign - Indian male, calm devotional', OK, ''),
+    ('indic_parler_male', '', 'Indic Parler (AI4Bharat) - Thoma, deep slow serious', OK, ''),
+    ('indic_parler_female', '', 'Indic Parler (AI4Bharat) - Mary, deep slow serious', OK, ''),
+    ('kokoro_hi_hm_omega', '', 'Kokoro Hindi - hm_omega (male)', OK, ''),
+    ('kokoro_hi_hm_psi', '', 'Kokoro Hindi - hm_psi (male)', OK, ''),
+    ('kokoro_hi_hf_alpha', '', 'Kokoro Hindi - hf_alpha (female)', OK, ''),
+    ('kokoro_hi_hf_beta', '', 'Kokoro Hindi - hf_beta (female)', OK, ''),
+    ('kokoro_hi_hm_omega_hindig2p', '', 'Kokoro Hindi - hm_omega, Hindi pronunciation', OK, ''),
+]
+
 if __name__ == '__main__':
+    if sys.argv[1] == 'assemble':
+        import compare
+        compare.assemble(sys.argv[2], sys.argv[3], VOICES, start=18); sys.exit()
     eng, out = sys.argv[1], Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     {'kokoro_hi': kokoro_hi, 'qwen': qwen, 'turbo': turbo, 'indic_parler': indic_parler}[eng](out)

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches-ignore: [main]
-    paths: ['.github/workflows/indic-parler.yml', 'tools/voicecmp/indic.run']
+    paths: ['.github/workflows/indic-parler.yml', '.github/indic-parler.run']
 jobs:
   parler:
     runs-on: ubuntu-latest
