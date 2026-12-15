@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Mon 14 Dec 2026, 10:08 PM IST (01:38 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Tue 15 Dec 2026, 06:36 PM IST (10:06 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -38,8 +38,8 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 14 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/KnvfiqRvuOI) · IG scheduled | [EP19-city-follows.mp4](../videos/EP19-city-follows.mp4) | - |
 | 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Mon 14 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/FdrEjBin9mE) · IG scheduled | [EP20-guha.mp4](../videos/EP20-guha.mp4) | - |
 | 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot/script.json) · [post](../episodes/ep21-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Mon 14 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/F110dcbeu_Q) · IG scheduled | [EP21-chitrakoot.mp4](../videos/EP21-chitrakoot.mp4) | - |
-| 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
-| 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
+| 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
+| 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
 | 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · IG scheduled | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
 | 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/tHx2hBLBoHE) · IG scheduled | [EP26-ram-refuses.mp4](../videos/EP26-ram-refuses.mp4) | - |
@@ -73,11 +73,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Mon 14 Dec 07:00 AM IST · EP19 The City That Ran After One Chariot (live)
-- Mon 14 Dec 01:00 PM IST · EP20 A Hunter King Offers Ram His Kingdom (live)
 - Mon 14 Dec 08:00 PM IST · EP21 Crossing the Yamuna on a Raft (live)
-- Tue 15 Dec 07:00 AM IST · EP22 Dasharatha's Curse (scheduled)
-- Tue 15 Dec 01:00 PM IST · EP23 Bharat Returns (scheduled)
+- Tue 15 Dec 07:00 AM IST · EP22 Dasharatha's Curse (live)
+- Tue 15 Dec 01:00 PM IST · EP23 Bharat Returns (live)
 - Tue 15 Dec 08:00 PM IST · EP24 The Army at Chitrakoot (scheduled)
 - Wed 16 Dec 07:00 AM IST · EP25 The King Who Died of a Promise (scheduled)
 - Wed 16 Dec 01:00 PM IST · EP26 Ram Refuses the Throne (scheduled)
@@ -590,7 +588,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > He called Kausalya close, to confess a sin. Part twenty-two.
 
 </details>
-<details><summary><b>EP22 · Dasharatha's Curse</b> (scheduled, music: piano)</summary>
+<details><summary><b>EP22 · Dasharatha's Curse</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/om97mkeSAW8/mqdefault.jpg)<br>
 **Hook:** He shot at a sound in the dark, and it was a boy.
@@ -610,7 +608,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > That night, he said Ram's name one last time. Part twenty-three.
 
 </details>
-<details><summary><b>EP23 · Bharat Returns</b> (scheduled, music: sitar)</summary>
+<details><summary><b>EP23 · Bharat Returns</b> (live, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/JvHzjWLjGwM/mqdefault.jpg)<br>
 **Hook:** He came home to be king, and he cursed his own mother.
