@@ -10,6 +10,8 @@ const feet = (s, ground = 1290) => ground - K.FEET * s;
 const S = [], CUES = [];
 const cue = (t, type, o = {}) => CUES.push({ t: +t.toFixed(3), type, ...o });
 const cut = (i) => (i === 0 ? 0 : L(i) - 0.08);
+// close-up placement: hips y so the crown top sits at `top` (world px) for scale s; keeps head clear of the badge/name pill under zoom
+const cu = (s, top = 400) => top + 620 * s;
 const hero = (c, o) => K.hero(c, { noQuiver: true, ...o });
 // one shot per line i; key = a word in that line; draw(lt, d, t, w) with w = key word time inside the shot
 function shot(i, key, o, draw) {
@@ -33,13 +35,13 @@ export function buildShots() {
     FX.glowText('TWO PRINCES', 540, 300, 100, '#FFD040', eob(seg(lt, 0.1, 0.4)), 0);
   });
   shot(1, 'Hanuman', { zoom: 0.18, cam: [540, 790], hit: 'pop', note: 'Hanuman close-up with name pill' }, (lt, d, t, w) => {
-    hill(t); FX.vignette(0.4); hero(HAN, { x: 540, y: 1330, s: 1.5, t, eyes: 'n', mouth: 'smile' }); nm(lt, w, 'HANUMAN', 540, 300, '#C9561C', 60);
+    hill(t); FX.vignette(0.4); hero(HAN, { x: 540, y: cu(1.15), s: 1.15, t, eyes: 'n', mouth: 'smile' }); nm(lt, w, 'HANUMAN', 540, 300, '#C9561C', 60);
   });
   shot(2, 'Sugriva', { zoom: 0.14, hit: 'pop', note: 'Sugriva hiding on the hill' }, (lt, d, t, w) => {
-    hill(t); FX.vignette(0.5); hero(SUGRIVA, { x: 540, y: 1330, s: 1.4, t, eyes: 'wide', mouth: 'o', look: -0.5 }); nm(lt, w, 'KING SUGRIVA', 540, 300, '#2F6E9A', 54);
+    hill(t); FX.vignette(0.5); hero(SUGRIVA, { x: 540, y: cu(1.15), s: 1.15, t, eyes: 'wide', mouth: 'o', look: -0.5 }); nm(lt, w, 'KING SUGRIVA', 540, 300, '#2F6E9A', 54);
   });
   shot(3, 'Ram', { zoom: 0.16, cam: [540, 790], note: 'Ram searching, sad' }, (lt, d, t, w) => {
-    PL.forest(t, { scroll: lt * 200 }); FX.vignette(0.5); hero(K.RAM, { x: 540, y: feet(1.4, 1380), s: 1.4, t, noQuiver: true, eyes: 'sad', mouth: 'flat', look: 0.4 });
+    PL.forest(t, { scroll: lt * 200 }); FX.vignette(0.5); hero(K.RAM, { x: 540, y: cu(1.15, 300), s: 1.15, t, noQuiver: true, eyes: 'sad', mouth: 'flat', look: 0.4 });
   });
   shot(4, 'beggar', { pan: [-40, 0, 40, 0], hit: 'tock', note: 'Hanuman as a beggar talks to the brothers' }, (lt, d, t, w) => {
     PL.forest(t, { scroll: 0 }); FX.vignette(0.4);
@@ -55,7 +57,7 @@ export function buildShots() {
     hero(K.LAKSHMAN, { x: 700, y: lerp(1300, 880, u), s: 0.42, t, noQuiver: true, mouth: 'flat' });
   });
   shot(6, 'Sugriva', { pan: [0, 0, 0, 40], zoom: 0.1, note: 'Sugriva waiting at hilltop, afraid and hopeful' }, (lt, d, t, w) => {
-    hill(t); FX.vignette(0.4); hero(SUGRIVA, { x: 540, y: 1330, s: 1.5, t, armR: ARM.down, eyes: 'wide', mouth: 'smile', look: 0.3 });
+    hill(t); FX.vignette(0.4); hero(SUGRIVA, { x: 540, y: cu(1.15, 300), s: 1.15, t, armR: ARM.down, eyes: 'wide', mouth: 'smile', look: 0.3 });
   });
   shot(7, 'fire', { zoom: 0.16, cam: [540, 850], hit: 'pop', note: 'Hanuman lights the fire' }, (lt, d, t, w) => {
     hill(t); FX.vignette(0.5); fire(540, 1250, t, eo(seg(lt, 0, 0.8)));
@@ -69,11 +71,11 @@ export function buildShots() {
   });
   shot(9, 'friend', { zoom: 0.2, cam: [540, 790], hit: 'slam', note: 'Ram speaking the vow' }, (lt, d, t, w) => {
     hill(t); FX.vignette(0.5); FX.glow(540, 800, 500, '#FF8A2A', 0.35);
-    hero(K.RAM, { x: 540, y: feet(1.5, 1400), s: 1.5, t, noQuiver: true, eyes: 'n', mouth: 'shout' });
-    nm(lt, w, 'FRIEND = FRIEND', 540, 280, '#8E1E2E', 56);
+    hero(K.RAM, { x: 540, y: cu(1.15), s: 1.15, t, noQuiver: true, eyes: 'n', mouth: 'shout' });
+    nm(lt, w, 'FRIEND = FRIEND', 540, 345, '#8E1E2E', 56);
   });
   shot(10, 'bundle', { zoom: 0.16, cam: [540, 790], hit: 'tock', note: 'Sugriva holds out a cloth bundle' }, (lt, d, t, w) => {
-    hill(t); FX.vignette(0.5); hero(SUGRIVA, { x: 540, y: feet(1.4, 1400), s: 1.4, t, armR: ARM.reach, eyes: 'n', mouth: 'flat', look: 0.4 });
+    hill(t); FX.vignette(0.5); hero(SUGRIVA, { x: 540, y: cu(1.15, 300), s: 1.15, t, armR: ARM.reach, eyes: 'n', mouth: 'flat', look: 0.4 });
     ctx.fillStyle = '#E8D9B8'; ctx.beginPath(); ctx.ellipse(780, 1050, 90, 70, 0, 0, TAU); ctx.fill();
   });
   shot(11, 'jewels', { zoom: 0.16, cam: [540, 800], hit: 'pop', note: 'jewels glitter in the cloth' }, (lt, d, t, w) => {
@@ -82,7 +84,7 @@ export function buildShots() {
     FX.sparkles(540, 1050, 320, t, 14, '#FFE08A', 0.9); nm(lt, w, "SITA'S JEWELS", 540, 320, '#C9791B', 54);
   });
   shot(12, 'speak', { zoom: 0.2, cam: [540, 790], note: 'Ram silent, eyes wet' }, (lt, d, t, w) => {
-    hill(t); FX.vignette(0.6); hero(K.RAM, { x: 540, y: feet(1.5, 1400), s: 1.5, t, noQuiver: true, armR: ARM.down, eyes: 'sad', mouth: 'o' });
+    hill(t); FX.vignette(0.6); hero(K.RAM, { x: 540, y: cu(1.15, 300), s: 1.15, t, noQuiver: true, armR: ARM.down, eyes: 'sad', mouth: 'o' });
   });
   shot(13, 'Lakshman', { zoom: 0.16, cam: [540, 790], note: 'Ram turns to Lakshman' }, (lt, d, t, w) => {
     hill(t); FX.vignette(0.4);
@@ -91,8 +93,8 @@ export function buildShots() {
   });
   shot(14, 'anklets', { zoom: 0.2, cam: [540, 790], hit: 'tock', note: 'Lakshman bowed, respectful' }, (lt, d, t, w) => {
     hill(t); FX.vignette(0.5); FX.glow(540, 900, 450, '#FFE08A', 0.3);
-    hero(K.LAKSHMAN, { x: 540, y: feet(1.5, 1400), s: 1.5, t, noQuiver: true, eyes: 'sad', mouth: 'flat' });
-    nm(lt, w, 'ONLY HER ANKLETS', 540, 280, '#7A3A1A', 52);
+    hero(K.LAKSHMAN, { x: 540, y: cu(1.15), s: 1.15, t, noQuiver: true, eyes: 'sad', mouth: 'flat' });
+    nm(lt, w, 'ONLY HER ANKLETS', 540, 345, '#7A3A1A', 52);
   });
   shot(15, 'wept', { zoom: 0.14, note: 'Ram and Sugriva side by side, hope' }, (lt, d, t, w) => {
     hill(t); FX.vignette(0.4); FX.sparkles(540, 800, 400, t, 8, '#FFE08A', 0.5);

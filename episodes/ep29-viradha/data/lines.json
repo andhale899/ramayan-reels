@@ -1,119 +1,121 @@
 {
- "duration": 65.106,
+ "duration": 66.188,
+ "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "No weapon could kill this giant, so they buried him.",
-   "start": 0.04,
-   "end": 3.16
+   "start": 0.3,
+   "end": 3.316
   },
   {
    "i": 1,
    "text": "Ram, a prince in exile, walked the forest with Lakshman and Sita.",
-   "start": 3.82,
-   "end": 8.02
+   "start": 3.916,
+   "end": 8.824
   },
   {
    "i": 2,
    "text": "Suddenly a roar shook the trees.",
-   "start": 8.62,
-   "end": 10.94
+   "start": 9.424,
+   "end": 11.307
   },
   {
    "i": 3,
    "text": "A giant named Viradha, tall as a hill, came crashing out.",
-   "start": 11.52,
-   "end": 16.44
+   "start": 11.907,
+   "end": 16.059
   },
   {
    "i": 4,
    "text": "He grabbed Sita like a doll.",
-   "start": 16.92,
-   "end": 18.72
+   "start": 16.659,
+   "end": 18.49
   },
   {
    "i": 5,
    "text": "The giant laughed. Brahma's boon protects me from every weapon.",
-   "start": 19.26,
-   "end": 23.98
+   "start": 19.09,
+   "end": 24.1
   },
   {
    "i": 6,
    "text": "Ram and Lakshman drew their bows anyway.",
-   "start": 24.78,
-   "end": 26.86
+   "start": 24.7,
+   "end": 27.48
   },
   {
    "i": 7,
    "text": "He dropped Sita.",
-   "start": 27.4,
-   "end": 28.52
+   "start": 28.08,
+   "end": 29.136
   },
   {
    "i": 8,
    "text": "He snatched both brothers onto his shoulders.",
-   "start": 28.85,
-   "end": 31.22
+   "start": 29.736,
+   "end": 32.14
   },
   {
    "i": 9,
    "text": "They broke his arms, and he fell with a crash.",
-   "start": 31.84,
-   "end": 34.7
+   "start": 32.74,
+   "end": 35.041
   },
   {
    "i": 10,
    "text": "Ram thought: a weapon cannot kill him, but a grave can.",
-   "start": 35.42,
-   "end": 38.86
+   "start": 35.641,
+   "end": 40.117
   },
   {
    "i": 11,
    "text": "Dig a pit, Lakshman!",
-   "start": 39.28,
-   "end": 40.804
+   "start": 40.717,
+   "end": 41.759
   },
   {
    "i": 12,
    "text": "The giant cried out: wait, I know who you are!",
-   "start": 40.9,
-   "end": 43.94
+   "start": 42.359,
+   "end": 45.373
   },
   {
    "i": 13,
    "text": "I was a heavenly singer, cursed to be a demon.",
-   "start": 44.28,
-   "end": 48.08
+   "start": 45.973,
+   "end": 49.035
   },
   {
    "i": 14,
    "text": "Only Ram could free me.",
-   "start": 48.62,
-   "end": 50.14
+   "start": 49.635,
+   "end": 51.241
   },
   {
    "i": 15,
    "text": "They buried him in the pit.",
-   "start": 50.54,
-   "end": 52.0
+   "start": 51.841,
+   "end": 53.412
   },
   {
    "i": 16,
    "text": "A shining figure rose to the sky.",
-   "start": 52.5,
-   "end": 54.58
+   "start": 54.012,
+   "end": 56.209
   },
   {
    "i": 17,
    "text": "Free, he pointed them to a sage about to walk into fire.",
-   "start": 54.62,
-   "end": 58.56
+   "start": 56.809,
+   "end": 59.781
   },
   {
    "i": 18,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 59.26,
-   "end": 64.698
+   "start": 60.381,
+   "end": 63.388
   }
  ]
 }

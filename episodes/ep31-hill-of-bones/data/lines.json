@@ -1,113 +1,115 @@
 {
- "duration": 65.628,
+ "duration": 67.854,
+ "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "Sita warned Ram: carrying a weapon can quietly change your mind.",
-   "start": 0.04,
-   "end": 4.28
+   "start": 0.3,
+   "end": 4.042
   },
   {
    "i": 1,
    "text": "Ram, a prince in exile, walked the forest with Sita and Lakshman.",
-   "start": 5.1,
-   "end": 9.996
+   "start": 4.642,
+   "end": 9.504
   },
   {
    "i": 2,
    "text": "One day, hermits led them to a pale hill.",
-   "start": 10.1,
-   "end": 12.84
+   "start": 10.104,
+   "end": 13.196
   },
   {
    "i": 3,
    "text": "It was a hill of bones.",
-   "start": 13.28,
-   "end": 14.58
+   "start": 13.796,
+   "end": 15.531
   },
   {
    "i": 4,
    "text": "Demons had been hunting the forest sages for years.",
-   "start": 15.28,
-   "end": 18.28
+   "start": 16.131,
+   "end": 19.776
   },
   {
    "i": 5,
    "text": "The hermits begged Ram for protection.",
-   "start": 18.86,
-   "end": 21.12
+   "start": 20.376,
+   "end": 22.729
   },
   {
    "i": 6,
    "text": "Ram bowed his head, and gave his word.",
-   "start": 21.9,
-   "end": 23.84
+   "start": 23.329,
+   "end": 25.945
   },
   {
    "i": 7,
    "text": "Later, by a quiet stream, Sita spoke softly.",
-   "start": 23.88,
-   "end": 27.42
+   "start": 26.545,
+   "end": 30.124
   },
   {
    "i": 8,
    "text": "She told him of a sage who kept a sword for safekeeping.",
-   "start": 27.96,
-   "end": 31.36
+   "start": 30.724,
+   "end": 34.31
   },
   {
    "i": 9,
    "text": "He carried it everywhere. Slowly, the sword changed his heart.",
-   "start": 31.94,
-   "end": 36.06
+   "start": 34.91,
+   "end": 39.041
   },
   {
    "i": 10,
    "text": "He grew quick to anger, and his peace was lost.",
-   "start": 36.52,
-   "end": 39.38
+   "start": 39.641,
+   "end": 42.689
   },
   {
    "i": 11,
    "text": "A weapon makes a person look for a fight, she said.",
-   "start": 39.9,
-   "end": 43.0
+   "start": 43.289,
+   "end": 46.04
   },
   {
    "i": 12,
    "text": "Ram, never strike without cause.",
-   "start": 43.68,
-   "end": 45.82
+   "start": 46.64,
+   "end": 48.782
   },
   {
    "i": 13,
    "text": "Ram smiled, and thanked her.",
-   "start": 46.72,
-   "end": 48.44
+   "start": 49.382,
+   "end": 51.308
   },
   {
    "i": 14,
    "text": "But a promise to the sages is a duty too.",
-   "start": 48.82,
-   "end": 51.48
+   "start": 51.908,
+   "end": 54.521
   },
   {
    "i": 15,
    "text": "So they stayed, and ten years passed in the forest.",
-   "start": 51.96,
-   "end": 55.54
+   "start": 55.121,
+   "end": 58.513
   },
   {
    "i": 16,
    "text": "Then they met a sage who swallowed a demon.",
-   "start": 56.24,
-   "end": 59.12
+   "start": 59.113,
+   "end": 61.489
   },
   {
    "i": 17,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 60.0,
-   "end": 65.219
+   "start": 62.089,
+   "end": 65.054
   }
  ]
 }
