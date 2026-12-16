@@ -24,3 +24,4 @@
 - 2026-12-13: DONE. Deleted forever in YouTube Studio (Pankaj tapped yes): all 20 private videos on the Hindi channel (UChUBWQw9a-ZUILid1BQTYmg), i.e. every `ytHindi` id in schedule/autopost.json plus the test `ytHindiTest` CSLU81nWNHs. The Hindi channel is now empty. Those ids are dead; ignore them. English channel untouched (old EP32/37/42 `ytOld` stay private). YouTube Analytics key: Pankaj will do it later.
 
 - 2026-12-16 test: scene music + sample SFX + Turbo Indian voice on EP53 sample, awaiting Pankaj's pick (voice 18 Qwen-clone vs 19 omega-clone). Nothing scheduled changed.
+- 2026-12-16 Pankaj picked voice 18 (Chatterbox Turbo clone of assets/voice/narrator_ref_qwen_indian.wav) + scene music + SFX (PR 97 sample) as the default for new episodes from EP53. Keep episodes at 65-70 s (the EP53 sample ran 78 s, so tighten the script).
