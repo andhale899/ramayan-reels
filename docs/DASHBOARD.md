@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 10:26 AM IST (01:56 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 03:17 PM IST (06:47 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -42,7 +42,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
 | 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · IG scheduled | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
-| 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/Mw3s1Y5VQ7A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP26-ram-refuses-v18.mp4](../videos/EP26-ram-refuses-v18.mp4) | - |
+| 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/Mw3s1Y5VQ7A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP26-ram-refuses-v18.mp4](../videos/EP26-ram-refuses-v18.mp4) | - |
 | 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Wed 16 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/X-e0Ho77eTw) · [IG](https://instagram.com/reel/scheduled-v18) | [EP27-sandals-v18.mp4](../videos/EP27-sandals-v18.mp4) | - |
 | 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Thu 17 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/gS210HE0y6g) · [IG](https://instagram.com/reel/scheduled-v18) | [EP28-anasuya-gift-v18.mp4](../videos/EP28-anasuya-gift-v18.mp4) | - |
 | 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/v_kMSoHB6Xo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP29-viradha-v18.mp4](../videos/EP29-viradha-v18.mp4) | - |
@@ -73,10 +73,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Tue 15 Dec 01:00 PM IST · EP23 Bharat Returns (live)
 - Tue 15 Dec 08:00 PM IST · EP24 The Army at Chitrakoot (live)
 - Wed 16 Dec 07:00 AM IST · EP25 The King Who Died of a Promise (live)
-- Wed 16 Dec 01:00 PM IST · EP26 Ram Refuses the Throne (scheduled)
+- Wed 16 Dec 01:00 PM IST · EP26 Ram Refuses the Throne (live)
 - Wed 16 Dec 08:00 PM IST · EP27 The Sandals That Ruled a Kingdom (scheduled)
 - Thu 17 Dec 07:00 AM IST · EP28 Anasuya's Gift to Sita (scheduled)
 - Thu 17 Dec 01:00 PM IST · EP29 Viradha, the Giant No Weapon Could Kill (scheduled)
@@ -673,7 +672,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP26 · Ram Refuses the Throne</b> (scheduled, music: sitar)</summary>
+<details><summary><b>EP26 · Ram Refuses the Throne</b> (live, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/Mw3s1Y5VQ7A/mqdefault.jpg)<br>
 **Hook:** Fourteen years of hardship, just to keep a dead man's word.
