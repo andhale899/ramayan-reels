@@ -103,5 +103,25 @@ export function buildShots() {
     PL.sky(t, { mood: 'storm', scroll: 0 }); FX.vignette(0.5); fire(540, 1250, t, 0.7);
     FX.pill('FOLLOW FOR THE NEXT SECRET', 540, 1100, 40, '#8E1E2E', '#FFFFFF', eo(seg(lt, w + 0.3, w + 0.9))); endFade(lt, d);
   });
+  // ---- sample SFX (assets/sfx via tools/mix.py cue type "sfx"; db is relative to the voice). Ambience beds are in script.json "ambience".
+  const sfx = (t, file, o = {}) => cue(t, 'sfx', { file, ...o });
+  const at = (key, i, dt = 0) => Wd(key, i) + dt;
+  sfx(at('monkey', 0, 0.35), 'monkey_chatter', { db: -26, dur: 2.4, pan: -0.4 });             // hook: a monkey, calling from the hill
+  sfx(at('armed', 0, 0.1), 'bow_handle', { db: -27, pan: 0.2 });                              // armed princes
+  sfx(at('mountain', 0, -0.2), 'climb_steps_gravel', { db: -26, dur: 2.2 });                  // climbing the mountain
+  sfx(at('king', 1, 0.15), 'monkey_chatter', { db: -30, off: 1.1, dur: 1.4, pan: 0.5 });      // monkey king, far away
+  sfx(at('hiding', 2, -0.1), 'leaves_rustle', { db: -28, pan: -0.3 });                        // Sugriva hiding
+  sfx(L(3) + 0.1, 'footsteps_leaves', { db: -25, dur: 3.2 });                                 // Ram walks the forest, searching
+  sfx(at('beggar', 4, -0.5), 'footsteps_leaves', { db: -27, dur: 1.4, pan: -0.3 });           // the beggar approaches
+  sfx(at('beggar', 4, 0.5), 'leaves_rustle', { db: -30, pan: 0.2 });
+  sfx(at('lifted', 5, -0.1), 'cloth_rustle', { db: -26 });                                    // lifts both brothers
+  sfx(at('lifted', 5, 0.25), 'bow_handle', { db: -29, off: 0.4, dur: 0.5 });
+  sfx(at('climbed', 5, -0.1), 'climb_steps_gravel', { db: -25, dur: 3.0 });                   // and climbs
+  sfx(at('waiting', 6, -0.3), 'leaves_rustle', { db: -30, pan: 0.3 });                        // Sugriva waiting, afraid
+  sfx(at('lit', 7, -0.1), 'fire_whoosh', { db: -25 });                                        // the fire is lit
+  sfx(at('clasped', 8, 0.0), 'hand_clasp', { db: -22 });                                      // hands clasped
+  sfx(at('bundle', 10, 0.0), 'cloth_rustle', { db: -26 });                                    // cloth bundle
+  sfx(at('jewels', 11, 0.0), 'jewel_clink', { db: -29 });                                     // jewels
+  sfx(at('anklets', 14, -0.1), 'jewel_clink', { db: -33, off: 0.3, dur: 1.2, pan: 0.2 });     // anklets, soft jingle
   return { shots: S, cues: CUES };
 }

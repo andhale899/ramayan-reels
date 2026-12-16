@@ -70,6 +70,12 @@ Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uplo
 4. Write shots.js reusing the kit; add new characters/places to the kit (not to the episode) so they're reusable.
 5. Run the kaggle-audio Action, pull, then cues → mix → sheet QA → render. 6. Show Pankaj, log his feedback in FEEDBACK.md.
 
+## Turbo voice + scene sound (test, 2026-12-16, EP53 sample)
+- **Turbo voice**: script.json `"engine": "turbo", "ref": "assets/voice/narrator_ref_hm_omega.wav"` (or `narrator_ref_qwen_indian.wav`), `"gap": 0.6`, per line `"mood": grave|urgent|wonder|calm` (or `"tag": "[dramatic]"`), `"turbo": {"seed": 5353}`. Run `python tools/voice.py episodes/<id> [--ref wav]` in a Python 3.12 venv with `chatterbox-tts faster-whisper scipy soundfile` (CPU, ~10 s/line), then `tools/words.py`. The `pron` map still applies. Refs are generated voices (no real person cloned).
+- **Scene music**: `"music": "kaggle"`, `"music_style"`, `moods` re-checked per story beat, `"music_xfade": 1.4` (s), `"music_boom": false`, `"music_db": -14` (audible bed ~15 dB under speech).
+- **SFX library** `assets/sfx/` (licences in LICENSES.md; regenerate synth files with `python tools/sfx_synth.py`). In shots.js: `cue(t, 'sfx', {file, db, dur, pan})`, db relative to the voice (-22..-33). Beds in script.json `"ambience": [{"file", "from_line", "to_line", "db": -28..-33, "fade", "tail"}]`. Set `"mix_skip": "alarm,sparkle,tock,pop,slam,whoosh"` to drop the synthetic comic cues. `MIX_STEMS=1` writes data/stems.npz for level checks.
+- Sample files: `episodes/ep53-sugriva-pact/data/voice18|19/` hold each voice's narration/lines/words/mix; copy one into `data/` before cues/mix/render. Renders are git-ignored.
+
 ## Rules
 - Depict revered figures respectfully. No gore. Popular-retelling details (e.g. Lakshman Rekha) are labelled in sources.
 - No AI images/video for characters (they must stay identical); backgrounds are code-drawn.
