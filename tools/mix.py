@@ -9,6 +9,14 @@ track, any format ffmpeg reads). The music ducks under the voice.
 
 Sound rules (STYLE.md): every effect is soft and rounded, nothing above ~5 kHz, no ticks / hats / glitches / beeps.
 Cue types: whoosh slide pop plop gulp boing bubbles sizzle sparkle thud slam tock zip alarm  (+ gain, dur)
+
+Sample SFX library (assets/sfx/, CC0 / public domain / own synth, see assets/sfx/LICENSES.md):
+  cue  {"t": 12.3, "type": "sfx", "file": "footsteps_leaves", "db": -22, "dur": 2.0, "pan": 0.2}   (from shots.js, via capture.mjs cues)
+       file = name in assets/sfx (.ogg/.wav/.mp3/.flac). db = level RELATIVE TO THE VOICE (0 = as loud as the voice, default -24).
+       dur trims the clip (or loops it if longer); "loop": true loops it for dur seconds. "off": skip the first seconds of the file.
+  script.json "ambience": [{"file": "birds_forest_loop", "from_line": 3, "to_line": 4, "db": -29}, ...] loops a bed under those lines
+       (or "from"/"to" in seconds), faded in/out over "fade" s (default 1.4), ducked a little under the voice. Beds sit at -28..-32 dB.
+  The mood music may take script.json "music_xfade" (seconds, default 0.35) and "music_boom": false (no synth boom on epic arrival).
 """
 import json, os, subprocess, sys
 from pathlib import Path
@@ -226,14 +234,14 @@ def music_score(moods):
             a = load_audio(f).mean(1); a = np.tile(a, int(np.ceil(N / len(a)))) if len(a) < N else a; y = a[:N].copy()  # loop a short track; layers[md] = y / (np.abs(y).max() + 1e-9)
     LJ = json.loads((P / 'data/lines.json').read_text())['lines']
     starts = [(max(0.0, LJ[m['line']]['start'] - 0.1), m['mood']) for m in moods]
-    out = np.zeros(N); xf = int(0.35 * SR)
+    out = np.zeros(N); xf = int(float(script.get('music_xfade', 0.35)) * SR)
     for k, (st, md) in enumerate(starts):
         a = int(st * SR); b = int(starts[k + 1][0] * SR) if k + 1 < len(starts) else N
         g = np.zeros(N); g[a:b] = 1
         if k > 0: g[a:a + xf] = np.linspace(0, 1, min(xf, N - a))[:len(g[a:a + xf])]
         if k + 1 < len(starts): e = min(N, b + xf); g[b:e] = np.linspace(1, 0, e - b)
         out += layers[md] * g * {'calm': 0.8, 'tense': 0.9, 'epic': 1.0}[md]
-        if md == 'epic' and k > 0:   # big boom on arrival
+        if md == 'epic' and k > 0 and script.get('music_boom', True):   # big boom on arrival
             tt_ = tt(1.6); boom = np.sin(2 * np.pi * np.cumsum(40 + 50 * np.exp(-tt_ * 8)) / SR) * np.exp(-tt_ * 2.5); place(out, boom, st + 0.1, 1.2)
     out = lp(out, 7000); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.2 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return out / (np.abs(out).max() + 1e-9) * fade
@@ -251,21 +259,66 @@ if vf.exists():
     v = load_audio(vf)[:N]; voice = np.zeros((N, 2)); voice[:len(v)] = v
     rms = np.sqrt(np.mean(voice ** 2) + 1e-12); voice *= db(-19) / rms
     mix += voice
+stem_voice = mix.copy()
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
     m = music_score(script['moods']) if mus in ('score', 'kaggle') else music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_raga() if mus == 'raga' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
-    m = np.stack([m, m], 1) * db(-22 if voice is not None else -18)
+    m = np.stack([m, m], 1) * db(float(script.get('music_db', -22)) if voice is not None else -18)   # music_db: dBFS RMS-ish level (default -22)
     if voice is not None:                                                        # duck under the voice
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
         m *= (1 - 0.55 * np.clip(lev * 3, 0, 1))[:, None]
     mix += m
+
+stem_music = mix.copy() - stem_voice
+# ---------- sample SFX library: one-shots (cue type "sfx") and looped ambience beds (script.json "ambience") ----------
+SFX_DIR = Path(__file__).resolve().parent.parent / 'assets/sfx'; _sfx = {}
+def sfx_clip(name):
+    if name not in _sfx:
+        f = next((SFX_DIR / f'{name}{e}' for e in ('.ogg', '.wav', '.mp3', '.flac') if (SFX_DIR / f'{name}{e}').exists()), None)
+        if f is None: raise SystemExit(f'sfx not found in assets/sfx: {name}')
+        a = load_audio(f).mean(1); act = np.abs(a) > 0.05 * np.abs(a).max(); _sfx[name] = a / (np.sqrt(np.mean(a[act] ** 2)) + 1e-12)   # active-part RMS = 1
+    return _sfx[name]
+def sfx_fit(a, dur, loop, xf=1.0):
+    """trim to dur, or loop with equal-power crossfades (seamless beds)"""
+    n = int(dur * SR)
+    if len(a) >= n and not loop: return a[:n].copy()
+    c = min(int(xf * SR), len(a) // 3); hop = len(a) - c; out = np.zeros(n + len(a)); pos = 0; k = 0
+    while pos < n:
+        seg = a.copy()
+        if k > 0: seg[:c] *= np.sin(np.linspace(0, np.pi / 2, c))
+        if pos + len(seg) < n + len(a): seg[-c:] *= np.cos(np.linspace(0, np.pi / 2, c))
+        out[pos:pos + len(seg)] += seg; pos += hop; k += 1
+    return out[:n]
+def sfx_put(name, t, db_, dur=None, loop=False, pan=0.0, fade=0.12, off=0.0, duck=0.0):
+    a = sfx_clip(name)[int(off * SR):]
+    if dur or loop: a = sfx_fit(a, dur or len(a) / SR, loop)
+    fi = min(len(a) // 2, int((fade if loop else 0.004) * SR)); fo = min(len(a) // 2, int(fade * SR))
+    a = a.copy(); a[:fi] *= np.linspace(0, 1, fi); a[len(a) - fo:] *= np.linspace(1, 0, fo)
+    a *= db(-19 + db_); i = int(t * SR)
+    if i < 0: a = a[-i:]; i = 0
+    n = min(len(a), N - i)
+    if n <= 0: return
+    g = np.ones(n)
+    if duck and voice is not None: g = 1 - duck * np.clip(lev[i:i + n] * 3, 0, 1)
+    y = a[:n] * g
+    mix[i:i + n, 0] += y * (1 - max(0, pan)); mix[i:i + n, 1] += y * (1 + min(0, pan))
+lev = None
+if voice is not None: lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
+LJ2 = json.loads((P / 'data/lines.json').read_text())['lines'] if (P / 'data/lines.json').exists() else []
+for b in script.get('ambience', []):
+    t0 = b['from'] if 'from' in b else LJ2[b['from_line']]['start'] - 0.2
+    t1 = b['to'] if 'to' in b else LJ2[b['to_line']]['end'] + b.get('tail', 0.3)
+    sfx_put(b['file'], max(0, t0), b.get('db', -30), dur=t1 - max(0, t0), loop=True, pan=b.get('pan', 0.0), fade=b.get('fade', 1.4), duck=b.get('duck', 0.3))
+nsfx = 0
 # effects (tonal cues alarm/sparkle/tock sounded like a repeating piano beat to Pankaj, 2026-12-09: off by default;
 # MIX_SKIP='' brings them back, or list other types to drop)
 SKIP = set(filter(None, os.environ.get('MIX_SKIP', script.get('mix_skip', 'alarm,sparkle,tock')).split(',')))
 for c in cj['cues']:
+    if c['type'] == 'sfx':
+        sfx_put(c['file'], c['t'], c.get('db', -24) + 20 * np.log10(c.get('gain', 1.0)), dur=c.get('dur'), loop=c.get('loop', False), pan=c.get('pan', 0.0), fade=c.get('fade', 0.12), off=c.get('off', 0.0)); nsfx += 1; continue
     fn = FX.get(c['type'])
     if not fn: print('unknown cue type, skipped:', c['type']); continue
     if c['type'] in SKIP: continue
@@ -273,8 +326,10 @@ for c in cj['cues']:
     x = lp(x, 5000) * db(LEVEL[c['type']]) * c.get('gain', 1.0) / (np.abs(x).max() + 1e-9) * 0.9
     i = int(c['t'] * SR); n = min(len(x), N - i)
     if n > 0 and i >= 0: pan = c.get('pan', 0.0); mix[i:i + n, 0] += x[:n] * (1 - max(0, pan)); mix[i:i + n, 1] += x[:n] * (1 + min(0, pan))
+if os.environ.get('MIX_STEMS'):   # QA: data/stems.npz with voice / music / sfx (pre-master) to measure levels
+    np.savez_compressed(P / 'data/stems.npz', voice=stem_voice, music=stem_music, sfx=mix - stem_voice - stem_music)
 # master: gentle soft-clip, peak -1 dBFS
 mix = np.tanh(mix * 1.2) / 1.2
 mix *= db(-1) / (np.abs(mix).max() + 1e-9)
 wavfile.write(P / 'data/mix.wav', SR, (mix * 32767).astype(np.int16))
-print(f"data/mix.wav: {DUR:.2f} s · voice: {'yes' if voice is not None else 'NO (captions-only)'} · music: {mus} · {len(cj['cues'])} cues")
+print(f"data/mix.wav: {DUR:.2f} s · voice: {'yes' if voice is not None else 'NO (captions-only)'} · music: {mus} · {len(cj['cues'])} cues · {nsfx} sample sfx · {len(script.get('ambience', []))} ambience beds")

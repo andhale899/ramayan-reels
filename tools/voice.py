@@ -4,6 +4,9 @@
   scripts/py scripts/voice.py --list             voices that narrate well
   scripts/py scripts/voice.py --download         only fetch the model files (~340 MB, once)
 
+Chatterbox Turbo (Indian clone, per-line emotion): script.json "engine": "turbo", "ref": "assets/voice/narrator_ref_hm_omega.wav",
+"gap": 0.6, per line "mood": grave|urgent|wonder|calm (or "tag": "[dramatic]"). Run with the chatterbox venv; see AGENTS.md "Turbo voice".
+
 script.json: { "voice": "am_michael", "speed": 1.05, "lead": 0.45, "outro": 0.9, "gap": 0.32,
                "lines": [ { "text": "What if you swallow gum?", "caps": "...", "gap": 0.3 }, ... ] }
 One line = one CUT, not one sentence: a sentence can run across several lines ("It slides down your throat and lands
@@ -12,7 +15,7 @@ spoken in ONE pass, so the intonation flows naturally; then every cut inside a s
 to the nearest pause, else placed by length). "gap" (on a sentence's last line) = the pause after that sentence.
 Write numbers the way they're SAID. Then run words.py for the word timings.
 """
-import argparse, json, os, re, sys, urllib.request
+import argparse, json, os, re, sys, time, urllib.request
 from pathlib import Path
 import numpy as np
 from scipy.io import wavfile
@@ -61,14 +64,65 @@ def silences(x, thr=0.012, min_len=0.06):
     return out
 
 
+TURBO_TAGS = {'grave': '[dramatic] ', 'urgent': '[surprised] ', 'wonder': '[surprised] ', 'calm': '[narration] ', 'soft': '[narration] '}
+
+
+def turbo(P, S):
+    """Chatterbox Turbo (MIT, CPU ~10 s/line) cloned from a safe generated reference WAV, ONE LINE AT A TIME with a fixed gap.
+    script.json: "engine": "turbo", "ref": "assets/voice/narrator_ref_hm_omega.wav" (path from repo root, or --ref), "gap": 0.6,
+    optional "turbo": {"seed": 5353, "lead": 0.3}; per line "mood": grave|urgent|wonder|calm (-> inline tag) or an explicit "tag": "[dramatic]".
+    Needs the chatterbox-tts package (python 3.11/3.12 venv). The "pron" spelling map is applied to the text first."""
+    import torch, librosa
+    _l, _r = librosa.load, librosa.resample   # newer Pythons: force float32
+    librosa.load = lambda *a, **k: (lambda w, sr: (w.astype(np.float32), sr))(*_l(*a, **k))
+    librosa.resample = lambda *a, **k: _r(*a, **k).astype(np.float32)
+    import perth   # native watermarker missing on CPU installs -> None; use a no-op (same patch as tools/voicecmp/compare.py)
+    if getattr(perth, 'PerthImplicitWatermarker', None) is None:
+        class _NoWM:
+            def apply_watermark(self, wav, sample_rate=None, **k): return wav
+        perth.PerthImplicitWatermarker = getattr(perth, 'DummyWatermarker', None) or _NoWM
+    from chatterbox.tts_turbo import ChatterboxTurboTTS
+    from scipy.signal import resample_poly
+    cfg = S.get('turbo', {}); ref = Path(os.environ.get('TURBO_REF') or S['ref'])
+    if not ref.is_absolute(): ref = Path(__file__).resolve().parent.parent / ref
+    m = ChatterboxTurboTTS.from_pretrained(device='cpu')
+    PRON = S.get('pron', {})
+    def fix(text):
+        for a_, b_ in PRON.items(): text = re.sub(r'\b' + re.escape(a_) + r'\b', b_, text)
+        return text
+    gap, lead = float(S.get('gap', 0.6)), float(cfg.get('lead', S.get('lead', 0.3)))
+    out, lines, t = [np.zeros(int(lead * SR))], [], lead; target = None
+    for i, ln in enumerate(S['lines']):
+        torch.manual_seed(int(cfg.get('seed', 5353)) + i)
+        tag = ln.get('tag') or TURBO_TAGS.get(ln.get('mood', 'calm'), '[narration] ')
+        tag = tag if tag.endswith(' ') else tag + ' '
+        t0 = time.time()
+        w = m.generate(tag + fix(ln['text']), audio_prompt_path=str(ref)).squeeze(0).numpy().astype(np.float64)
+        if m.sr != SR: w = resample_poly(w, SR, m.sr)
+        w = trim(w); rms = np.sqrt(np.mean(w ** 2) + 1e-12); target = target or rms; w = w * min(2.0, target / rms)   # even loudness line to line
+        g = float(ln.get('gap', gap)) if i < len(S['lines']) - 1 else 0.0
+        lines.append({'i': i, 'text': ln['text'], 'start': round(t, 3), 'end': round(t + len(w) / SR, 3)})
+        print(f'{i:2d} {lines[-1]["start"]:6.2f}-{lines[-1]["end"]:6.2f} ({time.time() - t0:.0f}s) {tag}{ln["text"]}', flush=True)
+        out += [w, np.zeros(int(g * SR))]; t += len(w) / SR + g
+    out.append(np.zeros(int(float(S.get('outro', 0.9)) * SR)))
+    y = np.concatenate(out); y = y / (np.abs(y).max() + 1e-9) * 0.9
+    (P / 'data').mkdir(exist_ok=True)
+    wavfile.write(P / 'data/narration.wav', SR, (y * 32767).astype(np.int16))
+    (P / 'data/lines.json').write_text(json.dumps({'duration': round(len(y) / SR, 3), 'voice': 'turbo:' + ref.name, 'speed': 1.0, 'lines': lines}, indent=1))
+    print(f'data/narration.wav ({len(y) / SR:.2f} s, turbo clone of {ref.name}) + data/lines.json. Next: words.py')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('project', nargs='?'); ap.add_argument('--list', action='store_true'); ap.add_argument('--download', action='store_true')
-    ap.add_argument('--voice'); ap.add_argument('--speed', type=float)
+    ap.add_argument('--voice'); ap.add_argument('--ref', help='turbo: reference WAV overriding script.json "ref"'); ap.add_argument('--speed', type=float)
     a = ap.parse_args()
     if a.list:
         for k, v in GOOD.items(): print(f'{k:12s} {v}')
         return
+    if not a.download and a.project and json.loads((Path(a.project) / 'script.json').read_text()).get('engine') == 'turbo':
+        if a.ref: os.environ['TURBO_REF'] = a.ref
+        return turbo(Path(a.project), json.loads((Path(a.project) / 'script.json').read_text()))   # no Kokoro download needed
     ensure_models()
     if a.download: return
     if not a.project: ap.error('project folder missing')
