@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 08:25 AM IST (11:55 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 08:27 AM IST (11:57 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -11,10 +11,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
 - (Dec 13) Instagram app > Settings > Sharing to other apps (or Crossposting) > turn ON "Share your reels to Facebook" for future reels. Nothing new is rendered until the Opening v2 YouTube result is read on Dec 22.
-- EP32: YouTube not uploaded yet (slot Fri 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP33: YouTube not uploaded yet (slot Fri 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP34: YouTube not uploaded yet (slot Sat 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP35: YouTube not uploaded yet (slot Sat 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- Nothing automatic is waiting.
 
 ## Episodes
 
@@ -51,10 +48,10 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/v_kMSoHB6Xo) · [IG](https://instagram.com/reel/replace) | [EP29-viradha-v18.mp4](../videos/EP29-viradha-v18.mp4) | - |
 | 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 17 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/iW421_UhJ_I) · [IG](https://instagram.com/reel/replace) | [EP30-sharabhanga-v18.mp4](../videos/EP30-sharabhanga-v18.mp4) | - |
 | 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Fri 18 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/G3sCbt0EHwM) · [IG](https://instagram.com/reel/replace) | [EP31-hill-of-bones-v18.mp4](../videos/EP31-hill-of-bones-v18.mp4) | - |
-| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP32-agastya-vatapi-v18.mp4](../videos/EP32-agastya-vatapi-v18.mp4) | - |
-| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 18 Dec 08:00 PM IST<br>Fri 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP33-agastya-weapons-v18.mp4](../videos/EP33-agastya-weapons-v18.mp4) | - |
-| 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP34-jatayu-panchavati-v18.mp4](../videos/EP34-jatayu-panchavati-v18.mp4) | - |
-| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP35-shurpanakha-v18.mp4](../videos/EP35-shurpanakha-v18.mp4) | - |
+| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/TRkxWDcoPFo) · [IG](https://instagram.com/reel/replace) | [EP32-agastya-vatapi-v18.mp4](../videos/EP32-agastya-vatapi-v18.mp4) | - |
+| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 18 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/W_Xa83Vm-_Y) · [IG](https://instagram.com/reel/replace) | [EP33-agastya-weapons-v18.mp4](../videos/EP33-agastya-weapons-v18.mp4) | - |
+| 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/TVCkOQ9Pg3o) · [IG](https://instagram.com/reel/replace) | [EP34-jatayu-panchavati-v18.mp4](../videos/EP34-jatayu-panchavati-v18.mp4) | - |
+| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/AbGCSVOTLwM) · [IG](https://instagram.com/reel/replace) | [EP35-shurpanakha-v18.mp4](../videos/EP35-shurpanakha-v18.mp4) | - |
 | 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sat 19 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/1kj_xKt0Mjg) · IG scheduled | [EP36-fourteen-demons.mp4](../videos/EP36-fourteen-demons.mp4) | - |
 | 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/BByLnbLycEg) · IG scheduled | [EP37-one-vs-14000-v2.mp4](../videos/EP37-one-vs-14000-v2.mp4) | - |
 | 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/fgQwAa8dwvo) · IG scheduled | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
@@ -832,7 +829,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP32 · The Sage Who Ate a Demon</b> (scheduled, music: santoor)</summary>
 
-
+![](https://i.ytimg.com/vi/TRkxWDcoPFo/mqdefault.jpg)<br>
 **Hook:** One sage ate a demon, and the demon never came back out.
 
 > One sage ate a demon, and the demon never came back out.
@@ -858,7 +855,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP33 · Weapons of the Gods</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/W_Xa83Vm-_Y/mqdefault.jpg)<br>
 **Hook:** Two quivers that never run out of arrows. A sage gave them to Ram.
 
 > Two quivers that never run out of arrows. A sage gave them to Ram.
@@ -884,7 +881,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP34 · Jatayu Guards Sita</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/TVCkOQ9Pg3o/mqdefault.jpg)<br>
 **Hook:** This giant bird promised to guard Sita with his life. He kept it.
 
 > This giant bird promised to guard Sita with his life. He kept it.
@@ -911,7 +908,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP35 · One Rejected Proposal</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/AbGCSVOTLwM/mqdefault.jpg)<br>
 **Hook:** One rejected proposal started the biggest war of the Ramayan.
 
 > One rejected proposal started the biggest war of the Ramayan.
