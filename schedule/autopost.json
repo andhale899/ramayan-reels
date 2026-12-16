@@ -438,7 +438,7 @@
       "id": "ep40-sister-shames",
       "slot": "2026-12-21T01:30:00Z",
       "video": "EP40-sister-shames-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "6ysSGhoAFPw"
       ],
@@ -450,7 +450,7 @@
       "id": "ep41-maricha-warns",
       "slot": "2026-12-21T07:30:00Z",
       "video": "EP41-maricha-warns-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "uaIKftrXc24"
       ],
@@ -462,7 +462,7 @@
       "id": "ep42-golden-deer",
       "slot": "2026-12-21T14:30:00Z",
       "video": "EP42-golden-deer-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytOld": "TAATPueoyDA",
       "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
       "ytPrev": [
@@ -476,7 +476,7 @@
       "id": "ep43-voice-in-forest",
       "slot": "2026-12-22T01:30:00Z",
       "video": "EP43-voice-in-forest-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "ggLG49AKhVo"
       ],
@@ -488,7 +488,7 @@
       "id": "ep44-false-sage",
       "slot": "2026-12-22T07:30:00Z",
       "video": "EP44-false-sage-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "P6SlRsjARTo"
       ],
@@ -500,7 +500,7 @@
       "id": "ep45-jatayu-fights",
       "slot": "2026-12-22T14:30:00Z",
       "video": "EP45-jatayu-fights-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "m8nYGs1ZkWw"
       ],
@@ -512,7 +512,7 @@
       "id": "ep46-empty-hut",
       "slot": "2026-12-23T01:30:00Z",
       "video": "EP46-empty-hut-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "hGumGXBPyOo"
       ],
@@ -524,7 +524,7 @@
       "id": "ep47-ram-asks-trees",
       "slot": "2026-12-23T07:30:00Z",
       "video": "EP47-ram-asks-trees-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "BC2XF3nl1gw"
       ],
@@ -536,7 +536,7 @@
       "id": "ep48-jatayu-last-words",
       "slot": "2026-12-23T14:30:00Z",
       "video": "EP48-jatayu-last-words-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "tCSp2MdnZ90"
       ],
@@ -548,7 +548,7 @@
       "id": "ep49-jatayu-funeral",
       "slot": "2026-12-24T01:30:00Z",
       "video": "EP49-jatayu-funeral-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "Mxfqa3kejfU"
       ],
@@ -560,7 +560,7 @@
       "id": "ep50-kabandha",
       "slot": "2026-12-24T07:30:00Z",
       "video": "EP50-kabandha-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "xiZ_wi202XY"
       ],
@@ -572,7 +572,7 @@
       "id": "ep51-kabandha-freed",
       "slot": "2026-12-24T14:30:00Z",
       "video": "EP51-kabandha-freed-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "GM3kwIMhJOg"
       ],
@@ -584,7 +584,7 @@
       "id": "ep52-shabari",
       "slot": "2026-12-25T01:30:00Z",
       "video": "EP52-shabari-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "Jjd837Xym-k"
       ],
@@ -596,7 +596,7 @@
       "id": "ep53-sugriva-pact",
       "slot": "2026-12-26T14:30:00Z",
       "video": "EP53-sugriva-pact-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "sound": "v18-2026-12-16",
       "yt": "RlENs6O6TZ4",
       "thumb": true
