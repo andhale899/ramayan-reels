@@ -1,113 +1,115 @@
 {
- "duration": 71.74,
+ "duration": 69.971,
+ "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "One spy told the demon king how to beat Ram without a fight.",
-   "start": 0.04,
-   "end": 4.52
+   "start": 0.3,
+   "end": 4.417
   },
   {
    "i": 1,
    "text": "Akampana, a demon, had escaped Ram's arrows.",
-   "start": 4.52,
-   "end": 8.3
+   "start": 5.017,
+   "end": 8.47
   },
   {
    "i": 2,
    "text": "He flew to Lanka, the golden island of King Ravan.",
-   "start": 8.86,
-   "end": 12.754
+   "start": 9.07,
+   "end": 13.084
   },
   {
    "i": 3,
    "text": "Ravan, the king, had ten heads.",
-   "start": 12.84,
-   "end": 15.86
+   "start": 13.684,
+   "end": 15.962
   },
   {
    "i": 4,
    "text": "Akampana fell at his feet, shaking.",
-   "start": 15.86,
-   "end": 18.96
+   "start": 16.562,
+   "end": 18.803
   },
   {
    "i": 5,
    "text": "Khara is dead, he said. Fourteen thousand are gone.",
-   "start": 18.96,
-   "end": 23.5
+   "start": 19.403,
+   "end": 23.362
   },
   {
    "i": 6,
    "text": "Ravan's ten faces turned dark with rage.",
-   "start": 23.5,
-   "end": 26.96
+   "start": 23.962,
+   "end": 27.364
   },
   {
    "i": 7,
    "text": "He wanted to march out and crush Ram at once.",
-   "start": 27.36,
-   "end": 31.38
+   "start": 27.964,
+   "end": 30.69
   },
   {
    "i": 8,
    "text": "But Akampana warned him. Ram cannot be beaten in battle.",
-   "start": 31.76,
-   "end": 36.0
+   "start": 31.29,
+   "end": 36.227
   },
   {
    "i": 9,
    "text": "Then, he whispered, there is another way.",
-   "start": 36.56,
-   "end": 39.06
+   "start": 36.827,
+   "end": 39.198
   },
   {
    "i": 10,
    "text": "Ram's wife Sita is the most beautiful woman alive.",
-   "start": 39.7,
-   "end": 42.9
+   "start": 39.798,
+   "end": 43.665
   },
   {
    "i": 11,
    "text": "Steal her, and Ram will lose his will to live.",
-   "start": 43.46,
-   "end": 46.2
+   "start": 44.265,
+   "end": 47.13
   },
   {
    "i": 12,
    "text": "Ravan smiled slowly.",
-   "start": 46.2,
-   "end": 48.42
+   "start": 47.73,
+   "end": 49.401
   },
   {
    "i": 13,
    "text": "He flew to Maricha, a demon turned hermit.",
-   "start": 50.18,
-   "end": 53.54
+   "start": 50.001,
+   "end": 52.905
   },
   {
    "i": 14,
    "text": "Maricha begged him to stay away from Ram.",
-   "start": 53.54,
-   "end": 56.74
+   "start": 53.505,
+   "end": 56.052
   },
   {
    "i": 15,
    "text": "Ravan went home, but he never forgot the plan.",
-   "start": 56.74,
-   "end": 60.5
+   "start": 56.652,
+   "end": 59.407
   },
   {
    "i": 16,
    "text": "Then his sister arrived at court, and she was not alone in her rage.",
-   "start": 61.06,
-   "end": 64.86
+   "start": 60.007,
+   "end": 63.606
   },
   {
    "i": 17,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 65.38,
-   "end": 71.318
+   "start": 64.206,
+   "end": 67.171
   }
  ]
 }

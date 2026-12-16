@@ -387,36 +387,44 @@
     {
       "id": "ep36-fourteen-demons",
       "slot": "2026-12-19T14:30:00Z",
-      "video": "EP36-fourteen-demons.mp4",
-      "ig": "scheduled",
-      "yt": "1kj_xKt0Mjg",
-      "thumb": true
+      "video": "EP36-fourteen-demons-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "1kj_xKt0Mjg"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep37-one-vs-14000",
       "slot": "2026-12-20T01:30:00Z",
-      "video": "EP37-one-vs-14000-v2.mp4",
-      "ig": "scheduled",
+      "video": "EP37-one-vs-14000-v18.mp4",
+      "ig": "replace",
       "ytOld": "B-nR6nyBsNA",
       "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
-      "yt": "BByLnbLycEg",
-      "thumb": true
+      "ytPrev": [
+        "BByLnbLycEg"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep38-khara-falls",
       "slot": "2026-12-20T07:30:00Z",
-      "video": "EP38-khara-falls.mp4",
-      "ig": "scheduled",
-      "yt": "fgQwAa8dwvo",
-      "thumb": true
+      "video": "EP38-khara-falls-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "fgQwAa8dwvo"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep39-akampana",
       "slot": "2026-12-20T14:30:00Z",
-      "video": "EP39-akampana.mp4",
-      "ig": "scheduled",
-      "yt": "kwz19TSfEso",
-      "thumb": true
+      "video": "EP39-akampana-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "kwz19TSfEso"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep40-sister-shames",
