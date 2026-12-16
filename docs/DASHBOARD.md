@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 03:01 AM IST (06:31 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 06:30 AM IST (10:00 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -69,7 +69,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 24 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/xiZ_wi202XY) · IG scheduled | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/GM3kwIMhJOg) · IG scheduled | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/Jjd837Xym-k) · IG scheduled | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
-| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | bansuri | - | - · - | - | - |
+| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | bansuri | - | - · - | - | - |
 
 ## Calendar (next posts)
 
@@ -1385,7 +1385,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (scripted, music: bansuri)</summary>
+<details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (voiced, music: bansuri)</summary>
 
 
 **Hook:** A monkey carried two armed princes up a mountain, one on each shoulder.
