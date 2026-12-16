@@ -40,4 +40,4 @@ Same passage, split into 3 lines (moods: grave / worried-urgent / rising wonder)
 - Indic Parler is gated: runs in the `indic-parler` Action with repo secret HF_TOKEN (Pankaj's HF account accepted the terms Dec 16). Needs protobuf>=5.28 forced after install. Clips land in `docs/voice-compare/indian-clips/`.
 - Turbo clones use only Apache-2.0 generated voices as reference (Kokoro hm_omega, Qwen3-designed voice), so no real person's voice is cloned.
 - All 11 clips checked with faster-whisper small.en: every word present, no tags read aloud. Whisper heard "Valmiki" as "Balmiki/Vomiki" (Qwen) and "While Miki" (Indic Parler male), so watch that name.
-- Pankaj's pick: (pending)
+- Pankaj's pick (2026-12-16): Chatterbox Turbo Indian clone (18 or 19, exact one not yet chosen). Next: test on 2-3 sample reels only; nothing scheduled changes.
