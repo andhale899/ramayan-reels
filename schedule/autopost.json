@@ -513,50 +513,62 @@
     {
       "id": "ep47-ram-asks-trees",
       "slot": "2026-12-23T07:30:00Z",
-      "video": "EP47-ram-asks-trees.mp4",
-      "ig": "scheduled",
-      "yt": "BC2XF3nl1gw",
-      "thumb": true
+      "video": "EP47-ram-asks-trees-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "BC2XF3nl1gw"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep48-jatayu-last-words",
       "slot": "2026-12-23T14:30:00Z",
-      "video": "EP48-jatayu-last-words.mp4",
-      "ig": "scheduled",
-      "yt": "tCSp2MdnZ90",
-      "thumb": true
+      "video": "EP48-jatayu-last-words-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "tCSp2MdnZ90"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep49-jatayu-funeral",
       "slot": "2026-12-24T01:30:00Z",
-      "video": "EP49-jatayu-funeral.mp4",
-      "ig": "scheduled",
-      "yt": "Mxfqa3kejfU",
-      "thumb": true
+      "video": "EP49-jatayu-funeral-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "Mxfqa3kejfU"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep50-kabandha",
       "slot": "2026-12-24T07:30:00Z",
-      "video": "EP50-kabandha.mp4",
-      "ig": "scheduled",
-      "yt": "xiZ_wi202XY",
-      "thumb": true
+      "video": "EP50-kabandha-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "xiZ_wi202XY"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep51-kabandha-freed",
       "slot": "2026-12-24T14:30:00Z",
-      "video": "EP51-kabandha-freed.mp4",
-      "ig": "scheduled",
-      "yt": "GM3kwIMhJOg",
-      "thumb": true
+      "video": "EP51-kabandha-freed-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "GM3kwIMhJOg"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep52-shabari",
       "slot": "2026-12-25T01:30:00Z",
-      "video": "EP52-shabari.mp4",
-      "ig": "scheduled",
-      "yt": "Jjd837Xym-k",
-      "thumb": true
+      "video": "EP52-shabari-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "Jjd837Xym-k"
+      ],
+      "sound": "v18-2026-12-16"
     }
   ],
   "extraThumbs": {
