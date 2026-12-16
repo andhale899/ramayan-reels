@@ -1,119 +1,121 @@
 {
- "duration": 67.494,
+ "duration": 67.843,
+ "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "The most dangerous guest in history came dressed as a holy man.",
-   "start": 0.04,
-   "end": 4.36
+   "start": 0.3,
+   "end": 3.757
   },
   {
    "i": 1,
    "text": "Sita, wife of Ram, was alone in the forest hut.",
-   "start": 5.1,
-   "end": 8.9
+   "start": 4.357,
+   "end": 7.881
   },
   {
    "i": 2,
    "text": "A wandering monk stopped at her door.",
-   "start": 9.4,
-   "end": 11.38
+   "start": 8.481,
+   "end": 10.465
   },
   {
    "i": 3,
    "text": "She welcomed him, as guests are honored.",
-   "start": 11.9,
-   "end": 14.56
+   "start": 11.065,
+   "end": 13.294
   },
   {
    "i": 4,
    "text": "She gave him water, a seat, and fruit.",
-   "start": 15.12,
-   "end": 18.0
+   "start": 13.894,
+   "end": 16.618
   },
   {
    "i": 5,
    "text": "Then he asked, why does a queen live in a forest?",
-   "start": 18.52,
-   "end": 21.16
+   "start": 17.218,
+   "end": 20.434
   },
   {
    "i": 6,
    "text": "She told him of Ram's exile, and his promise.",
-   "start": 21.72,
-   "end": 25.1
+   "start": 21.034,
+   "end": 24.037
   },
   {
    "i": 7,
    "text": "The monk praised her beauty, a little too much.",
-   "start": 25.58,
-   "end": 28.38
+   "start": 24.637,
+   "end": 27.821
   },
   {
    "i": 8,
    "text": "Sita felt a chill.",
-   "start": 28.42,
-   "end": 30.12
+   "start": 28.421,
+   "end": 30.048
   },
   {
    "i": 9,
    "text": "Then he laughed, and the saffron robes began to shake.",
-   "start": 30.76,
-   "end": 33.9
+   "start": 30.648,
+   "end": 33.934
   },
   {
    "i": 10,
    "text": "Ten heads rose behind him, crowned and glaring.",
-   "start": 34.5,
-   "end": 37.38
+   "start": 34.534,
+   "end": 37.663
   },
   {
    "i": 11,
    "text": "I am Ravan, king of Lanka, he said.",
-   "start": 37.96,
-   "end": 41.1
+   "start": 38.263,
+   "end": 41.077
   },
   {
    "i": 12,
    "text": "Be my queen, and rule the golden city.",
-   "start": 41.6,
-   "end": 44.78
+   "start": 41.677,
+   "end": 44.662
   },
   {
    "i": 13,
    "text": "Sita trembled, but she did not bow.",
-   "start": 45.56,
-   "end": 48.0
+   "start": 45.262,
+   "end": 48.286
   },
   {
    "i": 14,
    "text": "Ram is a lion, she said. You are a jackal.",
-   "start": 48.84,
-   "end": 52.42
+   "start": 48.886,
+   "end": 52.474
   },
   {
    "i": 15,
    "text": "Ravan's face turned dark with rage.",
-   "start": 52.42,
-   "end": 54.9
+   "start": 53.074,
+   "end": 55.666
   },
   {
    "i": 16,
    "text": "He seized her, and the ground shook.",
-   "start": 55.29,
-   "end": 57.86
+   "start": 56.266,
+   "end": 58.411
   },
   {
    "i": 17,
    "text": "His flying chariot rose from the trees.",
-   "start": 58.48,
-   "end": 60.62
+   "start": 59.011,
+   "end": 61.435
   },
   {
    "i": 18,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 61.5,
-   "end": 67.072
+   "start": 62.035,
+   "end": 65.043
   }
  ]
 }
