@@ -30,3 +30,14 @@ Then Hanuman, the monkey hero, found them, and lifted both brothers onto his sho
 
 ## Result
 17 clips made (numbers 1-17, see numbers.md; each ~18-20 s at a calm pace). Pankaj's pick: (pending)
+
+## Indian voices (2026-12-16, numbers 18-28)
+Pankaj asked for Indian voices using the emotion techniques from his voice playbook (one line at a time, 0.6 s gaps, mood per line, Turbo tags).
+Same passage, split into 3 lines (moods: grave / worried-urgent / rising wonder). Real Indian names, no respelling.
+- Video: `docs/voice-compare/indian/voice-compare-indian.mp4` (project files `reels/voice-compare/voice-compare-indian.mp4`), list in `numbers.md`.
+- Script: `tools/voicecmp/indian.py` (`kokoro_hi`, `qwen`, `turbo`, `indic_parler`, `assemble`). Run order: kokoro_hi, qwen, then turbo (it clones from their WAVs).
+- Ran in the Claude cloud sandbox on CPU (4 cores): Kokoro ~5 s/voice, Qwen3 1.7B VoiceDesign ~30 s/line, Turbo ~10 s/line. Python 3.12 venvs (uv). Kokoro needs espeak-ng and VIRTUAL_ENV set.
+- Indic Parler is gated: runs in the `indic-parler` Action with repo secret HF_TOKEN (Pankaj's HF account accepted the terms Dec 16). Needs protobuf>=5.28 forced after install. Clips land in `docs/voice-compare/indian-clips/`.
+- Turbo clones use only Apache-2.0 generated voices as reference (Kokoro hm_omega, Qwen3-designed voice), so no real person's voice is cloned.
+- All 11 clips checked with faster-whisper small.en: every word present, no tags read aloud. Whisper heard "Valmiki" as "Balmiki/Vomiki" (Qwen) and "While Miki" (Indic Parler male), so watch that name.
+- Pankaj's pick: (pending)

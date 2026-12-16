@@ -158,13 +158,14 @@ def gen(engine, v, path):
         sh(f'cp /tmp/f5/f5.wav {path}')
 
 
-def assemble(clipdir, out):
+def assemble(clipdir, out, voices=None, start=1):
+    voices = voices or VOICES
     from PIL import Image, ImageDraw, ImageFont
     clipdir = Path(clipdir); tmp = Path('/tmp/asm'); tmp.mkdir(exist_ok=True)
     font = str(ROOT / 'fonts/Inter-Black.otf')
     big, mid, small = ImageFont.truetype(font, 260), ImageFont.truetype(font, 54), ImageFont.truetype(font, 38)
-    segs, rows, n = [], [], 0
-    for v in VOICES:
+    segs, rows, n = [], [], start - 1
+    for v in voices:
         wav = clipdir / f'{v[0]}.wav'
         if not wav.exists():
             rows.append((None, v)); continue
