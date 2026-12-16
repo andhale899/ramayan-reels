@@ -1,113 +1,115 @@
 {
- "duration": 68.213,
+ "duration": 67.735,
+ "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "A monster's dying words gave Ram the key to finding Sita.",
-   "start": 0.04,
-   "end": 3.36
+   "start": 0.3,
+   "end": 4.228
   },
   {
    "i": 1,
    "text": "Ram, a prince in exile, had defeated a headless giant.",
-   "start": 4.14,
-   "end": 7.48
+   "start": 4.828,
+   "end": 8.957
   },
   {
    "i": 2,
    "text": "Kabandha, the giant, made a strange request.",
-   "start": 7.48,
-   "end": 11.86
+   "start": 9.557,
+   "end": 12.601
   },
   {
    "i": 3,
    "text": "Burn my body, and I will be free.",
-   "start": 12.44,
-   "end": 15.08
+   "start": 13.201,
+   "end": 15.552
   },
   {
    "i": 4,
    "text": "Once, he was a gandharva, a heavenly singer.",
-   "start": 15.6,
-   "end": 18.76
+   "start": 16.152,
+   "end": 19.27
   },
   {
    "i": 5,
    "text": "But he frightened sages, and was cursed into a monster.",
-   "start": 19.04,
-   "end": 22.14
+   "start": 19.87,
+   "end": 23.524
   },
   {
    "i": 6,
    "text": "So Ram lit the fire, and Kabandha burned.",
-   "start": 22.82,
-   "end": 25.68
+   "start": 24.124,
+   "end": 27.719
   },
   {
    "i": 7,
    "text": "A shining figure rose from the fire, in a chariot.",
-   "start": 25.72,
-   "end": 29.5
+   "start": 28.319,
+   "end": 31.671
   },
   {
    "i": 8,
    "text": "Free at last, he glowed like the sun.",
-   "start": 30.08,
-   "end": 33.12
+   "start": 32.271,
+   "end": 34.454
   },
   {
    "i": 9,
    "text": "Now listen, Ram, he said.",
-   "start": 33.72,
-   "end": 35.34
+   "start": 35.054,
+   "end": 36.578
   },
   {
    "i": 10,
    "text": "Go to Sugriva, a monkey king banished by his brother.",
-   "start": 37.12,
-   "end": 40.38
+   "start": 37.178,
+   "end": 41.088
   },
   {
    "i": 11,
    "text": "He hides on Rishyamuka hill, beside Lake Pampa.",
-   "start": 40.94,
-   "end": 44.872
+   "start": 41.688,
+   "end": 44.858
   },
   {
    "i": 12,
    "text": "Be his friend, and he will find Sita.",
-   "start": 44.98,
-   "end": 48.0
+   "start": 45.458,
+   "end": 48.069
   },
   {
    "i": 13,
    "text": "His monkeys search the whole earth.",
-   "start": 48.54,
-   "end": 50.66
+   "start": 48.669,
+   "end": 50.725
   },
   {
    "i": 14,
    "text": "He pointed to a far hill, and rose into the sky.",
-   "start": 51.12,
-   "end": 54.04
+   "start": 51.325,
+   "end": 54.41
   },
   {
    "i": 15,
    "text": "Ram looked up, and hope returned.",
-   "start": 54.08,
-   "end": 56.76
+   "start": 55.01,
+   "end": 57.486
   },
   {
    "i": 16,
    "text": "First, an old woman had waited her whole life for him.",
-   "start": 58.24,
-   "end": 61.72
+   "start": 58.086,
+   "end": 61.37
   },
   {
    "i": 17,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 61.72,
-   "end": 67.784
+   "start": 61.97,
+   "end": 64.935
   }
  ]
 }

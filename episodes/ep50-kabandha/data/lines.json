@@ -1,113 +1,115 @@
 {
- "duration": 64.419,
+ "duration": 64.522,
+ "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "This monster had no head, and his mouth was in his stomach.",
-   "start": 0.04,
-   "end": 4.14
+   "start": 0.3,
+   "end": 3.346
   },
   {
    "i": 1,
    "text": "Ram, a prince in exile, was hunting for his stolen wife, Sita.",
-   "start": 4.9,
-   "end": 9.829
+   "start": 3.946,
+   "end": 8.797
   },
   {
    "i": 2,
    "text": "With his brother Lakshman, he walked into a dark, silent forest.",
-   "start": 9.92,
-   "end": 14.18
+   "start": 9.397,
+   "end": 13.315
   },
   {
    "i": 3,
    "text": "Suddenly, two huge arms swung out of the trees.",
-   "start": 14.8,
-   "end": 18.0
+   "start": 13.915,
+   "end": 17.018
   },
   {
    "i": 4,
    "text": "Each arm stretched for miles.",
-   "start": 18.6,
-   "end": 20.18
+   "start": 17.618,
+   "end": 19.298
   },
   {
    "i": 5,
    "text": "It was Kabandha, a giant with no head.",
-   "start": 20.78,
-   "end": 23.6
+   "start": 19.898,
+   "end": 22.586
   },
   {
    "i": 6,
    "text": "One glowing eye shone in his chest.",
-   "start": 24.1,
-   "end": 25.84
+   "start": 23.186,
+   "end": 25.267
   },
   {
    "i": 7,
    "text": "A mouth gaped in his belly.",
-   "start": 26.32,
-   "end": 28.0
+   "start": 25.867,
+   "end": 27.532
   },
   {
    "i": 8,
    "text": "He seized both brothers, and dragged them toward his mouth.",
-   "start": 28.04,
-   "end": 31.92
+   "start": 28.132,
+   "end": 31.314
   },
   {
    "i": 9,
    "text": "Lakshman cried out, but Ram stayed calm.",
-   "start": 32.5,
-   "end": 34.48
+   "start": 31.914,
+   "end": 34.784
   },
   {
    "i": 10,
    "text": "Brother, he said, we must cut his arms.",
-   "start": 34.94,
-   "end": 38.16
+   "start": 35.384,
+   "end": 37.905
   },
   {
    "i": 11,
    "text": "Two swords flashed in the dark.",
-   "start": 38.76,
-   "end": 40.4
+   "start": 38.505,
+   "end": 40.418
   },
   {
    "i": 12,
    "text": "The giant's arms fell away like shadows.",
-   "start": 40.92,
-   "end": 43.5
+   "start": 41.018,
+   "end": 43.444
   },
   {
    "i": 13,
    "text": "Who are you, brave ones? he gasped.",
-   "start": 44.2,
-   "end": 46.5
+   "start": 44.044,
+   "end": 46.76
   },
   {
    "i": 14,
    "text": "Ram told him his name, and his quest.",
-   "start": 47.26,
-   "end": 50.0
+   "start": 47.36,
+   "end": 50.184
   },
   {
    "i": 15,
    "text": "A curse had once made him this way.",
-   "start": 50.78,
-   "end": 52.82
+   "start": 50.784,
+   "end": 52.703
   },
   {
    "i": 16,
    "text": "Burn my body, he whispered, and I will tell you who can find Sita.",
-   "start": 52.86,
-   "end": 57.64
+   "start": 53.303,
+   "end": 58.157
   },
   {
    "i": 17,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 58.36,
-   "end": 63.995
+   "start": 58.757,
+   "end": 61.722
   }
  ]
 }
