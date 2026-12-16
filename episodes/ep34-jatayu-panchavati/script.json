@@ -1,11 +1,9 @@
 {
   "title": "Jatayu Guards Sita",
   "episode": 34,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
+  "lead": 0.3,
   "outro": 2.8,
-  "gap": 0.25,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -30,83 +28,83 @@
   "lines": [
     {
       "text": "This giant bird promised to guard Sita with his life. He kept it.",
-      "caps": "*GUARD SITA | WITH HIS *LIFE"
+      "mood": "urgent"
     },
     {
       "text": "Ram, a prince sent to the forest, met a huge vulture on the road.",
-      "caps": "RAM MET A *HUGE VULTURE"
+      "mood": "wonder"
     },
     {
       "text": "Ram raised his bow.",
-      "caps": "BOW *READY"
+      "mood": "urgent"
     },
     {
       "text": "Do not fear, said the bird. I am Jatayu.",
-      "caps": "I AM *JATAYU"
+      "mood": "calm"
     },
     {
       "text": "I was your father Dasharatha's friend.",
-      "caps": "FRIEND OF *DASHARATHA"
+      "mood": "calm"
     },
     {
       "text": "Jatayu, king of vultures, bowed low.",
-      "caps": "KING OF *VULTURES"
+      "mood": "calm"
     },
     {
       "text": "I will guard Sita while you are away, he promised.",
-      "caps": "I WILL *GUARD SITA"
+      "mood": "calm"
     },
     {
       "text": "Ram embraced him like family.",
-      "caps": "LIKE *FAMILY"
+      "mood": "calm"
     },
     {
       "text": "Together they reached Panchavati, beside the Godavari river.",
-      "caps": "*PANCHAVATI | BY THE *RIVER"
+      "mood": "calm"
     },
     {
       "text": "Lakshman, Ram's brother, began to build.",
-      "caps": "LAKSHMAN *BUILDS"
+      "mood": "calm"
     },
     {
       "text": "He cut bamboo, and thatched a leafy roof.",
-      "caps": "BAMBOO AND *LEAVES"
+      "mood": "calm"
     },
     {
       "text": "In a few days, a beautiful hut stood among the trees.",
-      "caps": "A *BEAUTIFUL HUT"
+      "mood": "wonder"
     },
     {
       "text": "Ram hugged his brother.",
-      "caps": "RAM WAS *PLEASED"
+      "mood": "calm"
     },
     {
       "text": "Sita lit a lamp at the door.",
-      "caps": "SITA LIT A *LAMP"
+      "mood": "calm"
     },
     {
       "text": "Deer played, and the river sang.",
-      "caps": "THE RIVER *SANG"
+      "mood": "calm"
     },
     {
       "text": "Autumn passed, then winter, in peace.",
-      "caps": "DAYS OF *PEACE"
+      "mood": "calm"
     },
     {
       "text": "Each morning, Jatayu watched from the sky.",
-      "caps": "*JATAYU WATCHED | FROM THE SKY"
+      "mood": "calm"
     },
     {
       "text": "One morning, a stranger walked out of the woods.",
-      "caps": "A *STRANGER | IN THE WOODS"
+      "mood": "wonder"
     },
     {
       "text": "She saw Ram, and fell in love.",
-      "caps": "SHE *FELL IN LOVE"
+      "mood": "calm"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -143,13 +141,154 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3434,
-    "tempo": 0.9
-  },
   "music_style": "bansuri",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 7,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 7,
+      "db": -32
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 8,
+      "to_line": 14,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 8,
+      "to_line": 16,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 15,
+      "to_line": 19,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 17,
+      "to_line": 19,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "road",
+      "line": 1,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 1.8
+    },
+    {
+      "word": "raised",
+      "line": 2,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -26
+    },
+    {
+      "word": "bow",
+      "line": 2,
+      "dt": 0.3,
+      "file": "arrow_nock",
+      "db": -28
+    },
+    {
+      "word": "bowed",
+      "line": 5,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "embraced",
+      "line": 7,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -24
+    },
+    {
+      "word": "reached",
+      "line": 8,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 1.8
+    },
+    {
+      "word": "cut",
+      "line": 10,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "thatched",
+      "line": 10,
+      "dt": 0.1,
+      "file": "leaves_rustle",
+      "db": -27
+    },
+    {
+      "word": "hugged",
+      "line": 12,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "lamp",
+      "line": 13,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -29
+    },
+    {
+      "word": "played",
+      "line": 14,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -29
+    },
+    {
+      "word": "watched",
+      "line": 16,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -31
+    },
+    {
+      "word": "walked",
+      "line": 17,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 1.8
+    }
+  ]
 }

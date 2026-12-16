@@ -1,162 +1,256 @@
 {
-  "title": "The Giant With No Head",
-  "episode": 50,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "The Giant With No Head",
+ "episode": 50,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Dasharatha": "Dusharuth",
+  "Kabandha": "Kubundha"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 69-70 (Kabandha: huge headless giant, eye in his chest, mouth in his belly, arms a yojana long; the brothers cut off his arms; he asks to be burned and promises to help; curse told in sarga 71)"
+ ],
+ "lines": [
+  {
+   "text": "This monster had no head, and his mouth was in his stomach.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Seeta": "Seeta",
-    "Lakshman's": "Lukshmun's",
-    "Lakshman": "Lukshmun",
-    "Ramayan": "Raamaayun",
-    "Maricha": "Maareecha",
-    "Ravan": "Raavun",
-    "Ravan's": "Raavun's",
-    "Lanka": "Lunkaa",
-    "Jatayu": "Jutaayu",
-    "Jatayu's": "Jutaayu's",
-    "Ha": "Haa",
-    "Panchavati": "Punchavatee",
-    "Dasharatha": "Dusharuth",
-    "Kabandha": "Kubundha"
+  {
+   "text": "Ram, a prince in exile, was hunting for his stolen wife, Sita.",
+   "mood": "calm"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 69-70 (Kabandha: huge headless giant, eye in his chest, mouth in his belly, arms a yojana long; the brothers cut off his arms; he asks to be burned and promises to help; curse told in sarga 71)"
-  ],
-  "lines": [
-    {
-      "text": "This monster had no head, and his mouth was in his stomach.",
-      "caps": "NO HEAD, *MOUTH IN HIS BELLY"
-    },
-    {
-      "text": "Ram, a prince in exile, was hunting for his stolen wife, Sita.",
-      "caps": "HUNTING FOR *SITA"
-    },
-    {
-      "text": "With his brother Lakshman, he walked into a dark, silent forest.",
-      "caps": "A *DARK FOREST"
-    },
-    {
-      "text": "Suddenly, two huge arms swung out of the trees.",
-      "caps": "*HUGE ARMS"
-    },
-    {
-      "text": "Each arm stretched for miles.",
-      "caps": "*MILES LONG"
-    },
-    {
-      "text": "It was Kabandha, a giant with no head.",
-      "caps": "*KABANDHA"
-    },
-    {
-      "text": "One glowing eye shone in his chest.",
-      "caps": "ONE *GLOWING EYE"
-    },
-    {
-      "text": "A mouth gaped in his belly.",
-      "caps": "A *MOUTH IN HIS BELLY"
-    },
-    {
-      "text": "He seized both brothers, and dragged them toward his mouth.",
-      "caps": "*SEIZED THEM"
-    },
-    {
-      "text": "Lakshman cried out, but Ram stayed calm.",
-      "caps": "RAM *STAYED CALM"
-    },
-    {
-      "text": "Brother, he said, we must cut his arms.",
-      "caps": "CUT HIS *ARMS"
-    },
-    {
-      "text": "Two swords flashed in the dark.",
-      "caps": "*TWO SWORDS"
-    },
-    {
-      "text": "The giant's arms fell away like shadows.",
-      "caps": "ARMS *FELL AWAY"
-    },
-    {
-      "text": "Who are you, brave ones? he gasped.",
-      "caps": "*WHO ARE YOU?"
-    },
-    {
-      "text": "Ram told him his name, and his quest.",
-      "caps": "RAM *TOLD HIM"
-    },
-    {
-      "text": "A curse had once made him this way.",
-      "caps": "A *CURSE"
-    },
-    {
-      "text": "Burn my body, he whispered, and I will tell you who can find Sita.",
-      "caps": "*BURN MY BODY"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "tense"
-    },
-    {
-      "line": 2,
-      "mood": "calm"
-    },
-    {
-      "line": 3,
-      "mood": "tense"
-    },
-    {
-      "line": 5,
-      "mood": "epic"
-    },
-    {
-      "line": 9,
-      "mood": "tense"
-    },
-    {
-      "line": 11,
-      "mood": "epic"
-    },
-    {
-      "line": 13,
-      "mood": "calm"
-    },
-    {
-      "line": 15,
-      "mood": "calm"
-    },
-    {
-      "line": 16,
-      "mood": "tense"
-    },
-    {
-      "line": 17,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 5050,
-    "tempo": 0.9
+  {
+   "text": "With his brother Lakshman, he walked into a dark, silent forest.",
+   "mood": "urgent"
   },
-  "music_style": "cinematic",
-  "approved": true
+  {
+   "text": "Suddenly, two huge arms swung out of the trees.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Each arm stretched for miles.",
+   "mood": "urgent"
+  },
+  {
+   "text": "It was Kabandha, a giant with no head.",
+   "mood": "urgent"
+  },
+  {
+   "text": "One glowing eye shone in his chest.",
+   "mood": "grave"
+  },
+  {
+   "text": "A mouth gaped in his belly.",
+   "mood": "grave"
+  },
+  {
+   "text": "He seized both brothers, and dragged them toward his mouth.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Lakshman cried out, but Ram stayed calm.",
+   "mood": "grave"
+  },
+  {
+   "text": "Brother, he said, we must cut his arms.",
+   "mood": "grave"
+  },
+  {
+   "text": "Two swords flashed in the dark.",
+   "mood": "urgent"
+  },
+  {
+   "text": "The giant's arms fell away like shadows.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Who are you, brave ones? he gasped.",
+   "mood": "grave"
+  },
+  {
+   "text": "Ram told him his name, and his quest.",
+   "mood": "calm"
+  },
+  {
+   "text": "A curse had once made him this way.",
+   "mood": "grave"
+  },
+  {
+   "text": "Burn my body, he whispered, and I will tell you who can find Sita.",
+   "mood": "grave"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 2,
+   "mood": "calm"
+  },
+  {
+   "line": 3,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "tense"
+  },
+  {
+   "line": 11,
+   "mood": "epic"
+  },
+  {
+   "line": 13,
+   "mood": "calm"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 16,
+   "mood": "tense"
+  },
+  {
+   "line": 17,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "crickets_loop",
+   "from_line": 0,
+   "to_line": 10,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 3,
+   "to_line": 17,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "hunting",
+   "line": 1,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.3
+  },
+  {
+   "word": "walked",
+   "line": 2,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.3
+  },
+  {
+   "word": "swung",
+   "line": 3,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "trees",
+   "line": 3,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.2
+  },
+  {
+   "word": "seized",
+   "line": 8,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  },
+  {
+   "word": "dragged",
+   "line": 8,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.3
+  },
+  {
+   "word": "flashed",
+   "line": 11,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": 0.2
+  },
+  {
+   "word": "fell",
+   "line": 12,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.2
+  },
+  {
+   "word": "Burn",
+   "line": 16,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.3
+  }
+ ]
 }

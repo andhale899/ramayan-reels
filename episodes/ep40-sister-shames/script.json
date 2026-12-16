@@ -1,160 +1,255 @@
 {
-  "title": "A Sister Shames the King",
-  "episode": 40,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "A Sister Shames the King",
+ "episode": 40,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Lakshman": "Lukshmun",
+  "Lakshman's": "Lukshmun's",
+  "Ramayan": "Raamaayun",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunka",
+  "Shurpanakha": "Shoorpunakha",
+  "Shurpanakha's": "Shoorpunakha's",
+  "Maricha": "Maareecha",
+  "Maricha's": "Maareecha's",
+  "Pushpak": "Pushpuk",
+  "Vishwamitra": "Vishvaamitra",
+  "Vishwamitra's": "Vishvaamitra's",
+  "Panchavati": "Punchavatee",
+  "Dandaka": "Dundaka"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 32-34 (Shurpanakha rebukes Ravan and describes Sita; Ravan resolves to act)",
+  "Pushpak departure for Maricha: Aranya Kanda sarga 35"
+ ],
+ "lines": [
+  {
+   "text": "A wounded sister turned the most powerful king into a thief.",
+   "mood": "grave"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Lakshman": "Lukshmun",
-    "Lakshman's": "Lukshmun's",
-    "Ramayan": "Raamaayun",
-    "Ravan": "Raavun",
-    "Ravan's": "Raavun's",
-    "Lanka": "Lunka",
-    "Shurpanakha": "Shoorpunakha",
-    "Shurpanakha's": "Shoorpunakha's",
-    "Maricha": "Maareecha",
-    "Maricha's": "Maareecha's",
-    "Pushpak": "Pushpuk",
-    "Vishwamitra": "Vishvaamitra",
-    "Vishwamitra's": "Vishvaamitra's",
-    "Panchavati": "Punchavatee",
-    "Dandaka": "Dundaka"
+  {
+   "text": "Ravan, ten-headed king of Lanka, sat in court.",
+   "mood": "calm"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 32-34 (Shurpanakha rebukes Ravan and describes Sita; Ravan resolves to act)",
-    "Pushpak departure for Maricha: Aranya Kanda sarga 35"
-  ],
-  "lines": [
-    {
-      "text": "A wounded sister turned the most powerful king into a thief.",
-      "caps": "*A WOUNDED SISTER | TURNED A KING INTO A *THIEF"
-    },
-    {
-      "text": "Ravan, ten-headed king of Lanka, sat in court.",
-      "caps": "*RAVAN, KING OF *LANKA"
-    },
-    {
-      "text": "His sister Shurpanakha burst in, shaking.",
-      "caps": "SHURPANAKHA *BURST IN"
-    },
-    {
-      "text": "She had tried to marry Ram, a forest prince.",
-      "caps": "SHE WANTED TO MARRY *RAM"
-    },
-    {
-      "text": "She was driven away in shame.",
-      "caps": "DRIVEN AWAY IN *SHAME"
-    },
-    {
-      "text": "She stood before the throne and did not bow.",
-      "caps": "SHE DID *NOT BOW"
-    },
-    {
-      "text": "You are a careless king, she said.",
-      "caps": "A *CARELESS KING"
-    },
-    {
-      "text": "Your spies sleep.",
-      "caps": "YOUR SPIES ARE *ASLEEP"
-    },
-    {
-      "text": "Fourteen thousand of our warriors fell, and you never knew.",
-      "caps": "*14,000 FELL | AND YOU *DID NOT KNOW"
-    },
-    {
-      "text": "A king who ignores his enemies will lose his throne.",
-      "caps": "IGNORE ENEMIES, LOSE THE *THRONE"
-    },
-    {
-      "text": "The whole court went silent.",
-      "caps": "THE COURT WENT *SILENT"
-    },
-    {
-      "text": "Ravan's ten heads turned toward her, one by one.",
-      "caps": "TEN HEADS *TURNED"
-    },
-    {
-      "text": "Then she told him about Sita, the wife of Ram.",
-      "caps": "THEN SHE SPOKE OF *SITA"
-    },
-    {
-      "text": "More radiant than anyone in the worlds.",
-      "caps": "MORE *RADIANT | THAN ANYONE"
-    },
-    {
-      "text": "Take her, brother. Make her your queen.",
-      "caps": "TAKE HER, *BROTHER"
-    },
-    {
-      "text": "A gleam came into Ravan's many eyes.",
-      "caps": "A *GLEAM IN HIS EYES"
-    },
-    {
-      "text": "A king chose to steal.",
-      "caps": "A KING CHOSE TO *STEAL"
-    },
-    {
-      "text": "He called for his flying chariot, the Pushpak.",
-      "caps": "THE FLYING *PUSHPAK"
-    },
-    {
-      "text": "It rose, toward a demon who had once met Ram's arrow.",
-      "caps": "TOWARD A DEMON WHO MET *RAM'S ARROW"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "tense"
-    },
-    {
-      "line": 1,
-      "mood": "calm"
-    },
-    {
-      "line": 5,
-      "mood": "tense"
-    },
-    {
-      "line": 10,
-      "mood": "calm"
-    },
-    {
-      "line": 12,
-      "mood": "epic"
-    },
-    {
-      "line": 16,
-      "mood": "tense"
-    },
-    {
-      "line": 19,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 4040,
-    "tempo": 0.9
+  {
+   "text": "His sister Shurpanakha burst in, shaking.",
+   "mood": "urgent"
   },
-  "music_style": "piano",
-  "approved": true
+  {
+   "text": "She had tried to marry Ram, a forest prince.",
+   "mood": "grave"
+  },
+  {
+   "text": "She was driven away in shame.",
+   "mood": "grave"
+  },
+  {
+   "text": "She stood before the throne and did not bow.",
+   "mood": "grave"
+  },
+  {
+   "text": "You are a careless king, she said.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Your spies sleep.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Fourteen thousand of our warriors fell, and you never knew.",
+   "mood": "urgent"
+  },
+  {
+   "text": "A king who ignores his enemies will lose his throne.",
+   "mood": "grave"
+  },
+  {
+   "text": "The whole court went silent.",
+   "mood": "grave"
+  },
+  {
+   "text": "Ravan's ten heads turned toward her, one by one.",
+   "mood": "grave"
+  },
+  {
+   "text": "Then she told him about Sita, the wife of Ram.",
+   "mood": "wonder"
+  },
+  {
+   "text": "More radiant than anyone in the worlds.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Take her, brother. Make her your queen.",
+   "mood": "urgent"
+  },
+  {
+   "text": "A gleam came into Ravan's many eyes.",
+   "mood": "grave"
+  },
+  {
+   "text": "A king chose to steal.",
+   "mood": "grave"
+  },
+  {
+   "text": "He called for his flying chariot, the Pushpak.",
+   "mood": "wonder"
+  },
+  {
+   "text": "It rose, toward a demon who had once met Ram's arrow.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 5,
+   "mood": "tense"
+  },
+  {
+   "line": 10,
+   "mood": "calm"
+  },
+  {
+   "line": 12,
+   "mood": "epic"
+  },
+  {
+   "line": 16,
+   "mood": "tense"
+  },
+  {
+   "line": 19,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "piano",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 0,
+   "to_line": 11,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 12,
+   "to_line": 18,
+   "db": -31
+  },
+  {
+   "file": "crickets_loop",
+   "from_line": 19,
+   "to_line": 19,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "burst",
+   "line": 2,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -25
+  },
+  {
+   "word": "bow",
+   "line": 5,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27
+  },
+  {
+   "word": "stood",
+   "line": 5,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -29
+  },
+  {
+   "word": "throne",
+   "line": 5,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -30
+  },
+  {
+   "word": "warriors",
+   "line": 8,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -30
+  },
+  {
+   "word": "turned",
+   "line": 11,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -28
+  },
+  {
+   "word": "Take",
+   "line": 14,
+   "dt": -0.1,
+   "file": "hand_clasp",
+   "db": -29
+  },
+  {
+   "word": "gleam",
+   "line": 15,
+   "dt": -0.1,
+   "file": "jewel_clink",
+   "db": -30
+  },
+  {
+   "word": "flying",
+   "line": 17,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -26
+  },
+  {
+   "word": "rose",
+   "line": 18,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -28
+  }
+ ]
 }

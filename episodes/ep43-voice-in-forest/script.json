@@ -1,168 +1,270 @@
 {
-  "title": "A Stolen Voice",
-  "episode": 43,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "A Stolen Voice",
+ "episode": 43,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 44-45 (Maricha's dying cry in Ram's voice; Sita sends Lakshman; Lakshman leaves reluctantly)"
+ ],
+ "lines": [
+  {
+   "text": "A dying demon used one last trick: a stolen voice.",
+   "mood": "grave"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Seeta": "Seeta",
-    "Lakshman's": "Lukshmun's",
-    "Lakshman": "Lukshmun",
-    "Ramayan": "Raamaayun",
-    "Maricha": "Maareecha",
-    "Ravan": "Raavun",
-    "Ravan's": "Raavun's",
-    "Lanka": "Lunkaa",
-    "Jatayu": "Jutaayu",
-    "Jatayu's": "Jutaayu's",
-    "Ha": "Haa",
-    "Panchavati": "Punchavatee"
+  {
+   "text": "Ram, a prince sent to the forest, had just shot a golden deer.",
+   "mood": "urgent"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 44-45 (Maricha's dying cry in Ram's voice; Sita sends Lakshman; Lakshman leaves reluctantly)"
-  ],
-  "lines": [
-    {
-      "text": "A dying demon used one last trick: a stolen voice.",
-      "caps": "A DYING DEMON'S | *LAST TRICK"
-    },
-    {
-      "text": "Ram, a prince sent to the forest, had just shot a golden deer.",
-      "caps": "RAM'S ARROW *HIT | THE GOLDEN DEER"
-    },
-    {
-      "text": "It was really the demon Maricha, wearing a deer's shape.",
-      "caps": "IT WAS *MARICHA | IN DISGUISE"
-    },
-    {
-      "text": "As he fell, he copied Ram's voice perfectly.",
-      "caps": "HE COPIED *RAM'S VOICE"
-    },
-    {
-      "text": "Ha Sita! Ha Lakshman!",
-      "caps": "*HA SITA! | HA *LAKSHMAN!"
-    },
-    {
-      "text": "The cry echoed through the forest.",
-      "caps": "THE CRY *ECHOED"
-    },
-    {
-      "text": "In their hut, Sita froze.",
-      "caps": "SITA *FROZE"
-    },
-    {
-      "text": "Her husband was dying, she cried.",
-      "caps": "*HER HUSBAND | IS DYING!"
-    },
-    {
-      "text": "Go to him, Lakshman!",
-      "caps": "*GO TO HIM!"
-    },
-    {
-      "text": "Lakshman, Ram's younger brother, stayed calm.",
-      "caps": "LAKSHMAN *STAYED CALM"
-    },
-    {
-      "text": "No one on earth can harm Ram, he said.",
-      "caps": "NO ONE CAN *HARM RAM"
-    },
-    {
-      "text": "This is a demon's trick.",
-      "caps": "A *DEMON'S TRICK"
-    },
-    {
-      "text": "Sita would not listen.",
-      "caps": "SITA *WOULD NOT LISTEN"
-    },
-    {
-      "text": "But fear made her cruel.",
-      "caps": "FEAR MADE HER *CRUEL"
-    },
-    {
-      "text": "She accused him of wanting her for himself.",
-      "caps": "SHE *ACCUSED HIM"
-    },
-    {
-      "text": "Lakshman went pale, as if struck by a blow.",
-      "caps": "LAKSHMAN WENT *PALE"
-    },
-    {
-      "text": "He folded his hands, and turned away in pain.",
-      "caps": "HE *TURNED AWAY"
-    },
-    {
-      "text": "He prayed the forest gods would keep her safe.",
-      "caps": "*KEEP HER SAFE"
-    },
-    {
-      "text": "Now Sita was alone, and the hut stood silent.",
-      "caps": "SITA WAS *ALONE"
-    },
-    {
-      "text": "Then a holy man walked up to the door.",
-      "caps": "A *HOLY MAN | AT THE DOOR"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "tense"
-    },
-    {
-      "line": 4,
-      "mood": "epic"
-    },
-    {
-      "line": 6,
-      "mood": "tense"
-    },
-    {
-      "line": 9,
-      "mood": "calm"
-    },
-    {
-      "line": 12,
-      "mood": "tense"
-    },
-    {
-      "line": 15,
-      "mood": "calm"
-    },
-    {
-      "line": 18,
-      "mood": "calm"
-    },
-    {
-      "line": 19,
-      "mood": "tense"
-    },
-    {
-      "line": 20,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 4343,
-    "tempo": 0.9
+  {
+   "text": "It was really the demon Maricha, wearing a deer's shape.",
+   "mood": "grave"
   },
-  "music_style": "piano",
-  "approved": true
+  {
+   "text": "As he fell, he copied Ram's voice perfectly.",
+   "mood": "grave"
+  },
+  {
+   "text": "Ha Sita! Ha Lakshman!",
+   "mood": "urgent"
+  },
+  {
+   "text": "The cry echoed through the forest.",
+   "mood": "grave"
+  },
+  {
+   "text": "In their hut, Sita froze.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Her husband was dying, she cried.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Go to him, Lakshman!",
+   "mood": "urgent"
+  },
+  {
+   "text": "Lakshman, Ram's younger brother, stayed calm.",
+   "mood": "calm"
+  },
+  {
+   "text": "No one on earth can harm Ram, he said.",
+   "mood": "calm"
+  },
+  {
+   "text": "This is a demon's trick.",
+   "mood": "calm"
+  },
+  {
+   "text": "Sita would not listen.",
+   "mood": "urgent"
+  },
+  {
+   "text": "But fear made her cruel.",
+   "mood": "grave"
+  },
+  {
+   "text": "She accused him of wanting her for himself.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Lakshman went pale, as if struck by a blow.",
+   "mood": "grave"
+  },
+  {
+   "text": "He folded his hands, and turned away in pain.",
+   "mood": "grave"
+  },
+  {
+   "text": "He prayed the forest gods would keep her safe.",
+   "mood": "grave"
+  },
+  {
+   "text": "Now Sita was alone, and the hut stood silent.",
+   "mood": "grave"
+  },
+  {
+   "text": "Then a holy man walked up to the door.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 4,
+   "mood": "epic"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  },
+  {
+   "line": 12,
+   "mood": "tense"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 18,
+   "mood": "calm"
+  },
+  {
+   "line": 19,
+   "mood": "tense"
+  },
+  {
+   "line": 20,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "piano",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 5,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 6,
+   "to_line": 14,
+   "db": -31
+  },
+  {
+   "file": "crickets_loop",
+   "from_line": 15,
+   "to_line": 20,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "shot",
+   "line": 1,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -24
+  },
+  {
+   "word": "golden",
+   "line": 1,
+   "dt": -0.1,
+   "file": "jewel_clink",
+   "db": -30
+  },
+  {
+   "word": "fell",
+   "line": 3,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -26
+  },
+  {
+   "word": "echoed",
+   "line": 5,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -31
+  },
+  {
+   "word": "froze",
+   "line": 6,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -29
+  },
+  {
+   "word": "Go",
+   "line": 8,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -27
+  },
+  {
+   "word": "struck",
+   "line": 15,
+   "dt": -0.1,
+   "file": "hand_clasp",
+   "db": -26
+  },
+  {
+   "word": "folded",
+   "line": 16,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -26
+  },
+  {
+   "word": "turned",
+   "line": 16,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -28
+  },
+  {
+   "word": "walked",
+   "line": 19,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -24
+  },
+  {
+   "word": "door",
+   "line": 19,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -30
+  }
+ ]
 }

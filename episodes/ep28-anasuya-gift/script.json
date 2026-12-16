@@ -1,11 +1,9 @@
 {
   "title": "Anasuya's Gift to Sita",
   "episode": 28,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.5,
-  "gap": 0.25,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -33,79 +31,79 @@
   "lines": [
     {
       "text": "One gift never fades. A holy woman gave it to a queen in exile.",
-      "caps": "ONE GIFT *NEVER FADES | A HOLY WOMAN | GAVE IT TO A *QUEEN"
+      "mood": "wonder"
     },
     {
       "text": "Sita and her husband Ram, a prince, were sent into the forest.",
-      "caps": "*SITA AND *RAM | SENT INTO THE *FOREST"
+      "mood": "calm"
     },
     {
       "text": "They reached the hermitage of the sage Atri.",
-      "caps": "THE HERMITAGE OF *ATRI"
+      "mood": "calm"
     },
     {
       "text": "His wife, Anasuya, was famous for her prayer.",
-      "caps": "HIS WIFE *ANASUYA | FAMOUS FOR HER *PRAYER"
+      "mood": "calm"
     },
     {
       "text": "In a drought, her prayer brought a river and fruit.",
-      "caps": "IN A *DROUGHT | HER PRAYER BROUGHT A *RIVER"
+      "mood": "wonder"
     },
     {
       "text": "Sita bowed. Anasuya's eyes filled with love.",
-      "caps": "SITA *BOWED | ANASUYA'S EYES FILLED WITH *LOVE"
+      "mood": "calm"
     },
     {
       "text": "You chose hardship over a palace.",
-      "caps": "YOU CHOSE *HARDSHIP | OVER A *PALACE"
+      "mood": "calm"
     },
     {
       "text": "Then she gave Sita a gift.",
-      "caps": "THEN SHE GAVE A *GIFT"
+      "mood": "wonder"
     },
     {
       "text": "A divine garland, jewels, and a cream.",
-      "caps": "A *GARLAND | *JEWELS | AND A *CREAM"
+      "mood": "wonder"
     },
     {
       "text": "None of it would ever fade.",
-      "caps": "NONE OF IT | WOULD EVER *FADE"
+      "mood": "wonder"
     },
     {
       "text": "Wear them, and shine beside Ram.",
-      "caps": "WEAR THEM | AND *SHINE"
+      "mood": "calm"
     },
     {
       "text": "She asked for Sita's story.",
-      "caps": "SHE ASKED FOR *SITA'S STORY"
+      "mood": "calm"
     },
     {
       "text": "Sita said a king found her in a furrow.",
-      "caps": "A KING FOUND HER | IN A *FURROW"
+      "mood": "calm"
     },
     {
       "text": "A baby, lifted from the earth.",
-      "caps": "A *BABY | LIFTED FROM THE *EARTH"
+      "mood": "wonder"
     },
     {
       "text": "She was raised as a king's daughter.",
-      "caps": "RAISED AS A *KING'S DAUGHTER"
+      "mood": "calm"
     },
     {
       "text": "Anasuya listened, and smiled.",
-      "caps": "ANASUYA *LISTENED | AND *SMILED"
+      "mood": "calm"
     },
     {
       "text": "At dawn the sages blessed them, and warned of beasts.",
-      "caps": "THE SAGES *BLESSED THEM | *WARNED OF BEASTS"
+      "mood": "urgent"
     },
     {
       "text": "They entered the Dandaka forest, where something waited in the trees.",
-      "caps": "INTO THE *DANDAKA FOREST | SOMETHING *WAITING"
+      "mood": "urgent"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "FOLLOW FOR THE *NEXT SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -134,13 +132,140 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 2828,
-    "tempo": 0.9
-  },
   "music_style": "bansuri",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -31
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 3,
+      "to_line": 5,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 6,
+      "to_line": 15,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 16,
+      "to_line": 17,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 16,
+      "to_line": 18,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "forest",
+      "line": 1,
+      "dt": -0.2,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 2.2
+    },
+    {
+      "word": "river",
+      "line": 4,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "dur": 2.0
+    },
+    {
+      "word": "bowed",
+      "line": 5,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "gave",
+      "line": 7,
+      "dt": 0.1,
+      "file": "hand_clasp",
+      "db": -26
+    },
+    {
+      "word": "garland",
+      "line": 8,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "jewels",
+      "line": 8,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -27
+    },
+    {
+      "word": "furrow",
+      "line": 12,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "lifted",
+      "line": 13,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "dawn",
+      "line": 16,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30,
+      "dur": 2.0
+    },
+    {
+      "word": "beasts",
+      "line": 16,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "trees",
+      "line": 17,
+      "dt": -0.2,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "entered",
+      "line": 17,
+      "dt": 0.0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.4
+    }
+  ]
 }

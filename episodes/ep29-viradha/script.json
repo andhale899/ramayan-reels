@@ -1,11 +1,9 @@
 {
   "title": "Viradha, the Giant No Weapon Could Kill",
   "episode": 29,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.5,
-  "gap": 0.25,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -30,79 +28,79 @@
   "lines": [
     {
       "text": "No weapon could kill this giant, so they buried him.",
-      "caps": "NO *WEAPON COULD KILL HIM | SO THEY *BURIED HIM"
+      "mood": "urgent"
     },
     {
       "text": "Ram, a prince in exile, walked the forest with Lakshman and Sita.",
-      "caps": "*RAM, A PRINCE IN EXILE | IN THE *FOREST"
+      "mood": "calm"
     },
     {
       "text": "Suddenly a roar shook the trees.",
-      "caps": "A *ROAR | SHOOK THE *TREES"
+      "mood": "urgent"
     },
     {
       "text": "A giant named Viradha, tall as a hill, came crashing out.",
-      "caps": "VIRADHA | TALL AS A *HILL"
+      "mood": "urgent"
     },
     {
       "text": "He grabbed Sita like a doll.",
-      "caps": "HE *GRABBED SITA"
+      "mood": "grave"
     },
     {
       "text": "The giant laughed. Brahma's boon protects me from every weapon.",
-      "caps": "*BRAHMA'S BOON | PROTECTS ME FROM *EVERY WEAPON"
+      "mood": "grave"
     },
     {
       "text": "Ram and Lakshman drew their bows anyway.",
-      "caps": "THEY DREW THEIR *BOWS | *ANYWAY"
+      "mood": "urgent"
     },
     {
       "text": "He dropped Sita.",
-      "caps": "HE *DROPPED SITA"
+      "mood": "urgent"
     },
     {
       "text": "He snatched both brothers onto his shoulders.",
-      "caps": "HE TOOK THE *BROTHERS"
+      "mood": "urgent"
     },
     {
       "text": "They broke his arms, and he fell with a crash.",
-      "caps": "THEY *BROKE HIS ARMS | HE *FELL"
+      "mood": "urgent"
     },
     {
       "text": "Ram thought: a weapon cannot kill him, but a grave can.",
-      "caps": "A WEAPON *CANNOT | BUT A *GRAVE CAN"
+      "mood": "grave"
     },
     {
       "text": "Dig a pit, Lakshman!",
-      "caps": "*DIG A PIT"
+      "mood": "urgent"
     },
     {
       "text": "The giant cried out: wait, I know who you are!",
-      "caps": "WAIT | I KNOW *WHO YOU ARE"
+      "mood": "urgent"
     },
     {
       "text": "I was a heavenly singer, cursed to be a demon.",
-      "caps": "A HEAVENLY *SINGER | *CURSED"
+      "mood": "grave"
     },
     {
       "text": "Only Ram could free me.",
-      "caps": "ONLY *RAM | COULD *FREE ME"
+      "mood": "grave"
     },
     {
       "text": "They buried him in the pit.",
-      "caps": "BURIED IN THE *PIT"
+      "mood": "grave"
     },
     {
       "text": "A shining figure rose to the sky.",
-      "caps": "A *SHINING FIGURE | *ROSE"
+      "mood": "wonder"
     },
     {
       "text": "Free, he pointed them to a sage about to walk into fire.",
-      "caps": "HE *POINTED THE WAY | TO A SAGE | ABOUT TO ENTER *FIRE"
+      "mood": "wonder"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "FOLLOW FOR THE *NEXT SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -131,13 +129,152 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 2929,
-    "tempo": 0.9
-  },
   "music_style": "cinematic",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 3,
+      "db": -30
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 1,
+      "to_line": 3,
+      "db": -32
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 4,
+      "to_line": 14,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 15,
+      "to_line": 18,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 15,
+      "to_line": 18,
+      "db": -33,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "walked",
+      "line": 1,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -25,
+      "dur": 2.0
+    },
+    {
+      "word": "trees",
+      "line": 2,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -27
+    },
+    {
+      "word": "crashing",
+      "line": 3,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -24,
+      "dur": 1.6
+    },
+    {
+      "word": "grabbed",
+      "line": 4,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "drew",
+      "line": 6,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -26
+    },
+    {
+      "word": "bows",
+      "line": 6,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -28,
+      "pan": 0.3
+    },
+    {
+      "word": "dropped",
+      "line": 7,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "snatched",
+      "line": 8,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "crash",
+      "line": 9,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -24,
+      "dur": 1.2
+    },
+    {
+      "word": "Dig",
+      "line": 11,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.6
+    },
+    {
+      "word": "buried",
+      "line": 15,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.6
+    },
+    {
+      "word": "shining",
+      "line": 16,
+      "dt": 0,
+      "file": "jewel_clink",
+      "db": -30,
+      "pan": 0.2
+    },
+    {
+      "word": "fire",
+      "line": 17,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -27
+    }
+  ]
 }

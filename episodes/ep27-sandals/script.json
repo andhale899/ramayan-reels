@@ -1,11 +1,9 @@
 {
   "title": "The Sandals That Ruled a Kingdom",
   "episode": 27,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.5,
-  "gap": 0.25,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -26,79 +24,79 @@
   "lines": [
     {
       "text": "For fourteen years, a pair of sandals ruled a kingdom.",
-      "caps": "FOR *FOURTEEN YEARS, A | PAIR OF *SANDALS RULED | A *KINGDOM."
+      "mood": "wonder"
     },
     {
       "text": "Ram, a prince in exile, handed Bharat his golden sandals.",
-      "caps": "RAM, A *PRINCE IN | EXILE, *HANDED BHARAT HIS | GOLDEN *SANDALS."
+      "mood": "grave"
     },
     {
       "text": "Let these rule in my place.",
-      "caps": "LET *THESE RULE | IN MY *PLACE."
+      "mood": "calm"
     },
     {
       "text": "Bharat lifted them to his head, in tears.",
-      "caps": "*BHARAT LIFTED THEM TO | HIS HEAD, IN *TEARS."
+      "mood": "grave"
     },
     {
       "text": "He walked toward Ayodhya, but never entered the palace.",
-      "caps": "HE WALKED TOWARD *AYODHYA, | BUT NEVER *ENTERED THE | *PALACE."
+      "mood": "calm"
     },
     {
       "text": "He stopped at a village called Nandigram.",
-      "caps": "HE *STOPPED AT | A VILLAGE CALLED *NANDIGRAM."
+      "mood": "calm"
     },
     {
       "text": "There he took off his royal clothes.",
-      "caps": "*THERE HE TOOK | OFF HIS ROYAL *CLOTHES."
+      "mood": "calm"
     },
     {
       "text": "He wore bark, like a hermit.",
-      "caps": "HE *WORE BARK, | LIKE A *HERMIT."
+      "mood": "calm"
     },
     {
       "text": "The sandals sat on the golden throne.",
-      "caps": "THE *SANDALS SAT | ON THE *GOLDEN THRONE."
+      "mood": "wonder"
     },
     {
       "text": "Every law was signed in their name.",
-      "caps": "*EVERY LAW WAS | *SIGNED IN THEIR NAME."
+      "mood": "calm"
     },
     {
       "text": "Bharat held the royal umbrella over the empty seat.",
-      "caps": "*BHARAT HELD THE ROYAL | *UMBRELLA OVER THE EMPTY | *SEAT."
+      "mood": "grave"
     },
     {
       "text": "Day after day, he waited for one man.",
-      "caps": "DAY *AFTER DAY, HE | *WAITED FOR ONE MAN."
+      "mood": "grave"
     },
     {
       "text": "He counted every single day.",
-      "caps": "HE *COUNTED | EVERY *SINGLE DAY."
+      "mood": "grave"
     },
     {
       "text": "Then he made a terrible vow.",
-      "caps": "*THEN HE MADE | A *TERRIBLE VOW."
+      "mood": "grave"
     },
     {
       "text": "If Ram is even one day late, I will walk into fire.",
-      "caps": "IF RAM IS *EVEN ONE | DAY *LATE, I WILL WALK | *INTO FIRE."
+      "mood": "urgent"
     },
     {
       "text": "At Chitrakoot, visitors from the city kept finding Ram.",
-      "caps": "AT *CHITRAKOOT, VISITORS FROM | THE CITY KEPT *FINDING | *RAM."
+      "mood": "calm"
     },
     {
       "text": "So Ram, Sita and Lakshman left for the deep forest.",
-      "caps": "SO RAM, *SITA AND | *LAKSHMAN LEFT FOR THE | DEEP *FOREST."
+      "mood": "calm"
     },
     {
       "text": "And a sage's wife had a gift waiting for Sita.",
-      "caps": "AND A *SAGE'S WIFE | HAD A GIFT *WAITING | FOR *SITA."
+      "mood": "calm"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE NEXT | SECRET OF THE *RAMAYAN."
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -135,13 +133,132 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 2703,
-    "tempo": 0.9
-  },
   "music_style": "santoor",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 12,
+      "db": -31
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 13,
+      "to_line": 14,
+      "db": -28
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 17,
+      "to_line": 18,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "handed",
+      "line": 1,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -24
+    },
+    {
+      "word": "lifted",
+      "line": 3,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "walked",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "took",
+      "line": 6,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "bark",
+      "line": 7,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "signed",
+      "line": 9,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "umbrella",
+      "line": 10,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "fire",
+      "line": 14,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -24
+    },
+    {
+      "word": "visitors",
+      "line": 15,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -28,
+      "dur": 1.6
+    },
+    {
+      "word": "left",
+      "line": 16,
+      "dt": 0.0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.4
+    },
+    {
+      "word": "forest",
+      "line": 16,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29
+    }
+  ]
 }

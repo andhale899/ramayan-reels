@@ -1,11 +1,9 @@
 {
   "title": "One Rejected Proposal",
   "episode": 35,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
+  "lead": 0.3,
   "outro": 2.8,
-  "gap": 0.25,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -31,83 +29,83 @@
   "lines": [
     {
       "text": "One rejected proposal started the biggest war of the Ramayan.",
-      "caps": "ONE *PROPOSAL | ONE *WAR"
+      "mood": "urgent"
     },
     {
       "text": "Ravan was the ten-headed demon king of Lanka.",
-      "caps": "RAVAN, *DEMON KING"
+      "mood": "grave"
     },
     {
       "text": "His sister, Shurpanakha, wandered into the forest.",
-      "caps": "HIS SISTER *SHURPANAKHA"
+      "mood": "calm"
     },
     {
       "text": "There she saw Ram, a handsome prince living in a hut.",
-      "caps": "SHE SAW *RAM"
+      "mood": "calm"
     },
     {
       "text": "She changed into a lovely young woman, to charm him.",
-      "caps": "A *LOVELY DISGUISE"
+      "mood": "wonder"
     },
     {
       "text": "Marry me, she said sweetly.",
-      "caps": "*MARRY ME"
+      "mood": "calm"
     },
     {
       "text": "Ram smiled kindly. I already have a wife, Sita.",
-      "caps": "I HAVE *SITA"
+      "mood": "calm"
     },
     {
       "text": "Ask my brother Lakshman, he is alone.",
-      "caps": "ASK *LAKSHMAN"
+      "mood": "calm"
     },
     {
       "text": "Lakshman laughed. I am only Ram's servant.",
-      "caps": "ONLY A *SERVANT"
+      "mood": "calm"
     },
     {
       "text": "Shurpanakha's sweet face turned to anger.",
-      "caps": "*ANGER"
+      "mood": "urgent"
     },
     {
       "text": "Her true demon form appeared.",
-      "caps": "HER *TRUE FORM"
+      "mood": "grave"
     },
     {
       "text": "She lunged at Sita, ready to harm her.",
-      "caps": "SHE *LUNGED AT SITA"
+      "mood": "urgent"
     },
     {
       "text": "Ram cried out, Lakshman, stop her!",
-      "caps": "LAKSHMAN, *STOP HER"
+      "mood": "urgent"
     },
     {
       "text": "Lakshman drew his sword, and a blade flashed.",
-      "caps": "A *BLADE FLASHED"
+      "mood": "urgent"
     },
     {
       "text": "She covered her face and fled, screaming.",
-      "caps": "SHE *FLED"
+      "mood": "urgent"
     },
     {
       "text": "She ran to her brother Khara, a fierce demon commander.",
-      "caps": "TO HER BROTHER *KHARA"
+      "mood": "grave"
     },
     {
       "text": "Bring me revenge, she wept.",
-      "caps": "*REVENGE"
+      "mood": "grave"
     },
     {
       "text": "Kill them all.",
-      "caps": "*KILL THEM ALL"
+      "mood": "urgent"
     },
     {
       "text": "One insult had lit a fire that would burn all of Lanka.",
-      "caps": "A *FIRE BEGAN"
+      "mood": "grave"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -144,13 +142,147 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3535,
-    "tempo": 0.9
-  },
   "music_style": "sitar",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 3,
+      "db": -30
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 2,
+      "to_line": 8,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 9,
+      "to_line": 16,
+      "db": -29
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 17,
+      "to_line": 18,
+      "db": -28
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 17,
+      "to_line": 19,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 19,
+      "to_line": 19,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "wandered",
+      "line": 2,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "hut",
+      "line": 3,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "changed",
+      "line": 4,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "smiled",
+      "line": 6,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -29
+    },
+    {
+      "word": "form",
+      "line": 10,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -28
+    },
+    {
+      "word": "lunged",
+      "line": 11,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -24
+    },
+    {
+      "word": "drew",
+      "line": 13,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -26
+    },
+    {
+      "word": "sword",
+      "line": 13,
+      "dt": 0.2,
+      "file": "bow_twang",
+      "db": -30
+    },
+    {
+      "word": "blade",
+      "line": 13,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "fled",
+      "line": 14,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -24,
+      "dur": 1.8
+    },
+    {
+      "word": "ran",
+      "line": 15,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -25,
+      "dur": 1.8
+    },
+    {
+      "word": "fire",
+      "line": 18,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -26
+    }
+  ]
 }

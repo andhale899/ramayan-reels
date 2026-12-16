@@ -1,167 +1,261 @@
 {
-  "title": "The Demon Who Became a Monk",
-  "episode": 41,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "The Demon Who Became a Monk",
+ "episode": 41,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Lakshman": "Lukshmun",
+  "Lakshman's": "Lukshmun's",
+  "Ramayan": "Raamaayun",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunka",
+  "Shurpanakha": "Shoorpunakha",
+  "Shurpanakha's": "Shoorpunakha's",
+  "Maricha": "Maareecha",
+  "Maricha's": "Maareecha's",
+  "Pushpak": "Pushpuk",
+  "Vishwamitra": "Vishvaamitra",
+  "Vishwamitra's": "Vishvaamitra's",
+  "Panchavati": "Punchavatee",
+  "Dandaka": "Dundaka"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 35-40 (Ravan visits Maricha; Maricha recalls Ram's arrow at Vishwamitra's sacrifice and warns him; Ravan threatens him; Maricha yields)"
+ ],
+ "lines": [
+  {
+   "text": "This demon was so scared of Ram, he became a monk.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Lakshman": "Lukshmun",
-    "Lakshman's": "Lukshmun's",
-    "Ramayan": "Raamaayun",
-    "Ravan": "Raavun",
-    "Ravan's": "Raavun's",
-    "Lanka": "Lunka",
-    "Shurpanakha": "Shoorpunakha",
-    "Shurpanakha's": "Shoorpunakha's",
-    "Maricha": "Maareecha",
-    "Maricha's": "Maareecha's",
-    "Pushpak": "Pushpuk",
-    "Vishwamitra": "Vishvaamitra",
-    "Vishwamitra's": "Vishvaamitra's",
-    "Panchavati": "Punchavatee",
-    "Dandaka": "Dundaka"
+  {
+   "text": "Ravan, the ten-headed king, landed his flying chariot in a quiet forest.",
+   "mood": "grave"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 35-40 (Ravan visits Maricha; Maricha recalls Ram's arrow at Vishwamitra's sacrifice and warns him; Ravan threatens him; Maricha yields)"
-  ],
-  "lines": [
-    {
-      "text": "This demon was so scared of Ram, he became a monk.",
-      "caps": "*SCARED OF RAM | HE BECAME A *MONK"
-    },
-    {
-      "text": "Ravan, the ten-headed king, landed his flying chariot in a quiet forest.",
-      "caps": "RAVAN *LANDED IN A QUIET FOREST"
-    },
-    {
-      "text": "There lived Maricha, a demon in bark clothes.",
-      "caps": "MARICHA, A DEMON IN *BARK"
-    },
-    {
-      "text": "He had given up his evil ways.",
-      "caps": "HE GAVE UP *EVIL"
-    },
-    {
-      "text": "Ravan said, help me steal Ram's wife, Sita.",
-      "caps": "*HELP ME STEAL *SITA"
-    },
-    {
-      "text": "Maricha turned pale.",
-      "caps": "MARICHA *TURNED PALE"
-    },
-    {
-      "text": "Long ago, he told Ravan, I attacked a sage's sacrifice.",
-      "caps": "LONG AGO HE *ATTACKED A SACRIFICE"
-    },
-    {
-      "text": "A boy named Ram shot a single arrow.",
-      "caps": "ONE BOY, ONE *ARROW"
-    },
-    {
-      "text": "It threw me a hundred yojanas, far out into the sea.",
-      "caps": "FLUNG *100 YOJANAS | INTO THE SEA"
-    },
-    {
-      "text": "I lived, but I never forgot.",
-      "caps": "I *NEVER FORGOT"
-    },
-    {
-      "text": "Even now, every tree whispers his name to me.",
-      "caps": "EVERY TREE *WHISPERS *RAM"
-    },
-    {
-      "text": "Maricha begged him, go home, Ravan.",
-      "caps": "*GO HOME, RAVAN"
-    },
-    {
-      "text": "Ram is not a man to fight.",
-      "caps": "RAM IS NOT A MAN TO *FIGHT"
-    },
-    {
-      "text": "Your whole kingdom will burn.",
-      "caps": "YOUR KINGDOM WILL *BURN"
-    },
-    {
-      "text": "Ravan's heads shook with rage.",
-      "caps": "*RAGE"
-    },
-    {
-      "text": "Help me, or die by my hand.",
-      "caps": "HELP ME, OR *DIE"
-    },
-    {
-      "text": "Maricha went silent for a long moment.",
-      "caps": "A *LONG SILENCE"
-    },
-    {
-      "text": "Then he bowed his head.",
-      "caps": "HE *BOWED HIS HEAD"
-    },
-    {
-      "text": "Better to die by Ram than by you, he said.",
-      "caps": "BETTER TO DIE BY *RAM | THAN BY *YOU"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "tense"
-    },
-    {
-      "line": 2,
-      "mood": "calm"
-    },
-    {
-      "line": 5,
-      "mood": "tense"
-    },
-    {
-      "line": 6,
-      "mood": "epic"
-    },
-    {
-      "line": 9,
-      "mood": "calm"
-    },
-    {
-      "line": 11,
-      "mood": "tense"
-    },
-    {
-      "line": 14,
-      "mood": "epic"
-    },
-    {
-      "line": 16,
-      "mood": "calm"
-    },
-    {
-      "line": 19,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 4141,
-    "tempo": 0.9
+  {
+   "text": "There lived Maricha, a demon in bark clothes.",
+   "mood": "calm"
   },
-  "music_style": "cinematic",
-  "approved": true
+  {
+   "text": "He had given up his evil ways.",
+   "mood": "calm"
+  },
+  {
+   "text": "Ravan said, help me steal Ram's wife, Sita.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Maricha turned pale.",
+   "mood": "grave"
+  },
+  {
+   "text": "Long ago, he told Ravan, I attacked a sage's sacrifice.",
+   "mood": "grave"
+  },
+  {
+   "text": "A boy named Ram shot a single arrow.",
+   "mood": "grave"
+  },
+  {
+   "text": "It threw me a hundred yojanas, far out into the sea.",
+   "mood": "grave"
+  },
+  {
+   "text": "I lived, but I never forgot.",
+   "mood": "grave"
+  },
+  {
+   "text": "Even now, every tree whispers his name to me.",
+   "mood": "grave"
+  },
+  {
+   "text": "Maricha begged him, go home, Ravan.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Ram is not a man to fight.",
+   "mood": "grave"
+  },
+  {
+   "text": "Your whole kingdom will burn.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Ravan's heads shook with rage.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Help me, or die by my hand.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Maricha went silent for a long moment.",
+   "mood": "grave"
+  },
+  {
+   "text": "Then he bowed his head.",
+   "mood": "grave"
+  },
+  {
+   "text": "Better to die by Ram than by you, he said.",
+   "mood": "grave"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 2,
+   "mood": "calm"
+  },
+  {
+   "line": 5,
+   "mood": "tense"
+  },
+  {
+   "line": 6,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  },
+  {
+   "line": 11,
+   "mood": "tense"
+  },
+  {
+   "line": 14,
+   "mood": "epic"
+  },
+  {
+   "line": 16,
+   "mood": "calm"
+  },
+  {
+   "line": 19,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 5,
+   "db": -30
+  },
+  {
+   "file": "stream_water_loop",
+   "from_line": 0,
+   "to_line": 5,
+   "db": -33
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 6,
+   "to_line": 15,
+   "db": -31
+  },
+  {
+   "file": "crickets_loop",
+   "from_line": 16,
+   "to_line": 19,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "landed",
+   "line": 1,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -27
+  },
+  {
+   "word": "chariot",
+   "line": 1,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -29
+  },
+  {
+   "word": "bark",
+   "line": 2,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -28
+  },
+  {
+   "word": "arrow",
+   "line": 7,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -26
+  },
+  {
+   "word": "threw",
+   "line": 8,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -28
+  },
+  {
+   "word": "tree",
+   "line": 10,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -28
+  },
+  {
+   "word": "whispers",
+   "line": 10,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -31
+  },
+  {
+   "word": "heads",
+   "line": 14,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -29
+  },
+  {
+   "word": "bowed",
+   "line": 17,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27
+  }
+ ]
 }
