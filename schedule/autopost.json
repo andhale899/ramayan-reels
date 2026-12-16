@@ -337,36 +337,44 @@
     {
       "id": "ep32-agastya-vatapi",
       "slot": "2026-12-18T07:30:00Z",
-      "video": "EP32-agastya-vatapi-v2.mp4",
-      "ig": "scheduled",
+      "video": "EP32-agastya-vatapi-v18.mp4",
+      "ig": "replace",
       "ytOld": "SeJ193ASA-8",
       "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
-      "yt": "Z8JaYEUm4pE",
-      "thumb": true
+      "ytPrev": [
+        "Z8JaYEUm4pE"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep33-agastya-weapons",
       "slot": "2026-12-18T14:30:00Z",
-      "video": "EP33-agastya-weapons.mp4",
-      "ig": "scheduled",
-      "yt": "k1eKqJWFB0E",
-      "thumb": true
+      "video": "EP33-agastya-weapons-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "k1eKqJWFB0E"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep34-jatayu-panchavati",
       "slot": "2026-12-19T01:30:00Z",
-      "video": "EP34-jatayu-panchavati.mp4",
-      "ig": "scheduled",
-      "yt": "kb_w80cP9WI",
-      "thumb": true
+      "video": "EP34-jatayu-panchavati-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "kb_w80cP9WI"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep35-shurpanakha",
       "slot": "2026-12-19T07:30:00Z",
-      "video": "EP35-shurpanakha.mp4",
-      "ig": "scheduled",
-      "yt": "2j__JHPeZZ4",
-      "thumb": true
+      "video": "EP35-shurpanakha-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "2j__JHPeZZ4"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep36-fourteen-demons",

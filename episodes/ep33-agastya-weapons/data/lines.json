@@ -1,119 +1,121 @@
 {
- "duration": 68.449,
+ "duration": 69.373,
+ "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "Two quivers that never run out of arrows. A sage gave them to Ram.",
-   "start": 0.0,
-   "end": 4.4
+   "start": 0.3,
+   "end": 5.368
   },
   {
    "i": 1,
    "text": "Ram, a prince in exile, reached the hermitage of the great sage Agastya.",
-   "start": 5.9,
-   "end": 10.196
+   "start": 5.968,
+   "end": 11.787
   },
   {
    "i": 2,
    "text": "Agastya welcomed them like honored guests.",
-   "start": 10.28,
-   "end": 13.1
+   "start": 12.387,
+   "end": 15.021
   },
   {
    "i": 3,
    "text": "Then he brought out gifts of the gods.",
-   "start": 13.7,
-   "end": 15.38
+   "start": 15.621,
+   "end": 17.71
   },
   {
    "i": 4,
    "text": "First, a mighty bow that once belonged to Vishnu.",
-   "start": 16.1,
-   "end": 19.76
+   "start": 18.31,
+   "end": 21.194
   },
   {
    "i": 5,
    "text": "Then a golden arrow, given by Brahma.",
-   "start": 20.22,
-   "end": 22.928
+   "start": 21.794,
+   "end": 24.482
   },
   {
    "i": 6,
    "text": "Two quivers from Indra, king of the gods.",
-   "start": 23.02,
-   "end": 25.42
+   "start": 25.082,
+   "end": 27.943
   },
   {
    "i": 7,
    "text": "However many arrows Ram shot, they never ran empty.",
-   "start": 25.94,
-   "end": 29.64
+   "start": 28.543,
+   "end": 31.968
   },
   {
    "i": 8,
    "text": "And a sword in a golden sheath.",
-   "start": 30.2,
-   "end": 32.0
+   "start": 32.568,
+   "end": 34.597
   },
   {
    "i": 9,
    "text": "Agastya placed them in Ram's hands.",
-   "start": 32.0,
-   "end": 35.1
+   "start": 35.197,
+   "end": 37.55
   },
   {
    "i": 10,
    "text": "Use them, Ram, and defeat your enemies.",
-   "start": 35.76,
-   "end": 38.24
+   "start": 38.15,
+   "end": 40.56
   },
   {
    "i": 11,
    "text": "Ram bowed to the sage with folded hands.",
-   "start": 38.9,
-   "end": 41.36
+   "start": 41.16,
+   "end": 43.696
   },
   {
    "i": 12,
    "text": "Then Agastya pointed them toward Panchavati, by the Godavari river.",
-   "start": 41.98,
-   "end": 46.78
+   "start": 44.296,
+   "end": 48.896
   },
   {
    "i": 13,
    "text": "A lovely place, he said, where Sita will be happy.",
-   "start": 47.26,
-   "end": 51.2
+   "start": 49.496,
+   "end": 52.616
   },
   {
    "i": 14,
    "text": "Ram thanked him, and they set off.",
-   "start": 51.94,
-   "end": 53.68
+   "start": 53.216,
+   "end": 55.377
   },
   {
    "i": 15,
    "text": "They walked beneath a golden sky.",
-   "start": 53.72,
-   "end": 55.88
+   "start": 55.977,
+   "end": 57.962
   },
   {
    "i": 16,
    "text": "Suddenly, a giant bird blocked their path.",
-   "start": 56.54,
-   "end": 59.3
+   "start": 58.562,
+   "end": 61.393
   },
   {
    "i": 17,
    "text": "Friend, or enemy?",
-   "start": 60.06,
-   "end": 61.08
+   "start": 61.993,
+   "end": 62.965
   },
   {
    "i": 18,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 61.64,
-   "end": 67.998
+   "start": 63.565,
+   "end": 66.573
   }
  ]
 }
