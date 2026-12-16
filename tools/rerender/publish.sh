@@ -25,3 +25,5 @@ N=$(gh api repos/andhale899/ramayan-reels/pulls -f title="Re-render with new sou
 gh api -X POST repos/andhale899/ramayan-reels/issues/$N/assignees -f 'assignees[]=andhale899' >/dev/null 2>&1 || true
 gh api -X PUT repos/andhale899/ramayan-reels/pulls/$N/merge -f merge_method=merge --jq .merged
 echo "PR $N"
+# the 15-min cron often lags hours on this repo: start the auto-poster now so YouTube gets the new files
+gh api -X POST repos/andhale899/ramayan-reels/actions/workflows/autopost.yml/dispatches -f ref=main && echo "autopost dispatched"
