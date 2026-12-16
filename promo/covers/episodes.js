@@ -107,4 +107,6 @@ export const EPISODES = {
     hero: { c: 'RAM', o: { eyes: 'n', mouth: 'flat' } }, side: { c: 'LAKSHMAN', o: { eyes: 'wide', mouth: 'o' } } },
   ep52: { n: 52, words: ['SHE WAITED', 'HER WHOLE LIFE'], hi: 1, place: 'hermitage', mood: 'day', accent: '#FFB0C8', bg: ['#7A3A5A', '#14060E'],
     hero: { c: 'KAUSALYA', o: { eyes: 'n', mouth: 'smile' } }, side: { c: 'RAM', o: { eyes: 'n', mouth: 'smile' } } },
+  ep53: { n: 53, words: ['ONE MONKEY', 'TWO PRINCES'], hi: 1, place: 'forest', mood: 'day', accent: '#FFB347', bg: ['#7A4A1A', '#140A04'],
+    hero: { c: 'HANUMAN', o: { eyes: 'n', mouth: 'smile' } }, side: { c: 'RAM', o: { eyes: 'n', mouth: 'smile' } } },
 };
