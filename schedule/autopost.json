@@ -540,7 +540,9 @@
       "ytPrev": [
         "tCSp2MdnZ90"
       ],
-      "sound": "v18-2026-12-16"
+      "sound": "v18-2026-12-16",
+      "yt": "fUa7MSyWpMI",
+      "thumb": true
     },
     {
       "id": "ep49-jatayu-funeral",
@@ -550,7 +552,9 @@
       "ytPrev": [
         "Mxfqa3kejfU"
       ],
-      "sound": "v18-2026-12-16"
+      "sound": "v18-2026-12-16",
+      "yt": "rAQSU7z82Y4",
+      "thumb": true
     },
     {
       "id": "ep50-kabandha",
@@ -560,7 +564,9 @@
       "ytPrev": [
         "xiZ_wi202XY"
       ],
-      "sound": "v18-2026-12-16"
+      "sound": "v18-2026-12-16",
+      "yt": "kkBcYug6jxo",
+      "thumb": true
     },
     {
       "id": "ep51-kabandha-freed",
@@ -570,7 +576,9 @@
       "ytPrev": [
         "GM3kwIMhJOg"
       ],
-      "sound": "v18-2026-12-16"
+      "sound": "v18-2026-12-16",
+      "yt": "8HNnTdrHRts",
+      "thumb": true
     },
     {
       "id": "ep52-shabari",
@@ -580,14 +588,18 @@
       "ytPrev": [
         "Jjd837Xym-k"
       ],
-      "sound": "v18-2026-12-16"
+      "sound": "v18-2026-12-16",
+      "yt": "_5ESFKm3cW8",
+      "thumb": true
     },
     {
       "id": "ep53-sugriva-pact",
       "slot": "2026-12-26T14:30:00Z",
       "video": "EP53-sugriva-pact-v18.mp4",
       "ig": "replace",
-      "sound": "v18-2026-12-16"
+      "sound": "v18-2026-12-16",
+      "yt": "RlENs6O6TZ4",
+      "thumb": true
     }
   ],
   "extraThumbs": {
