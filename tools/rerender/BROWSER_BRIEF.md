@@ -40,3 +40,6 @@ Report per episode: YT old id private yes/no; IG old deleted yes/no; IG new sche
    video + thumbs/EPNN.jpg + post.md (as caption.txt) in one JS call; store by name in the IG listener (`__rrAll[name]=file`).
    Crop = `svg[aria-label="Select Crop"]` -> Original. Date dropdown = [role=button] with "Dec 16, 2026"; JS clicks on day buttons work.
    Hours wrap across 11/12 and flip AM/PM: check aria-valuenow. Dec 20+ is on "Next week". Other 8:30 AM image posts: leave alone.
+5. (EP40-53 run) Studio visibility: 2 real clicks on the visibility text (~1073,377 at 1463 wide), then a real click on "Save or publish" (~1130,337) to expand.
+   IG delete confirm is a second [role=dialog] (target the last). In the JS REPL use top-level await + throw (top-level return gives undefined).
+   The time spinbuttons start at the browser's current local time: compute ArrowUp counts per episode.

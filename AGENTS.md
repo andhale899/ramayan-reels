@@ -70,7 +70,9 @@ Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uplo
 4. Write shots.js reusing the kit; add new characters/places to the kit (not to the episode) so they're reusable.
 5. Run the kaggle-audio Action, pull, then cues → mix → sheet QA → render. 6. Show Pankaj, log his feedback in FEEDBACK.md.
 
-## Turbo voice + scene sound (test, 2026-12-16, EP53 sample)
+## Turbo voice + scene sound (DEFAULT since 2026-12-16; EP26-53 re-rendered with it, see tools/rerender/README.md)
+- Batch tools: `tools/rerender/convert.py` (switch an old script.json), `run.sh` (voice -> words -> mix -> render -> videos/EPNN-*-v18.mp4), `publish.sh` (commit + queue in autopost.json + PR + merge + start the autopost Action; its cron lags hours, so dispatch it), `BROWSER_BRIEF.md` (YT old-to-Private + IG swap steps, with tips). Word-anchored SFX can live in script.json `"sfx"` (mix.py), no shots.js edit.
+- Close-ups: keep s <= ~1.15 so crowns stay in frame (EP53 heads were cropped at s 1.4-1.5).
 - **Turbo voice**: script.json `"engine": "turbo", "ref": "assets/voice/narrator_ref_hm_omega.wav"` (or `narrator_ref_qwen_indian.wav`), `"gap": 0.6`, per line `"mood": grave|urgent|wonder|calm` (or `"tag": "[dramatic]"`), `"turbo": {"seed": 5353}`. Run `python tools/voice.py episodes/<id> [--ref wav]` in a Python 3.12 venv with `chatterbox-tts faster-whisper scipy soundfile` (CPU, ~10 s/line), then `tools/words.py`. The `pron` map still applies. Refs are generated voices (no real person cloned).
 - **Scene music**: `"music": "kaggle"`, `"music_style"`, `moods` re-checked per story beat, `"music_xfade": 1.4` (s), `"music_boom": false`, `"music_db": -14` (audible bed ~15 dB under speech).
 - **SFX library** `assets/sfx/` (licences in LICENSES.md; regenerate synth files with `python tools/sfx_synth.py`). In shots.js: `cue(t, 'sfx', {file, db, dur, pan})`, db relative to the voice (-22..-33). Beds in script.json `"ambience": [{"file", "from_line", "to_line", "db": -28..-33, "fade", "tail"}]`. Set `"mix_skip": "alarm,sparkle,tock,pop,slam,whoosh"` to drop the synthetic comic cues. `MIX_STEMS=1` writes data/stems.npz for level checks.
