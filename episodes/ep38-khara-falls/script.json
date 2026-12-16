@@ -1,161 +1,270 @@
 {
-  "title": "He Beat an Army Before Lunch",
-  "episode": 38,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "He Beat an Army Before Lunch",
+ "episode": 38,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram": "Raam",
+  "Sita": "Seeta",
+  "Ramayan": "Raamaayun",
+  "Khara": "Kharaa",
+  "Dushana": "Dooshunaa",
+  "Trishira": "Trishiraa",
+  "Akampana": "Ukumpunaa",
+  "Lanka": "Lunkaa",
+  "Indra": "Indrra"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 25-30 (the army destroyed, Dushana, Trishira and Khara fall; Khara's chariot broken; Ram uses an arrow given by Indra; the battle lasts about one and a half muhurtas; sages bless Ram; Sita embraces him; Akampana escapes to Lanka)"
+ ],
+ "lines": [
+  {
+   "text": "One prince destroyed an army of fourteen thousand before lunch.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram": "Raam",
-    "Sita": "Seeta",
-    "Ramayan": "Raamaayun",
-    "Khara": "Kharaa",
-    "Dushana": "Dooshunaa",
-    "Trishira": "Trishiraa",
-    "Akampana": "Ukumpunaa",
-    "Lanka": "Lunkaa",
-    "Indra": "Indrra"
+  {
+   "text": "Ram, a prince sent to live in the forest, stood alone.",
+   "mood": "grave"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 25-30 (the army destroyed, Dushana, Trishira and Khara fall; Khara's chariot broken; Ram uses an arrow given by Indra; the battle lasts about one and a half muhurtas; sages bless Ram; Sita embraces him; Akampana escapes to Lanka)"
-  ],
-  "lines": [
-    {
-      "text": "One prince destroyed an army of fourteen thousand before lunch.",
-      "caps": "*14,000 DEMONS | BEFORE *LUNCH"
-    },
-    {
-      "text": "Ram, a prince sent to live in the forest, stood alone.",
-      "caps": "RAM STOOD *ALONE"
-    },
-    {
-      "text": "His arrows came so fast, they looked like one storm.",
-      "caps": "ARROWS LIKE A *STORM"
-    },
-    {
-      "text": "In under two hours, the army was gone.",
-      "caps": "*UNDER TWO | HOURS"
-    },
-    {
-      "text": "Khara, their king, roared and charged in his chariot.",
-      "caps": "KHARA *CHARGED"
-    },
-    {
-      "text": "Ram cut his flag, and then his bow.",
-      "caps": "CUT HIS *FLAG | AND HIS *BOW"
-    },
-    {
-      "text": "Dushana rushed in.",
-      "caps": "*DUSHANA | RUSHED IN"
-    },
-    {
-      "text": "Dushana fell, and fear spread.",
-      "caps": "*DUSHANA FELL"
-    },
-    {
-      "text": "Then Trishira, with three heads, came roaring.",
-      "caps": "*TRISHIRA | THREE HEADS"
-    },
-    {
-      "text": "Three arrows, and Trishira fell too.",
-      "caps": "*THREE ARROWS"
-    },
-    {
-      "text": "Now only Khara was left.",
-      "caps": "ONLY *KHARA | WAS LEFT"
-    },
-    {
-      "text": "His chariot broke, and he fought on foot with a mace.",
-      "caps": "HIS *CHARIOT *BROKE"
-    },
-    {
-      "text": "Ram took out a blazing arrow, a gift of Indra.",
-      "caps": "A BLAZING *ARROW | FROM *INDRA"
-    },
-    {
-      "text": "He loosed it, and Khara fell.",
-      "caps": "*KHARA FELL"
-    },
-    {
-      "text": "The sun rose over a silent field.",
-      "caps": "A *SILENT FIELD"
-    },
-    {
-      "text": "The sages came out and blessed him.",
-      "caps": "THE *SAGES | BLESSED HIM"
-    },
-    {
-      "text": "Sita ran to Ram and held him close.",
-      "caps": "SITA *HELD | HIM *CLOSE"
-    },
-    {
-      "text": "But one demon, Akampana, had escaped.",
-      "caps": "ONE *ESCAPED"
-    },
-    {
-      "text": "He flew to Lanka, straight to the ten-headed king.",
-      "caps": "TO THE *TEN-HEADED | KING"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "epic"
-    },
-    {
-      "line": 1,
-      "mood": "calm"
-    },
-    {
-      "line": 2,
-      "mood": "epic"
-    },
-    {
-      "line": 4,
-      "mood": "tense"
-    },
-    {
-      "line": 10,
-      "mood": "tense"
-    },
-    {
-      "line": 13,
-      "mood": "epic"
-    },
-    {
-      "line": 14,
-      "mood": "calm"
-    },
-    {
-      "line": 15,
-      "mood": "calm"
-    },
-    {
-      "line": 17,
-      "mood": "tense"
-    },
-    {
-      "line": 19,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3838,
-    "tempo": 0.9
+  {
+   "text": "His arrows came so fast, they looked like one storm.",
+   "mood": "urgent"
   },
-  "music_style": "bansuri",
-  "approved": true
+  {
+   "text": "In under two hours, the army was gone.",
+   "mood": "grave"
+  },
+  {
+   "text": "Khara, their king, roared and charged in his chariot.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Ram cut his flag, and then his bow.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Dushana rushed in.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Dushana fell, and fear spread.",
+   "mood": "grave"
+  },
+  {
+   "text": "Then Trishira, with three heads, came roaring.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Three arrows, and Trishira fell too.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Now only Khara was left.",
+   "mood": "grave"
+  },
+  {
+   "text": "His chariot broke, and he fought on foot with a mace.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Ram took out a blazing arrow, a gift of Indra.",
+   "mood": "grave"
+  },
+  {
+   "text": "He loosed it, and Khara fell.",
+   "mood": "urgent"
+  },
+  {
+   "text": "The sun rose over a silent field.",
+   "mood": "calm"
+  },
+  {
+   "text": "The sages came out and blessed him.",
+   "mood": "calm"
+  },
+  {
+   "text": "Sita ran to Ram and held him close.",
+   "mood": "calm"
+  },
+  {
+   "text": "But one demon, Akampana, had escaped.",
+   "mood": "urgent"
+  },
+  {
+   "text": "He flew to Lanka, straight to the ten-headed king.",
+   "mood": "grave"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "epic"
+  },
+  {
+   "line": 4,
+   "mood": "tense"
+  },
+  {
+   "line": 10,
+   "mood": "tense"
+  },
+  {
+   "line": 13,
+   "mood": "epic"
+  },
+  {
+   "line": 14,
+   "mood": "calm"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 17,
+   "mood": "tense"
+  },
+  {
+   "line": 19,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "bansuri",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 9,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 10,
+   "to_line": 13,
+   "db": -30
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 14,
+   "to_line": 19,
+   "db": -30,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "arrows",
+   "line": 2,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -26
+  },
+  {
+   "word": "chariot",
+   "line": 4,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -28
+  },
+  {
+   "word": "bow",
+   "line": 5,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -25
+  },
+  {
+   "word": "Three",
+   "line": 9,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -24
+  },
+  {
+   "word": "mace",
+   "line": 11,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -27
+  },
+  {
+   "word": "arrow",
+   "line": 12,
+   "dt": -0.1,
+   "file": "arrow_nock",
+   "db": -25
+  },
+  {
+   "word": "blazing",
+   "line": 12,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -27
+  },
+  {
+   "word": "loosed",
+   "line": 13,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -23
+  },
+  {
+   "word": "sages",
+   "line": 15,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -30
+  },
+  {
+   "word": "ran",
+   "line": 16,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -28
+  },
+  {
+   "word": "held",
+   "line": 16,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -30
+  },
+  {
+   "word": "flew",
+   "line": 18,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -29
+  }
+ ]
 }

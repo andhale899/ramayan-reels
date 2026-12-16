@@ -1,11 +1,9 @@
 {
   "title": "The Hill of Bones",
   "episode": 31,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
+  "lead": 0.3,
   "outro": 2.8,
-  "gap": 0.25,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -37,75 +35,75 @@
   "lines": [
     {
       "text": "Sita warned Ram: carrying a weapon can quietly change your mind.",
-      "caps": "*SITA WARNED RAM | A *WEAPON CAN CHANGE | YOUR *MIND"
+      "mood": "wonder"
     },
     {
       "text": "Ram, a prince in exile, walked the forest with Sita and Lakshman.",
-      "caps": "RAM, A *PRINCE IN EXILE | WALKED THE *FOREST"
+      "mood": "calm"
     },
     {
       "text": "One day, hermits led them to a pale hill.",
-      "caps": "HERMITS LED THEM | TO A *PALE HILL"
+      "mood": "grave"
     },
     {
       "text": "It was a hill of bones.",
-      "caps": "A HILL OF *BONES"
+      "mood": "grave"
     },
     {
       "text": "Demons had been hunting the forest sages for years.",
-      "caps": "*DEMONS HUNTED | THE FOREST *SAGES"
+      "mood": "grave"
     },
     {
       "text": "The hermits begged Ram for protection.",
-      "caps": "THEY *BEGGED | FOR *PROTECTION"
+      "mood": "urgent"
     },
     {
       "text": "Ram bowed his head, and gave his word.",
-      "caps": "RAM *GAVE | HIS *WORD"
+      "mood": "grave"
     },
     {
       "text": "Later, by a quiet stream, Sita spoke softly.",
-      "caps": "BY A QUIET *STREAM | SITA *SPOKE SOFTLY"
+      "mood": "calm"
     },
     {
       "text": "She told him of a sage who kept a sword for safekeeping.",
-      "caps": "A SAGE KEPT A *SWORD | FOR *SAFEKEEPING"
+      "mood": "calm"
     },
     {
       "text": "He carried it everywhere. Slowly, the sword changed his heart.",
-      "caps": "HE CARRIED IT *EVERYWHERE | IT CHANGED HIS *HEART"
+      "mood": "grave"
     },
     {
       "text": "He grew quick to anger, and his peace was lost.",
-      "caps": "QUICK TO *ANGER | HIS *PEACE WAS LOST"
+      "mood": "grave"
     },
     {
       "text": "A weapon makes a person look for a fight, she said.",
-      "caps": "A WEAPON MAKES YOU | LOOK FOR A *FIGHT"
+      "mood": "grave"
     },
     {
       "text": "Ram, never strike without cause.",
-      "caps": "NEVER STRIKE | WITHOUT *CAUSE"
+      "mood": "grave"
     },
     {
       "text": "Ram smiled, and thanked her.",
-      "caps": "RAM *SMILED | AND THANKED *HER"
+      "mood": "calm"
     },
     {
       "text": "But a promise to the sages is a duty too.",
-      "caps": "A *PROMISE | IS A *DUTY TOO"
+      "mood": "grave"
     },
     {
       "text": "So they stayed, and ten years passed in the forest.",
-      "caps": "*TEN YEARS | PASSED IN THE *FOREST"
+      "mood": "calm"
     },
     {
       "text": "Then they met a sage who swallowed a demon.",
-      "caps": "THEN A SAGE WHO | *SWALLOWED A *DEMON"
+      "mood": "wonder"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -146,13 +144,149 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3131,
-    "tempo": 0.9
-  },
   "music_style": "piano",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 3,
+      "to_line": 6,
+      "db": -30
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 7,
+      "to_line": 13,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 7,
+      "to_line": 13,
+      "db": -33
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 14,
+      "to_line": 17,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "weapon",
+      "line": 0,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -28
+    },
+    {
+      "word": "walked",
+      "line": 1,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "led",
+      "line": 2,
+      "dt": 0,
+      "file": "climb_steps_gravel",
+      "db": -26,
+      "dur": 2.2
+    },
+    {
+      "word": "bones",
+      "line": 3,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -29,
+      "dur": 1.0
+    },
+    {
+      "word": "bowed",
+      "line": 6,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "sword",
+      "line": 8,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -28
+    },
+    {
+      "word": "carried",
+      "line": 9,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.6
+    },
+    {
+      "word": "sword",
+      "line": 9,
+      "dt": 0.8,
+      "file": "bow_handle",
+      "db": -29
+    },
+    {
+      "word": "strike",
+      "line": 12,
+      "dt": 0.0,
+      "file": "bow_twang",
+      "db": -30
+    },
+    {
+      "word": "smiled",
+      "line": 13,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "stayed",
+      "line": 15,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.8
+    },
+    {
+      "word": "swallowed",
+      "line": 16,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -27
+    }
+  ]
 }

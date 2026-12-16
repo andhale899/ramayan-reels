@@ -1,11 +1,9 @@
 {
   "title": "One Man vs Fourteen Thousand",
   "episode": 37,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
+  "lead": 0.3,
   "outro": 2.8,
-  "gap": 0.25,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -25,79 +23,79 @@
   "lines": [
     {
       "text": "One man stood against fourteen thousand. The gods came down to watch.",
-      "caps": "*ONE MAN | VS *14,000"
+      "mood": "wonder"
     },
     {
       "text": "Ram, a prince sent to the forest, had just beaten fourteen demons.",
-      "caps": "RAM, A *PRINCE IN EXILE | BEAT *14 DEMONS"
+      "mood": "calm"
     },
     {
       "text": "Their commander, the demon Khara, was furious.",
-      "caps": "KHARA WAS *FURIOUS"
+      "mood": "urgent"
     },
     {
       "text": "He called his brother Dushana, and an army of fourteen thousand.",
-      "caps": "AN ARMY OF *14,000"
+      "mood": "urgent"
     },
     {
       "text": "Fourteen thousand against one.",
-      "caps": "*14,000 | AGAINST *ONE"
+      "mood": "grave"
     },
     {
       "text": "The sky turned dark. Strange omens appeared.",
-      "caps": "*DARK OMENS | IN THE SKY"
+      "mood": "grave"
     },
     {
       "text": "Ram sent Lakshman and Sita to a mountain cave.",
-      "caps": "TO A *MOUNTAIN CAVE"
+      "mood": "calm"
     },
     {
       "text": "Guard her well, brother.",
-      "caps": "*GUARD HER | WELL"
+      "mood": "grave"
     },
     {
       "text": "Lakshman obeyed, and Ram stood alone.",
-      "caps": "RAM STOOD *ALONE"
+      "mood": "calm"
     },
     {
       "text": "He tied on his armor and took up his bow.",
-      "caps": "ARMOR ON, *BOW READY"
+      "mood": "calm"
     },
     {
       "text": "High in the clouds, gods and sages gathered to watch.",
-      "caps": "THE *GODS CAME | TO *WATCH"
+      "mood": "wonder"
     },
     {
       "text": "They prayed for Ram.",
-      "caps": "THEY *PRAYED"
+      "mood": "calm"
     },
     {
       "text": "Then the demons came, roaring, like a dark sea.",
-      "caps": "A *DARK SEA | OF DEMONS"
+      "mood": "urgent"
     },
     {
       "text": "Torches lit the whole forest.",
-      "caps": "*TORCHES | LIT THE FOREST"
+      "mood": "urgent"
     },
     {
       "text": "Ram looked at them and did not move.",
-      "caps": "RAM *DID NOT | MOVE"
+      "mood": "grave"
     },
     {
       "text": "He drew his bow, and the string twanged like thunder.",
-      "caps": "THE STRING | TWANGED LIKE *THUNDER"
+      "mood": "grave"
     },
     {
       "text": "For a moment, the whole forest went silent.",
-      "caps": "*SILENCE"
+      "mood": "grave"
     },
     {
       "text": "Then the battle began, and in under two hours, it was over.",
-      "caps": "*UNDER TWO HOURS"
+      "mood": "urgent"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -146,13 +144,119 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3737,
-    "tempo": 0.9
-  },
   "music_style": "santoor",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 8,
+      "db": -30
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 5,
+      "db": -32
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 12,
+      "to_line": 16,
+      "db": -29
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 17,
+      "to_line": 18,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "cave",
+      "line": 6,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27
+    },
+    {
+      "word": "obeyed",
+      "line": 8,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28
+    },
+    {
+      "word": "armor",
+      "line": 9,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "bow",
+      "line": 9,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -26
+    },
+    {
+      "word": "came",
+      "line": 12,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26
+    },
+    {
+      "word": "Torches",
+      "line": 13,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -26
+    },
+    {
+      "word": "drew",
+      "line": 15,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -25
+    },
+    {
+      "word": "string",
+      "line": 15,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -23
+    },
+    {
+      "word": "battle",
+      "line": 17,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -26
+    },
+    {
+      "word": "over",
+      "line": 17,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -30
+    }
+  ],
+  "opening": {
+    "next": "NEXT: *14,000 DEMONS | BEFORE *LUNCH"
+  }
 }

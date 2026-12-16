@@ -1,11 +1,9 @@
 {
   "title": "The Sage Who Waited for Ram",
   "episode": 30,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.5,
-  "gap": 0.25,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -31,75 +29,75 @@
   "lines": [
     {
       "text": "The king of the gods came to his door, and he waited for someone else.",
-      "caps": "THE *KING OF THE GODS | CAME TO HIS DOOR | HE WAITED FOR *SOMEONE ELSE"
+      "mood": "wonder"
     },
     {
       "text": "Deep in the forest lived Sharabhanga, an old sage of great prayer.",
-      "caps": "SAGE *SHARABHANGA | OF GREAT *PRAYER"
+      "mood": "calm"
     },
     {
       "text": "Ram, a prince, came to the hermitage.",
-      "caps": "*RAM | CAME TO HIS *HERMITAGE"
+      "mood": "calm"
     },
     {
       "text": "They saw a blazing chariot waiting in the sky.",
-      "caps": "A *BLAZING CHARIOT | IN THE *SKY"
+      "mood": "wonder"
     },
     {
       "text": "In it sat Indra, king of the gods.",
-      "caps": "*INDRA | KING OF THE GODS"
+      "mood": "wonder"
     },
     {
       "text": "He came to take the sage to heaven.",
-      "caps": "TO TAKE HIM TO *HEAVEN"
+      "mood": "calm"
     },
     {
       "text": "But when Indra saw Ram, he stopped.",
-      "caps": "INDRA SAW *RAM | AND *STOPPED"
+      "mood": "urgent"
     },
     {
       "text": "He said: not yet, Ram. First finish your work in the forest.",
-      "caps": "*NOT YET | FIRST FINISH YOUR *WORK"
+      "mood": "grave"
     },
     {
       "text": "The chariot vanished.",
-      "caps": "THE CHARIOT *VANISHED"
+      "mood": "grave"
     },
     {
       "text": "I refused heaven to see you first.",
-      "caps": "I *REFUSED HEAVEN | TO SEE *YOU FIRST"
+      "mood": "grave"
     },
     {
       "text": "Then the old sage lit a sacred fire.",
-      "caps": "HE LIT A *SACRED FIRE"
+      "mood": "calm"
     },
     {
       "text": "Calmly, he stepped into the flames.",
-      "caps": "*CALMLY | HE STEPPED INTO THE *FLAMES"
+      "mood": "grave"
     },
     {
       "text": "The fire did not burn him. It lifted him.",
-      "caps": "IT DID *NOT BURN HIM | IT *LIFTED HIM"
+      "mood": "wonder"
     },
     {
       "text": "He rose, young and shining like gold.",
-      "caps": "*YOUNG | AND SHINING LIKE *GOLD"
+      "mood": "wonder"
     },
     {
       "text": "He flew past the gods to Brahma's world.",
-      "caps": "PAST THE *GODS | TO *BRAHMA'S WORLD"
+      "mood": "wonder"
     },
     {
       "text": "Then hermits begged Ram for help.",
-      "caps": "THEY *BEGGED | FOR RAM'S *HELP"
+      "mood": "urgent"
     },
     {
       "text": "They would lead him to a hill, and it was not made of stone.",
-      "caps": "A *HILL | NOT MADE OF *STONE"
+      "mood": "grave"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "FOLLOW FOR THE *NEXT SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -128,13 +126,149 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3030,
-    "tempo": 0.9
-  },
   "music_style": "sitar",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -29
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 9,
+      "db": -32
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 10,
+      "to_line": 14,
+      "db": -28
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "door",
+      "line": 0,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "forest",
+      "line": 1,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "came",
+      "line": 2,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "blazing",
+      "line": 3,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -26
+    },
+    {
+      "word": "chariot",
+      "line": 3,
+      "dt": 0,
+      "file": "jewel_clink",
+      "db": -31,
+      "pan": 0.3
+    },
+    {
+      "word": "stopped",
+      "line": 6,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "vanished",
+      "line": 8,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -29
+    },
+    {
+      "word": "lit",
+      "line": 10,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25
+    },
+    {
+      "word": "stepped",
+      "line": 11,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.2
+    },
+    {
+      "word": "lifted",
+      "line": 12,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "gold",
+      "line": 13,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -29
+    },
+    {
+      "word": "flew",
+      "line": 14,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "hill",
+      "line": 16,
+      "dt": 0,
+      "file": "climb_steps_gravel",
+      "db": -27,
+      "dur": 2.0
+    }
+  ]
 }

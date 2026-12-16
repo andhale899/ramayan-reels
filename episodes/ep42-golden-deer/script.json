@@ -1,11 +1,9 @@
 {
   "title": "The Golden Deer",
   "episode": 42,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
+  "lead": 0.3,
   "outro": 2.8,
-  "gap": 0.25,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -38,83 +36,83 @@
   "lines": [
     {
       "text": "This golden deer was not a deer at all.",
-      "caps": "THIS DEER WAS *NOT A DEER"
+      "mood": "wonder"
     },
     {
       "text": "Ram and Sita lived in a hut in the forest.",
-      "caps": "RAM AND *SITA IN THE *FOREST"
+      "mood": "calm"
     },
     {
       "text": "One morning, something shimmered between the trees.",
-      "caps": "SOMETHING *SHIMMERED"
+      "mood": "wonder"
     },
     {
       "text": "A deer of pure gold, with silver spots and horns of jewels.",
-      "caps": "GOLD, *SILVER SPOTS, *JEWELLED HORNS"
+      "mood": "wonder"
     },
     {
       "text": "Sita had never seen anything so beautiful.",
-      "caps": "THE MOST *BEAUTIFUL CREATURE"
+      "mood": "wonder"
     },
     {
       "text": "Husband, she said, please catch it for me.",
-      "caps": "*CATCH IT FOR ME"
+      "mood": "calm"
     },
     {
       "text": "Lakshman, Ram's younger brother, frowned.",
-      "caps": "LAKSHMAN *FROWNED"
+      "mood": "grave"
     },
     {
       "text": "No deer is gold, he warned.",
-      "caps": "NO DEER IS *GOLD"
+      "mood": "grave"
     },
     {
       "text": "This is Maricha, the demon, playing a trick.",
-      "caps": "IT IS *MARICHA"
+      "mood": "grave"
     },
     {
       "text": "But Sita only wanted the deer.",
-      "caps": "SITA *LONGED FOR IT"
+      "mood": "urgent"
     },
     {
       "text": "Ram smiled. If it is a demon, I will end it.",
-      "caps": "IF IT IS A DEMON, I WILL *END IT"
+      "mood": "calm"
     },
     {
       "text": "If it is a real deer, we will keep it.",
-      "caps": "IF REAL, WE *KEEP IT"
+      "mood": "calm"
     },
     {
       "text": "Lakshman, guard Sita with your life, said Ram.",
-      "caps": "*GUARD SITA"
+      "mood": "grave"
     },
     {
       "text": "He took his bow and followed.",
-      "caps": "RAM *WALKED IN"
+      "mood": "urgent"
     },
     {
       "text": "The deer leapt away.",
-      "caps": "THE DEER *LEAPT"
+      "mood": "urgent"
     },
     {
       "text": "It flashed through the leaves.",
-      "caps": "LIKE A *SPARK"
+      "mood": "wonder"
     },
     {
       "text": "It stopped, then ran.",
-      "caps": "IT *STOPPED, THEN *RAN"
+      "mood": "urgent"
     },
     {
       "text": "It was luring him away.",
-      "caps": "*LURING HIM AWAY"
+      "mood": "grave"
     },
     {
       "text": "Ram chased it deep into the forest, and the deer began to run away from the hut.",
-      "caps": "DEEPER, AND *FARTHER FROM THE HUT"
+      "mood": "urgent"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -151,13 +149,126 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 4242,
-    "tempo": 0.9
-  },
   "music_style": "santoor",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 12,
+      "db": -29
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 0,
+      "to_line": 8,
+      "db": -33
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 13,
+      "to_line": 19,
+      "db": -28
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 18,
+      "to_line": 19,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "shimmered",
+      "line": 2,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -29
+    },
+    {
+      "word": "jewels",
+      "line": 3,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -27
+    },
+    {
+      "word": "gold",
+      "line": 3,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "catch",
+      "line": 5,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "smiled",
+      "line": 10,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -31
+    },
+    {
+      "word": "bow",
+      "line": 13,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -26
+    },
+    {
+      "word": "followed",
+      "line": 13,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26
+    },
+    {
+      "word": "leapt",
+      "line": 14,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -25
+    },
+    {
+      "word": "leaves",
+      "line": 15,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -26
+    },
+    {
+      "word": "ran",
+      "line": 16,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26
+    },
+    {
+      "word": "chased",
+      "line": 18,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -25
+    }
+  ],
+  "opening": {
+    "next": "NEXT: A DYING DEMON'S | *LAST TRICK"
+  }
 }

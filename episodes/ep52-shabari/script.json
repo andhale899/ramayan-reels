@@ -1,152 +1,266 @@
 {
-  "title": "The Woman Who Waited for Ram",
-  "episode": 52,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "The Woman Who Waited for Ram",
+ "episode": 52,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Ayodhya": "Ayodhyaa",
+  "Kabandha": "Kubundha",
+  "Kabandha's": "Kubundha's",
+  "Sugriva": "Soogreeva",
+  "Sugriva's": "Soogreeva's",
+  "Rishyamuka": "Rishyamookha",
+  "Pampa": "Pumpaa",
+  "gandharva": "gundharva",
+  "Shabari": "Shubaree",
+  "Shabari's": "Shubaree's",
+  "Matanga": "Mutunga",
+  "Ravan": "Raavun"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sarga 74 (Shabari, disciple of Matanga, welcomes Ram and Lakshman, shows the hermitage, enters the fire and ascends; directs Ram to Pampa and Sugriva)",
+  "Popular retelling, NOT in Valmiki: Shabari tasting each berry first to offer only the sweetest"
+ ],
+ "lines": [
+  {
+   "text": "She waited her whole life for one guest. He came.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Lakshman's": "Lukshmun's",
-    "Lakshman": "Lukshmun",
-    "Ramayan": "Raamaayun",
-    "Ayodhya": "Ayodhyaa",
-    "Kabandha": "Kubundha",
-    "Kabandha's": "Kubundha's",
-    "Sugriva": "Soogreeva",
-    "Sugriva's": "Soogreeva's",
-    "Rishyamuka": "Rishyamookha",
-    "Pampa": "Pumpaa",
-    "gandharva": "gundharva",
-    "Shabari": "Shubaree",
-    "Shabari's": "Shubaree's",
-    "Matanga": "Mutunga",
-    "Ravan": "Raavun"
+  {
+   "text": "Shabari was an old forest woman, a student of sage Matanga.",
+   "mood": "calm"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sarga 74 (Shabari, disciple of Matanga, welcomes Ram and Lakshman, shows the hermitage, enters the fire and ascends; directs Ram to Pampa and Sugriva)",
-    "Popular retelling, NOT in Valmiki: Shabari tasting each berry first to offer only the sweetest"
-  ],
-  "lines": [
-    {
-      "text": "She waited her whole life for one guest. He came.",
-      "caps": "SHE WAITED *HER WHOLE LIFE"
-    },
-    {
-      "text": "Shabari was an old forest woman, a student of sage Matanga.",
-      "caps": "SHABARI, A *FOREST WOMAN"
-    },
-    {
-      "text": "Her teacher had long since left.",
-      "caps": "HER TEACHER *LEFT"
-    },
-    {
-      "text": "Before he went, he told her: Ram will come.",
-      "caps": "RAM *WILL COME"
-    },
-    {
-      "text": "So every day, she swept the path.",
-      "caps": "SHE *SWEPT THE PATH"
-    },
-    {
-      "text": "She gathered fruit, and waited.",
-      "caps": "SHE *WAITED"
-    },
-    {
-      "text": "Years passed, and her hair turned white.",
-      "caps": "YEARS *PASSED"
-    },
-    {
-      "text": "One morning, two travelers walked from the trees.",
-      "caps": "*TWO TRAVELERS"
-    },
-    {
-      "text": "Ram, a prince, and Lakshman, searching for his lost wife.",
-      "caps": "*RAM AND LAKSHMAN"
-    },
-    {
-      "text": "Shabari's eyes filled with tears.",
-      "caps": "*TEARS"
-    },
-    {
-      "text": "She bowed, and offered wild berries from her basket.",
-      "caps": "*WILD BERRIES"
-    },
-    {
-      "text": "Some say she tasted each first, to find the sweetest.",
-      "caps": "THE *SWEETEST"
-    },
-    {
-      "text": "Ram ate them with joy.",
-      "caps": "RAM *ATE WITH JOY"
-    },
-    {
-      "text": "She showed them where her teachers had prayed.",
-      "caps": "HER TEACHERS' *FOREST"
-    },
-    {
-      "text": "Her wish was done, and she chose to leave.",
-      "caps": "HER *WISH WAS DONE"
-    },
-    {
-      "text": "She stepped into the sacred fire, and rose as light.",
-      "caps": "*RISING AS LIGHT"
-    },
-    {
-      "text": "She told Ram to seek Sugriva, at Lake Pampa.",
-      "caps": "GO TO *LAKE PAMPA"
-    },
-    {
-      "text": "Ram walked toward a king hiding in the hills.",
-      "caps": "A *KING IN HIDING"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "calm"
-    },
-    {
-      "line": 7,
-      "mood": "tense"
-    },
-    {
-      "line": 9,
-      "mood": "calm"
-    },
-    {
-      "line": 15,
-      "mood": "epic"
-    },
-    {
-      "line": 17,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 5252,
-    "tempo": 0.9
+  {
+   "text": "Her teacher had long since left.",
+   "mood": "calm"
   },
-  "music_style": "bansuri",
-  "approved": true,
-  "opening": {
-    "next": "NEXT: THE KING WHO | *HID IN THE HILLS"
+  {
+   "text": "Before he went, he told her: Ram will come.",
+   "mood": "grave"
   },
-  "test": "v3 group 2026-12-12: Opening v2 + emotion hook"
+  {
+   "text": "So every day, she swept the path.",
+   "mood": "calm"
+  },
+  {
+   "text": "She gathered fruit, and waited.",
+   "mood": "calm"
+  },
+  {
+   "text": "Years passed, and her hair turned white.",
+   "mood": "grave"
+  },
+  {
+   "text": "One morning, two travelers walked from the trees.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Ram, a prince, and Lakshman, searching for his lost wife.",
+   "mood": "calm"
+  },
+  {
+   "text": "Shabari's eyes filled with tears.",
+   "mood": "grave"
+  },
+  {
+   "text": "She bowed, and offered wild berries from her basket.",
+   "mood": "calm"
+  },
+  {
+   "text": "Some say she tasted each first, to find the sweetest.",
+   "mood": "calm"
+  },
+  {
+   "text": "Ram ate them with joy.",
+   "mood": "wonder"
+  },
+  {
+   "text": "She showed them where her teachers had prayed.",
+   "mood": "calm"
+  },
+  {
+   "text": "Her wish was done, and she chose to leave.",
+   "mood": "grave"
+  },
+  {
+   "text": "She stepped into the sacred fire, and rose as light.",
+   "mood": "wonder"
+  },
+  {
+   "text": "She told Ram to seek Sugriva, at Lake Pampa.",
+   "mood": "calm"
+  },
+  {
+   "text": "Ram walked toward a king hiding in the hills.",
+   "mood": "calm"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 7,
+   "mood": "tense"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  },
+  {
+   "line": 15,
+   "mood": "epic"
+  },
+  {
+   "line": 17,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "bansuri",
+ "approved": true,
+ "opening": {
+  "next": "NEXT: THE KING WHO | *HID IN THE HILLS"
+ },
+ "test": "v3 group 2026-12-12: Opening v2 + emotion hook",
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 14,
+   "db": -30
+  },
+  {
+   "file": "stream_water_loop",
+   "from_line": 4,
+   "to_line": 6,
+   "db": -33
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 15,
+   "to_line": 16,
+   "db": -27
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 17,
+   "to_line": 18,
+   "db": -30,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "forest",
+   "line": 1,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.3
+  },
+  {
+   "word": "swept",
+   "line": 4,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.3
+  },
+  {
+   "word": "gathered",
+   "line": 5,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.2
+  },
+  {
+   "word": "walked",
+   "line": 7,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.2
+  },
+  {
+   "word": "trees",
+   "line": 7,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.3
+  },
+  {
+   "word": "bowed",
+   "line": 10,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.3
+  },
+  {
+   "word": "basket",
+   "line": 10,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "stepped",
+   "line": 15,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.2
+  },
+  {
+   "word": "fire",
+   "line": 15,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.3
+  },
+  {
+   "word": "walked",
+   "line": 17,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.3
+  }
+ ]
 }

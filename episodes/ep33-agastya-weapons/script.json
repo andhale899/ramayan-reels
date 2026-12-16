@@ -1,11 +1,9 @@
 {
   "title": "Weapons of the Gods",
   "episode": 33,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
+  "lead": 0.3,
   "outro": 2.8,
-  "gap": 0.25,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -37,79 +35,79 @@
   "lines": [
     {
       "text": "Two quivers that never run out of arrows. A sage gave them to Ram.",
-      "caps": "*TWO QUIVERS | THAT NEVER RUN *EMPTY"
+      "mood": "wonder"
     },
     {
       "text": "Ram, a prince in exile, reached the hermitage of the great sage Agastya.",
-      "caps": "RAM, A *PRINCE IN EXILE | MET SAGE *AGASTYA"
+      "mood": "calm"
     },
     {
       "text": "Agastya welcomed them like honored guests.",
-      "caps": "AGASTYA *WELCOMED | THEM"
+      "mood": "calm"
     },
     {
       "text": "Then he brought out gifts of the gods.",
-      "caps": "GIFTS OF THE *GODS"
+      "mood": "wonder"
     },
     {
       "text": "First, a mighty bow that once belonged to Vishnu.",
-      "caps": "A BOW OF *VISHNU"
+      "mood": "wonder"
     },
     {
       "text": "Then a golden arrow, given by Brahma.",
-      "caps": "BRAHMA'S *ARROW"
+      "mood": "wonder"
     },
     {
       "text": "Two quivers from Indra, king of the gods.",
-      "caps": "*INDRA'S QUIVERS"
+      "mood": "wonder"
     },
     {
       "text": "However many arrows Ram shot, they never ran empty.",
-      "caps": "THEY NEVER RAN *EMPTY"
+      "mood": "wonder"
     },
     {
       "text": "And a sword in a golden sheath.",
-      "caps": "A *GOLDEN SWORD"
+      "mood": "wonder"
     },
     {
       "text": "Agastya placed them in Ram's hands.",
-      "caps": "IN *RAM'S HANDS"
+      "mood": "calm"
     },
     {
       "text": "Use them, Ram, and defeat your enemies.",
-      "caps": "USE THEM | DEFEAT YOUR *ENEMIES"
+      "mood": "urgent"
     },
     {
       "text": "Ram bowed to the sage with folded hands.",
-      "caps": "RAM *BOWED | WITH FOLDED HANDS"
+      "mood": "calm"
     },
     {
       "text": "Then Agastya pointed them toward Panchavati, by the Godavari river.",
-      "caps": "TO *PANCHAVATI | BY THE *GODAVARI"
+      "mood": "calm"
     },
     {
       "text": "A lovely place, he said, where Sita will be happy.",
-      "caps": "WHERE *SITA | WILL BE *HAPPY"
+      "mood": "calm"
     },
     {
       "text": "Ram thanked him, and they set off.",
-      "caps": "THEY *SET OFF"
+      "mood": "calm"
     },
     {
       "text": "They walked beneath a golden sky.",
-      "caps": "BENEATH A *GOLDEN SKY"
+      "mood": "calm"
     },
     {
       "text": "Suddenly, a giant bird blocked their path.",
-      "caps": "A *GIANT BIRD | BLOCKED THEIR *PATH"
+      "mood": "urgent"
     },
     {
       "text": "Friend, or enemy?",
-      "caps": "*FRIEND | OR *ENEMY?"
+      "mood": "urgent"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -146,13 +144,146 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3333,
-    "tempo": 0.9
-  },
   "music_style": "cinematic",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 3,
+      "to_line": 11,
+      "db": -32
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 12,
+      "to_line": 14,
+      "db": -31
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 12,
+      "to_line": 14,
+      "db": -33
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 15,
+      "to_line": 18,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 18,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "quivers",
+      "line": 0,
+      "dt": 0.0,
+      "file": "arrow_nock",
+      "db": -28
+    },
+    {
+      "word": "reached",
+      "line": 1,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "bow",
+      "line": 4,
+      "dt": 0.0,
+      "file": "bow_twang",
+      "db": -27
+    },
+    {
+      "word": "arrow",
+      "line": 5,
+      "dt": 0.0,
+      "file": "arrow_nock",
+      "db": -27
+    },
+    {
+      "word": "quivers",
+      "line": 6,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "arrows",
+      "line": 7,
+      "dt": 0.0,
+      "file": "arrow_nock",
+      "db": -28
+    },
+    {
+      "word": "sword",
+      "line": 8,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -27
+    },
+    {
+      "word": "placed",
+      "line": 9,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -26
+    },
+    {
+      "word": "bowed",
+      "line": 11,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "river",
+      "line": 12,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "walked",
+      "line": 15,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.2
+    },
+    {
+      "word": "blocked",
+      "line": 16,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -24
+    }
+  ]
 }

@@ -21,6 +21,7 @@ Sample SFX library (assets/sfx/, CC0 / public domain / own synth, see assets/sfx
 import json, os, subprocess, sys
 from pathlib import Path
 import numpy as np
+import re
 from scipy import signal
 from scipy.io import wavfile
 
@@ -313,6 +314,17 @@ for b in script.get('ambience', []):
     t1 = b['to'] if 'to' in b else LJ2[b['to_line']]['end'] + b.get('tail', 0.3)
     sfx_put(b['file'], max(0, t0), b.get('db', -30), dur=t1 - max(0, t0), loop=True, pan=b.get('pan', 0.0), fade=b.get('fade', 1.4), duck=b.get('duck', 0.3))
 nsfx = 0
+# word-anchored one-shots in script.json (2026-12-16 re-render batch, no shots.js edit needed):
+#   "sfx": [{"word": "fire", "line": 7, "dt": -0.1, "file": "fire_whoosh", "db": -25, "dur": 2.0, "pan": 0.2, "off": 0}]
+WJ = json.loads((P / 'data/words.json').read_text()) if (P / 'data/words.json').exists() else []
+_nw = lambda w: re.sub(r"[^a-z0-9']+", '', str(w).lower())
+for c in script.get('sfx', []):
+    hit = next((w for w in WJ if w['line'] == c['line'] and _nw(w['w']).startswith(_nw(c.get('word', '')))), None)
+    if hit is None:
+        if c['line'] >= len(LJ2): print('sfx skipped (no line):', c); continue
+        print('sfx word not found, using line start:', c.get('word'), c['line']); t = LJ2[c['line']]['start']
+    else: t = hit['s']
+    sfx_put(c['file'], max(0, t + c.get('dt', 0)), c.get('db', -26), dur=c.get('dur'), pan=c.get('pan', 0.0), off=c.get('off', 0.0)); nsfx += 1
 # effects (tonal cues alarm/sparkle/tock sounded like a repeating piano beat to Pankaj, 2026-12-09: off by default;
 # MIX_SKIP='' brings them back, or list other types to drop)
 SKIP = set(filter(None, os.environ.get('MIX_SKIP', script.get('mix_skip', 'alarm,sparkle,tock')).split(',')))

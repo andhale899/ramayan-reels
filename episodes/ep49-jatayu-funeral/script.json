@@ -1,170 +1,260 @@
 {
-  "title": "The Prince Who Gave a Bird a Funeral",
-  "episode": 49,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "The Prince Who Gave a Bird a Funeral",
+ "episode": 49,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Dasharatha": "Dusharuth",
+  "Kabandha": "Kubundha"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sarga 68 (Ram calls Jatayu as dear as Dasharatha, builds the pyre, performs the last rites and offers water; Jatayu rises to the highest worlds); sarga 69 (they turn south)"
+ ],
+ "lines": [
+  {
+   "text": "A king's son did for a bird what sons do for their fathers.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Seeta": "Seeta",
-    "Lakshman's": "Lukshmun's",
-    "Lakshman": "Lukshmun",
-    "Ramayan": "Raamaayun",
-    "Maricha": "Maareecha",
-    "Ravan": "Raavun",
-    "Ravan's": "Raavun's",
-    "Lanka": "Lunkaa",
-    "Jatayu": "Jutaayu",
-    "Jatayu's": "Jutaayu's",
-    "Ha": "Haa",
-    "Panchavati": "Punchavatee",
-    "Dasharatha": "Dusharuth",
-    "Kabandha": "Kubundha"
+  {
+   "text": "Ram, a prince in exile, had just lost his wife Sita.",
+   "mood": "grave"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sarga 68 (Ram calls Jatayu as dear as Dasharatha, builds the pyre, performs the last rites and offers water; Jatayu rises to the highest worlds); sarga 69 (they turn south)"
-  ],
-  "lines": [
-    {
-      "text": "A king's son did for a bird what sons do for their fathers.",
-      "caps": "A KING'S SON, *FOR A BIRD"
-    },
-    {
-      "text": "Ram, a prince in exile, had just lost his wife Sita.",
-      "caps": "RAM LOST *SITA"
-    },
-    {
-      "text": "The demon king Ravan had stolen her.",
-      "caps": "*RAVAN TOOK HER"
-    },
-    {
-      "text": "The old vulture Jatayu had died trying to save her.",
-      "caps": "JATAYU *DIED FOR HER"
-    },
-    {
-      "text": "Ram held him close, and wept like a son.",
-      "caps": "RAM *WEPT"
-    },
-    {
-      "text": "He said, this bird is as dear to me as my father.",
-      "caps": "*AS DEAR AS MY FATHER"
-    },
-    {
-      "text": "So Ram built the funeral pyre with his own hands.",
-      "caps": "HE BUILT THE *PYRE"
-    },
-    {
-      "text": "Gently, he lifted the great bird onto it.",
-      "caps": "*GENTLY, HE LIFTED HIM"
-    },
-    {
-      "text": "A prince bowed to a bird.",
-      "caps": "A PRINCE *BOWED"
-    },
-    {
-      "text": "He lit the fire, and smoke rose into the golden sky.",
-      "caps": "*SMOKE | TO THE SKY"
-    },
-    {
-      "text": "Then he poured water for the bird's spirit.",
-      "caps": "WATER FOR *HIS SPIRIT"
-    },
-    {
-      "text": "That is what a son does.",
-      "caps": "*WHAT A SON DOES"
-    },
-    {
-      "text": "Go, noble friend, to the highest worlds.",
-      "caps": "*GO, NOBLE FRIEND"
-    },
-    {
-      "text": "And a bird of light rose from the flames.",
-      "caps": "A *BIRD OF LIGHT ROSE"
-    },
-    {
-      "text": "Ram wiped his tears.",
-      "caps": "*RAM WIPED HIS TEARS"
-    },
-    {
-      "text": "Then he and his brother Lakshman turned south.",
-      "caps": "THEY TURNED *SOUTH"
-    },
-    {
-      "text": "Ahead lay a dark forest, where trees seemed to grab at them.",
-      "caps": "THE *TREES GRABBED"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "calm"
-    },
-    {
-      "line": 2,
-      "mood": "tense"
-    },
-    {
-      "line": 3,
-      "mood": "calm"
-    },
-    {
-      "line": 6,
-      "mood": "calm"
-    },
-    {
-      "line": 9,
-      "mood": "epic"
-    },
-    {
-      "line": 12,
-      "mood": "calm"
-    },
-    {
-      "line": 13,
-      "mood": "epic"
-    },
-    {
-      "line": 14,
-      "mood": "calm"
-    },
-    {
-      "line": 15,
-      "mood": "calm"
-    },
-    {
-      "line": 16,
-      "mood": "tense"
-    },
-    {
-      "line": 17,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 4949,
-    "tempo": 0.9
+  {
+   "text": "The demon king Ravan had stolen her.",
+   "mood": "grave"
   },
-  "music_style": "santoor",
-  "approved": true,
-  "opening": {
-    "next": "NEXT: A GIANT WITH | *NO HEAD"
+  {
+   "text": "The old vulture Jatayu had died trying to save her.",
+   "mood": "grave"
   },
-  "test": "v3 group 2026-12-12: Opening v2 + emotion hook"
+  {
+   "text": "Ram held him close, and wept like a son.",
+   "mood": "grave"
+  },
+  {
+   "text": "He said, this bird is as dear to me as my father.",
+   "mood": "grave"
+  },
+  {
+   "text": "So Ram built the funeral pyre with his own hands.",
+   "mood": "grave"
+  },
+  {
+   "text": "Gently, he lifted the great bird onto it.",
+   "mood": "calm"
+  },
+  {
+   "text": "A prince bowed to a bird.",
+   "mood": "grave"
+  },
+  {
+   "text": "He lit the fire, and smoke rose into the golden sky.",
+   "mood": "grave"
+  },
+  {
+   "text": "Then he poured water for the bird's spirit.",
+   "mood": "calm"
+  },
+  {
+   "text": "That is what a son does.",
+   "mood": "grave"
+  },
+  {
+   "text": "Go, noble friend, to the highest worlds.",
+   "mood": "calm"
+  },
+  {
+   "text": "And a bird of light rose from the flames.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Ram wiped his tears.",
+   "mood": "calm"
+  },
+  {
+   "text": "Then he and his brother Lakshman turned south.",
+   "mood": "calm"
+  },
+  {
+   "text": "Ahead lay a dark forest, where trees seemed to grab at them.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 6,
+   "mood": "calm"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 12,
+   "mood": "calm"
+  },
+  {
+   "line": 13,
+   "mood": "epic"
+  },
+  {
+   "line": 14,
+   "mood": "calm"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 16,
+   "mood": "tense"
+  },
+  {
+   "line": 17,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "santoor",
+ "approved": true,
+ "opening": {
+  "next": "NEXT: A GIANT WITH | *NO HEAD"
+ },
+ "test": "v3 group 2026-12-12: Opening v2 + emotion hook",
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 8,
+   "db": -30
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 6,
+   "to_line": 13,
+   "db": -27
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 14,
+   "to_line": 17,
+   "db": -30,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "hands",
+   "line": 6,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  },
+  {
+   "word": "lifted",
+   "line": 7,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.3
+  },
+  {
+   "word": "bowed",
+   "line": 8,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "lit",
+   "line": 9,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.2
+  },
+  {
+   "word": "flames",
+   "line": 13,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.3
+  },
+  {
+   "word": "wiped",
+   "line": 14,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.3
+  },
+  {
+   "word": "turned",
+   "line": 15,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.2
+  },
+  {
+   "word": "trees",
+   "line": 16,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.2
+  }
+ ]
 }

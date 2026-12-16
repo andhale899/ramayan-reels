@@ -1,11 +1,9 @@
 {
   "title": "The Sage Who Ate a Demon",
   "episode": 32,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
+  "lead": 0.3,
   "outro": 2.8,
-  "gap": 0.25,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -37,79 +35,79 @@
   "lines": [
     {
       "text": "One sage ate a demon, and the demon never came back out.",
-      "caps": "ONE SAGE *ATE A DEMON | HE NEVER CAME *BACK"
+      "mood": "wonder"
     },
     {
       "text": "Long ago, two demon brothers lived in the forest, Ilvala and Vatapi.",
-      "caps": "TWO *DEMON BROTHERS | *ILVALA AND *VATAPI"
+      "mood": "calm"
     },
     {
       "text": "They hated holy men.",
-      "caps": "THEY HATED *HOLY MEN"
+      "mood": "grave"
     },
     {
       "text": "Ilvala invited a sage to a grand feast.",
-      "caps": "A GRAND *FEAST"
+      "mood": "calm"
     },
     {
       "text": "The main dish was his own brother, Vatapi, who could change shape.",
-      "caps": "THE DISH WAS *VATAPI | WHO COULD *CHANGE SHAPE"
+      "mood": "grave"
     },
     {
       "text": "The sage ate. Then Ilvala shouted, Vatapi, come out!",
-      "caps": "*VATAPI | COME *OUT!"
+      "mood": "grave"
     },
     {
       "text": "Vatapi always came roaring back, and no sage survived.",
-      "caps": "HE ALWAYS CAME *BACK | NO SAGE *SURVIVED"
+      "mood": "urgent"
     },
     {
       "text": "So many sages were lost this way.",
-      "caps": "*MANY SAGES | WERE LOST"
+      "mood": "grave"
     },
     {
       "text": "Then the great sage Agastya was invited.",
-      "caps": "THE GREAT SAGE | *AGASTYA"
+      "mood": "calm"
     },
     {
       "text": "Agastya sat down calmly, and ate every bite.",
-      "caps": "HE ATE *EVERY BITE"
+      "mood": "calm"
     },
     {
       "text": "Ilvala shouted, Vatapi, come out!",
-      "caps": "*VATAPI | COME *OUT!"
+      "mood": "urgent"
     },
     {
       "text": "Nothing came. Only a rumble.",
-      "caps": "*NOTHING CAME | ONLY A *RUMBLE"
+      "mood": "grave"
     },
     {
       "text": "Agastya patted his belly. He is digested.",
-      "caps": "HE IS *DIGESTED"
+      "mood": "calm"
     },
     {
       "text": "Ilvala charged in rage, but the sage's glance turned him to ash.",
-      "caps": "ILVALA *CHARGED | THE SAGE'S *GLANCE"
+      "mood": "urgent"
     },
     {
       "text": "The forest was safe again.",
-      "caps": "THE FOREST WAS *SAFE"
+      "mood": "calm"
     },
     {
       "text": "Years later, Ram, a prince in forest clothes, came to his hermitage.",
-      "caps": "RAM, A *PRINCE | CAME TO HIS *HERMITAGE"
+      "mood": "calm"
     },
     {
       "text": "Agastya looked at Ram, and smiled.",
-      "caps": "AGASTYA *SMILED"
+      "mood": "calm"
     },
     {
       "text": "He said, I have kept something for you.",
-      "caps": "I HAVE KEPT *SOMETHING | FOR *YOU"
+      "mood": "calm"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -146,13 +144,139 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3232,
-    "tempo": 0.9
-  },
   "music_style": "santoor",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 4,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 7,
+      "db": -32
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 8,
+      "to_line": 13,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 14,
+      "to_line": 18,
+      "db": -30,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 14,
+      "to_line": 18,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "forest",
+      "line": 1,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "feast",
+      "line": 3,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "shape",
+      "line": 4,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "roaring",
+      "line": 6,
+      "dt": 0,
+      "file": "leaves_rustle",
+      "db": -26,
+      "dur": 1.4
+    },
+    {
+      "word": "sat",
+      "line": 9,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "rumble",
+      "line": 11,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 1.2
+    },
+    {
+      "word": "patted",
+      "line": 12,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "charged",
+      "line": 13,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -24,
+      "dur": 1.4
+    },
+    {
+      "word": "ash",
+      "line": 13,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -27
+    },
+    {
+      "word": "came",
+      "line": 15,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.8
+    },
+    {
+      "word": "smiled",
+      "line": 16,
+      "dt": 0,
+      "file": "jewel_clink",
+      "db": -32,
+      "pan": 0.2
+    }
+  ],
+  "opening": {
+    "next": "NEXT: *TWO QUIVERS | THAT NEVER RUN *EMPTY"
+  }
 }

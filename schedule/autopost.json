@@ -265,10 +265,12 @@
     {
       "id": "ep26-ram-refuses",
       "slot": "2026-12-16T07:30:00Z",
-      "video": "EP26-ram-refuses.mp4",
-      "ig": "scheduled",
-      "yt": "tHx2hBLBoHE",
-      "thumb": true
+      "video": "EP26-ram-refuses-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "tHx2hBLBoHE"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep27-sandals",

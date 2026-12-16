@@ -1,172 +1,264 @@
 {
-  "title": "The Old Bird Who Fought Ravan",
-  "episode": 45,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "The Old Bird Who Fought Ravan",
+ "episode": 45,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 49-51 (Sita's cries; Jatayu confronts Ravan, breaks his chariot and bow; Ravan cuts his wings)"
+ ],
+ "lines": [
+  {
+   "text": "An old bird fought the ten-headed king, and almost won.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Seeta": "Seeta",
-    "Lakshman's": "Lukshmun's",
-    "Lakshman": "Lukshmun",
-    "Ramayan": "Raamaayun",
-    "Maricha": "Maareecha",
-    "Ravan": "Raavun",
-    "Ravan's": "Raavun's",
-    "Lanka": "Lunkaa",
-    "Jatayu": "Jutaayu",
-    "Jatayu's": "Jutaayu's",
-    "Ha": "Haa",
-    "Panchavati": "Punchavatee"
+  {
+   "text": "Ravan had dragged Sita onto his flying chariot.",
+   "mood": "urgent"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 49-51 (Sita's cries; Jatayu confronts Ravan, breaks his chariot and bow; Ravan cuts his wings)"
-  ],
-  "lines": [
-    {
-      "text": "An old bird fought the ten-headed king, and almost won.",
-      "caps": "AN OLD BIRD *VS | THE TEN-HEADED KING"
-    },
-    {
-      "text": "Ravan had dragged Sita onto his flying chariot.",
-      "caps": "SITA, *TAKEN"
-    },
-    {
-      "text": "She cried out to the trees, the river, and every animal.",
-      "caps": "SHE CRIED TO *EVERY ANIMAL"
-    },
-    {
-      "text": "Tell Ram that Ravan has taken me!",
-      "caps": "*TELL RAM!"
-    },
-    {
-      "text": "Far below, an old vulture woke.",
-      "caps": "AN OLD *VULTURE WOKE"
-    },
-    {
-      "text": "Jatayu, a friend of Ram's father, saw the chariot.",
-      "caps": "*JATAYU SAW IT"
-    },
-    {
-      "text": "Stop, Ravan! he roared.",
-      "caps": "*STOP, RAVAN!"
-    },
-    {
-      "text": "Ravan only laughed at the old bird.",
-      "caps": "RAVAN *LAUGHED"
-    },
-    {
-      "text": "Jatayu was weak with age, but he did not fear.",
-      "caps": "*NO FEAR"
-    },
-    {
-      "text": "He dived at the chariot, claws first.",
-      "caps": "HE *DIVED"
-    },
-    {
-      "text": "Wings crashed against wood and gold.",
-      "caps": "*WINGS VS GOLD"
-    },
-    {
-      "text": "The chariot cracked, and Ravan's bow snapped.",
-      "caps": "THE *BOW SNAPPED"
-    },
-    {
-      "text": "For a moment, the ten-headed king stumbled.",
-      "caps": "RAVAN *STUMBLED"
-    },
-    {
-      "text": "Ravan lost his temper, and drew his sword.",
-      "caps": "HE DREW HIS *SWORD"
-    },
-    {
-      "text": "He struck Jatayu's wings.",
-      "caps": "*JATAYU'S WINGS"
-    },
-    {
-      "text": "Feathers drifted down like falling leaves.",
-      "caps": "*FEATHERS FALL"
-    },
-    {
-      "text": "The brave old bird fell to the earth.",
-      "caps": "THE BRAVE BIRD *FELL"
-    },
-    {
-      "text": "Sita dropped her jewels, to leave a trail.",
-      "caps": "SITA'S *JEWELS"
-    },
-    {
-      "text": "The chariot rose, carrying her away.",
-      "caps": "CARRIED *AWAY"
-    },
-    {
-      "text": "And on the ground, Ram was running home.",
-      "caps": "RAM WAS *RUNNING HOME"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "epic"
-    },
-    {
-      "line": 2,
-      "mood": "tense"
-    },
-    {
-      "line": 4,
-      "mood": "calm"
-    },
-    {
-      "line": 6,
-      "mood": "epic"
-    },
-    {
-      "line": 10,
-      "mood": "epic"
-    },
-    {
-      "line": 14,
-      "mood": "tense"
-    },
-    {
-      "line": 15,
-      "mood": "calm"
-    },
-    {
-      "line": 17,
-      "mood": "tense"
-    },
-    {
-      "line": 19,
-      "mood": "calm"
-    },
-    {
-      "line": 20,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 4545,
-    "tempo": 0.9
+  {
+   "text": "She cried out to the trees, the river, and every animal.",
+   "mood": "urgent"
   },
-  "music_style": "cinematic",
-  "approved": true
+  {
+   "text": "Tell Ram that Ravan has taken me!",
+   "mood": "urgent"
+  },
+  {
+   "text": "Far below, an old vulture woke.",
+   "mood": "calm"
+  },
+  {
+   "text": "Jatayu, a friend of Ram's father, saw the chariot.",
+   "mood": "grave"
+  },
+  {
+   "text": "Stop, Ravan! he roared.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Ravan only laughed at the old bird.",
+   "mood": "grave"
+  },
+  {
+   "text": "Jatayu was weak with age, but he did not fear.",
+   "mood": "grave"
+  },
+  {
+   "text": "He dived at the chariot, claws first.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Wings crashed against wood and gold.",
+   "mood": "urgent"
+  },
+  {
+   "text": "The chariot cracked, and Ravan's bow snapped.",
+   "mood": "urgent"
+  },
+  {
+   "text": "For a moment, the ten-headed king stumbled.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Ravan lost his temper, and drew his sword.",
+   "mood": "urgent"
+  },
+  {
+   "text": "He struck Jatayu's wings.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Feathers drifted down like falling leaves.",
+   "mood": "grave"
+  },
+  {
+   "text": "The brave old bird fell to the earth.",
+   "mood": "grave"
+  },
+  {
+   "text": "Sita dropped her jewels, to leave a trail.",
+   "mood": "grave"
+  },
+  {
+   "text": "The chariot rose, carrying her away.",
+   "mood": "urgent"
+  },
+  {
+   "text": "And on the ground, Ram was running home.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 4,
+   "mood": "calm"
+  },
+  {
+   "line": 6,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "epic"
+  },
+  {
+   "line": 14,
+   "mood": "tense"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 17,
+   "mood": "tense"
+  },
+  {
+   "line": 19,
+   "mood": "calm"
+  },
+  {
+   "line": 20,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 20,
+   "db": -30
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 4,
+   "to_line": 9,
+   "db": -32,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "trees",
+   "line": 2,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.3
+  },
+  {
+   "word": "dived",
+   "line": 9,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.3
+  },
+  {
+   "word": "Wings",
+   "line": 10,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "snapped",
+   "line": 11,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -27,
+   "pan": -0.2
+  },
+  {
+   "word": "sword",
+   "line": 13,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  },
+  {
+   "word": "struck",
+   "line": 14,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": 0.3
+  },
+  {
+   "word": "Feathers",
+   "line": 15,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.2
+  },
+  {
+   "word": "jewels",
+   "line": 17,
+   "dt": -0.1,
+   "file": "jewel_clink",
+   "db": -28,
+   "pan": -0.2
+  },
+  {
+   "word": "running",
+   "line": 19,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.3
+  }
+ ]
 }

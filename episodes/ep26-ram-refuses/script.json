@@ -1,11 +1,9 @@
 {
   "title": "Ram Refuses the Throne",
   "episode": 26,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.5,
-  "gap": 0.25,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.6,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -25,83 +23,83 @@
   "lines": [
     {
       "text": "Fourteen years of hardship, just to keep a dead man's word.",
-      "caps": "*FOURTEEN YEARS OF HARDSHIP, | *JUST TO KEEP A | *DEAD MAN'S WORD."
+      "mood": "wonder"
     },
     {
       "text": "Bharat, a prince, begged his brother Ram to come home.",
-      "caps": "*BHARAT, A PRINCE, BEGGED | HIS *BROTHER RAM TO | *COME HOME."
+      "mood": "calm"
     },
     {
       "text": "Ram, sent away by his father, lived in a forest hut.",
-      "caps": "RAM, *SENT AWAY BY | HIS *FATHER, LIVED IN | A *FOREST HUT."
+      "mood": "calm"
     },
     {
       "text": "Behind him stood the queens and the royal priest.",
-      "caps": "*BEHIND HIM STOOD THE | *QUEENS AND THE ROYAL | *PRIEST."
+      "mood": "calm"
     },
     {
       "text": "Sage Vashishtha said, The eldest son must rule.",
-      "caps": "SAGE *VASHISHTHA SAID, THE | *ELDEST SON MUST RULE."
+      "mood": "grave"
     },
     {
       "text": "Mother Kausalya cried, Do not leave us.",
-      "caps": "MOTHER *KAUSALYA CRIED, | DO NOT *LEAVE US."
+      "mood": "grave"
     },
     {
       "text": "Bharat fell to the ground and begged.",
-      "caps": "*BHARAT FELL TO | THE *GROUND AND BEGGED."
+      "mood": "urgent"
     },
     {
       "text": "Ram gently lifted him up.",
-      "caps": "RAM *GENTLY | *LIFTED HIM UP."
+      "mood": "calm"
     },
     {
       "text": "Our father gave his word, he said.",
-      "caps": "OUR *FATHER GAVE | HIS *WORD, HE SAID."
+      "mood": "grave"
     },
     {
       "text": "A promise does not end when the man dies.",
-      "caps": "A *PROMISE DOES NOT | END *WHEN THE MAN | *DIES."
+      "mood": "grave"
     },
     {
       "text": "Bharat would not give up.",
-      "caps": "*BHARAT WOULD | NOT *GIVE UP."
+      "mood": "urgent"
     },
     {
       "text": "He lay on a mat before Ram's hut and refused food.",
-      "caps": "HE *LAY ON A | MAT *BEFORE RAM'S HUT | AND *REFUSED FOOD."
+      "mood": "grave"
     },
     {
       "text": "The whole crowd went silent.",
-      "caps": "THE *WHOLE | CROWD WENT *SILENT."
+      "mood": "grave"
     },
     {
       "text": "Ram stayed gentle, and he stayed firm.",
-      "caps": "RAM *STAYED GENTLE, | AND HE *STAYED FIRM."
+      "mood": "calm"
     },
     {
       "text": "I will not break our father's word.",
-      "caps": "I *WILL NOT | BREAK OUR *FATHER'S WORD."
+      "mood": "grave"
     },
     {
       "text": "Bharat wept, then went still.",
-      "caps": "*BHARAT WEPT, | THEN WENT *STILL."
+      "mood": "grave"
     },
     {
       "text": "If not Ram, then who would rule?",
-      "caps": "IF *NOT RAM, | THEN WHO *WOULD RULE?"
+      "mood": "grave"
     },
     {
       "text": "Then he asked for something small.",
-      "caps": "THEN HE *ASKED | FOR *SOMETHING SMALL."
+      "mood": "calm"
     },
     {
       "text": "Bharat asked for Ram's sandals.",
-      "caps": "*BHARAT ASKED | FOR RAM'S *SANDALS."
+      "mood": "wonder"
     },
     {
       "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE NEXT | SECRET OF THE *RAMAYAN."
+      "mood": "calm"
     }
   ],
   "moods": [
@@ -134,13 +132,105 @@
       "mood": "calm"
     }
   ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 2602,
-    "tempo": 0.9
-  },
   "music_style": "sitar",
-  "approved": true
+  "approved": true,
+  "engine": "turbo",
+  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+  "turbo": {
+    "seed": 5353
+  },
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "v18-2026-12-16",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 10,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 3,
+      "to_line": 12,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 11,
+      "to_line": 19,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "forest",
+      "line": 2,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29
+    },
+    {
+      "word": "ground",
+      "line": 6,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "lifted",
+      "line": 7,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "mat",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "Ram",
+      "line": 11,
+      "dt": 0.2,
+      "file": "footsteps_leaves",
+      "db": -29,
+      "dur": 1.2
+    },
+    {
+      "word": "crowd",
+      "line": 12,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -31
+    },
+    {
+      "word": "wept",
+      "line": 15,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "sandals",
+      "line": 18,
+      "dt": -0.3,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.6
+    },
+    {
+      "word": "sandals",
+      "line": 18,
+      "dt": 0.3,
+      "file": "hand_clasp",
+      "db": -28
+    }
+  ]
 }

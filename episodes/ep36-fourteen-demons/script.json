@@ -1,159 +1,268 @@
 {
-  "title": "Fourteen Arrows",
-  "episode": 36,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "Fourteen Arrows",
+ "episode": 36,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Ramayan": "Raamaayun",
+  "Shurpanakha": "Shoorpunukhaa",
+  "Shurpanakha's": "Shoorpunukhaa's",
+  "Khara": "Khuraa",
+  "Dushana": "Dooshunaa"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 19-20 (Khara sends fourteen rakshasas; Ram defeats them with fourteen arrows). The arrow-by-arrow counting is a retelling device."
+ ],
+ "lines": [
+  {
+   "text": "Fourteen demons attacked. Ram needed exactly fourteen arrows.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Ramayan": "Raamaayun",
-    "Shurpanakha": "Shoorpunukhaa",
-    "Shurpanakha's": "Shoorpunukhaa's",
-    "Khara": "Khuraa",
-    "Dushana": "Dooshunaa"
+  {
+   "text": "Shurpanakha, a demon princess, begged her brother Khara for revenge.",
+   "mood": "urgent"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 19-20 (Khara sends fourteen rakshasas; Ram defeats them with fourteen arrows). The arrow-by-arrow counting is a retelling device."
-  ],
-  "lines": [
-    {
-      "text": "Fourteen demons attacked. Ram needed exactly fourteen arrows.",
-      "caps": "*14 DEMONS | *14 ARROWS"
-    },
-    {
-      "text": "Shurpanakha, a demon princess, begged her brother Khara for revenge.",
-      "caps": "BEGGING FOR *REVENGE"
-    },
-    {
-      "text": "Khara sent fourteen of his strongest demons.",
-      "caps": "*FOURTEEN DEMONS"
-    },
-    {
-      "text": "Each was a giant.",
-      "caps": "*GIANTS"
-    },
-    {
-      "text": "They stormed toward Ram's forest hut, with spears and clubs.",
-      "caps": "SPEARS AND *CLUBS"
-    },
-    {
-      "text": "Ram, a prince in exile, stood alone at the door, bow in hand.",
-      "caps": "RAM STOOD *ALONE"
-    },
-    {
-      "text": "Leave now, he warned them, or face my arrows.",
-      "caps": "FACE MY *ARROWS"
-    },
-    {
-      "text": "They laughed, and rushed forward.",
-      "caps": "THEY *RUSHED"
-    },
-    {
-      "text": "Ram stayed calm, his hand steady.",
-      "caps": "*CALM AND STEADY"
-    },
-    {
-      "text": "Ram drew one arrow, bright as fire.",
-      "caps": "ONE *ARROW"
-    },
-    {
-      "text": "It flew, and the first demon fell.",
-      "caps": "*NUMBER ONE"
-    },
-    {
-      "text": "Then a second. Then a third.",
-      "caps": "*TWO | *THREE"
-    },
-    {
-      "text": "Arrow after arrow lit up the dusk.",
-      "caps": "LIGHTING THE *DUSK"
-    },
-    {
-      "text": "Four. Five. Six. Seven.",
-      "caps": "*FOUR TO *SEVEN"
-    },
-    {
-      "text": "Eight. Nine. Ten.",
-      "caps": "*EIGHT TO *TEN"
-    },
-    {
-      "text": "Eleven. Twelve.",
-      "caps": "*ELEVEN | *TWELVE"
-    },
-    {
-      "text": "Thirteen. And fourteen.",
-      "caps": "*THIRTEEN | *FOURTEEN"
-    },
-    {
-      "text": "Not one arrow missed.",
-      "caps": "NOT ONE *MISSED"
-    },
-    {
-      "text": "Not one demon was left standing.",
-      "caps": "NONE *STANDING"
-    },
-    {
-      "text": "Shurpanakha saw it all, and ran screaming back to Khara.",
-      "caps": "SHE *RAN BACK"
-    },
-    {
-      "text": "Khara rose with his brother Dushana, and an army of fourteen thousand.",
-      "caps": "AN ARMY OF *14,000"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "epic"
-    },
-    {
-      "line": 1,
-      "mood": "tense"
-    },
-    {
-      "line": 4,
-      "mood": "tense"
-    },
-    {
-      "line": 8,
-      "mood": "calm"
-    },
-    {
-      "line": 9,
-      "mood": "epic"
-    },
-    {
-      "line": 17,
-      "mood": "calm"
-    },
-    {
-      "line": 19,
-      "mood": "tense"
-    },
-    {
-      "line": 21,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 3636,
-    "tempo": 0.9
+  {
+   "text": "Khara sent fourteen of his strongest demons.",
+   "mood": "urgent"
   },
-  "music_style": "cinematic",
-  "approved": true
+  {
+   "text": "Each was a giant.",
+   "mood": "grave"
+  },
+  {
+   "text": "They stormed toward Ram's forest hut, with spears and clubs.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Ram, a prince in exile, stood alone at the door, bow in hand.",
+   "mood": "grave"
+  },
+  {
+   "text": "Leave now, he warned them, or face my arrows.",
+   "mood": "grave"
+  },
+  {
+   "text": "They laughed, and rushed forward.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Ram stayed calm, his hand steady.",
+   "mood": "calm"
+  },
+  {
+   "text": "Ram drew one arrow, bright as fire.",
+   "mood": "grave"
+  },
+  {
+   "text": "It flew, and the first demon fell.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Then a second. Then a third.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Arrow after arrow lit up the dusk.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Four. Five. Six. Seven.",
+   "mood": "calm"
+  },
+  {
+   "text": "Eight. Nine. Ten.",
+   "mood": "calm"
+  },
+  {
+   "text": "Eleven. Twelve.",
+   "mood": "calm"
+  },
+  {
+   "text": "Thirteen. And fourteen.",
+   "mood": "calm"
+  },
+  {
+   "text": "Not one arrow missed.",
+   "mood": "grave"
+  },
+  {
+   "text": "Not one demon was left standing.",
+   "mood": "grave"
+  },
+  {
+   "text": "Shurpanakha saw it all, and ran screaming back to Khara.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Khara rose with his brother Dushana, and an army of fourteen thousand.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "tense"
+  },
+  {
+   "line": 4,
+   "mood": "tense"
+  },
+  {
+   "line": 8,
+   "mood": "calm"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 17,
+   "mood": "calm"
+  },
+  {
+   "line": 19,
+   "mood": "tense"
+  },
+  {
+   "line": 21,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 9,
+   "db": -30
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 10,
+   "to_line": 18,
+   "db": -31
+  },
+  {
+   "file": "crickets_loop",
+   "from_line": 19,
+   "to_line": 21,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "stormed",
+   "line": 4,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -26
+  },
+  {
+   "word": "spears",
+   "line": 4,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -28
+  },
+  {
+   "word": "bow",
+   "line": 5,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -27
+  },
+  {
+   "word": "hand",
+   "line": 8,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -30
+  },
+  {
+   "word": "arrow",
+   "line": 9,
+   "dt": -0.1,
+   "file": "arrow_nock",
+   "db": -25
+  },
+  {
+   "word": "flew",
+   "line": 10,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -24
+  },
+  {
+   "word": "second",
+   "line": 11,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -27
+  },
+  {
+   "word": "arrow",
+   "line": 12,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -28
+  },
+  {
+   "word": "Ten",
+   "line": 14,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -29
+  },
+  {
+   "word": "fourteen",
+   "line": 16,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -26
+  },
+  {
+   "word": "ran",
+   "line": 19,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -27
+  },
+  {
+   "word": "army",
+   "line": 20,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -30
+  }
+ ]
 }

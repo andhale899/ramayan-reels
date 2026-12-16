@@ -1,151 +1,251 @@
 {
-  "title": "The Monster Who Showed Ram the Way",
-  "episode": 51,
-  "voice": "am_onyx",
-  "speed": 0.95,
-  "lead": 0,
-  "outro": 2.8,
-  "gap": 0.25,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "The Monster Who Showed Ram the Way",
+ "episode": 51,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Ayodhya": "Ayodhyaa",
+  "Kabandha": "Kubundha",
+  "Kabandha's": "Kubundha's",
+  "Sugriva": "Soogreeva",
+  "Sugriva's": "Soogreeva's",
+  "Rishyamuka": "Rishyamookha",
+  "Pampa": "Pumpaa",
+  "gandharva": "gundharva",
+  "Shabari": "Shubaree",
+  "Shabari's": "Shubaree's",
+  "Matanga": "Mutunga",
+  "Ravan": "Raavun"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 71-73 (Kabandha's curse and cremation, his shining form, advice to befriend Sugriva at Rishyamuka near Pampa, and to visit Shabari)"
+ ],
+ "lines": [
+  {
+   "text": "A monster's dying words gave Ram the key to finding Sita.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Lakshman's": "Lukshmun's",
-    "Lakshman": "Lukshmun",
-    "Ramayan": "Raamaayun",
-    "Ayodhya": "Ayodhyaa",
-    "Kabandha": "Kubundha",
-    "Kabandha's": "Kubundha's",
-    "Sugriva": "Soogreeva",
-    "Sugriva's": "Soogreeva's",
-    "Rishyamuka": "Rishyamookha",
-    "Pampa": "Pumpaa",
-    "gandharva": "gundharva",
-    "Shabari": "Shubaree",
-    "Shabari's": "Shubaree's",
-    "Matanga": "Mutunga",
-    "Ravan": "Raavun"
+  {
+   "text": "Ram, a prince in exile, had defeated a headless giant.",
+   "mood": "calm"
   },
-  "sources": [
-    "Valmiki Ramayana, Aranya Kanda, sargas 71-73 (Kabandha's curse and cremation, his shining form, advice to befriend Sugriva at Rishyamuka near Pampa, and to visit Shabari)"
-  ],
-  "lines": [
-    {
-      "text": "A monster's dying words gave Ram the key to finding Sita.",
-      "caps": "A MONSTER'S *LAST WORDS"
-    },
-    {
-      "text": "Ram, a prince in exile, had defeated a headless giant.",
-      "caps": "THE *HEADLESS GIANT"
-    },
-    {
-      "text": "Kabandha, the giant, made a strange request.",
-      "caps": "KABANDHA'S *REQUEST"
-    },
-    {
-      "text": "Burn my body, and I will be free.",
-      "caps": "*BURN MY BODY"
-    },
-    {
-      "text": "Once, he was a gandharva, a heavenly singer.",
-      "caps": "ONCE A *HEAVENLY SINGER"
-    },
-    {
-      "text": "But he frightened sages, and was cursed into a monster.",
-      "caps": "A *CURSE"
-    },
-    {
-      "text": "So Ram lit the fire, and Kabandha burned.",
-      "caps": "RAM *LIT THE FIRE"
-    },
-    {
-      "text": "A shining figure rose from the fire, in a chariot.",
-      "caps": "*RISING FROM FIRE"
-    },
-    {
-      "text": "Free at last, he glowed like the sun.",
-      "caps": "*FREE AT LAST"
-    },
-    {
-      "text": "Now listen, Ram, he said.",
-      "caps": "*LISTEN, RAM"
-    },
-    {
-      "text": "Go to Sugriva, a monkey king banished by his brother.",
-      "caps": "GO TO *SUGRIVA"
-    },
-    {
-      "text": "He hides on Rishyamuka hill, beside Lake Pampa.",
-      "caps": "*RISHYAMUKA HILL"
-    },
-    {
-      "text": "Be his friend, and he will find Sita.",
-      "caps": "BE HIS *FRIEND"
-    },
-    {
-      "text": "His monkeys search the whole earth.",
-      "caps": "EVERY *CORNER OF EARTH"
-    },
-    {
-      "text": "He pointed to a far hill, and rose into the sky.",
-      "caps": "*POINTING THE WAY"
-    },
-    {
-      "text": "Ram looked up, and hope returned.",
-      "caps": "*HOPE RETURNED"
-    },
-    {
-      "text": "First, an old woman had waited her whole life for him.",
-      "caps": "AN OLD WOMAN *WAITED"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "tense"
-    },
-    {
-      "line": 3,
-      "mood": "calm"
-    },
-    {
-      "line": 6,
-      "mood": "tense"
-    },
-    {
-      "line": 7,
-      "mood": "epic"
-    },
-    {
-      "line": 9,
-      "mood": "calm"
-    },
-    {
-      "line": 14,
-      "mood": "epic"
-    },
-    {
-      "line": 16,
-      "mood": "calm"
-    }
-  ],
-  "chatterbox": {
-    "exaggeration": 0.65,
-    "cfg_weight": 0.3,
-    "temperature": 0.8,
-    "seed": 5151,
-    "tempo": 0.9
+  {
+   "text": "Kabandha, the giant, made a strange request.",
+   "mood": "grave"
   },
-  "music_style": "sitar",
-  "approved": true
+  {
+   "text": "Burn my body, and I will be free.",
+   "mood": "grave"
+  },
+  {
+   "text": "Once, he was a gandharva, a heavenly singer.",
+   "mood": "wonder"
+  },
+  {
+   "text": "But he frightened sages, and was cursed into a monster.",
+   "mood": "grave"
+  },
+  {
+   "text": "So Ram lit the fire, and Kabandha burned.",
+   "mood": "grave"
+  },
+  {
+   "text": "A shining figure rose from the fire, in a chariot.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Free at last, he glowed like the sun.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Now listen, Ram, he said.",
+   "mood": "grave"
+  },
+  {
+   "text": "Go to Sugriva, a monkey king banished by his brother.",
+   "mood": "grave"
+  },
+  {
+   "text": "He hides on Rishyamuka hill, beside Lake Pampa.",
+   "mood": "calm"
+  },
+  {
+   "text": "Be his friend, and he will find Sita.",
+   "mood": "grave"
+  },
+  {
+   "text": "His monkeys search the whole earth.",
+   "mood": "calm"
+  },
+  {
+   "text": "He pointed to a far hill, and rose into the sky.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Ram looked up, and hope returned.",
+   "mood": "calm"
+  },
+  {
+   "text": "First, an old woman had waited her whole life for him.",
+   "mood": "calm"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 7,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  },
+  {
+   "line": 14,
+   "mood": "epic"
+  },
+  {
+   "line": 16,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "sitar",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v18-2026-12-16",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 8,
+   "db": -31
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 6,
+   "to_line": 8,
+   "db": -27
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 9,
+   "to_line": 17,
+   "db": -29,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "Burn",
+   "line": 3,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.3
+  },
+  {
+   "word": "lit",
+   "line": 6,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": 0.3
+  },
+  {
+   "word": "shining",
+   "line": 7,
+   "dt": -0.1,
+   "file": "jewel_clink",
+   "db": -28,
+   "pan": 0.2
+  },
+  {
+   "word": "glowed",
+   "line": 8,
+   "dt": -0.1,
+   "file": "jewel_clink",
+   "db": -28,
+   "pan": -0.2
+  },
+  {
+   "word": "monkey",
+   "line": 10,
+   "dt": -0.1,
+   "file": "monkey_chatter",
+   "db": -28,
+   "dur": 1.8,
+   "pan": -0.3
+  },
+  {
+   "word": "hides",
+   "line": 11,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.3
+  },
+  {
+   "word": "monkeys",
+   "line": 13,
+   "dt": -0.1,
+   "file": "monkey_chatter",
+   "db": -28,
+   "dur": 1.8,
+   "pan": 0.2
+  },
+  {
+   "word": "search",
+   "line": 13,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.2
+  },
+  {
+   "word": "pointed",
+   "line": 14,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  }
+ ]
 }
