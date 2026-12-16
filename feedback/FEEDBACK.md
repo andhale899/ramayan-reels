@@ -234,3 +234,23 @@ Read:
 - IG: every reel stops at its ~115-140 first test batch; still only EP4 ever broke out. Lost the 1 follower.
 - YT is the only thing growing, slowly: EP14 "Never Swear Before You Listen" (22) and EP15 (15) are the new top Shorts; EP16-18 not picked up yet.
 - Opening v2 YT test (EP32) goes live Dec 18; EP46-52 v3 test reads Dec 26.
+
+## 2026-12-16 21:10 UTC · Daily check EP1-27 (IG media/info JSON in Browser 1, YT Studio list, text only)
+| ep | IG views (likes) | YT views |
+|---|---|---|
+| EP19 | 129 (0) | 3 |
+| EP20 | 119 (2) | 24 |
+| EP21 | 111 (3) | **35** (top) |
+| EP22 | 123 (1) | 18 |
+| EP23 | 123 (0) | 21 |
+| EP24 | 116 (1) | 2 |
+| EP25 (20 h) | 143 (1) | 3 |
+| EP26 (14 h, new sound) | 114 (0) | 4 |
+| EP27 (7 h, new sound) | 121 (2) | 3 |
+| EP1-18 | unchanged (EP4 1,130; rest 113-173) | small gains: EP15 18, EP14 24 |
+Totals: IG ~4,500 views incl. EP1-3 + teaser, **0 shares**, **0 followers**. YT ~340 public Short views, 311 views / 0.6 h watch time in 28 days, **4 subscribers** (no change).
+
+Read:
+- IG: still every reel stops at its ~110-145 first test batch; nothing new broke out. New-sound reels (EP26-27) land in the same band so far (too early to judge).
+- YT: slowly doubling every ~3 days (190 -> 340). Bharat/Guha/Chitrakoot Shorts (EP20-23) got 18-35 each, the best run yet.
+- No test episode has aired yet: Opening v2 YT test EP32 goes out Dec 18, EP37 Dec 19, EP42 Dec 21; v3 test EP47/49/52 Dec 23-25.
