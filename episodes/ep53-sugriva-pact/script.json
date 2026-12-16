@@ -1,249 +1,232 @@
 {
-  "title": "The Monkey Who Carried Two Princes",
-  "episode": 53,
-  "lead": 0.3,
-  "outro": 2.8,
-  "gap": 0.6,
-  "music": "kaggle",
-  "brand": {
-    "name": "RAMAYAN RETOLD",
-    "handle": "@ramayan.retold"
+ "title": "The Monkey Who Carried Two Princes",
+ "episode": 53,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Hanuman": "Hunumaan",
+  "Sugriva": "Soogreeva",
+  "Vali": "Vaalee",
+  "Hanuman's": "Hunumaan's"
+ },
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda, sargas 3-6 (Hanuman meets Ram and Lakshman, carries them to Rishyamuka, the fire-witnessed friendship; Sugriva shows the jewels Sita dropped; Lakshman knows only the anklets)"
+ ],
+ "lines": [
+  {
+   "text": "A monkey carried two armed princes up a mountain, one on each shoulder.",
+   "mood": "wonder"
   },
-  "pron": {
-    "Ram's": "Raam's",
-    "Ram": "Raam",
-    "Sita's": "Seeta's",
-    "Sita": "Seeta",
-    "Seeta": "Seeta",
-    "Lakshman's": "Lukshmun's",
-    "Lakshman": "Lukshmun",
-    "Ramayan": "Raamaayun",
-    "Maricha": "Maareecha",
-    "Ravan": "Raavun",
-    "Ravan's": "Raavun's",
-    "Lanka": "Lunkaa",
-    "Jatayu": "Jutaayu",
-    "Jatayu's": "Jutaayu's",
-    "Ha": "Haa",
-    "Panchavati": "Punchavatee",
-    "Hanuman": "Hunumaan",
-    "Sugriva": "Soogreeva",
-    "Vali": "Vaalee",
-    "Hanuman's": "Hunumaan's"
+  {
+   "text": "His name was Hanuman, and he served an exiled monkey king.",
+   "mood": "calm"
   },
-  "sources": [
-    "Valmiki Ramayana, Kishkindha Kanda, sargas 3-6 (Hanuman meets Ram and Lakshman, carries them to Rishyamuka, the fire-witnessed friendship; Sugriva shows the jewels Sita dropped; Lakshman knows only the anklets)"
-  ],
-  "lines": [
-    {
-      "text": "A monkey carried two armed princes up a mountain, one on each shoulder.",
-      "caps": "A MONKEY CARRIED *TWO PRINCES",
-      "mood": "wonder"
-    },
-    {
-      "text": "His name was Hanuman, and he served an exiled monkey king.",
-      "caps": "*HANUMAN | AND HIS KING",
-      "mood": "calm"
-    },
-    {
-      "text": "That king, Sugriva, was hiding on a hill from his own brother, Vali.",
-      "caps": "*SUGRIVA, HIDING | FROM HIS BROTHER",
-      "mood": "urgent"
-    },
-    {
-      "text": "Ram, a prince who had lost his wife, was searching for her.",
-      "caps": "RAM *SEARCHES | FOR SITA",
-      "mood": "grave"
-    },
-    {
-      "text": "Hanuman, disguised as a beggar, heard Ram's calm voice, and knew these were no spies.",
-      "caps": "NO *SPIES",
-      "mood": "calm"
-    },
-    {
-      "text": "So he lifted both brothers onto his shoulders, and climbed.",
-      "caps": "*CLIMBING",
-      "mood": "wonder"
-    },
-    {
-      "text": "At the top, Sugriva stood waiting, afraid and hopeful.",
-      "caps": "AFRAID AND *HOPEFUL",
-      "mood": "urgent"
-    },
-    {
-      "text": "Hanuman lit a fire between them.",
-      "caps": "A *FIRE | BETWEEN THEM",
-      "mood": "calm"
-    },
-    {
-      "text": "Ram and Sugriva clasped hands before the flames.",
-      "caps": "*HANDS CLASPED",
-      "mood": "calm"
-    },
-    {
-      "text": "Your friend is my friend. Your enemy is my enemy.",
-      "caps": "*FRIEND | *ENEMY",
-      "mood": "grave"
-    },
-    {
-      "text": "Then Sugriva brought out a bundle wrapped in cloth.",
-      "caps": "A *BUNDLE IN CLOTH",
-      "mood": "calm"
-    },
-    {
-      "text": "Inside were jewels that a woman had dropped from the sky.",
-      "caps": "*JEWELS FROM THE SKY",
-      "mood": "wonder"
-    },
-    {
-      "text": "Ram looked at them, and could not speak.",
-      "caps": "RAM *COULD NOT SPEAK",
-      "mood": "grave"
-    },
-    {
-      "text": "He asked Lakshman if he knew them.",
-      "caps": "DO YOU *KNOW THEM?",
-      "mood": "calm"
-    },
-    {
-      "text": "Lakshman said, I only know her anklets. I bowed at her feet every day.",
-      "caps": "*ONLY HER ANKLETS",
-      "mood": "grave"
-    },
-    {
-      "text": "Ram wept, but now he had a friend, and a clue.",
-      "caps": "A *FRIEND, A *CLUE",
-      "mood": "calm"
-    },
-    {
-      "text": "Follow for the next secret of the Ramayan.",
-      "caps": "*FOLLOW FOR THE | NEXT *SECRET",
-      "mood": "calm"
-    }
-  ],
-  "moods": [
-    {
-      "line": 0,
-      "mood": "epic"
-    },
-    {
-      "line": 1,
-      "mood": "calm"
-    },
-    {
-      "line": 2,
-      "mood": "tense"
-    },
-    {
-      "line": 3,
-      "mood": "calm"
-    },
-    {
-      "line": 5,
-      "mood": "epic"
-    },
-    {
-      "line": 6,
-      "mood": "tense"
-    },
-    {
-      "line": 7,
-      "mood": "calm"
-    },
-    {
-      "line": 8,
-      "mood": "epic"
-    },
-    {
-      "line": 10,
-      "mood": "tense"
-    },
-    {
-      "line": 12,
-      "mood": "calm"
-    }
-  ],
-  "music_style": "bansuri",
-  "approved": true,
-  "engine": "turbo",
-  "ref": "assets/voice/narrator_ref_hm_omega.wav",
-  "turbo": {
-    "seed": 5353
+  {
+   "text": "That king, Sugriva, was hiding on a hill from his own brother, Vali.",
+   "mood": "urgent"
   },
-  "music_xfade": 1.4,
-  "music_boom": false,
-  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh",
-  "ambience": [
-    {
-      "file": "wind_mountain_loop",
-      "from_line": 0,
-      "to_line": 2,
-      "db": -30
-    },
-    {
-      "file": "birds_forest_loop",
-      "from_line": 0,
-      "to_line": 2,
-      "db": -31
-    },
-    {
-      "file": "birds_forest_loop",
-      "from_line": 3,
-      "to_line": 4,
-      "db": -28
-    },
-    {
-      "file": "stream_water_loop",
-      "from_line": 3,
-      "to_line": 4,
-      "db": -33
-    },
-    {
-      "file": "wind_mountain_loop",
-      "from_line": 5,
-      "to_line": 6,
-      "db": -29
-    },
-    {
-      "file": "birds_forest_loop",
-      "from_line": 5,
-      "to_line": 6,
-      "db": -33
-    },
-    {
-      "file": "fire_crackle_loop",
-      "from_line": 7,
-      "to_line": 9,
-      "db": -27
-    },
-    {
-      "file": "wind_mountain_loop",
-      "from_line": 7,
-      "to_line": 14,
-      "db": -32
-    },
-    {
-      "file": "birds_forest_loop",
-      "from_line": 10,
-      "to_line": 11,
-      "db": -33
-    },
-    {
-      "file": "fire_crackle_loop",
-      "from_line": 16,
-      "to_line": 16,
-      "db": -28,
-      "fade": 2.0,
-      "tail": 2.4
-    },
-    {
-      "file": "crickets_loop",
-      "from_line": 15,
-      "to_line": 16,
-      "db": -31,
-      "fade": 2.0,
-      "tail": 2.4
-    }
-  ],
-  "music_db": -14
+  {
+   "text": "Ram, a prince who had lost his wife, was searching for her.",
+   "mood": "grave"
+  },
+  {
+   "text": "Hanuman, disguised as a beggar, heard Ram's calm voice, and knew these were no spies.",
+   "mood": "calm"
+  },
+  {
+   "text": "So he lifted both brothers onto his shoulders, and climbed.",
+   "mood": "wonder"
+  },
+  {
+   "text": "At the top, Sugriva stood waiting, afraid and hopeful.",
+   "mood": "urgent"
+  },
+  {
+   "text": "Hanuman lit a fire between them.",
+   "mood": "calm"
+  },
+  {
+   "text": "Ram and Sugriva clasped hands before the flames.",
+   "mood": "calm"
+  },
+  {
+   "text": "Your friend is my friend. Your enemy is my enemy.",
+   "mood": "grave"
+  },
+  {
+   "text": "Then Sugriva brought out a bundle wrapped in cloth.",
+   "mood": "calm"
+  },
+  {
+   "text": "Inside were jewels that a woman had dropped from the sky.",
+   "mood": "wonder"
+  },
+  {
+   "text": "Ram looked at them, and could not speak.",
+   "mood": "grave"
+  },
+  {
+   "text": "He asked Lakshman if he knew them.",
+   "mood": "calm"
+  },
+  {
+   "text": "Lakshman said, I only know her anklets. I bowed at her feet every day.",
+   "mood": "grave"
+  },
+  {
+   "text": "Ram wept, but now he had a friend, and a clue.",
+   "mood": "calm"
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 5,
+   "mood": "epic"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 7,
+   "mood": "calm"
+  },
+  {
+   "line": 8,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "tense"
+  },
+  {
+   "line": 12,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "bansuri",
+ "approved": true,
+ "engine": "turbo",
+ "ref": "assets/voice/narrator_ref_hm_omega.wav",
+ "turbo": {
+  "seed": 5353
+ },
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 2,
+   "db": -30
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 2,
+   "db": -31
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 3,
+   "to_line": 4,
+   "db": -28
+  },
+  {
+   "file": "stream_water_loop",
+   "from_line": 3,
+   "to_line": 4,
+   "db": -33
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 5,
+   "to_line": 6,
+   "db": -29
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 5,
+   "to_line": 6,
+   "db": -33
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 7,
+   "to_line": 9,
+   "db": -27
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 7,
+   "to_line": 14,
+   "db": -32
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 10,
+   "to_line": 11,
+   "db": -33
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 16,
+   "to_line": 16,
+   "db": -28,
+   "fade": 2.0,
+   "tail": 2.4
+  },
+  {
+   "file": "crickets_loop",
+   "from_line": 15,
+   "to_line": 16,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "music_db": -14
 }
