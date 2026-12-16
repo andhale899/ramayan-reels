@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 09:54 AM IST (01:24 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 16 Dec 2026, 09:59 AM IST (01:29 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -11,12 +11,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
 - (Dec 13) Instagram app > Settings > Sharing to other apps (or Crossposting) > turn ON "Share your reels to Facebook" for future reels. Nothing new is rendered until the Opening v2 YouTube result is read on Dec 22.
-- EP48: YouTube not uploaded yet (slot Wed 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP49: YouTube not uploaded yet (slot Thu 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP50: YouTube not uploaded yet (slot Thu 01:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP51: YouTube not uploaded yet (slot Thu 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP52: YouTube not uploaded yet (slot Fri 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP53: YouTube not uploaded yet (slot Sat 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- Nothing automatic is waiting.
 
 ## Episodes
 
@@ -69,12 +64,12 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/replace) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Wed 23 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/n0LOADOreSE) · [IG](https://instagram.com/reel/replace) | [EP46-empty-hut-v18.mp4](../videos/EP46-empty-hut-v18.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 23 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/kj30edWQ-Vc) · [IG](https://instagram.com/reel/replace) | [EP47-ram-asks-trees-v18.mp4](../videos/EP47-ram-asks-trees-v18.mp4) | - |
-| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP48-jatayu-last-words-v18.mp4](../videos/EP48-jatayu-last-words-v18.mp4) | - |
-| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP49-jatayu-funeral-v18.mp4](../videos/EP49-jatayu-funeral-v18.mp4) | - |
-| 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 24 Dec 01:00 PM IST<br>Thu 04:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP50-kabandha-v18.mp4](../videos/EP50-kabandha-v18.mp4) | - |
-| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP51-kabandha-freed-v18.mp4](../videos/EP51-kabandha-freed-v18.mp4) | - |
-| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP52-shabari-v18.mp4](../videos/EP52-shabari-v18.mp4) | - |
-| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP53-sugriva-pact-v18.mp4](../videos/EP53-sugriva-pact-v18.mp4) | - |
+| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/fUa7MSyWpMI) · [IG](https://instagram.com/reel/replace) | [EP48-jatayu-last-words-v18.mp4](../videos/EP48-jatayu-last-words-v18.mp4) | - |
+| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/rAQSU7z82Y4) · [IG](https://instagram.com/reel/replace) | [EP49-jatayu-funeral-v18.mp4](../videos/EP49-jatayu-funeral-v18.mp4) | - |
+| 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 24 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/kkBcYug6jxo) · [IG](https://instagram.com/reel/replace) | [EP50-kabandha-v18.mp4](../videos/EP50-kabandha-v18.mp4) | - |
+| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/8HNnTdrHRts) · [IG](https://instagram.com/reel/replace) | [EP51-kabandha-freed-v18.mp4](../videos/EP51-kabandha-freed-v18.mp4) | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/_5ESFKm3cW8) · [IG](https://instagram.com/reel/replace) | [EP52-shabari-v18.mp4](../videos/EP52-shabari-v18.mp4) | - |
+| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/RlENs6O6TZ4) · [IG](https://instagram.com/reel/replace) | [EP53-sugriva-pact-v18.mp4](../videos/EP53-sugriva-pact-v18.mp4) | - |
 
 ## Calendar (next posts)
 
@@ -1264,7 +1259,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP48 · Jatayu's Last Words</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/fUa7MSyWpMI/mqdefault.jpg)<br>
 **Hook:** This bird stayed alive just long enough to say one name.
 
 > This bird stayed alive just long enough to say one name.
@@ -1291,7 +1286,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (scheduled, music: santoor)</summary>
 
-
+![](https://i.ytimg.com/vi/rAQSU7z82Y4/mqdefault.jpg)<br>
 **Hook:** A king's son did for a bird what sons do for their fathers.
 
 > A king's son did for a bird what sons do for their fathers.
@@ -1316,7 +1311,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP50 · The Giant With No Head</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/kkBcYug6jxo/mqdefault.jpg)<br>
 **Hook:** This monster had no head, and his mouth was in his stomach.
 
 > This monster had no head, and his mouth was in his stomach.
@@ -1341,7 +1336,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/8HNnTdrHRts/mqdefault.jpg)<br>
 **Hook:** A monster's dying words gave Ram the key to finding Sita.
 
 > A monster's dying words gave Ram the key to finding Sita.
@@ -1366,7 +1361,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP52 · The Woman Who Waited for Ram</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/_5ESFKm3cW8/mqdefault.jpg)<br>
 **Hook:** She waited her whole life for one guest. He came.
 
 > She waited her whole life for one guest. He came.
@@ -1392,7 +1387,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/RlENs6O6TZ4/mqdefault.jpg)<br>
 **Hook:** A monkey carried two armed princes up a mountain, one on each shoulder.
 
 > A monkey carried two armed princes up a mountain, one on each shoulder.
