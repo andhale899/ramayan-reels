@@ -34,3 +34,9 @@ Report per episode: YT old id private yes/no; IG old deleted yes/no; IG new sche
 3. Schedule: switch via JS, scroll `spinbutton.scrollIntoView()`, close hashtag popup by clicking the "New reel" title; date = dropdown then real click on the day;
    time = real click on each spinbutton + ArrowUp/Down; AM/PM aria-valuenow 0=AM 1=PM. Return JSON.stringify(...) from JS (long strings with = or : get blocked).
    Browser 2 runs in GMT-3 (slot 07:30Z = 04:30 local).
+4. (EP27-39 run) Studio: two real clicks on the visibility button (focus, then open); then JS: click tp-yt-paper-radio-button[name=PRIVATE],
+   ytcp-button#save-button (Done), ytcp-button#save; poll ~10 s for the list anchor.
+   IG: delete old = JS click the `[role=button][draggable=true]` card -> "Delete scheduled content" -> "Delete". From the GitHub popup send
+   video + thumbs/EPNN.jpg + post.md (as caption.txt) in one JS call; store by name in the IG listener (`__rrAll[name]=file`).
+   Crop = `svg[aria-label="Select Crop"]` -> Original. Date dropdown = [role=button] with "Dec 16, 2026"; JS clicks on day buttons work.
+   Hours wrap across 11/12 and flip AM/PM: check aria-valuenow. Dec 20+ is on "Next week". Other 8:30 AM image posts: leave alone.

@@ -278,7 +278,7 @@
       "id": "ep27-sandals",
       "slot": "2026-12-16T14:30:00Z",
       "video": "EP27-sandals-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "FOi8aPzfRrs"
       ],
@@ -290,7 +290,7 @@
       "id": "ep28-anasuya-gift",
       "slot": "2026-12-17T01:30:00Z",
       "video": "EP28-anasuya-gift-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "CBEaRVUWW60"
       ],
@@ -302,7 +302,7 @@
       "id": "ep29-viradha",
       "slot": "2026-12-17T07:30:00Z",
       "video": "EP29-viradha-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "w3huP1Qd24M"
       ],
@@ -314,7 +314,7 @@
       "id": "ep30-sharabhanga",
       "slot": "2026-12-17T14:30:00Z",
       "video": "EP30-sharabhanga-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "MZ1Vs0n-dt8"
       ],
@@ -326,7 +326,7 @@
       "id": "ep31-hill-of-bones",
       "slot": "2026-12-18T01:30:00Z",
       "video": "EP31-hill-of-bones-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "t16QfJKVu0I"
       ],
@@ -338,7 +338,7 @@
       "id": "ep32-agastya-vatapi",
       "slot": "2026-12-18T07:30:00Z",
       "video": "EP32-agastya-vatapi-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytOld": "SeJ193ASA-8",
       "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
       "ytPrev": [
@@ -352,7 +352,7 @@
       "id": "ep33-agastya-weapons",
       "slot": "2026-12-18T14:30:00Z",
       "video": "EP33-agastya-weapons-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "k1eKqJWFB0E"
       ],
@@ -364,7 +364,7 @@
       "id": "ep34-jatayu-panchavati",
       "slot": "2026-12-19T01:30:00Z",
       "video": "EP34-jatayu-panchavati-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "kb_w80cP9WI"
       ],
@@ -376,7 +376,7 @@
       "id": "ep35-shurpanakha",
       "slot": "2026-12-19T07:30:00Z",
       "video": "EP35-shurpanakha-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "2j__JHPeZZ4"
       ],
@@ -388,7 +388,7 @@
       "id": "ep36-fourteen-demons",
       "slot": "2026-12-19T14:30:00Z",
       "video": "EP36-fourteen-demons-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "1kj_xKt0Mjg"
       ],
@@ -398,7 +398,7 @@
       "id": "ep37-one-vs-14000",
       "slot": "2026-12-20T01:30:00Z",
       "video": "EP37-one-vs-14000-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytOld": "B-nR6nyBsNA",
       "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
       "ytPrev": [
@@ -410,7 +410,7 @@
       "id": "ep38-khara-falls",
       "slot": "2026-12-20T07:30:00Z",
       "video": "EP38-khara-falls-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "fgQwAa8dwvo"
       ],
@@ -420,7 +420,7 @@
       "id": "ep39-akampana",
       "slot": "2026-12-20T14:30:00Z",
       "video": "EP39-akampana-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "kwz19TSfEso"
       ],
@@ -429,60 +429,74 @@
     {
       "id": "ep40-sister-shames",
       "slot": "2026-12-21T01:30:00Z",
-      "video": "EP40-sister-shames.mp4",
-      "ig": "scheduled",
-      "yt": "6ysSGhoAFPw",
-      "thumb": true
+      "video": "EP40-sister-shames-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "6ysSGhoAFPw"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep41-maricha-warns",
       "slot": "2026-12-21T07:30:00Z",
-      "video": "EP41-maricha-warns.mp4",
-      "ig": "scheduled",
-      "yt": "uaIKftrXc24",
-      "thumb": true
+      "video": "EP41-maricha-warns-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "uaIKftrXc24"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep42-golden-deer",
       "slot": "2026-12-21T14:30:00Z",
-      "video": "EP42-golden-deer-v2.mp4",
-      "ig": "scheduled",
+      "video": "EP42-golden-deer-v18.mp4",
+      "ig": "replace",
       "ytOld": "TAATPueoyDA",
       "note": "Opening v2 sample test 2026-12-11 (IG keeps the old version)",
-      "yt": "3E0kSV84GQc",
-      "thumb": true
+      "ytPrev": [
+        "3E0kSV84GQc"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep43-voice-in-forest",
       "slot": "2026-12-22T01:30:00Z",
-      "video": "EP43-voice-in-forest.mp4",
-      "ig": "scheduled",
-      "yt": "ggLG49AKhVo",
-      "thumb": true
+      "video": "EP43-voice-in-forest-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "ggLG49AKhVo"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep44-false-sage",
       "slot": "2026-12-22T07:30:00Z",
-      "video": "EP44-false-sage.mp4",
-      "ig": "scheduled",
-      "yt": "P6SlRsjARTo",
-      "thumb": true
+      "video": "EP44-false-sage-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "P6SlRsjARTo"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep45-jatayu-fights",
       "slot": "2026-12-22T14:30:00Z",
-      "video": "EP45-jatayu-fights.mp4",
-      "ig": "scheduled",
-      "yt": "m8nYGs1ZkWw",
-      "thumb": true
+      "video": "EP45-jatayu-fights-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "m8nYGs1ZkWw"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep46-empty-hut",
       "slot": "2026-12-23T01:30:00Z",
-      "video": "EP46-empty-hut.mp4",
-      "ig": "scheduled",
-      "yt": "hGumGXBPyOo",
-      "thumb": true
+      "video": "EP46-empty-hut-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "hGumGXBPyOo"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep47-ram-asks-trees",
