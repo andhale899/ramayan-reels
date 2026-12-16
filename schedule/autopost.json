@@ -266,7 +266,7 @@
       "id": "ep26-ram-refuses",
       "slot": "2026-12-16T07:30:00Z",
       "video": "EP26-ram-refuses-v18.mp4",
-      "ig": "replace",
+      "ig": "scheduled-v18",
       "ytPrev": [
         "tHx2hBLBoHE"
       ],
@@ -275,42 +275,52 @@
     {
       "id": "ep27-sandals",
       "slot": "2026-12-16T14:30:00Z",
-      "video": "EP27-sandals.mp4",
-      "ig": "scheduled",
-      "yt": "FOi8aPzfRrs",
-      "thumb": true
+      "video": "EP27-sandals-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "FOi8aPzfRrs"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep28-anasuya-gift",
       "slot": "2026-12-17T01:30:00Z",
-      "video": "EP28-anasuya-gift.mp4",
-      "ig": "scheduled",
-      "yt": "CBEaRVUWW60",
-      "thumb": true
+      "video": "EP28-anasuya-gift-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "CBEaRVUWW60"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep29-viradha",
       "slot": "2026-12-17T07:30:00Z",
-      "video": "EP29-viradha.mp4",
-      "ig": "scheduled",
-      "yt": "w3huP1Qd24M",
-      "thumb": true
+      "video": "EP29-viradha-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "w3huP1Qd24M"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep30-sharabhanga",
       "slot": "2026-12-17T14:30:00Z",
-      "video": "EP30-sharabhanga.mp4",
-      "ig": "scheduled",
-      "yt": "MZ1Vs0n-dt8",
-      "thumb": true
+      "video": "EP30-sharabhanga-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "MZ1Vs0n-dt8"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep31-hill-of-bones",
       "slot": "2026-12-18T01:30:00Z",
-      "video": "EP31-hill-of-bones.mp4",
-      "ig": "scheduled",
-      "yt": "t16QfJKVu0I",
-      "thumb": true
+      "video": "EP31-hill-of-bones-v18.mp4",
+      "ig": "replace",
+      "ytPrev": [
+        "t16QfJKVu0I"
+      ],
+      "sound": "v18-2026-12-16"
     },
     {
       "id": "ep32-agastya-vatapi",

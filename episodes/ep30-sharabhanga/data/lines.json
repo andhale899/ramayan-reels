@@ -1,113 +1,115 @@
 {
- "duration": 60.932,
+ "duration": 63.189,
+ "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "The king of the gods came to his door, and he waited for someone else.",
-   "start": 0.04,
-   "end": 3.92
+   "start": 0.3,
+   "end": 4.587
   },
   {
    "i": 1,
    "text": "Deep in the forest lived Sharabhanga, an old sage of great prayer.",
-   "start": 4.56,
-   "end": 8.76
+   "start": 5.187,
+   "end": 9.389
   },
   {
    "i": 2,
    "text": "Ram, a prince, came to the hermitage.",
-   "start": 9.54,
-   "end": 11.56
+   "start": 9.989,
+   "end": 12.739
   },
   {
    "i": 3,
    "text": "They saw a blazing chariot waiting in the sky.",
-   "start": 13.08,
-   "end": 15.7
+   "start": 13.339,
+   "end": 15.901
   },
   {
    "i": 4,
    "text": "In it sat Indra, king of the gods.",
-   "start": 16.22,
-   "end": 18.62
+   "start": 16.501,
+   "end": 19.003
   },
   {
    "i": 5,
    "text": "He came to take the sage to heaven.",
-   "start": 19.22,
-   "end": 21.16
+   "start": 19.603,
+   "end": 21.766
   },
   {
    "i": 6,
    "text": "But when Indra saw Ram, he stopped.",
-   "start": 21.66,
-   "end": 24.12
+   "start": 22.366,
+   "end": 24.72
   },
   {
    "i": 7,
    "text": "He said: not yet, Ram. First finish your work in the forest.",
-   "start": 24.76,
-   "end": 28.94
+   "start": 25.32,
+   "end": 29.465
   },
   {
    "i": 8,
    "text": "The chariot vanished.",
-   "start": 29.32,
-   "end": 30.7
+   "start": 30.065,
+   "end": 31.401
   },
   {
    "i": 9,
    "text": "I refused heaven to see you first.",
-   "start": 31.32,
-   "end": 33.72
+   "start": 32.001,
+   "end": 34.143
   },
   {
    "i": 10,
    "text": "Then the old sage lit a sacred fire.",
-   "start": 34.26,
-   "end": 36.86
+   "start": 34.743,
+   "end": 37.2
   },
   {
    "i": 11,
    "text": "Calmly, he stepped into the flames.",
-   "start": 37.28,
-   "end": 39.4
+   "start": 37.8,
+   "end": 40.182
   },
   {
    "i": 12,
    "text": "The fire did not burn him. It lifted him.",
-   "start": 39.96,
-   "end": 42.58
+   "start": 40.782,
+   "end": 43.342
   },
   {
    "i": 13,
    "text": "He rose, young and shining like gold.",
-   "start": 42.98,
-   "end": 45.92
+   "start": 43.942,
+   "end": 46.579
   },
   {
    "i": 14,
    "text": "He flew past the gods to Brahma's world.",
-   "start": 46.46,
-   "end": 48.96
+   "start": 47.179,
+   "end": 50.415
   },
   {
    "i": 15,
    "text": "Then hermits begged Ram for help.",
-   "start": 49.54,
-   "end": 51.2
+   "start": 51.015,
+   "end": 52.775
   },
   {
    "i": 16,
    "text": "They would lead him to a hill, and it was not made of stone.",
-   "start": 51.56,
-   "end": 54.68
+   "start": 53.375,
+   "end": 56.824
   },
   {
    "i": 17,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 54.72,
-   "end": 60.549
+   "start": 57.424,
+   "end": 60.389
   }
  ]
 }
