@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 17 Dec 2026, 02:41 AM IST (06:11 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 17 Dec 2026, 09:07 AM IST (12:37 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -44,7 +44,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · IG scheduled | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | ig_views 143 / yt_views 3 / likes 1 / shares 0 |
 | 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/Mw3s1Y5VQ7A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP26-ram-refuses-v18.mp4](../videos/EP26-ram-refuses-v18.mp4) | ig_views 114 / yt_views 4 / likes 0 / shares 0 |
 | 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Wed 16 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/X-e0Ho77eTw) · [IG](https://instagram.com/reel/scheduled-v18) | [EP27-sandals-v18.mp4](../videos/EP27-sandals-v18.mp4) | ig_views 121 / yt_views 3 / likes 2 / shares 0 |
-| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Thu 17 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/gS210HE0y6g) · [IG](https://instagram.com/reel/scheduled-v18) | [EP28-anasuya-gift-v18.mp4](../videos/EP28-anasuya-gift-v18.mp4) | - |
+| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Thu 17 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/gS210HE0y6g) · [IG](https://instagram.com/reel/scheduled-v18) | [EP28-anasuya-gift-v18.mp4](../videos/EP28-anasuya-gift-v18.mp4) | - |
 | 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/v_kMSoHB6Xo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP29-viradha-v18.mp4](../videos/EP29-viradha-v18.mp4) | - |
 | 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 17 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/iW421_UhJ_I) · [IG](https://instagram.com/reel/scheduled-v18) | [EP30-sharabhanga-v18.mp4](../videos/EP30-sharabhanga-v18.mp4) | - |
 | 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Fri 18 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/G3sCbt0EHwM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP31-hill-of-bones-v18.mp4](../videos/EP31-hill-of-bones-v18.mp4) | - |
@@ -73,10 +73,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Wed 16 Dec 07:00 AM IST · EP25 The King Who Died of a Promise (live)
 - Wed 16 Dec 01:00 PM IST · EP26 Ram Refuses the Throne (live)
 - Wed 16 Dec 08:00 PM IST · EP27 The Sandals That Ruled a Kingdom (live)
-- Thu 17 Dec 07:00 AM IST · EP28 Anasuya's Gift to Sita (scheduled)
+- Thu 17 Dec 07:00 AM IST · EP28 Anasuya's Gift to Sita (live)
 - Thu 17 Dec 01:00 PM IST · EP29 Viradha, the Giant No Weapon Could Kill (scheduled)
 - Thu 17 Dec 08:00 PM IST · EP30 The Sage Who Waited for Ram (scheduled)
 - Fri 18 Dec 07:00 AM IST · EP31 The Hill of Bones (scheduled)
@@ -724,7 +723,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP28 · Anasuya's Gift to Sita</b> (scheduled, music: bansuri)</summary>
+<details><summary><b>EP28 · Anasuya's Gift to Sita</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/gS210HE0y6g/mqdefault.jpg)<br>
 **Hook:** One gift never fades. A holy woman gave it to a queen in exile.
