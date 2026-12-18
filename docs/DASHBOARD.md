@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 18 Dec 2026, 09:35 AM IST (01:05 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 18 Dec 2026, 03:59 PM IST (07:29 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -48,7 +48,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/v_kMSoHB6Xo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP29-viradha-v18.mp4](../videos/EP29-viradha-v18.mp4) | - |
 | 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Thu 17 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/iW421_UhJ_I) · [IG](https://instagram.com/reel/scheduled-v18) | [EP30-sharabhanga-v18.mp4](../videos/EP30-sharabhanga-v18.mp4) | - |
 | 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Fri 18 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/G3sCbt0EHwM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP31-hill-of-bones-v18.mp4](../videos/EP31-hill-of-bones-v18.mp4) | - |
-| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/TRkxWDcoPFo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP32-agastya-vatapi-v18.mp4](../videos/EP32-agastya-vatapi-v18.mp4) | - |
+| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/TRkxWDcoPFo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP32-agastya-vatapi-v18.mp4](../videos/EP32-agastya-vatapi-v18.mp4) | - |
 | 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Fri 18 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/W_Xa83Vm-_Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP33-agastya-weapons-v18.mp4](../videos/EP33-agastya-weapons-v18.mp4) | - |
 | 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/TVCkOQ9Pg3o) · [IG](https://instagram.com/reel/scheduled-v18) | [EP34-jatayu-panchavati-v18.mp4](../videos/EP34-jatayu-panchavati-v18.mp4) | - |
 | 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/AbGCSVOTLwM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP35-shurpanakha-v18.mp4](../videos/EP35-shurpanakha-v18.mp4) | - |
@@ -73,10 +73,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Thu 17 Dec 01:00 PM IST · EP29 Viradha, the Giant No Weapon Could Kill (live)
 - Thu 17 Dec 08:00 PM IST · EP30 The Sage Who Waited for Ram (live)
 - Fri 18 Dec 07:00 AM IST · EP31 The Hill of Bones (live)
-- Fri 18 Dec 01:00 PM IST · EP32 The Sage Who Ate a Demon (scheduled)
+- Fri 18 Dec 01:00 PM IST · EP32 The Sage Who Ate a Demon (live)
 - Fri 18 Dec 08:00 PM IST · EP33 Weapons of the Gods (scheduled)
 - Sat 19 Dec 07:00 AM IST · EP34 Jatayu Guards Sita (scheduled)
 - Sat 19 Dec 01:00 PM IST · EP35 One Rejected Proposal (scheduled)
@@ -822,7 +821,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP32 · The Sage Who Ate a Demon</b> (scheduled, music: santoor)</summary>
+<details><summary><b>EP32 · The Sage Who Ate a Demon</b> (live, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/TRkxWDcoPFo/mqdefault.jpg)<br>
 **Hook:** One sage ate a demon, and the demon never came back out.
