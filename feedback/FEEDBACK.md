@@ -254,3 +254,21 @@ Read:
 - IG: still every reel stops at its ~110-145 first test batch; nothing new broke out. New-sound reels (EP26-27) land in the same band so far (too early to judge).
 - YT: slowly doubling every ~3 days (190 -> 340). Bharat/Guha/Chitrakoot Shorts (EP20-23) got 18-35 each, the best run yet.
 - No test episode has aired yet: Opening v2 YT test EP32 goes out Dec 18, EP37 Dec 19, EP42 Dec 21; v3 test EP47/49/52 Dec 23-25.
+
+## 2026-12-18 22:50 UTC · Daily check EP26-33 (IG media/info JSON in Browser 1, YT Studio list, text only)
+| ep | IG views (likes) | YT views |
+|---|---|---|
+| EP26 | 115 (0) | 10 |
+| EP27 | 121 (2) | 17 |
+| EP28 Anasuya gift | 133 (1) | **47** (top Short ever after EP4 IG) |
+| EP29 Viradha | 131 (1) | 23 |
+| EP30 | 129 (1) | 4 |
+| EP31 (21 h) | **12** (4) | 12 |
+| EP32 (15 h, YT Opening v2 test) | 140 (3) | 12 |
+| EP33 (8 h) | 113 (1) | 5 |
+Totals: YT ~500 public Short views (340 on Dec 16), 452 views / 0.9 h watch time in 28 days, **5 subscribers** (+1). IG still 1 follower, 0 comments on new reels.
+
+Read:
+- YT keeps growing (~+80 views/day). EP28 "The Gift That Made Sita Glow for 14 Years" is the best new-sound Short (47 in 2 days).
+- IG: every reel still stops at ~110-145. EP31 stuck at 12 views: Instagram likely did not push it (check it in the app).
+- EP32 Opening v2 is too young to judge; read it with EP37/EP42 after Dec 21.
