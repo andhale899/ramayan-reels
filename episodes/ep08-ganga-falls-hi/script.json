@@ -1,0 +1,249 @@
+{
+  "title": "How Ganga Came Down From Heaven",
+  "episode": 8,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sargas 38-40 (Sagara's 60,000 sons dig the earth hunting the sacrificial horse, find Kapila, and are burnt to ash by his wrath)",
+    "Bala Kanda, sargas 41-43 (generations of kings fail; Bhagiratha's penance; Ganga agrees; Shiva receives her fall on his head)",
+    "Bala Kanda, sarga 43-44 (Ganga follows Bhagiratha's chariot and her water frees the ashes). The road-to-Mithila frame and the hermitage cliffhanger lead into sarga 48 (Ahalya). Wandering in Shiva's locks and the 'accused him' detail are from popular retelling and later sargas' summaries; Valmiki mentions the sons' rage at Kapila."
+  ],
+  "lines": [
+    {
+      "text": "यह नदी स्वर्ग से गिरी, और एक देवता ने इसे अपनी जटाओं में थाम लिया।",
+      "en": "This river fell from heaven, and one god caught it in his hair.",
+      "mood": "wonder"
+    },
+    {
+      "text": "विश्वामित्र ने राम और लक्ष्मण को यह कथा सुनाई।",
+      "en": "Vishwamitra told Ram and Lakshman this tale.",
+      "mood": "calm"
+    },
+    {
+      "text": "सगर के साठ हज़ार पुत्र चोरी हुए घोड़े के पीछे गए।",
+      "en": "Sagara's sixty thousand sons chased a stolen horse.",
+      "mood": "urgent"
+    },
+    {
+      "text": "कपिल मुनि तप में थे, उन पर दोष लगा दिया।",
+      "en": "They found sage Kapila in prayer, and accused him.",
+      "mood": "grave"
+    },
+    {
+      "text": "एक जलती दृष्टि, और वे सब राख हो गए।",
+      "en": "One burning glance, and they were ash.",
+      "mood": "grave"
+    },
+    {
+      "text": "उनकी आत्माएँ गंगा के स्पर्श की राह देखती रहीं।",
+      "en": "Their souls waited for Ganga's touch.",
+      "mood": "calm"
+    },
+    {
+      "text": "भगीरथ ने हज़ार वर्ष तक तप किया।",
+      "en": "Bhagiratha prayed for a thousand years.",
+      "mood": "wonder"
+    },
+    {
+      "text": "गंगा मान गईं, पर उनके गिरने से धरती फट जाती।",
+      "en": "Ganga agreed, but her fall would split the earth.",
+      "mood": "urgent"
+    },
+    {
+      "text": "तब शिव खड़े हुए, और गंगा उनकी जटाओं से टकराईं।",
+      "en": "So Shiva stood tall, and Ganga crashed into his hair.",
+      "mood": "wonder"
+    },
+    {
+      "text": "उन्होंने गंगा को छोड़ा, और वे भगीरथ के रथ के पीछे चलीं।",
+      "en": "He let her go, and she followed Bhagiratha's chariot.",
+      "mood": "wonder"
+    },
+    {
+      "text": "एक स्पर्श, और साठ हज़ार आत्माएँ मुक्त हो गईं।",
+      "en": "One touch, and sixty thousand souls were free.",
+      "mood": "wonder"
+    },
+    {
+      "text": "राम और लक्ष्मण ने नदी को प्रणाम किया।",
+      "en": "Ram and Lakshman bowed to the river.",
+      "mood": "calm"
+    },
+    {
+      "text": "वे एक सूने आश्रम पहुँचे।",
+      "en": "Soon they reached an empty hermitage.",
+      "mood": "calm"
+    },
+    {
+      "text": "वहाँ एक स्त्री रहती थी, पर उसे कोई देख नहीं सकता था।",
+      "en": "A woman lived there, but nobody could see her.",
+      "mood": "grave"
+    },
+    {
+      "text": "उसने हज़ारों साल बस एक कदम की राह देखी।",
+      "en": "She had waited thousands of years for one footstep.",
+      "mood": "grave"
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "Part nine.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "santoor",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "गंगा स्वर्ग से कैसे उतरीं",
+  "en_id": "ep08-ganga-falls",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 4,
+      "db": -31
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 5,
+      "to_line": 10,
+      "db": -29
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 7,
+      "to_line": 10,
+      "db": -33
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 11,
+      "to_line": 13,
+      "db": -31
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 14,
+      "to_line": 15,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "थाम",
+      "line": 0,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -30
+    },
+    {
+      "word": "घोड़े",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.8
+    },
+    {
+      "word": "जलती",
+      "line": 4,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -26
+    },
+    {
+      "word": "फट",
+      "line": 7,
+      "dt": -0.1,
+      "file": "climb_steps_gravel",
+      "db": -28,
+      "dur": 1.4
+    },
+    {
+      "word": "खड़े",
+      "line": 8,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "रथ",
+      "line": 9,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 2.0
+    },
+    {
+      "word": "प्रणाम",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "पहुँचे",
+      "line": 12,
+      "dt": -0.2,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 1.8
+    },
+    {
+      "word": "कदम",
+      "line": 14,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28,
+      "dur": 1.0
+    }
+  ]
+}

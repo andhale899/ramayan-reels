@@ -1,0 +1,265 @@
+{
+  "title": "Divine Weapons With Faces",
+  "episode": 6,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 26 (Tataka defeated)",
+    "Bala Kanda, sarga 27 (Vishvamitra gives Rama the divine astras: Dandachakra, Dharmachakra, Kalachakra, Vishnu chakra, Indra's vajra, Brahmastra and more; they appear as shining beings with folded hands and say 'we are yours')",
+    "Bala Kanda, sarga 28 (Rama learns to withdraw the weapons; Vishvamitra gives more, such as the Sanhara astras)",
+    "Bala Kanda, sarga 29 (Siddhashrama; six nights of vigil, demons arrive on the sixth day; the sky-goes-red cliffhanger is a retelling flourish)"
+  ],
+  "lines": [
+    {
+      "text": "इन अस्त्रों के चेहरे थे, और वे झुक गए एक किशोर के आगे।",
+      "en": "These weapons had faces, and they bowed to a teenager.",
+      "mood": "wonder"
+    },
+    {
+      "text": "राम और लक्ष्मण ने अभी राक्षसी ताड़का को हराया था।",
+      "en": "Ram and Lakshman had just defeated the demoness Tataka.",
+      "mood": "calm"
+    },
+    {
+      "text": "विश्वामित्र ने अपने सारे दिव्य अस्त्र बुलाए।",
+      "en": "Vishwamitra called every celestial weapon he owned.",
+      "mood": "urgent"
+    },
+    {
+      "text": "रात का आसमान बैंगनी हो गया।",
+      "en": "The night sky turned violet.",
+      "mood": "wonder"
+    },
+    {
+      "text": "अँधेरे से वे उठे, दमकते और जीवित।",
+      "en": "Out of the dark, they rose, glowing and alive.",
+      "mood": "wonder"
+    },
+    {
+      "text": "चक्र, वज्र, ब्रह्मास्त्र।",
+      "en": "The Chakra, the Vajra, the Brahmastra.",
+      "mood": "wonder"
+    },
+    {
+      "text": "हर एक का एक चेहरा था।",
+      "en": "Each one had a face.",
+      "mood": "wonder"
+    },
+    {
+      "text": "उन्होंने हाथ जोड़े। हम आपके हैं, राम।",
+      "en": "They folded their hands. We are yours, Ram.",
+      "mood": "calm"
+    },
+    {
+      "text": "राम ने वचन दिया कि इन्हें केवल ज़रूरत पर ही चलाएँगे।",
+      "en": "Ram promised to use them only in need.",
+      "mood": "grave"
+    },
+    {
+      "text": "फिर ऋषि ने उन्हें कुछ और दुर्लभ सिखाया।",
+      "en": "Then the sage taught him something rarer.",
+      "mood": "calm"
+    },
+    {
+      "text": "एक अस्त्र को वापस बुलाना।",
+      "en": "How to call a weapon back.",
+      "mood": "wonder"
+    },
+    {
+      "text": "छोड़ना सब जानते हैं। लौटाना केवल महारथी जानता है।",
+      "en": "Anyone can release these. Only a master withdraws them.",
+      "mood": "grave"
+    },
+    {
+      "text": "राम ने सब कुछ भोर से पहले सीख लिया।",
+      "en": "Ram learned it all before dawn.",
+      "mood": "calm"
+    },
+    {
+      "text": "वे सिद्धाश्रम पहुँचे।",
+      "en": "They reached the hermitage, Siddhashrama.",
+      "mood": "calm"
+    },
+    {
+      "text": "छह रातों का यज्ञ शुरू हुआ।",
+      "en": "Six nights of sacrifice began.",
+      "mood": "grave"
+    },
+    {
+      "text": "राक्षस आने वाले थे। राम जागते रहे।",
+      "en": "Demons were coming. Ram stayed awake.",
+      "mood": "urgent"
+    },
+    {
+      "text": "छठी रात आसमान लाल हो गया। आगे के लिए फ़ॉलो करें।",
+      "en": "On the sixth night, the sky went red. Part seven.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "sitar",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "इन हथियारों के चेहरे थे",
+  "en_id": "ep06-divine-weapons",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 6,
+      "db": -31
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 2,
+      "to_line": 6,
+      "db": -32
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 7,
+      "to_line": 12,
+      "db": -32
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 12,
+      "to_line": 13,
+      "db": -31
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 14,
+      "to_line": 15,
+      "db": -28
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 16,
+      "to_line": 16,
+      "db": -28,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 16,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "झुक",
+      "line": 0,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -29
+    },
+    {
+      "word": "बुलाए",
+      "line": 2,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -27
+    },
+    {
+      "word": "उठे",
+      "line": 4,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -26
+    },
+    {
+      "word": "चक्र",
+      "line": 5,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -29
+    },
+    {
+      "word": "वज्र",
+      "line": 5,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -28,
+      "pan": -0.2
+    },
+    {
+      "word": "ब्रह्मास्त्र",
+      "line": 5,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25
+    },
+    {
+      "word": "जोड़े",
+      "line": 7,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -24
+    },
+    {
+      "word": "पहुँचे",
+      "line": 13,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "यज्ञ",
+      "line": 14,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -27
+    },
+    {
+      "word": "लाल",
+      "line": 16,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -28
+    }
+  ]
+}

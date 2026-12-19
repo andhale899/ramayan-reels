@@ -1,0 +1,279 @@
+{
+  "title": "He Beat an Army Before Lunch",
+  "episode": 38,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 25-30 (the army destroyed, Dushana, Trishira and Khara fall; Khara's chariot broken; Ram uses an arrow given by Indra; the battle lasts about one and a half muhurtas; sages bless Ram; Sita embraces him; Akampana escapes to Lanka)"
+  ],
+  "lines": [
+    {
+      "text": "एक राजकुमार ने भोजन से पहले चौदह हज़ार की सेना मिटा दी।",
+      "mood": "wonder",
+      "en": "One prince destroyed an army of fourteen thousand before lunch."
+    },
+    {
+      "text": "वनवासी राम अकेले खड़े थे।",
+      "mood": "grave",
+      "en": "Ram, a prince sent to live in the forest, stood alone."
+    },
+    {
+      "text": "उनके बाण इतने तेज़ थे कि एक तूफ़ान लगे।",
+      "mood": "urgent",
+      "en": "His arrows came so fast, they looked like one storm."
+    },
+    {
+      "text": "दो घंटे से कम में सेना ख़त्म हो गई।",
+      "mood": "grave",
+      "en": "In under two hours, the army was gone."
+    },
+    {
+      "text": "उनका राजा खर दहाड़ा और रथ पर टूट पड़ा।",
+      "mood": "urgent",
+      "en": "Khara, their king, roared and charged in his chariot."
+    },
+    {
+      "text": "राम ने उसकी ध्वजा काटी, फिर धनुष।",
+      "mood": "urgent",
+      "en": "Ram cut his flag, and then his bow."
+    },
+    {
+      "text": "दूषण झपटकर आया।",
+      "mood": "urgent",
+      "en": "Dushana rushed in."
+    },
+    {
+      "text": "दूषण गिरा, और डर फैल गया।",
+      "mood": "grave",
+      "en": "Dushana fell, and fear spread."
+    },
+    {
+      "text": "फिर तीन सिरों वाला त्रिशिरा दहाड़ता आया।",
+      "mood": "urgent",
+      "en": "Then Trishira, with three heads, came roaring."
+    },
+    {
+      "text": "तीन बाण, और त्रिशिरा भी गिर गया।",
+      "mood": "urgent",
+      "en": "Three arrows, and Trishira fell too."
+    },
+    {
+      "text": "अब सिर्फ़ खर बचा था।",
+      "mood": "grave",
+      "en": "Now only Khara was left."
+    },
+    {
+      "text": "उसका रथ टूटा, और वह गदा लिए पैदल लड़ा।",
+      "mood": "urgent",
+      "en": "His chariot broke, and he fought on foot with a mace."
+    },
+    {
+      "text": "राम ने इंद्र का दिया एक दहकता बाण निकाला।",
+      "mood": "grave",
+      "en": "Ram took out a blazing arrow, a gift of Indra."
+    },
+    {
+      "text": "उन्होंने छोड़ा, और खर गिर पड़ा।",
+      "mood": "urgent",
+      "en": "He loosed it, and Khara fell."
+    },
+    {
+      "text": "सूरज एक शांत मैदान पर उगा।",
+      "mood": "calm",
+      "en": "The sun rose over a silent field."
+    },
+    {
+      "text": "ऋषि बाहर आए और उन्हें आशीर्वाद दिया।",
+      "mood": "calm",
+      "en": "The sages came out and blessed him."
+    },
+    {
+      "text": "सीता दौड़कर राम से लिपट गईं।",
+      "mood": "calm",
+      "en": "Sita ran to Ram and held him close."
+    },
+    {
+      "text": "पर एक राक्षस, अकंपन, बच निकला था।",
+      "mood": "urgent",
+      "en": "But one demon, Akampana, had escaped."
+    },
+    {
+      "text": "वह उड़कर लंका गया, सीधे दस सिरों वाले राजा के पास।",
+      "mood": "grave",
+      "en": "He flew to Lanka, straight to the ten-headed king."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "epic"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 14,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "bansuri",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 9,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 10,
+      "to_line": 13,
+      "db": -30
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 14,
+      "to_line": 19,
+      "db": -30,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "बाण",
+      "line": 2,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -26
+    },
+    {
+      "word": "रथ",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28
+    },
+    {
+      "word": "धनुष",
+      "line": 5,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -25
+    },
+    {
+      "word": "तीन",
+      "line": 9,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -24
+    },
+    {
+      "word": "गदा",
+      "line": 11,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27
+    },
+    {
+      "word": "बाण",
+      "line": 12,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -25
+    },
+    {
+      "word": "दहकता",
+      "line": 12,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -27
+    },
+    {
+      "word": "छोड़ा",
+      "line": 13,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -23
+    },
+    {
+      "word": "ऋषि",
+      "line": 15,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "दौड़कर",
+      "line": 16,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28
+    },
+    {
+      "word": "लिपट",
+      "line": 16,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "उड़कर",
+      "line": 18,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -29
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "दोपहर से पहले पूरी सेना हरा दी",
+  "en_id": "ep38-khara-falls"
+}

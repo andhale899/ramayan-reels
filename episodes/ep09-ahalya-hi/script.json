@@ -1,0 +1,241 @@
+{
+  "title": "She Did Not Turn to Stone",
+  "episode": 9,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 48 (Indra comes in Gautama's form; Gautama's curse: she will live unseen, fasting, on air and ash, until Rama comes and purifies her)",
+    "Bala Kanda, sarga 49 (Rama and Lakshmana touch her feet, she welcomes them with hospitality, flowers fall, Gautama returns and takes her back)",
+    "Popular retelling, not Valmiki: in many later versions (and TV serials) she is turned to stone and Ram's foot awakens her. Valmiki says unseen, not stone."
+  ],
+  "lines": [
+    {
+      "text": "लोग सोचते हैं अहल्या पत्थर बन गईं। वाल्मीकि कुछ अनोखा कहते हैं।",
+      "en": "Most people think Ahalya turned to stone. Valmiki says something stranger.",
+      "mood": "wonder"
+    },
+    {
+      "text": "राम को एक सूना आश्रम मिला, शांत और धूसर।",
+      "en": "Ram found an empty hermitage, silent and grey.",
+      "mood": "calm"
+    },
+    {
+      "text": "यहाँ ऋषि गौतम की पत्नी अहल्या रहती थीं।",
+      "en": "Here lived Ahalya, wife of sage Gautama.",
+      "mood": "calm"
+    },
+    {
+      "text": "इंद्र पति का रूप धरकर आए और उन्हें छल गए।",
+      "en": "Indra came disguised as her husband and tricked her.",
+      "mood": "urgent"
+    },
+    {
+      "text": "गौतम लौटे और क्रोध से भर उठे।",
+      "en": "Gautama returned and raged.",
+      "mood": "grave"
+    },
+    {
+      "text": "शाप दिया: अनदेखी रहो, हवा और राख बनकर।",
+      "en": "His curse: live unseen, on air and ash.",
+      "mood": "grave"
+    },
+    {
+      "text": "जब तक राम न आएँ, कोई तुम्हें नहीं देखेगा।",
+      "en": "No one will see you, until Ram comes.",
+      "mood": "grave"
+    },
+    {
+      "text": "तो वे हज़ारों साल प्रतीक्षा करती रहीं।",
+      "en": "So she waited, thousands of years.",
+      "mood": "calm"
+    },
+    {
+      "text": "फिर राम भीतर आए।",
+      "en": "Then Ram stepped inside.",
+      "mood": "wonder"
+    },
+    {
+      "text": "अचानक, धूसर राख चमक उठी।",
+      "en": "Suddenly, the grey ash glowed.",
+      "mood": "wonder"
+    },
+    {
+      "text": "अहल्या प्रकट हुईं, चाँदनी की तरह दमकती।",
+      "en": "Ahalya appeared, shining like moonlight.",
+      "mood": "wonder"
+    },
+    {
+      "text": "राम और लक्ष्मण ने झुककर उनके चरण छुए।",
+      "en": "Ram and Lakshman bent and touched her feet.",
+      "mood": "calm"
+    },
+    {
+      "text": "उन्होंने उन्हें जल और फल दिए।",
+      "en": "She welcomed them with water and fruit.",
+      "mood": "calm"
+    },
+    {
+      "text": "आकाश से फूल बरसे।",
+      "en": "Flowers rained from the sky.",
+      "mood": "wonder"
+    },
+    {
+      "text": "गौतम लौटे, और परिवार फिर पूरा हुआ।",
+      "en": "Gautama returned, and the family was whole again.",
+      "mood": "calm"
+    },
+    {
+      "text": "अगली कहानी: एक संदूक, जिसे पाँच हज़ार लोग खींचते थे। फ़ॉलो करें।",
+      "en": "Next, a box that five thousand men pulled. Part ten.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    }
+  ],
+  "music_style": "piano",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "अहल्या पत्थर नहीं बनी थीं",
+  "en_id": "ep09-ahalya",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 7,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 8,
+      "to_line": 13,
+      "db": -29
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 11,
+      "to_line": 13,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 14,
+      "to_line": 15,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "सूना",
+      "line": 1,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "आए",
+      "line": 3,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.6
+    },
+    {
+      "word": "लौटे",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.5
+    },
+    {
+      "word": "हवा",
+      "line": 5,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -31
+    },
+    {
+      "word": "भीतर",
+      "line": 8,
+      "dt": -0.2,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.4
+    },
+    {
+      "word": "चमक",
+      "line": 9,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -32
+    },
+    {
+      "word": "प्रकट",
+      "line": 10,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "झुककर",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "फूल",
+      "line": 13,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "लौटे",
+      "line": 14,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28,
+      "dur": 1.4
+    }
+  ]
+}

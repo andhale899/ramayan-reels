@@ -1,0 +1,248 @@
+{
+  "title": "The Monster Who Showed Ram the Way",
+  "episode": 51,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 71-73 (Kabandha's curse and cremation, his shining form, advice to befriend Sugriva at Rishyamuka near Pampa, and to visit Shabari)"
+  ],
+  "lines": [
+    {
+      "text": "एक दानव के आख़िरी शब्दों ने राम को सीता की राह दिखाई।",
+      "mood": "wonder",
+      "en": "A monster's dying words gave Ram the key to finding Sita."
+    },
+    {
+      "text": "राम ने एक बिना सिर के दानव को हराया था।",
+      "mood": "calm",
+      "en": "Ram, a prince in exile, had defeated a headless giant."
+    },
+    {
+      "text": "दानव कबंध ने एक अजीब माँग रखी।",
+      "mood": "grave",
+      "en": "Kabandha, the giant, made a strange request."
+    },
+    {
+      "text": "मेरा शरीर जला दो, तो मैं मुक्त हो जाऊँगा।",
+      "mood": "grave",
+      "en": "Burn my body, and I will be free."
+    },
+    {
+      "text": "कभी वो गंधर्व था, स्वर्ग का गायक।",
+      "mood": "wonder",
+      "en": "Once, he was a gandharva, a heavenly singer."
+    },
+    {
+      "text": "उसने ऋषियों को डराया, और श्राप से दानव बन गया।",
+      "mood": "grave",
+      "en": "But he frightened sages, and was cursed into a monster."
+    },
+    {
+      "text": "राम ने आग जलाई, और कबंध जल गया।",
+      "mood": "grave",
+      "en": "So Ram lit the fire, and Kabandha burned."
+    },
+    {
+      "text": "आग से रथ पर एक दिव्य आकृति उठी।",
+      "mood": "wonder",
+      "en": "A shining figure rose from the fire, in a chariot."
+    },
+    {
+      "text": "मुक्त होकर वो सूरज की तरह चमका।",
+      "mood": "wonder",
+      "en": "Free at last, he glowed like the sun."
+    },
+    {
+      "text": "उसने कहा, राम, अब सुनो।",
+      "mood": "grave",
+      "en": "Now listen, Ram, he said."
+    },
+    {
+      "text": "वानर राजा सुग्रीव के पास जाओ, भाई ने जिसे निकाल दिया।",
+      "mood": "grave",
+      "en": "Go to Sugriva, a monkey king banished by his brother."
+    },
+    {
+      "text": "वो पंपा सरोवर के पास ऋष्यमूक पर छिपा है।",
+      "mood": "calm",
+      "en": "He hides on Rishyamuka hill, beside Lake Pampa."
+    },
+    {
+      "text": "उससे मित्रता करो, वो सीता को खोज लेगा।",
+      "mood": "grave",
+      "en": "Be his friend, and he will find Sita."
+    },
+    {
+      "text": "उसके वानर पूरी धरती खोज डालेंगे।",
+      "mood": "calm",
+      "en": "His monkeys search the whole earth."
+    },
+    {
+      "text": "उसने दूर पहाड़ी की ओर इशारा किया, और आकाश में उठ गया।",
+      "mood": "wonder",
+      "en": "He pointed to a far hill, and rose into the sky."
+    },
+    {
+      "text": "राम ने ऊपर देखा, और आशा लौट आई।",
+      "mood": "calm",
+      "en": "Ram looked up, and hope returned."
+    },
+    {
+      "text": "पहले, एक बूढ़ी स्त्री उम्र भर उनकी राह देखती रही।",
+      "mood": "calm",
+      "en": "First, an old woman had waited her whole life for him."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "epic"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 14,
+      "mood": "epic"
+    },
+    {
+      "line": 16,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "sitar",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 8,
+      "db": -31
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 6,
+      "to_line": 8,
+      "db": -27
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 9,
+      "to_line": 17,
+      "db": -29,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "जला",
+      "line": 3,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": -0.3
+    },
+    {
+      "word": "जलाई",
+      "line": 6,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": 0.3
+    },
+    {
+      "word": "दिव्य",
+      "line": 7,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -28,
+      "pan": 0.2
+    },
+    {
+      "word": "चमका",
+      "line": 8,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -28,
+      "pan": -0.2
+    },
+    {
+      "word": "वानर",
+      "line": 10,
+      "dt": -0.1,
+      "file": "monkey_chatter",
+      "db": -28,
+      "dur": 1.8,
+      "pan": -0.3
+    },
+    {
+      "word": "छिपा",
+      "line": 11,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": 0.3
+    },
+    {
+      "word": "वानर",
+      "line": 13,
+      "dt": -0.1,
+      "file": "monkey_chatter",
+      "db": -28,
+      "dur": 1.8,
+      "pan": 0.2
+    },
+    {
+      "word": "खोज",
+      "line": 13,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": -0.2
+    },
+    {
+      "word": "इशारा",
+      "line": 14,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": -0.3
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "जिस दानव ने राम को रास्ता दिखाया",
+  "en_id": "ep51-kabandha-freed"
+}

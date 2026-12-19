@@ -1,0 +1,278 @@
+{
+  "title": "The Sage Who Ate a Demon",
+  "episode": 32,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 11 (Ilvala and Vatapi; Agastya digests Vatapi). Popular-retelling softening: Ilvala's end is shown as ash, no gore."
+  ],
+  "lines": [
+    {
+      "text": "एक ऋषि ने राक्षस को खा लिया, और राक्षस कभी बाहर नहीं आया।",
+      "mood": "wonder",
+      "en": "One sage ate a demon, and the demon never came back out."
+    },
+    {
+      "text": "बहुत पहले जंगल में दो राक्षस भाई थे, इल्वल और वातापि।",
+      "mood": "calm",
+      "en": "Long ago, two demon brothers lived in the forest, Ilvala and Vatapi."
+    },
+    {
+      "text": "वे ऋषियों से घृणा करते थे।",
+      "mood": "grave",
+      "en": "They hated holy men."
+    },
+    {
+      "text": "इल्वल ने एक ऋषि को बड़े भोज पर बुलाया।",
+      "mood": "calm",
+      "en": "Ilvala invited a sage to a grand feast."
+    },
+    {
+      "text": "मुख्य व्यंजन उसका भाई वातापि था, जो रूप बदल सकता था।",
+      "mood": "grave",
+      "en": "The main dish was his own brother, Vatapi, who could change shape."
+    },
+    {
+      "text": "ऋषि ने खाया। तब इल्वल चिल्लाया, वातापि, बाहर आओ!",
+      "mood": "grave",
+      "en": "The sage ate. Then Ilvala shouted, Vatapi, come out!"
+    },
+    {
+      "text": "वातापि दहाड़ता लौटता, और कोई ऋषि न बचता।",
+      "mood": "urgent",
+      "en": "Vatapi always came roaring back, and no sage survived."
+    },
+    {
+      "text": "कितने ऋषि ऐसे मारे गए।",
+      "mood": "grave",
+      "en": "So many sages were lost this way."
+    },
+    {
+      "text": "फिर महान ऋषि अगस्त्य को बुलाया गया।",
+      "mood": "calm",
+      "en": "Then the great sage Agastya was invited."
+    },
+    {
+      "text": "अगस्त्य शांति से बैठे, हर कौर खाया।",
+      "mood": "calm",
+      "en": "Agastya sat down calmly, and ate every bite."
+    },
+    {
+      "text": "इल्वल चिल्लाया, वातापि, बाहर आओ!",
+      "mood": "urgent",
+      "en": "Ilvala shouted, Vatapi, come out!"
+    },
+    {
+      "text": "कुछ नहीं आया। बस एक गड़गड़ाहट।",
+      "mood": "grave",
+      "en": "Nothing came. Only a rumble."
+    },
+    {
+      "text": "अगस्त्य ने पेट थपथपाया। वह पच चुका है।",
+      "mood": "calm",
+      "en": "Agastya patted his belly. He is digested."
+    },
+    {
+      "text": "इल्वल झपटा, पर ऋषि की दृष्टि ने उसे राख कर दिया।",
+      "mood": "urgent",
+      "en": "Ilvala charged in rage, but the sage's glance turned him to ash."
+    },
+    {
+      "text": "जंगल फिर सुरक्षित हो गया।",
+      "mood": "calm",
+      "en": "The forest was safe again."
+    },
+    {
+      "text": "सालों बाद, वनवासी राजकुमार राम उनके आश्रम आए।",
+      "mood": "calm",
+      "en": "Years later, Ram, a prince in forest clothes, came to his hermitage."
+    },
+    {
+      "text": "अगस्त्य ने राम को देखा, और मुस्कुराए।",
+      "mood": "calm",
+      "en": "Agastya looked at Ram, and smiled."
+    },
+    {
+      "text": "बोले, तुम्हारे लिए मैंने कुछ रखा है।",
+      "mood": "calm",
+      "en": "He said, I have kept something for you."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "santoor",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 4,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 7,
+      "db": -32
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 8,
+      "to_line": 13,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 14,
+      "to_line": 18,
+      "db": -30,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 14,
+      "to_line": 18,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "जंगल",
+      "line": 1,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "भोज",
+      "line": 3,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "रूप",
+      "line": 4,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "दहाड़ता",
+      "line": 6,
+      "dt": 0,
+      "file": "leaves_rustle",
+      "db": -26,
+      "dur": 1.4
+    },
+    {
+      "word": "बैठे",
+      "line": 9,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "गड़गड़ाहट",
+      "line": 11,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 1.2
+    },
+    {
+      "word": "थपथपाया",
+      "line": 12,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "झपटा",
+      "line": 13,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -24,
+      "dur": 1.4
+    },
+    {
+      "word": "राख",
+      "line": 13,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -27
+    },
+    {
+      "word": "आए",
+      "line": 15,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.8
+    },
+    {
+      "word": "मुस्कुराए",
+      "line": 16,
+      "dt": 0,
+      "file": "jewel_clink",
+      "db": -32,
+      "pan": 0.2
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "वो ऋषि जिसने राक्षस को खा लिया",
+  "en_id": "ep32-agastya-vatapi"
+}

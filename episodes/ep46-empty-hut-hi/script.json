@@ -1,0 +1,268 @@
+{
+  "title": "The Empty Hut",
+  "episode": 46,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 57-60 (Ram kills Maricha, sees omens, meets Lakshman and scolds him; the empty hut)"
+  ],
+  "lines": [
+    {
+      "text": "राम घर दौड़े, और सन्नाटे ने सब कह दिया।",
+      "mood": "grave",
+      "en": "Ram ran home, and the silence told him everything."
+    },
+    {
+      "text": "राजकुमार राम वन में अपनी पत्नी सीता के साथ रहते थे।",
+      "mood": "calm",
+      "en": "Ram, a prince, lived in the forest with his wife, Sita."
+    },
+    {
+      "text": "उन्होंने अभी उस राक्षस को मारा था जो उनकी आवाज़ में चीखा।",
+      "mood": "urgent",
+      "en": "He had just killed a demon who cried out in his voice."
+    },
+    {
+      "text": "उनकी बायीं ओर गीदड़ चीखे और पक्षी चिल्लाए।",
+      "mood": "grave",
+      "en": "Jackals howled on his left, and birds screamed."
+    },
+    {
+      "text": "रास्ते में भाई लक्ष्मण मिले।",
+      "mood": "urgent",
+      "en": "On the road, he met his brother Lakshman."
+    },
+    {
+      "text": "उसे अकेला क्यों छोड़ा? राम ने पूछा।",
+      "mood": "grave",
+      "en": "Why did you leave her alone? Ram asked."
+    },
+    {
+      "text": "लक्ष्मण ने सिर झुका लिया।",
+      "mood": "grave",
+      "en": "Lakshman bowed his head."
+    },
+    {
+      "text": "उन्होंने बताया कि सीता ने ही उन्हें भेजा था।",
+      "mood": "grave",
+      "en": "He told Ram that Sita herself had sent him away."
+    },
+    {
+      "text": "राम जानते थे पुकार छल थी, पर देर हो चुकी थी।",
+      "mood": "grave",
+      "en": "Ram knew the cry was a trick, but it was too late."
+    },
+    {
+      "text": "वे अँधेरे पेड़ों के बीच वापस दौड़े।",
+      "mood": "urgent",
+      "en": "They ran back through the dark trees."
+    },
+    {
+      "text": "पगडंडी के अंत में कुटिया चुप खड़ी थी।",
+      "mood": "grave",
+      "en": "The hut stood quiet at the end of the path."
+    },
+    {
+      "text": "द्वार खुला था।",
+      "mood": "grave",
+      "en": "The door was open."
+    },
+    {
+      "text": "बगीचा रौंदा हुआ था, और फूल बिखरे पड़े थे।",
+      "mood": "grave",
+      "en": "The garden was trampled, and flowers lay scattered."
+    },
+    {
+      "text": "सीता! राम ने पुकारा।",
+      "mood": "urgent",
+      "en": "\"Sita!\" Ram called."
+    },
+    {
+      "text": "कुटिया खाली थी।",
+      "mood": "grave",
+      "en": "The hut was empty."
+    },
+    {
+      "text": "राम के हाथ काँपने लगे।",
+      "mood": "grave",
+      "en": "Ram's hands began to shake."
+    },
+    {
+      "text": "वन का सबसे बलवान पुरुष खड़ा न रह सका।",
+      "mood": "grave",
+      "en": "The strongest man in the forest could not stand."
+    },
+    {
+      "text": "फिर वे पेड़ों की ओर मुड़े, और उनसे पूछने लगे।",
+      "mood": "grave",
+      "en": "Then he turned to the trees, and began to ask them."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "calm"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    },
+    {
+      "line": 16,
+      "mood": "calm"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "cinematic",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 9,
+      "db": -30
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 10,
+      "to_line": 18,
+      "db": -30,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "दौड़े",
+      "line": 0,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0,
+      "pan": -0.3
+    },
+    {
+      "word": "रास्ते",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0,
+      "pan": 0.3
+    },
+    {
+      "word": "झुका",
+      "line": 6,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.2
+    },
+    {
+      "word": "दौड़े",
+      "line": 9,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": -0.2
+    },
+    {
+      "word": "पेड़ों",
+      "line": 9,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.3
+    },
+    {
+      "word": "द्वार",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.3
+    },
+    {
+      "word": "रौंदा",
+      "line": 12,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": 0.2
+    },
+    {
+      "word": "फूल",
+      "line": 12,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.2
+    },
+    {
+      "word": "हाथ",
+      "line": 15,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": -0.3
+    },
+    {
+      "word": "पेड़ों",
+      "line": 17,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": 0.3
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "सूनी कुटिया",
+  "en_id": "ep46-empty-hut"
+}

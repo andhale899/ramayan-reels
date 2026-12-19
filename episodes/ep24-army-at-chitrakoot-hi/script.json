@@ -1,0 +1,219 @@
+{
+  "title": "The Army at Chitrakoot",
+  "episode": 24,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 77-97 (Bharat performs the rites and sets out with the army; Guha's fear; Lakshman sees the dust and the Kovidara-flag army from a tree; Ram trusts Bharat; Bharat meets Ram)"
+  ],
+  "lines": [
+    {
+      "text": "लक्ष्मण ने भाई की सेना देखी और धनुष उठा लिया।",
+      "en": "Lakshman saw his brother's army and reached for his bow.",
+      "mood": "urgent"
+    },
+    {
+      "text": "चित्रकूट पर धूल उठी।",
+      "en": "Dust rose over Chitrakoot.",
+      "mood": "urgent"
+    },
+    {
+      "text": "पेड़ की चोटी से उन्हें एक विशाल सेना दिखी।",
+      "en": "From a treetop, he saw a huge army.",
+      "mood": "urgent"
+    },
+    {
+      "text": "वो कोविदार ध्वज अयोध्या का था।",
+      "en": "That Kovidara flag was Ayodhya's.",
+      "mood": "grave"
+    },
+    {
+      "text": "भरत हमें मारने आ रहा है!",
+      "en": "Bharat comes to kill us!",
+      "mood": "urgent"
+    },
+    {
+      "text": "भैया, लड़ने के लिए तैयार हो जाइए!",
+      "en": "Brother, get ready to fight!",
+      "mood": "urgent"
+    },
+    {
+      "text": "राम शांत रहे। भरत ऐसा नहीं है।",
+      "en": "Ram stayed calm. Bharat is not like that.",
+      "mood": "calm"
+    },
+    {
+      "text": "लक्ष्मण ने धनुष नीचे कर लिया।",
+      "en": "Lakshman lowered his bow.",
+      "mood": "calm"
+    },
+    {
+      "text": "भरत राजगद्दी खाली छोड़ आए, और पूरा नगर साथ ले आए।",
+      "en": "Bharat had left the throne empty, and brought the city.",
+      "mood": "wonder"
+    },
+    {
+      "text": "गुह को भी युद्ध का डर था, जब तक भरत के आँसू न देखे।",
+      "en": "Even Guha feared war, until Bharat's tears.",
+      "mood": "grave"
+    },
+    {
+      "text": "भरत सबसे आगे दौड़े।",
+      "en": "Bharat ran ahead of everyone.",
+      "mood": "urgent"
+    },
+    {
+      "text": "वो राम के चरणों में गिर पड़े।",
+      "en": "He fell at Ram's feet.",
+      "mood": "grave"
+    },
+    {
+      "text": "भरत ने बस एक चीज़ माँगी। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "Bharat begged for one thing. Part twenty-five.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "epic"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 12,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "cinematic",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "चित्रकूट में सेना आई",
+  "en_id": "ep24-army-at-chitrakoot",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 6,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -33
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 7,
+      "to_line": 12,
+      "db": -30,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "धनुष",
+      "line": 0,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -25
+    },
+    {
+      "word": "धूल",
+      "line": 1,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28,
+      "dur": 2.0
+    },
+    {
+      "word": "पेड़",
+      "line": 2,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -27
+    },
+    {
+      "word": "सेना",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -30,
+      "dur": 2.5,
+      "pan": 0.3
+    },
+    {
+      "word": "ध्वज",
+      "line": 3,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "तैयार",
+      "line": 5,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -26
+    },
+    {
+      "word": "नीचे",
+      "line": 7,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -27
+    },
+    {
+      "word": "नगर",
+      "line": 8,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28,
+      "dur": 2.5
+    },
+    {
+      "word": "दौड़े",
+      "line": 10,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -24,
+      "dur": 2.0
+    },
+    {
+      "word": "गिर",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -25
+    }
+  ]
+}

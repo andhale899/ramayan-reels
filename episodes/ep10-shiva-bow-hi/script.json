@@ -1,0 +1,257 @@
+{
+  "title": "Shiva's Bow and the Girl in the Furrow",
+  "episode": 10,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 66 (Janaka tells how he found Sita in the furrow while ploughing the sacrificial ground and named her Sita; Shiva's bow kept in his family; her hand promised to whoever strings it)",
+    "Bala Kanda, sarga 66 (kings who could not lift the bow besieged Mithila for a year until the gods helped Janaka)",
+    "Bala Kanda, sargas 66-67 (the bow in an iron chest on eight wheels pulled by 5,000 strong men; Ram steps up). Sita glowing at birth is a popular-retelling touch, not in Valmiki."
+  ],
+  "lines": [
+    {
+      "text": "इस धनुष को अंदर लाने में ही पाँच हज़ार आदमी लगे।",
+      "en": "It took five thousand men just to wheel this bow in.",
+      "mood": "wonder"
+    },
+    {
+      "text": "यह स्वयं शिव का धनुष था।",
+      "en": "It was Shiva's own bow.",
+      "mood": "grave"
+    },
+    {
+      "text": "राजा जनक इसकी रक्षा करते थे।",
+      "en": "King Janaka guarded it.",
+      "mood": "calm"
+    },
+    {
+      "text": "बरसों पहले, वे एक पवित्र खेत जोत रहे थे।",
+      "en": "Years ago, he was ploughing a sacred field.",
+      "mood": "calm"
+    },
+    {
+      "text": "हल रुक गया। कूँड़ में कुछ पड़ा था।",
+      "en": "The plough stopped. Something lay in the furrow.",
+      "mood": "wonder"
+    },
+    {
+      "text": "एक चमकती हुई नन्ही बच्ची।",
+      "en": "A glowing baby girl.",
+      "mood": "wonder"
+    },
+    {
+      "text": "उन्होंने नाम रखा सीता, यानी हल की रेखा।",
+      "en": "He named her Sita, which means furrow.",
+      "mood": "calm"
+    },
+    {
+      "text": "राजा उनका हाथ माँगने आने लगे।",
+      "en": "Kings came to ask for her hand.",
+      "mood": "calm"
+    },
+    {
+      "text": "जनक बोले, शिव का धनुष चढ़ाओ, और सीता तुम्हारी।",
+      "en": "Janaka said, string Shiva's bow, and she is yours.",
+      "mood": "grave"
+    },
+    {
+      "text": "एक भी राजा उसे उठा तक न सका।",
+      "en": "Not one king could even lift it.",
+      "mood": "urgent"
+    },
+    {
+      "text": "क्रोध में उन्होंने पूरे एक साल मिथिला को घेरे रखा।",
+      "en": "Furious, they besieged Mithila for a whole year.",
+      "mood": "urgent"
+    },
+    {
+      "text": "देवताओं ने जनक को बचाया।",
+      "en": "The gods saved Janaka.",
+      "mood": "calm"
+    },
+    {
+      "text": "धनुष आठ पहियों वाले लोहे के संदूक में रखा था।",
+      "en": "The bow sat in an iron chest on eight wheels.",
+      "mood": "grave"
+    },
+    {
+      "text": "पाँच हज़ार आदमी उसे खींचकर लाए।",
+      "en": "Five thousand men dragged it in.",
+      "mood": "grave"
+    },
+    {
+      "text": "हर राजा चुप हो गया।",
+      "en": "Every king went silent.",
+      "mood": "grave"
+    },
+    {
+      "text": "तब राम आगे बढ़े और उसे एक हाथ से उठा लिया।",
+      "en": "Then Ram stepped forward and lifted it, with one hand.",
+      "mood": "wonder"
+    },
+    {
+      "text": "और फिर वे प्रत्यंचा की ओर बढ़े। आगे की कहानी के लिए फ़ॉलो करें।",
+      "gap": 0.4,
+      "en": "And then he reached for the string. Part eleven.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    }
+  ],
+  "music_style": "bansuri",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "शिव का धनुष और खेत की सीता",
+  "en_id": "ep10-shiva-bow",
+  "ambience": [
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 3,
+      "to_line": 6,
+      "db": -29
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 7,
+      "to_line": 11,
+      "db": -31
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 12,
+      "to_line": 14,
+      "db": -30
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 16,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "अंदर",
+      "line": 0,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.6
+    },
+    {
+      "word": "धनुष",
+      "line": 1,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -28
+    },
+    {
+      "word": "जोत",
+      "line": 3,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -28,
+      "dur": 1.6
+    },
+    {
+      "word": "चमकती",
+      "line": 5,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -32
+    },
+    {
+      "word": "चढ़ाओ",
+      "line": 8,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -29
+    },
+    {
+      "word": "उठा",
+      "line": 9,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -27
+    },
+    {
+      "word": "पहियों",
+      "line": 12,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "खींचकर",
+      "line": 13,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -25,
+      "dur": 2.2
+    },
+    {
+      "word": "बढ़े",
+      "line": 15,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.2
+    },
+    {
+      "word": "उठा",
+      "line": 15,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -24
+    },
+    {
+      "word": "प्रत्यंचा",
+      "line": 16,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -28
+    }
+  ]
+}

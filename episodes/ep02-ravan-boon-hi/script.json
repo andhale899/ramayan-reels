@@ -1,0 +1,261 @@
+{
+  "title": "Ravan's Boon and the Fire Ritual",
+  "episode": 2,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sargas 8-14 (childless Dasharatha, the horse sacrifice, sage Rishyashringa)",
+    "Bala Kanda, sarga 15 (the gods complain about Ravana; his boon from Brahma left out humans; Vishnu agrees to be born as Dasharatha's sons)",
+    "Bala Kanda, sarga 16 (a radiant being rises from the fire with a golden vessel of payasa for the queens)",
+    "Vishnu resting on the serpent Shesha is the standard iconography, used here as the setting"
+  ],
+  "lines": [
+    {
+      "text": "स्वर्ग का कोई देवता रावण को नहीं मार सकता था।",
+      "en": "No god in heaven could kill Ravan.",
+      "mood": "urgent"
+    },
+    {
+      "text": "बरसों की तपस्या के बाद ब्रह्मा ने उसे वरदान दिया।",
+      "en": "After years of prayer, Brahma granted his wish.",
+      "mood": "grave"
+    },
+    {
+      "text": "कोई देवता, कोई दानव, कोई आत्मा उसे नष्ट न कर सके।",
+      "en": "No god, no demon, no spirit could ever destroy him.",
+      "mood": "grave"
+    },
+    {
+      "text": "पर घमंड में उसने एक शब्द छोड़ दिया।",
+      "en": "But in his pride, he left out one word.",
+      "mood": "urgent"
+    },
+    {
+      "text": "मनुष्य।",
+      "gap": 0.4,
+      "en": "Humans.",
+      "mood": "grave"
+    },
+    {
+      "text": "उसकी नज़र में मनुष्य इतने कमज़ोर थे कि गिनती में ही नहीं।",
+      "en": "To him, humans were too weak to matter.",
+      "mood": "calm"
+    },
+    {
+      "text": "उसने स्वर्ग और धरती को डराया, और देवता घबरा गए।",
+      "en": "He terrorized heaven and earth, and the gods were desperate.",
+      "mood": "urgent"
+    },
+    {
+      "text": "वे शेषनाग पर लेटे विष्णु के पास दौड़े।",
+      "en": "They ran to Vishnu, resting on the serpent Shesha.",
+      "mood": "wonder"
+    },
+    {
+      "text": "विष्णु बोले, मैं मनुष्य रूप में जन्म लूँगा।",
+      "en": "Vishnu said, I will be born as a man.",
+      "mood": "calm"
+    },
+    {
+      "text": "उधर नीचे, सोने जैसी अयोध्या में,",
+      "en": "Far below, in golden Ayodhya,",
+      "mood": "wonder"
+    },
+    {
+      "text": "राजा दशरथ के पास धन, सेना और यश था, पर पुत्र नहीं।",
+      "en": "King Dasharatha had wealth, armies and fame, but no son.",
+      "mood": "grave"
+    },
+    {
+      "text": "तो एक ऋषि ने पवित्र अग्नि जलाई।",
+      "en": "So a sage lit a great sacred fire.",
+      "mood": "calm"
+    },
+    {
+      "text": "ज्वालाएँ गरज उठीं।",
+      "en": "The flames roared.",
+      "mood": "urgent"
+    },
+    {
+      "text": "और अग्नि से एक तेजस्वी पुरुष निकला,",
+      "en": "And out of the fire stepped a blazing figure,",
+      "mood": "wonder"
+    },
+    {
+      "text": "हाथ में सोने का कलश लिए।",
+      "en": "holding a golden pot.",
+      "mood": "wonder"
+    },
+    {
+      "text": "यह अपनी रानियों को दो।",
+      "en": "Give this to your queens.",
+      "mood": "calm"
+    },
+    {
+      "text": "अंदर क्या था, रानी को दो बार क्यों मिला? आगे के लिए फ़ॉलो करें।",
+      "en": "What was inside, and why one queen got it twice, is part three.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "epic"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "रावण का वरदान और वो एक छूटा हुआ शब्द",
+  "en_id": "ep02-ravan-boon",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 8,
+      "db": -31
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 1,
+      "to_line": 1,
+      "db": -30
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 9,
+      "to_line": 10,
+      "db": -32
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 11,
+      "to_line": 15,
+      "db": -27
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 16,
+      "to_line": 16,
+      "db": -28,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 16,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "मार",
+      "line": 0,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -26
+    },
+    {
+      "word": "तपस्या",
+      "line": 1,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -29,
+      "dur": 1.2
+    },
+    {
+      "word": "दौड़े",
+      "line": 7,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "सेना",
+      "line": 10,
+      "dt": 0.0,
+      "file": "footsteps_gravel",
+      "db": -29,
+      "dur": 1.2,
+      "pan": -0.2
+    },
+    {
+      "word": "जलाई",
+      "line": 11,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25
+    },
+    {
+      "word": "ज्वालाएँ",
+      "line": 12,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -24
+    },
+    {
+      "word": "निकला",
+      "line": 13,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -27
+    },
+    {
+      "word": "कलश",
+      "line": 14,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -28
+    },
+    {
+      "word": "रानियों",
+      "line": 15,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -26
+    },
+    {
+      "word": "क्या",
+      "line": 16,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -30,
+      "pan": 0.2
+    }
+  ]
+}

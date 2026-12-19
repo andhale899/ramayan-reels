@@ -1,0 +1,294 @@
+{
+  "title": "One Rejected Proposal",
+  "episode": 35,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 17-18 (Shurpanakha's proposal; Lakshman sends her away; she runs to Khara). Told without violence, as a blade flash."
+  ],
+  "lines": [
+    {
+      "text": "एक ठुकराए प्रस्ताव से रामायण का सबसे बड़ा युद्ध शुरू हुआ।",
+      "mood": "urgent",
+      "en": "One rejected proposal started the biggest war of the Ramayan."
+    },
+    {
+      "text": "रावण लंका का दस सिरों वाला राजा था।",
+      "mood": "grave",
+      "en": "Ravan was the ten-headed demon king of Lanka."
+    },
+    {
+      "text": "उसकी बहन शूर्पणखा जंगल में भटकती थी।",
+      "mood": "calm",
+      "en": "His sister, Shurpanakha, wandered into the forest."
+    },
+    {
+      "text": "वहाँ उसने कुटिया में रहते राम को देखा।",
+      "mood": "calm",
+      "en": "There she saw Ram, a handsome prince living in a hut."
+    },
+    {
+      "text": "वह सुंदर युवती बन गई, उन्हें लुभाने को।",
+      "mood": "wonder",
+      "en": "She changed into a lovely young woman, to charm him."
+    },
+    {
+      "text": "मुझसे विवाह करो, उसने मीठे स्वर में कहा।",
+      "mood": "calm",
+      "en": "Marry me, she said sweetly."
+    },
+    {
+      "text": "राम मुस्कुराए। मेरी तो पत्नी है, सीता।",
+      "mood": "calm",
+      "en": "Ram smiled kindly. I already have a wife, Sita."
+    },
+    {
+      "text": "मेरे भाई लक्ष्मण से पूछो, वे अकेले हैं।",
+      "mood": "calm",
+      "en": "Ask my brother Lakshman, he is alone."
+    },
+    {
+      "text": "लक्ष्मण हँसे। मैं तो बस राम का सेवक हूँ।",
+      "mood": "calm",
+      "en": "Lakshman laughed. I am only Ram's servant."
+    },
+    {
+      "text": "शूर्पणखा का मीठा चेहरा क्रोध से भर गया।",
+      "mood": "urgent",
+      "en": "Shurpanakha's sweet face turned to anger."
+    },
+    {
+      "text": "उसका असली रूप सामने आया।",
+      "mood": "grave",
+      "en": "Her true demon form appeared."
+    },
+    {
+      "text": "वह सीता को मारने झपटी।",
+      "mood": "urgent",
+      "en": "She lunged at Sita, ready to harm her."
+    },
+    {
+      "text": "राम चिल्लाए, लक्ष्मण, रोको उसे!",
+      "mood": "urgent",
+      "en": "Ram cried out, Lakshman, stop her!"
+    },
+    {
+      "text": "लक्ष्मण ने तलवार खींची, वार चमका।",
+      "mood": "urgent",
+      "en": "Lakshman drew his sword, and a blade flashed."
+    },
+    {
+      "text": "वह चीखती हुई भागी।",
+      "mood": "urgent",
+      "en": "She covered her face and fled, screaming."
+    },
+    {
+      "text": "वह अपने भाई खर के पास दौड़ी, जो भयंकर राक्षस सेनापति था।",
+      "mood": "grave",
+      "en": "She ran to her brother Khara, a fierce demon commander."
+    },
+    {
+      "text": "मुझे बदला दिलाओ, वह रोई।",
+      "mood": "grave",
+      "en": "Bring me revenge, she wept."
+    },
+    {
+      "text": "सबको मार डालो।",
+      "mood": "urgent",
+      "en": "Kill them all."
+    },
+    {
+      "text": "एक अपमान ने वो आग लगाई, जो पूरी लंका जला देगी।",
+      "mood": "grave",
+      "en": "One insult had lit a fire that would burn all of Lanka."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "tense"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "sitar",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 3,
+      "db": -30
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 2,
+      "to_line": 8,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 9,
+      "to_line": 16,
+      "db": -29
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 17,
+      "to_line": 18,
+      "db": -28
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 17,
+      "to_line": 19,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 19,
+      "to_line": 19,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "भटकती",
+      "line": 2,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "कुटिया",
+      "line": 3,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "बन",
+      "line": 4,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "मुस्कुराए",
+      "line": 6,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -29
+    },
+    {
+      "word": "रूप",
+      "line": 10,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -28
+    },
+    {
+      "word": "झपटी",
+      "line": 11,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -24
+    },
+    {
+      "word": "खींची",
+      "line": 13,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -26
+    },
+    {
+      "word": "तलवार",
+      "line": 13,
+      "dt": 0.2,
+      "file": "bow_twang",
+      "db": -30
+    },
+    {
+      "word": "वार",
+      "line": 13,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "भागी",
+      "line": 14,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -24,
+      "dur": 1.8
+    },
+    {
+      "word": "दौड़ी",
+      "line": 15,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -25,
+      "dur": 1.8
+    },
+    {
+      "word": "आग",
+      "line": 18,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -26
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "एक ठुकराया प्रस्ताव, रामायण का सबसे बड़ा युद्ध",
+  "en_id": "ep35-shurpanakha"
+}

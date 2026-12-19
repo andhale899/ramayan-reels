@@ -1,0 +1,287 @@
+{
+  "title": "Ram Spared This Demon",
+  "episode": 7,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 29 (Rama and Lakshmana guard the yajna six days and nights without sleep; on the sixth night the sky roars and Maricha, Subahu and their army attack, raining down streams of impurity; here shown as dark smoke and ash)",
+    "Bala Kanda, sarga 30 (Rama uses the Manavastra to hurl Maricha a hundred yojanas into the sea, unharmed; the Agneyastra kills Subahu; the Vayavyastra scatters the rest; Vishvamitra completes the yajna and blesses Rama)",
+    "Bala Kanda, sargas 30-31 (Vishvamitra proposes going on to Mithila for Janaka's yajna and the great bow). Maricha later returns as the golden deer (told by Valmiki in Aranya Kanda, sargas 41-42); the Manava astra shown as a glowing arrow is artistic licence."
+  ],
+  "lines": [
+    {
+      "text": "राम ने इस राक्षस को जीवित छोड़ा, और सालों बाद वह सुनहरा हिरण बनकर लौटा।",
+      "en": "Ram let this demon live, and years later it came back as a golden deer.",
+      "mood": "wonder"
+    },
+    {
+      "text": "छह दिन और रात, राम और लक्ष्मण ने पवित्र अग्नि की रखवाली की।",
+      "en": "Six days and nights, Ram and Lakshman guarded the sacred fire.",
+      "mood": "calm"
+    },
+    {
+      "text": "वे कभी सोए नहीं।",
+      "en": "They never slept.",
+      "mood": "grave"
+    },
+    {
+      "text": "छठी रात, आकाश लाल हो गया।",
+      "en": "On the sixth night, the sky turned red.",
+      "mood": "urgent"
+    },
+    {
+      "text": "मारीच और सुबाहु आए, राक्षसों की सेना के साथ।",
+      "en": "Maricha and Subahu came, with a demon army.",
+      "mood": "urgent"
+    },
+    {
+      "text": "काला धुआँ और राख बरसने लगी।",
+      "en": "Dark smoke and ash poured down.",
+      "mood": "grave"
+    },
+    {
+      "text": "राम ने धनुष खींचा। एक बाण ने प्रकाश की ढाल बना दी।",
+      "en": "Ram drew his bow. One arrow made a shield of light.",
+      "mood": "wonder"
+    },
+    {
+      "text": "फिर मानवास्त्र, मारीच की ओर।",
+      "en": "Then the Manava astra, aimed at Maricha.",
+      "mood": "urgent"
+    },
+    {
+      "text": "उसे सौ योजन दूर, समुद्र के पार फेंक दिया।",
+      "en": "It threw him a hundred yojanas, over the ocean.",
+      "mood": "wonder"
+    },
+    {
+      "text": "मारीच समुद्र में गिरा, जीवित।",
+      "en": "Maricha fell into the sea, alive.",
+      "mood": "calm"
+    },
+    {
+      "text": "राम ने दया दिखाई।",
+      "en": "Ram showed mercy.",
+      "mood": "calm"
+    },
+    {
+      "text": "फिर सुबाहु के लिए अग्नि बाण।",
+      "en": "Next, a fire arrow for Subahu.",
+      "mood": "urgent"
+    },
+    {
+      "text": "वह लपटों में खो गया।",
+      "en": "He vanished in flame.",
+      "mood": "grave"
+    },
+    {
+      "text": "राक्षस भाग गए। अग्नि जलती रही।",
+      "en": "The demons fled. The fire burned on.",
+      "mood": "calm"
+    },
+    {
+      "text": "विश्वामित्र मुस्कुराए। अब, मिथिला चलो।",
+      "en": "Vishwamitra smiled. Now, to Mithila.",
+      "mood": "wonder"
+    },
+    {
+      "text": "एक ऐसा धनुष, जिसे कोई राजा उठा न सका। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "There is a bow no king can even lift. Part eight.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "epic"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "bansuri",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "जिस राक्षस को राम ने छोड़ दिया",
+  "en_id": "ep07-maricha-spared",
+  "ambience": [
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 1,
+      "to_line": 2,
+      "db": -29
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 3,
+      "to_line": 6,
+      "db": -30
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 6,
+      "to_line": 8,
+      "db": -32
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 8,
+      "to_line": 9,
+      "db": -32
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 11,
+      "to_line": 13,
+      "db": -30
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 14,
+      "to_line": 15,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "सुनहरा",
+      "line": 0,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29
+    },
+    {
+      "word": "रखवाली",
+      "line": 1,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -27
+    },
+    {
+      "word": "आए",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "धनुष",
+      "line": 6,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -26
+    },
+    {
+      "word": "बाण",
+      "line": 6,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -26
+    },
+    {
+      "word": "ढाल",
+      "line": 6,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -27
+    },
+    {
+      "word": "मानव",
+      "line": 7,
+      "dt": 0.0,
+      "file": "arrow_nock",
+      "db": -26
+    },
+    {
+      "word": "मारीच",
+      "line": 7,
+      "dt": 0.1,
+      "file": "bow_twang",
+      "db": -27
+    },
+    {
+      "word": "फेंक",
+      "line": 8,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -28
+    },
+    {
+      "word": "अग्नि",
+      "line": 11,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -26
+    },
+    {
+      "word": "बाण",
+      "line": 11,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -27
+    },
+    {
+      "word": "लपटों",
+      "line": 12,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -26
+    },
+    {
+      "word": "भाग",
+      "line": 13,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.8
+    },
+    {
+      "word": "मुस्कुराए",
+      "line": 14,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    }
+  ]
+}

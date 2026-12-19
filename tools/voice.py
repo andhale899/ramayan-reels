@@ -112,6 +112,33 @@ def turbo(P, S):
     print(f'data/narration.wav ({len(y) / SR:.2f} s, turbo clone of {ref.name}) + data/lines.json. Next: words.py')
 
 
+def from_lines(P, S):
+    """"engine": "lines": narration from ready-made per-line WAVs (e.g. Hindi voices from tools/hindi/voices.py).
+    script.json "voice_dir": "data/voices/<key>" holding 00.wav, 01.wav ... (one per line). Same lead/gap/outro/trim as turbo."""
+    import soundfile as sf
+    from scipy.signal import resample_poly
+    vd = P / S['voice_dir']; gap, lead = float(S.get('gap', 0.6)), float(S.get('lead', 0.3))
+    out, lines, t, target = [np.zeros(int(lead * SR))], [], lead, None
+    for i, ln in enumerate(S['lines']):
+        w, sr = sf.read(vd / f'{i:02d}.wav', dtype='float64')
+        if w.ndim > 1: w = w.mean(axis=1)
+        if sr != SR: w = resample_poly(w, SR, sr)
+        if float(S.get('tempo', 1.0)) != 1.0:   # "tempo": 1.15 = 15% faster, same pitch (ffmpeg atempo)
+            import subprocess
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f"atempo={S['tempo']}", '-f', 'f32le', '-'],
+                                 input=w.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+            w = np.frombuffer(raw, np.float32).astype(np.float64)
+        w = trim(w); rms = np.sqrt(np.mean(w ** 2) + 1e-12); target = target or rms; w = w * min(2.0, target / rms)
+        g = float(ln.get('gap', gap)) if i < len(S['lines']) - 1 else 0.0
+        lines.append({'i': i, 'text': ln['text'], 'start': round(t, 3), 'end': round(t + len(w) / SR, 3)})
+        out += [w, np.zeros(int(g * SR))]; t += len(w) / SR + g
+    out.append(np.zeros(int(float(S.get('outro', 0.9)) * SR)))
+    y = np.concatenate(out); y = y / (np.abs(y).max() + 1e-9) * 0.9
+    wavfile.write(P / 'data/narration.wav', SR, (y * 32767).astype(np.int16))
+    (P / 'data/lines.json').write_text(json.dumps({'duration': round(len(y) / SR, 3), 'voice': 'lines:' + vd.name, 'speed': 1.0, 'lines': lines}, indent=1, ensure_ascii=False))
+    print(f'data/narration.wav ({len(y) / SR:.2f} s, from {vd}) + data/lines.json. Next: words.py')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('project', nargs='?'); ap.add_argument('--list', action='store_true'); ap.add_argument('--download', action='store_true')
@@ -120,6 +147,8 @@ def main():
     if a.list:
         for k, v in GOOD.items(): print(f'{k:12s} {v}')
         return
+    if not a.download and a.project and json.loads((Path(a.project) / 'script.json').read_text()).get('engine') == 'lines':
+        return from_lines(Path(a.project), json.loads((Path(a.project) / 'script.json').read_text()))
     if not a.download and a.project and json.loads((Path(a.project) / 'script.json').read_text()).get('engine') == 'turbo':
         if a.ref: os.environ['TURBO_REF'] = a.ref
         return turbo(Path(a.project), json.loads((Path(a.project) / 'script.json').read_text()))   # no Kokoro download needed

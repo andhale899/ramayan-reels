@@ -1,0 +1,258 @@
+{
+  "title": "Tataka, the Giant Demoness",
+  "episode": 5,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 24 (the forest of Tataka; she has the strength of a thousand elephants; Vishwamitra tells her story)",
+    "Bala Kanda, sargas 25-26 (Rama hesitates to strike a woman; Vishwamitra urges him; Tataka hurls stones, vanishes by maya; Rama shoots her by sound with a single arrow; the gods rejoice and Vishwamitra promises the divine weapons)",
+    "Her origin as a yaksha cursed (by Agastya) into a man-eater is told in sarga 24-25; 'glowing arrow' is a popular-retelling flourish, Valmiki says Rama's arrow struck her chest"
+  ],
+  "lines": [
+    {
+      "text": "उसमें हज़ार हाथियों का बल था, और राम उससे लड़ना नहीं चाहते थे।",
+      "en": "She had the strength of a thousand elephants, and Ram did not want to fight her.",
+      "mood": "wonder"
+    },
+    {
+      "text": "उसका नाम ताड़का था, जो कभी एक सुंदर यक्षिणी थी।",
+      "en": "Her name was Tataka, once a beautiful yaksha.",
+      "mood": "calm"
+    },
+    {
+      "text": "फिर एक ऋषि के श्राप ने उसे नरभक्षी राक्षसी बना दिया।",
+      "en": "Then a sage's curse made her a man-eating giant.",
+      "mood": "grave"
+    },
+    {
+      "text": "अब राम और लक्ष्मण उसके वन में पहुँचे।",
+      "en": "Now Ram and Lakshman entered her forest.",
+      "mood": "urgent"
+    },
+    {
+      "text": "अचानक धरती काँप उठी।",
+      "en": "Suddenly, the ground shook.",
+      "mood": "urgent"
+    },
+    {
+      "text": "विश्वामित्र बोले, राम, यह दुष्ट है। इसे मारो।",
+      "en": "Vishwamitra said, Ram, she is evil. Strike her.",
+      "mood": "grave"
+    },
+    {
+      "text": "पर राम झिझके। वह एक स्त्री थी।",
+      "gap": 0.4,
+      "en": "But Ram hesitated. She was a woman.",
+      "mood": "calm"
+    },
+    {
+      "text": "ताड़का दहाड़ी और बड़ी-बड़ी चट्टानें फेंकीं।",
+      "en": "Tataka roared and hurled huge rocks.",
+      "mood": "urgent"
+    },
+    {
+      "text": "राम के बाणों ने उन्हें धूल बना दिया।",
+      "en": "Ram's arrows turned them to dust.",
+      "mood": "urgent"
+    },
+    {
+      "text": "फिर वह धूल में ओझल हो गई।",
+      "en": "Then she vanished into the dust.",
+      "mood": "grave"
+    },
+    {
+      "text": "राम उसे देख नहीं सकते थे, पर सुन सकते थे।",
+      "en": "Ram could not see her, but he could hear her.",
+      "mood": "grave"
+    },
+    {
+      "text": "उन्होंने आवाज़ सुनकर तीर चलाया।",
+      "en": "He shot by sound.",
+      "mood": "urgent"
+    },
+    {
+      "text": "एक दमकता बाण उड़ा, और ताड़का गिर पड़ी।",
+      "en": "One glowing arrow flew, and Tataka fell.",
+      "mood": "urgent"
+    },
+    {
+      "text": "श्राप का अंत हुआ।",
+      "en": "The curse was over.",
+      "mood": "calm"
+    },
+    {
+      "text": "देवताओं ने आकाश से फूल बरसाए।",
+      "en": "The gods showered flowers from the sky.",
+      "mood": "wonder"
+    },
+    {
+      "text": "विश्वामित्र बोले, मेरे दिव्य अस्त्र ले लो।",
+      "en": "Vishwamitra said, take my divine weapons.",
+      "mood": "wonder"
+    },
+    {
+      "text": "इनमें से एक पूरी दुनिया मिटा सकता था। आगे के लिए फ़ॉलो करें।",
+      "en": "One of them could end the world. Part six.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    }
+  ],
+  "music_style": "cinematic",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "हज़ार हाथियों का बल, और राम का संकोच",
+  "en_id": "ep05-tataka",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -32
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 3,
+      "to_line": 12,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 13,
+      "to_line": 15,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 16,
+      "to_line": 16,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 16,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "हाथियों",
+      "line": 0,
+      "dt": 0.0,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 1.6,
+      "pan": -0.2
+    },
+    {
+      "word": "पहुँचे",
+      "line": 3,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "काँप",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -24,
+      "dur": 1.4
+    },
+    {
+      "word": "मारो",
+      "line": 5,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -28
+    },
+    {
+      "word": "चट्टानें",
+      "line": 7,
+      "dt": -0.1,
+      "file": "climb_steps_gravel",
+      "db": -26,
+      "dur": 1.6,
+      "pan": 0.2
+    },
+    {
+      "word": "बाणों",
+      "line": 8,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -26
+    },
+    {
+      "word": "तीर",
+      "line": 11,
+      "dt": -0.2,
+      "file": "arrow_nock",
+      "db": -27
+    },
+    {
+      "word": "उड़ा",
+      "line": 12,
+      "dt": -0.2,
+      "file": "bow_twang",
+      "db": -24
+    },
+    {
+      "word": "फूल",
+      "line": 14,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": 0.2
+    },
+    {
+      "word": "दिव्य",
+      "line": 15,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -29
+    }
+  ]
+}

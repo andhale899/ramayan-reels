@@ -1,0 +1,273 @@
+{
+  "title": "A Stolen Voice",
+  "episode": 43,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 44-45 (Maricha's dying cry in Ram's voice; Sita sends Lakshman; Lakshman leaves reluctantly)"
+  ],
+  "lines": [
+    {
+      "text": "मरते राक्षस ने आखिरी चाल चली: चुराई हुई आवाज़।",
+      "mood": "grave",
+      "en": "A dying demon used one last trick: a stolen voice."
+    },
+    {
+      "text": "वनवासी राम ने अभी सुनहरे हिरण पर तीर चलाया था।",
+      "mood": "urgent",
+      "en": "Ram, a prince sent to the forest, had just shot a golden deer."
+    },
+    {
+      "text": "वह असल में मारीच था, हिरण के रूप में।",
+      "mood": "grave",
+      "en": "It was really the demon Maricha, wearing a deer's shape."
+    },
+    {
+      "text": "गिरते हुए उसने राम की आवाज़ हूबहू उतार दी।",
+      "mood": "grave",
+      "en": "As he fell, he copied Ram's voice perfectly."
+    },
+    {
+      "text": "हा सीते! हा लक्ष्मण!",
+      "mood": "urgent",
+      "en": "Ha Sita! Ha Lakshman!"
+    },
+    {
+      "text": "वह पुकार पूरे वन में गूँज उठी।",
+      "mood": "grave",
+      "en": "The cry echoed through the forest."
+    },
+    {
+      "text": "कुटिया में सीता ठिठक गईं।",
+      "mood": "urgent",
+      "en": "In their hut, Sita froze."
+    },
+    {
+      "text": "मेरे स्वामी मर रहे हैं, वह चीख़ीं।",
+      "mood": "urgent",
+      "en": "Her husband was dying, she cried."
+    },
+    {
+      "text": "जाइए लक्ष्मण, उनके पास जाइए!",
+      "mood": "urgent",
+      "en": "Go to him, Lakshman!"
+    },
+    {
+      "text": "राम के छोटे भाई लक्ष्मण शांत रहे।",
+      "mood": "calm",
+      "en": "Lakshman, Ram's younger brother, stayed calm."
+    },
+    {
+      "text": "राम को कोई हानि नहीं पहुँचा सकता, उन्होंने कहा।",
+      "mood": "calm",
+      "en": "No one on earth can harm Ram, he said."
+    },
+    {
+      "text": "यह राक्षस की चाल है।",
+      "mood": "calm",
+      "en": "This is a demon's trick."
+    },
+    {
+      "text": "सीता ने नहीं सुनी।",
+      "mood": "urgent",
+      "en": "Sita would not listen."
+    },
+    {
+      "text": "पर डर ने उन्हें कठोर बना दिया।",
+      "mood": "grave",
+      "en": "But fear made her cruel."
+    },
+    {
+      "text": "उन्होंने लक्ष्मण पर बुरी नीयत का आरोप लगाया।",
+      "mood": "urgent",
+      "en": "She accused him of wanting her for himself."
+    },
+    {
+      "text": "लक्ष्मण का चेहरा पीला पड़ गया, जैसे चोट लगी हो।",
+      "mood": "grave",
+      "en": "Lakshman went pale, as if struck by a blow."
+    },
+    {
+      "text": "उन्होंने हाथ जोड़े, और दुखी होकर चल पड़े।",
+      "mood": "grave",
+      "en": "He folded his hands, and turned away in pain."
+    },
+    {
+      "text": "उन्होंने सीता की रक्षा माँगी।",
+      "mood": "grave",
+      "en": "He prayed the forest gods would keep her safe."
+    },
+    {
+      "text": "अब सीता अकेली थीं, और कुटिया सूनी थी।",
+      "mood": "grave",
+      "en": "Now Sita was alone, and the hut stood silent."
+    },
+    {
+      "text": "तभी एक साधु द्वार पर आया।",
+      "mood": "urgent",
+      "en": "Then a holy man walked up to the door."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "epic"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    },
+    {
+      "line": 19,
+      "mood": "tense"
+    },
+    {
+      "line": 20,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "piano",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 5,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 6,
+      "to_line": 14,
+      "db": -31
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 20,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "तीर",
+      "line": 1,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -24
+    },
+    {
+      "word": "सुनहरे",
+      "line": 1,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "गिरते",
+      "line": 3,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -26
+    },
+    {
+      "word": "गूँज",
+      "line": 5,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -31
+    },
+    {
+      "word": "ठिठक",
+      "line": 6,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -29
+    },
+    {
+      "word": "जाइए",
+      "line": 8,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -27
+    },
+    {
+      "word": "चोट",
+      "line": 15,
+      "dt": -0.1,
+      "file": "hand_clasp",
+      "db": -26
+    },
+    {
+      "word": "जोड़े",
+      "line": 16,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "चल",
+      "line": 16,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -28
+    },
+    {
+      "word": "आया",
+      "line": 19,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -24
+    },
+    {
+      "word": "द्वार",
+      "line": 19,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "चुराई हुई आवाज़",
+  "en_id": "ep43-voice-in-forest"
+}

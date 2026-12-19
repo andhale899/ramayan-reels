@@ -1,0 +1,270 @@
+{
+  "title": "The Golden Deer",
+  "episode": 42,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 42-43 (golden deer; Sita's wish; Lakshman's warning; Ram goes, asking Lakshman to guard Sita)"
+  ],
+  "lines": [
+    {
+      "text": "यह सुनहरा हिरण असल में हिरण नहीं था।",
+      "mood": "wonder",
+      "en": "This golden deer was not a deer at all."
+    },
+    {
+      "text": "राम और सीता वन की कुटिया में रहते थे।",
+      "mood": "calm",
+      "en": "Ram and Sita lived in a hut in the forest."
+    },
+    {
+      "text": "एक सुबह पेड़ों के बीच कुछ चमका।",
+      "mood": "wonder",
+      "en": "One morning, something shimmered between the trees."
+    },
+    {
+      "text": "सोने का हिरण, चाँदी जैसे धब्बे, रत्नों वाले सींग।",
+      "mood": "wonder",
+      "en": "A deer of pure gold, with silver spots and horns of jewels."
+    },
+    {
+      "text": "सीता ने इतना सुंदर कुछ कभी नहीं देखा था।",
+      "mood": "wonder",
+      "en": "Sita had never seen anything so beautiful."
+    },
+    {
+      "text": "स्वामी, उन्होंने कहा, इसे मेरे लिए पकड़ लाइए।",
+      "mood": "calm",
+      "en": "Husband, she said, please catch it for me."
+    },
+    {
+      "text": "राम के छोटे भाई लक्ष्मण ने भौंहें सिकोड़ीं।",
+      "mood": "grave",
+      "en": "Lakshman, Ram's younger brother, frowned."
+    },
+    {
+      "text": "कोई हिरण सोने का नहीं होता, उन्होंने चेताया।",
+      "mood": "grave",
+      "en": "No deer is gold, he warned."
+    },
+    {
+      "text": "यह मारीच है, राक्षस, छल कर रहा है।",
+      "mood": "grave",
+      "en": "This is Maricha, the demon, playing a trick."
+    },
+    {
+      "text": "पर सीता को बस वही हिरण चाहिए था।",
+      "mood": "urgent",
+      "en": "But Sita only wanted the deer."
+    },
+    {
+      "text": "राम मुस्कुराए। राक्षस हुआ तो उसे मार दूँगा।",
+      "mood": "calm",
+      "en": "Ram smiled. If it is a demon, I will end it."
+    },
+    {
+      "text": "असली हुआ तो हम उसे रख लेंगे।",
+      "mood": "calm",
+      "en": "If it is a real deer, we will keep it."
+    },
+    {
+      "text": "लक्ष्मण, सीता की रक्षा करना, राम बोले।",
+      "mood": "grave",
+      "en": "Lakshman, guard Sita with your life, said Ram."
+    },
+    {
+      "text": "वह धनुष लेकर पीछे चल पड़े।",
+      "mood": "urgent",
+      "en": "He took his bow and followed."
+    },
+    {
+      "text": "हिरण छलाँग लगाकर भागा।",
+      "mood": "urgent",
+      "en": "The deer leapt away."
+    },
+    {
+      "text": "वह पत्तों के बीच कौंध गया।",
+      "mood": "wonder",
+      "en": "It flashed through the leaves."
+    },
+    {
+      "text": "वह रुका, फिर दौड़ पड़ा।",
+      "mood": "urgent",
+      "en": "It stopped, then ran."
+    },
+    {
+      "text": "वह उन्हें दूर ले जा रहा था।",
+      "mood": "grave",
+      "en": "It was luring him away."
+    },
+    {
+      "text": "राम उसके पीछे गए, और कुटिया दूर होती गई।",
+      "mood": "urgent",
+      "en": "Ram chased it deep into the forest, and the deer began to run away from the hut."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "santoor",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 12,
+      "db": -29
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 0,
+      "to_line": 8,
+      "db": -33
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 13,
+      "to_line": 19,
+      "db": -28
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 18,
+      "to_line": 19,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "चमका",
+      "line": 2,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -29
+    },
+    {
+      "word": "रत्नों",
+      "line": 3,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -27
+    },
+    {
+      "word": "सोने",
+      "line": 3,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "पकड़",
+      "line": 5,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "मुस्कुराए",
+      "line": 10,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -31
+    },
+    {
+      "word": "धनुष",
+      "line": 13,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -26
+    },
+    {
+      "word": "पीछे",
+      "line": 13,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26
+    },
+    {
+      "word": "छलाँग",
+      "line": 14,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -25
+    },
+    {
+      "word": "पत्तों",
+      "line": 15,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -26
+    },
+    {
+      "word": "दौड़",
+      "line": 16,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26
+    },
+    {
+      "word": "पीछे",
+      "line": 18,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -25
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "सुनहरा हिरण",
+  "en_id": "ep42-golden-deer"
+}

@@ -317,7 +317,7 @@ nsfx = 0
 # word-anchored one-shots in script.json (2026-12-16 re-render batch, no shots.js edit needed):
 #   "sfx": [{"word": "fire", "line": 7, "dt": -0.1, "file": "fire_whoosh", "db": -25, "dur": 2.0, "pan": 0.2, "off": 0}]
 WJ = json.loads((P / 'data/words.json').read_text()) if (P / 'data/words.json').exists() else []
-_nw = lambda w: re.sub(r"[^a-z0-9']+", '', str(w).lower())
+_nw = lambda w: re.sub(r"[^\w\u0900-\u097F']+|_", '', str(w).lower())   # Unicode: Hindi sfx anchors work too
 for c in script.get('sfx', []):
     hit = next((w for w in WJ if w['line'] == c['line'] and _nw(w['w']).startswith(_nw(c.get('word', '')))), None)
     if hit is None:

@@ -1,0 +1,274 @@
+{
+  "title": "The Sandals That Ruled a Kingdom",
+  "episode": 27,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 112-115 (Ram gives his paduka; Bharat rules from Nandigram in bark clothes with the sandals on the throne; his vow to enter fire if Ram is late). Ram leaving Chitrakoot is sarga 116."
+  ],
+  "lines": [
+    {
+      "text": "चौदह साल तक, खड़ाऊँ ने राज चलाया।",
+      "mood": "wonder",
+      "en": "For fourteen years, a pair of sandals ruled a kingdom."
+    },
+    {
+      "text": "राम ने भरत को अपनी सोने की खड़ाऊँ दीं।",
+      "mood": "grave",
+      "en": "Ram, a prince in exile, handed Bharat his golden sandals."
+    },
+    {
+      "text": "मेरी जगह, यही राज करेंगी।",
+      "mood": "calm",
+      "en": "Let these rule in my place."
+    },
+    {
+      "text": "भरत ने उन्हें आँसुओं से भरे सिर पर रखा।",
+      "mood": "grave",
+      "en": "Bharat lifted them to his head, in tears."
+    },
+    {
+      "text": "वे अयोध्या चले, पर महल में नहीं गए।",
+      "mood": "calm",
+      "en": "He walked toward Ayodhya, but never entered the palace."
+    },
+    {
+      "text": "वे नंदिग्राम नाम के गाँव में रुक गए।",
+      "mood": "calm",
+      "en": "He stopped at a village called Nandigram."
+    },
+    {
+      "text": "वहाँ उन्होंने राजसी कपड़े उतार दिए।",
+      "mood": "calm",
+      "en": "There he took off his royal clothes."
+    },
+    {
+      "text": "साधु की तरह छाल के वस्त्र पहने।",
+      "mood": "calm",
+      "en": "He wore bark, like a hermit."
+    },
+    {
+      "text": "खड़ाऊँ सोने के सिंहासन पर विराजीं।",
+      "mood": "wonder",
+      "en": "The sandals sat on the golden throne."
+    },
+    {
+      "text": "हर आज्ञा उन्हीं के नाम से लिखी गई।",
+      "mood": "calm",
+      "en": "Every law was signed in their name."
+    },
+    {
+      "text": "भरत खाली गद्दी पर राजछत्र थामे रहते।",
+      "mood": "grave",
+      "en": "Bharat held the royal umbrella over the empty seat."
+    },
+    {
+      "text": "वे एक ही इंसान की राह देखते रहे।",
+      "mood": "grave",
+      "en": "Day after day, he waited for one man."
+    },
+    {
+      "text": "वे हर एक दिन गिनते रहे।",
+      "mood": "grave",
+      "en": "He counted every single day."
+    },
+    {
+      "text": "फिर उन्होंने एक भयानक प्रण लिया।",
+      "mood": "grave",
+      "en": "Then he made a terrible vow."
+    },
+    {
+      "text": "राम एक दिन भी देर करें, तो मैं आग में कूद जाऊँगा।",
+      "mood": "urgent",
+      "en": "If Ram is even one day late, I will walk into fire."
+    },
+    {
+      "text": "चित्रकूट में नगर से लोग राम को खोजने आने लगे।",
+      "mood": "calm",
+      "en": "At Chitrakoot, visitors from the city kept finding Ram."
+    },
+    {
+      "text": "तो राम, सीता और लक्ष्मण घने जंगल की ओर चल दिए।",
+      "mood": "calm",
+      "en": "So Ram, Sita and Lakshman left for the deep forest."
+    },
+    {
+      "text": "और एक ऋषि की पत्नी के पास सीता के लिए उपहार था।",
+      "mood": "calm",
+      "en": "And a sage's wife had a gift waiting for Sita."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "calm"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "santoor",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 12,
+      "db": -31
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 13,
+      "to_line": 14,
+      "db": -28
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 17,
+      "to_line": 18,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "दीं",
+      "line": 1,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -24
+    },
+    {
+      "word": "सिर",
+      "line": 3,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "चले",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "उतार",
+      "line": 6,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "छाल",
+      "line": 7,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "लिखी",
+      "line": 9,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "राजछत्र",
+      "line": 10,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "आग",
+      "line": 14,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -24
+    },
+    {
+      "word": "लोग",
+      "line": 15,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -28,
+      "dur": 1.6
+    },
+    {
+      "word": "घने",
+      "line": 16,
+      "dt": 0.0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.4
+    },
+    {
+      "word": "जंगल",
+      "line": 16,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "वो खड़ाऊँ जिन्होंने राज किया",
+  "en_id": "ep27-sandals"
+}

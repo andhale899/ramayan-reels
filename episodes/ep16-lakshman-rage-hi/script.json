@@ -1,0 +1,213 @@
+{
+  "title": "Lakshman's Rage",
+  "episode": 16,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 20-25 (Ram tells Kausalya; Lakshman's fury; Ram calms him; Kausalya's blessing)",
+    "Ayodhya Kanda, sarga 25 onward: Ram goes to Sita"
+  ],
+  "lines": [
+    {
+      "text": "लक्ष्मण अपने ही पिता से लड़ने को तैयार थे।",
+      "en": "Lakshman was ready to fight his own father.",
+      "mood": "urgent"
+    },
+    {
+      "text": "राम का राजसिंहासन अभी छिन गया था।",
+      "en": "Ram had just lost the throne.",
+      "mood": "grave"
+    },
+    {
+      "text": "कौशल्या ने सुना, और गिर पड़ीं।",
+      "en": "Kausalya heard, and fell.",
+      "mood": "grave"
+    },
+    {
+      "text": "लक्ष्मण की आँखें लाल हो गईं।",
+      "en": "Lakshman's eyes burned red.",
+      "mood": "urgent"
+    },
+    {
+      "text": "राजा को बहकाया गया है! मैं लड़ूँगा!",
+      "en": "The king is fooled! I will fight!",
+      "mood": "urgent"
+    },
+    {
+      "text": "उन्होंने धनुष कसकर पकड़ा।",
+      "en": "He gripped his bow.",
+      "mood": "urgent"
+    },
+    {
+      "text": "राम ने हाथ उठाया। रुको।",
+      "en": "Ram raised one hand. Wait.",
+      "mood": "calm"
+    },
+    {
+      "text": "कैकेयी का दोष नहीं। ये भाग्य है, और पिता का वचन।",
+      "en": "Not Kaikeyi's fault. It is fate, and father's word.",
+      "mood": "grave"
+    },
+    {
+      "text": "लक्ष्मण का क्रोध ठंडा हुआ।",
+      "en": "Lakshman's anger cooled.",
+      "mood": "calm"
+    },
+    {
+      "text": "कौशल्या ने राम से रुकने की विनती की।",
+      "en": "Kausalya begged Ram to stay.",
+      "mood": "grave"
+    },
+    {
+      "text": "माँ, वचन तो वचन है।",
+      "en": "A promise is a promise, Mother.",
+      "mood": "calm"
+    },
+    {
+      "text": "उन्होंने आँसू पोंछे, और आशीर्वाद दिया।",
+      "en": "She wiped her tears, and blessed him.",
+      "mood": "grave"
+    },
+    {
+      "text": "सुरक्षित जाना, मेरे बेटे।",
+      "en": "Go safely, my son.",
+      "mood": "calm"
+    },
+    {
+      "text": "राम सीता से विदा लेने गए,",
+      "en": "Ram went to say goodbye to Sita,",
+      "mood": "calm"
+    },
+    {
+      "text": "पर उनका जवाब सुनकर वो दंग रह गए। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "but her answer stunned him. Part seventeen.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "epic"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "cinematic",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "अपने ही पिता से लड़ने चले लक्ष्मण",
+  "en_id": "ep16-lakshman-rage",
+  "ambience": [
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 3,
+      "to_line": 5,
+      "db": -32
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 14,
+      "db": -33,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "तैयार",
+      "line": 0,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -27
+    },
+    {
+      "word": "गिर",
+      "line": 2,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -24
+    },
+    {
+      "word": "लाल",
+      "line": 3,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -29
+    },
+    {
+      "word": "लड़ूँगा",
+      "line": 4,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -28
+    },
+    {
+      "word": "पकड़ा",
+      "line": 5,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -23
+    },
+    {
+      "word": "हाथ",
+      "line": 6,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "ठंडा",
+      "line": 8,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -32
+    },
+    {
+      "word": "पोंछे",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "गए",
+      "line": 13,
+      "dt": 0.0,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.8
+    }
+  ]
+}
