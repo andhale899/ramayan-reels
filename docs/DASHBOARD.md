@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sun 20 Dec 2026, 03:57 AM IST (07:27 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sun 20 Dec 2026, 05:02 AM IST (08:32 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -17,58 +17,111 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 | # | script | status | music | slot (IST / Buenos Aires) | links | video | stats (views / likes / shares / avg watch) |
 |---|---|---|---|---|---|---|---|
+| 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem-hi/script.json) · [post](../episodes/ep01-first-poem-hi/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | devotional | - | - · - | - | - |
 | 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem/script.json) · [post](../episodes/ep01-first-poem/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Mon 07 Dec 05:00 PM IST<br>Mon 08:30 AM BA | [YT](https://youtube.com/shorts/QXZIy9vuCnA) · IG by hand | - | ig_views 117 / yt_views 16 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon-hi/script.json) · [post](../episodes/ep02-ravan-boon-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | - |
 | 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon/script.json) · [post](../episodes/ep02-ravan-boon/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 AM IST<br>Mon 09:30 PM BA | [YT](https://youtube.com/shorts/l_d0cbe7soA) · IG by hand | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | ig_views 127 / yt_views 2 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 3 | [The Four Princes and the Sage's Demand](../episodes/ep03-four-princes-hi/script.json) · [post](../episodes/ep03-four-princes-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP03-four-princes-v2.mp4](../videos/EP03-four-princes-v2.mp4) | - |
 | 3 | [The Four Princes and the Sage's Demand](../episodes/ep03-four-princes/script.json) · [post](../episodes/ep03-four-princes/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 PM IST<br>Tue 09:30 AM BA | [YT](https://youtube.com/shorts/TtgL7eW34h4) · IG by hand | [EP03-four-princes-v2.mp4](../videos/EP03-four-princes-v2.mp4) | ig_views 119 / yt_views 5 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras-hi/script.json) · [post](../episodes/ep04-two-mantras-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | - |
 | 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras/script.json) · [post](../episodes/ep04-two-mantras/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Wed 09 Dec 06:00 AM IST<br>Tue 09:30 PM BA | [YT](https://youtube.com/shorts/BF2Zu65byIs) · IG by hand | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | ig_views 1130 / yt_views 14 / likes 16 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka-hi/script.json) · [post](../episodes/ep05-tataka-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | - |
 | 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka/script.json) · [post](../episodes/ep05-tataka/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Wed 09 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/TRUViF_pb44) · IG by hand | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | ig_views 114 / yt_views 13 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons-hi/script.json) · [post](../episodes/ep06-divine-weapons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | - |
 | 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons/script.json) · [post](../episodes/ep06-divine-weapons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 09 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/YuJTROprljI) · IG scheduled | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | ig_views 143 / yt_views 8 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared-hi/script.json) · [post](../episodes/ep07-maricha-spared-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | - |
 | 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared/script.json) · [post](../episodes/ep07-maricha-spared/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Thu 10 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/eThBwVS0D64) · IG scheduled | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | ig_views 143 / yt_views 17 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
+| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls-hi/script.json) · [post](../episodes/ep08-ganga-falls-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | - |
 | 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/mhqH-wWXly0) · IG scheduled | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | ig_views 173 / yt_views 16 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
+| 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya-hi/script.json) · [post](../episodes/ep09-ahalya-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | - |
 | 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya/script.json) · [post](../episodes/ep09-ahalya/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Thu 10 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/1mN3jBQMN-4) · IG scheduled | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | ig_views 121 / yt_views 21 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
+| 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow-hi/script.json) · [post](../episodes/ep10-shiva-bow-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | - |
 | 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/EiQSjSCU5z8) · IG scheduled | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | ig_views 137 / yt_views 20 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks-hi/script.json) · [post](../episodes/ep11-bow-breaks-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | - |
 | 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/2JcrztS8y3c) · IG scheduled | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | ig_views 144 / yt_views 12 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama-hi/script.json) · [post](../episodes/ep12-parashurama-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | - |
 | 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/hYO2YTR4WLs) · IG scheduled | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | ig_views 128 / yt_views 15 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara-hi/script.json) · [post](../episodes/ep13-manthara-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | - |
 | 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sat 12 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/wnZ3Mm32CME) · IG scheduled | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | ig_views 114 / yt_views 10 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
+| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons-hi/script.json) · [post](../episodes/ep14-two-boons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | - |
 | 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 12 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/isCNDM7Cn_A) · IG scheduled | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | ig_views 137 / yt_views 24 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
+| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles-hi/script.json) · [post](../episodes/ep15-ram-smiles-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | - |
 | 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sat 12 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/ZfAJS7svIsE) · IG scheduled | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | ig_views 126 / yt_views 18 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
+| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage-hi/script.json) · [post](../episodes/ep16-lakshman-rage-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | - |
 | 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/o2cPyLnsQ3Q) · IG scheduled | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | ig_views 139 / yt_views 3 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
+| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses-hi/script.json) · [post](../episodes/ep17-sita-chooses-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | - |
 | 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/KTzZ4PZJXc8) · IG scheduled | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | ig_views 120 / yt_views 5 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
+| 18 | [Bark Clothes](../episodes/ep18-bark-clothes-hi/script.json) · [post](../episodes/ep18-bark-clothes-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP18-bark-clothes.mp4](../videos/EP18-bark-clothes.mp4) | - |
 | 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Sun 13 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/aAK4n2n-uro) · IG scheduled | [EP18-bark-clothes.mp4](../videos/EP18-bark-clothes.mp4) | ig_views 128 / yt_views 4 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
+| 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows-hi/script.json) · [post](../episodes/ep19-city-follows-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP19-city-follows.mp4](../videos/EP19-city-follows.mp4) | - |
 | 19 | [The City That Ran After One Chariot](../episodes/ep19-city-follows/script.json) · [post](../episodes/ep19-city-follows/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 14 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/KnvfiqRvuOI) · IG scheduled | [EP19-city-follows.mp4](../videos/EP19-city-follows.mp4) | ig_views 129 / yt_views 3 / likes 0 / shares 0 |
+| 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha-hi/script.json) · [post](../episodes/ep20-guha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP20-guha.mp4](../videos/EP20-guha.mp4) | - |
 | 20 | [A Hunter King Offers Ram His Kingdom](../episodes/ep20-guha/script.json) · [post](../episodes/ep20-guha/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Mon 14 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/FdrEjBin9mE) · IG scheduled | [EP20-guha.mp4](../videos/EP20-guha.mp4) | ig_views 119 / yt_views 24 / likes 2 / shares 0 |
+| 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot-hi/script.json) · [post](../episodes/ep21-chitrakoot-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP21-chitrakoot.mp4](../videos/EP21-chitrakoot.mp4) | - |
 | 21 | [Crossing the Yamuna on a Raft](../episodes/ep21-chitrakoot/script.json) · [post](../episodes/ep21-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Mon 14 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/F110dcbeu_Q) · IG scheduled | [EP21-chitrakoot.mp4](../videos/EP21-chitrakoot.mp4) | ig_views 111 / yt_views 35 / likes 3 / shares 0 |
+| 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse-hi/script.json) · [post](../episodes/ep22-dasharatha-curse-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | - |
 | 22 | [Dasharatha's Curse](../episodes/ep22-dasharatha-curse/script.json) · [post](../episodes/ep22-dasharatha-curse/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Tue 15 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/om97mkeSAW8) · IG scheduled | [EP22-dasharatha-curse.mp4](../videos/EP22-dasharatha-curse.mp4) | ig_views 123 / yt_views 18 / likes 1 / shares 0 |
+| 23 | [Bharat Returns](../episodes/ep23-bharat-returns-hi/script.json) · [post](../episodes/ep23-bharat-returns-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | - |
 | 23 | [Bharat Returns](../episodes/ep23-bharat-returns/script.json) · [post](../episodes/ep23-bharat-returns/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 15 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/JvHzjWLjGwM) · IG scheduled | [EP23-bharat-returns.mp4](../videos/EP23-bharat-returns.mp4) | ig_views 123 / yt_views 21 / likes 0 / shares 0 |
+| 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot-hi/script.json) · [post](../episodes/ep24-army-at-chitrakoot-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | ig_views 116 / yt_views 2 / likes 1 / shares 0 |
+| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death-hi/script.json) · [post](../episodes/ep25-fathers-death-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
 | 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · IG scheduled | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | ig_views 143 / yt_views 3 / likes 1 / shares 0 |
+| 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses-hi/script.json) · [post](../episodes/ep26-ram-refuses-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP26-ram-refuses.mp4](../videos/EP26-ram-refuses.mp4) | - |
 | 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/Mw3s1Y5VQ7A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP26-ram-refuses-v18.mp4](../videos/EP26-ram-refuses-v18.mp4) | ig_views 115 / yt_views 11 / likes 0 / shares 0 |
+| 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals-hi/script.json) · [post](../episodes/ep27-sandals-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP27-sandals.mp4](../videos/EP27-sandals.mp4) | - |
 | 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals/script.json) · [post](../episodes/ep27-sandals/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Wed 16 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/X-e0Ho77eTw) · [IG](https://instagram.com/reel/scheduled-v18) | [EP27-sandals-v18.mp4](../videos/EP27-sandals-v18.mp4) | ig_views 121 / yt_views 17 / likes 2 / shares 0 |
+| 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift-hi/script.json) · [post](../episodes/ep28-anasuya-gift-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP28-anasuya-gift.mp4](../videos/EP28-anasuya-gift.mp4) | - |
 | 28 | [Anasuya's Gift to Sita](../episodes/ep28-anasuya-gift/script.json) · [post](../episodes/ep28-anasuya-gift/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Thu 17 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/gS210HE0y6g) · [IG](https://instagram.com/reel/scheduled-v18) | [EP28-anasuya-gift-v18.mp4](../videos/EP28-anasuya-gift-v18.mp4) | ig_views 133 / yt_views 47 / likes 1 |
+| 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha-hi/script.json) · [post](../episodes/ep29-viradha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP29-viradha.mp4](../videos/EP29-viradha.mp4) | - |
 | 29 | [Viradha, the Giant No Weapon Could Kill](../episodes/ep29-viradha/script.json) · [post](../episodes/ep29-viradha/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Thu 17 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/v_kMSoHB6Xo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP29-viradha-v18.mp4](../videos/EP29-viradha-v18.mp4) | ig_views 131 / yt_views 34 / likes 1 |
+| 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga-hi/script.json) · [post](../episodes/ep30-sharabhanga-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP30-sharabhanga.mp4](../videos/EP30-sharabhanga.mp4) | - |
 | 30 | [The Sage Who Waited for Ram](../episodes/ep30-sharabhanga/script.json) · [post](../episodes/ep30-sharabhanga/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Thu 17 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/iW421_UhJ_I) · [IG](https://instagram.com/reel/scheduled-v18) | [EP30-sharabhanga-v18.mp4](../videos/EP30-sharabhanga-v18.mp4) | ig_views 129 / yt_views 4 / likes 1 |
+| 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones-hi/script.json) · [post](../episodes/ep31-hill-of-bones-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP31-hill-of-bones.mp4](../videos/EP31-hill-of-bones.mp4) | - |
 | 31 | [The Hill of Bones](../episodes/ep31-hill-of-bones/script.json) · [post](../episodes/ep31-hill-of-bones/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Fri 18 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/G3sCbt0EHwM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP31-hill-of-bones-v18.mp4](../videos/EP31-hill-of-bones-v18.mp4) | ig_views 12 / yt_views 17 / likes 4 |
+| 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi-hi/script.json) · [post](../episodes/ep32-agastya-vatapi-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP32-agastya-vatapi.mp4](../videos/EP32-agastya-vatapi.mp4) | - |
 | 32 | [The Sage Who Ate a Demon](../episodes/ep32-agastya-vatapi/script.json) · [post](../episodes/ep32-agastya-vatapi/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Fri 18 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/TRkxWDcoPFo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP32-agastya-vatapi-v18.mp4](../videos/EP32-agastya-vatapi-v18.mp4) | ig_views 140 / yt_views 19 / likes 3 |
+| 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons-hi/script.json) · [post](../episodes/ep33-agastya-weapons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP33-agastya-weapons.mp4](../videos/EP33-agastya-weapons.mp4) | - |
 | 33 | [Weapons of the Gods](../episodes/ep33-agastya-weapons/script.json) · [post](../episodes/ep33-agastya-weapons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Fri 18 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/W_Xa83Vm-_Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP33-agastya-weapons-v18.mp4](../videos/EP33-agastya-weapons-v18.mp4) | ig_views 116 / yt_views 11 / likes 1 |
+| 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati-hi/script.json) · [post](../episodes/ep34-jatayu-panchavati-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP34-jatayu-panchavati.mp4](../videos/EP34-jatayu-panchavati.mp4) | - |
 | 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/TVCkOQ9Pg3o) · [IG](https://instagram.com/reel/scheduled-v18) | [EP34-jatayu-panchavati-v18.mp4](../videos/EP34-jatayu-panchavati-v18.mp4) | ig_views 133 / yt_views 20 / likes 3 |
+| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha-hi/script.json) · [post](../episodes/ep35-shurpanakha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP35-shurpanakha.mp4](../videos/EP35-shurpanakha.mp4) | - |
 | 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/AbGCSVOTLwM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP35-shurpanakha-v18.mp4](../videos/EP35-shurpanakha-v18.mp4) | ig_views 131 / yt_views 12 / likes 1 |
+| 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons-hi/script.json) · [post](../episodes/ep36-fourteen-demons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP36-fourteen-demons.mp4](../videos/EP36-fourteen-demons.mp4) | - |
 | 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sat 19 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/NvESPZ8GmaM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP36-fourteen-demons-v18.mp4](../videos/EP36-fourteen-demons-v18.mp4) | ig_views 175 / yt_views 1 / likes 3 |
+| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000-hi/script.json) · [post](../episodes/ep37-one-vs-14000-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP37-one-vs-14000.mp4](../videos/EP37-one-vs-14000.mp4) | - |
 | 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2mKZ4AVb2YU) · [IG](https://instagram.com/reel/scheduled-v18) | [EP37-one-vs-14000-v18.mp4](../videos/EP37-one-vs-14000-v18.mp4) | - |
+| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls-hi/script.json) · [post](../episodes/ep38-khara-falls-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
 | 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/jkJXmHm9saE) · [IG](https://instagram.com/reel/scheduled-v18) | [EP38-khara-falls-v18.mp4](../videos/EP38-khara-falls-v18.mp4) | - |
+| 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana-hi/script.json) · [post](../episodes/ep39-akampana-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
 | 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/yZU6BpWc_cI) · [IG](https://instagram.com/reel/scheduled-v18) | [EP39-akampana-v18.mp4](../videos/EP39-akampana-v18.mp4) | - |
+| 40 | [A Sister Shames the King](../episodes/ep40-sister-shames-hi/script.json) · [post](../episodes/ep40-sister-shames-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP40-sister-shames.mp4](../videos/EP40-sister-shames.mp4) | - |
 | 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Mon 21 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/pDpdHrLc1wA) · [IG](https://instagram.com/reel/scheduled-v18) | [EP40-sister-shames-v18.mp4](../videos/EP40-sister-shames-v18.mp4) | - |
+| 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns-hi/script.json) · [post](../episodes/ep41-maricha-warns-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP41-maricha-warns.mp4](../videos/EP41-maricha-warns.mp4) | - |
 | 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 21 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/lnLW2wkQ4Ms) · [IG](https://instagram.com/reel/scheduled-v18) | [EP41-maricha-warns-v18.mp4](../videos/EP41-maricha-warns-v18.mp4) | - |
+| 42 | [The Golden Deer](../episodes/ep42-golden-deer-hi/script.json) · [post](../episodes/ep42-golden-deer-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP42-golden-deer.mp4](../videos/EP42-golden-deer.mp4) | - |
 | 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Mon 21 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/98MM8aEnWH8) · [IG](https://instagram.com/reel/scheduled-v18) | [EP42-golden-deer-v18.mp4](../videos/EP42-golden-deer-v18.mp4) | - |
+| 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest-hi/script.json) · [post](../episodes/ep43-voice-in-forest-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP43-voice-in-forest.mp4](../videos/EP43-voice-in-forest.mp4) | - |
 | 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 22 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/cn1gmIqnrBo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP43-voice-in-forest-v18.mp4](../videos/EP43-voice-in-forest-v18.mp4) | - |
+| 44 | [The False Sage](../episodes/ep44-false-sage-hi/script.json) · [post](../episodes/ep44-false-sage-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP44-false-sage.mp4](../videos/EP44-false-sage.mp4) | - |
 | 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | - |
+| 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights-hi/script.json) · [post](../episodes/ep45-jatayu-fights-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
+| 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Wed 23 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/n0LOADOreSE) · [IG](https://instagram.com/reel/scheduled-v18) | [EP46-empty-hut-v18.mp4](../videos/EP46-empty-hut-v18.mp4) | - |
+| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-hi/script.json) · [post](../episodes/ep47-ram-asks-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 23 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/kj30edWQ-Vc) · [IG](https://instagram.com/reel/scheduled-v18) | [EP47-ram-asks-trees-v18.mp4](../videos/EP47-ram-asks-trees-v18.mp4) | - |
+| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/fUa7MSyWpMI) · [IG](https://instagram.com/reel/scheduled-v18) | [EP48-jatayu-last-words-v18.mp4](../videos/EP48-jatayu-last-words-v18.mp4) | - |
+| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/rAQSU7z82Y4) · [IG](https://instagram.com/reel/scheduled-v18) | [EP49-jatayu-funeral-v18.mp4](../videos/EP49-jatayu-funeral-v18.mp4) | - |
+| 50 | [The Giant With No Head](../episodes/ep50-kabandha-hi/script.json) · [post](../episodes/ep50-kabandha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 24 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/kkBcYug6jxo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP50-kabandha-v18.mp4](../videos/EP50-kabandha-v18.mp4) | - |
+| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-hi/script.json) · [post](../episodes/ep51-kabandha-freed-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/8HNnTdrHRts) · [IG](https://instagram.com/reel/scheduled-v18) | [EP51-kabandha-freed-v18.mp4](../videos/EP51-kabandha-freed-v18.mp4) | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-hi/script.json) · [post](../episodes/ep52-shabari-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/_5ESFKm3cW8) · [IG](https://instagram.com/reel/scheduled-v18) | [EP52-shabari-v18.mp4](../videos/EP52-shabari-v18.mp4) | - |
+| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v18.mp4](../videos/EP53-sugriva-pact-v18.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/RlENs6O6TZ4) · [IG](https://instagram.com/reel/scheduled-v18) | [EP53-sugriva-pact-v18.mp4](../videos/EP53-sugriva-pact-v18.mp4) | - |
 
 ## Calendar (next posts)
@@ -105,6 +158,30 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Scripts
 
+<details><summary><b>EP1 · How the Ramayan Began: The First Poem</b> (scripted, music: devotional)</summary>
+
+
+**Hook:** एक तीर ने एक पक्षी को मारा, और पहली कविता का जन्म हुआ।
+
+> एक तीर ने एक पक्षी को मारा, और पहली कविता का जन्म हुआ।
+> ऋषि वाल्मीकि ने नारद से पूछा,
+> क्या संसार में कोई पूर्ण पुरुष है?
+> नारद मुस्कुराए। हाँ। उनका नाम है राम।
+> तमसा नदी के किनारे वाल्मीकि ने क्रौंच पक्षियों का एक प्रेमी जोड़ा देखा।
+> अचानक एक शिकारी का तीर नर पक्षी को लगा।
+> उसकी साथिन चीख उठी।
+> वाल्मीकि का क्रोध एक श्राप बनकर, सुर-ताल में फूट पड़ा।
+> तुझे कभी शांति न मिले!
+> फिर वे ठिठक गए। उनका श्राप एक पूर्ण श्लोक था।
+> शोक बन गया श्लोक। दुख बन गया कविता।
+> तभी सृष्टिकर्ता ब्रह्मा प्रकट हुए।
+> यह लय मेरा वरदान है। इससे राम की कथा कहो।
+> जब तक पर्वत और नदियाँ रहेंगी।
+> तब वाल्मीकि ने लिखना शुरू किया। चौबीस हज़ार श्लोक।
+> और कथा शुरू होती है एक ऐसे राक्षस से, जिसे कोई देवता न मार सका।
+> वो कौन था? आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP1 · How the Ramayan Began: The First Poem</b> (live, music: devotional)</summary>
 
 ![](https://i.ytimg.com/vi/QXZIy9vuCnA/mqdefault.jpg)<br>
@@ -127,6 +204,30 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > So Valmiki began. Twenty four thousand verses.
 > And it begins with a demon no god could kill.
 > Who was he? Part two.
+
+</details>
+<details><summary><b>EP2 · Ravan's Boon and the Fire Ritual</b> (rendered, music: devotional)</summary>
+
+
+**Hook:** स्वर्ग का कोई देवता रावण को नहीं मार सकता था।
+
+> स्वर्ग का कोई देवता रावण को नहीं मार सकता था।
+> बरसों की तपस्या के बाद ब्रह्मा ने उसे वरदान दिया।
+> कोई देवता, कोई दानव, कोई आत्मा उसे नष्ट न कर सके।
+> पर घमंड में उसने एक शब्द छोड़ दिया।
+> मनुष्य।
+> उसकी नज़र में मनुष्य इतने कमज़ोर थे कि गिनती में ही नहीं।
+> उसने स्वर्ग और धरती को डराया, और देवता घबरा गए।
+> वे शेषनाग पर लेटे विष्णु के पास दौड़े।
+> विष्णु बोले, मैं मनुष्य रूप में जन्म लूँगा।
+> उधर नीचे, सोने जैसी अयोध्या में,
+> राजा दशरथ के पास धन, सेना और यश था, पर पुत्र नहीं।
+> तो एक ऋषि ने पवित्र अग्नि जलाई।
+> ज्वालाएँ गरज उठीं।
+> और अग्नि से एक तेजस्वी पुरुष निकला,
+> हाथ में सोने का कलश लिए।
+> यह अपनी रानियों को दो।
+> अंदर क्या था, रानी को दो बार क्यों मिला? आगे के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP2 · Ravan's Boon and the Fire Ritual</b> (live, music: devotional)</summary>
@@ -153,6 +254,30 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > What was inside, and why one queen got it twice, is part three.
 
 </details>
+<details><summary><b>EP3 · The Four Princes and the Sage's Demand</b> (rendered, music: devotional)</summary>
+
+
+**Hook:** एक रानी ने इसे दो बार पिया, इसीलिए उसके जुड़वाँ बेटे हुए।
+
+> एक रानी ने इसे दो बार पिया, इसीलिए उसके जुड़वाँ बेटे हुए।
+> दशरथ ने खीर का आधा भाग रानी कौशल्या को दिया।
+> बचे हुए का आधा सुमित्रा को मिला,
+> एक भाग कैकेयी को,
+> और आख़िरी हिस्सा फिर सुमित्रा को।
+> महीनों बाद चार राजकुमार जन्मे।
+> कौशल्या के पुत्र थे राम।
+> कैकेयी के पुत्र थे भरत।
+> और सुमित्रा के जुड़वाँ, लक्ष्मण और शत्रुघ्न।
+> लक्ष्मण राम की परछाईं बनकर चलते, और उनके बिना खाना भी न खाते।
+> चारों निडर धनुर्धर बने, बुद्धिमान और दयालु।
+> राम बस सोलह के थे, तभी महल के द्वार खुल गए।
+> उग्र ऋषि विश्वामित्र पधारे थे।
+> दशरथ ने प्रणाम किया। जो चाहें माँग लीजिए।
+> ऋषि बोले, मुझे राम चाहिए।
+> राक्षस मेरा यज्ञ बिगाड़ रहे हैं, और केवल राम उन्हें रोक सकते हैं।
+> राजा पीले पड़ गए। वचन तोड़ें, या बेटा भेजें? आगे के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP3 · The Four Princes and the Sage's Demand</b> (live, music: devotional)</summary>
 
 ![](https://i.ytimg.com/vi/TtgL7eW34h4/mqdefault.jpg)<br>
@@ -175,6 +300,30 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > The sage said, I want Ram.
 > Demons are ruining my fire, and only he can stop them.
 > The king went pale. Break his word, or send his son? Part four.
+
+</details>
+<details><summary><b>EP4 · Two Secret Words: Bala and Atibala</b> (rendered, music: devotional)</summary>
+
+
+**Hook:** दो गुप्त मंत्र, और इन बालकों को फिर कभी भूख या थकान नहीं लगी।
+
+> दो गुप्त मंत्र, और इन बालकों को फिर कभी भूख या थकान नहीं लगी।
+> पर राजा दशरथ ने तुरंत मना कर दिया।
+> मेरी सेना ले जाइए, पर मेरे बेटे को नहीं!
+> विश्वामित्र की आँखें क्रोध से जल उठीं।
+> पूरा दरबार सन्न रह गया।
+> तब बुद्धिमान वशिष्ठ ने धीरे से कहा।
+> इसे जाने दो। ऋषि इसकी रक्षा करेंगे।
+> राजा मान गए। राम और लक्ष्मण भोर में चल पड़े।
+> सरयू के किनारे विश्वामित्र ने उन्हें रोका।
+> आचमन करो, उन्होंने कहा। मैं तुम्हें दो रहस्य सिखाऊँगा।
+> बला और अतिबला।
+> पवित्र प्रकाश की धाराएँ बालकों में समा गईं।
+> उस दिन से भूख और प्यास उन्हें छू न सकीं।
+> थकान ने फिर कभी उनकी गति नहीं रोकी।
+> आगे चलकर उन्हें एक सुनसान जंगल मिला।
+> एक भी पक्षी नहीं गा रहा था।
+> यह वन उसका है। आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP4 · Two Secret Words: Bala and Atibala</b> (live, music: devotional)</summary>
@@ -201,6 +350,30 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > This forest belongs to her. Part five.
 
 </details>
+<details><summary><b>EP5 · Tataka, the Giant Demoness</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** उसमें हज़ार हाथियों का बल था, और राम उससे लड़ना नहीं चाहते थे।
+
+> उसमें हज़ार हाथियों का बल था, और राम उससे लड़ना नहीं चाहते थे।
+> उसका नाम ताड़का था, जो कभी एक सुंदर यक्षिणी थी।
+> फिर एक ऋषि के श्राप ने उसे नरभक्षी राक्षसी बना दिया।
+> अब राम और लक्ष्मण उसके वन में पहुँचे।
+> अचानक धरती काँप उठी।
+> विश्वामित्र बोले, राम, यह दुष्ट है। इसे मारो।
+> पर राम झिझके। वह एक स्त्री थी।
+> ताड़का दहाड़ी और बड़ी-बड़ी चट्टानें फेंकीं।
+> राम के बाणों ने उन्हें धूल बना दिया।
+> फिर वह धूल में ओझल हो गई।
+> राम उसे देख नहीं सकते थे, पर सुन सकते थे।
+> उन्होंने आवाज़ सुनकर तीर चलाया।
+> एक दमकता बाण उड़ा, और ताड़का गिर पड़ी।
+> श्राप का अंत हुआ।
+> देवताओं ने आकाश से फूल बरसाए।
+> विश्वामित्र बोले, मेरे दिव्य अस्त्र ले लो।
+> इनमें से एक पूरी दुनिया मिटा सकता था। आगे के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP5 · Tataka, the Giant Demoness</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/TRUViF_pb44/mqdefault.jpg)<br>
@@ -223,6 +396,30 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > The gods showered flowers from the sky.
 > Vishwamitra said, take my divine weapons.
 > One of them could end the world. Part six.
+
+</details>
+<details><summary><b>EP6 · Divine Weapons With Faces</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** इन अस्त्रों के चेहरे थे, और वे झुक गए एक किशोर के आगे।
+
+> इन अस्त्रों के चेहरे थे, और वे झुक गए एक किशोर के आगे।
+> राम और लक्ष्मण ने अभी राक्षसी ताड़का को हराया था।
+> विश्वामित्र ने अपने सारे दिव्य अस्त्र बुलाए।
+> रात का आसमान बैंगनी हो गया।
+> अँधेरे से वे उठे, दमकते और जीवित।
+> चक्र, वज्र, ब्रह्मास्त्र।
+> हर एक का एक चेहरा था।
+> उन्होंने हाथ जोड़े। हम आपके हैं, राम।
+> राम ने वचन दिया कि इन्हें केवल ज़रूरत पर ही चलाएँगे।
+> फिर ऋषि ने उन्हें कुछ और दुर्लभ सिखाया।
+> एक अस्त्र को वापस बुलाना।
+> छोड़ना सब जानते हैं। लौटाना केवल महारथी जानता है।
+> राम ने सब कुछ भोर से पहले सीख लिया।
+> वे सिद्धाश्रम पहुँचे।
+> छह रातों का यज्ञ शुरू हुआ।
+> राक्षस आने वाले थे। राम जागते रहे।
+> छठी रात आसमान लाल हो गया। आगे के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP6 · Divine Weapons With Faces</b> (live, music: sitar)</summary>
@@ -249,6 +446,29 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > On the sixth night, the sky went red. Part seven.
 
 </details>
+<details><summary><b>EP7 · Ram Spared This Demon</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** राम ने इस राक्षस को जीवित छोड़ा, और सालों बाद वह सुनहरा हिरण बनकर लौटा।
+
+> राम ने इस राक्षस को जीवित छोड़ा, और सालों बाद वह सुनहरा हिरण बनकर लौटा।
+> छह दिन और रात, राम और लक्ष्मण ने पवित्र अग्नि की रखवाली की।
+> वे कभी सोए नहीं।
+> छठी रात, आकाश लाल हो गया।
+> मारीच और सुबाहु आए, राक्षसों की सेना के साथ।
+> काला धुआँ और राख बरसने लगी।
+> राम ने धनुष खींचा। एक बाण ने प्रकाश की ढाल बना दी।
+> फिर मानवास्त्र, मारीच की ओर।
+> उसे सौ योजन दूर, समुद्र के पार फेंक दिया।
+> मारीच समुद्र में गिरा, जीवित।
+> राम ने दया दिखाई।
+> फिर सुबाहु के लिए अग्नि बाण।
+> वह लपटों में खो गया।
+> राक्षस भाग गए। अग्नि जलती रही।
+> विश्वामित्र मुस्कुराए। अब, मिथिला चलो।
+> एक ऐसा धनुष, जिसे कोई राजा उठा न सका। आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP7 · Ram Spared This Demon</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/eThBwVS0D64/mqdefault.jpg)<br>
@@ -270,6 +490,29 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > The demons fled. The fire burned on.
 > Vishwamitra smiled. Now, to Mithila.
 > There is a bow no king can even lift. Part eight.
+
+</details>
+<details><summary><b>EP8 · How Ganga Came Down From Heaven</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** यह नदी स्वर्ग से गिरी, और एक देवता ने इसे अपनी जटाओं में थाम लिया।
+
+> यह नदी स्वर्ग से गिरी, और एक देवता ने इसे अपनी जटाओं में थाम लिया।
+> विश्वामित्र ने राम और लक्ष्मण को यह कथा सुनाई।
+> सगर के साठ हज़ार पुत्र चोरी हुए घोड़े के पीछे गए।
+> कपिल मुनि तप में थे, उन पर दोष लगा दिया।
+> एक जलती दृष्टि, और वे सब राख हो गए।
+> उनकी आत्माएँ गंगा के स्पर्श की राह देखती रहीं।
+> भगीरथ ने हज़ार वर्ष तक तप किया।
+> गंगा मान गईं, पर उनके गिरने से धरती फट जाती।
+> तब शिव खड़े हुए, और गंगा उनकी जटाओं से टकराईं।
+> उन्होंने गंगा को छोड़ा, और वे भगीरथ के रथ के पीछे चलीं।
+> एक स्पर्श, और साठ हज़ार आत्माएँ मुक्त हो गईं।
+> राम और लक्ष्मण ने नदी को प्रणाम किया।
+> वे एक सूने आश्रम पहुँचे।
+> वहाँ एक स्त्री रहती थी, पर उसे कोई देख नहीं सकता था।
+> उसने हज़ारों साल बस एक कदम की राह देखी।
+> आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP8 · How Ganga Came Down From Heaven</b> (live, music: santoor)</summary>
@@ -295,6 +538,29 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Part nine.
 
 </details>
+<details><summary><b>EP9 · She Did Not Turn to Stone</b> (rendered, music: piano)</summary>
+
+
+**Hook:** लोग सोचते हैं अहल्या पत्थर बन गईं। वाल्मीकि कुछ अनोखा कहते हैं।
+
+> लोग सोचते हैं अहल्या पत्थर बन गईं। वाल्मीकि कुछ अनोखा कहते हैं।
+> राम को एक सूना आश्रम मिला, शांत और धूसर।
+> यहाँ ऋषि गौतम की पत्नी अहल्या रहती थीं।
+> इंद्र पति का रूप धरकर आए और उन्हें छल गए।
+> गौतम लौटे और क्रोध से भर उठे।
+> शाप दिया: अनदेखी रहो, हवा और राख बनकर।
+> जब तक राम न आएँ, कोई तुम्हें नहीं देखेगा।
+> तो वे हज़ारों साल प्रतीक्षा करती रहीं।
+> फिर राम भीतर आए।
+> अचानक, धूसर राख चमक उठी।
+> अहल्या प्रकट हुईं, चाँदनी की तरह दमकती।
+> राम और लक्ष्मण ने झुककर उनके चरण छुए।
+> उन्होंने उन्हें जल और फल दिए।
+> आकाश से फूल बरसे।
+> गौतम लौटे, और परिवार फिर पूरा हुआ।
+> अगली कहानी: एक संदूक, जिसे पाँच हज़ार लोग खींचते थे। फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP9 · She Did Not Turn to Stone</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/1mN3jBQMN-4/mqdefault.jpg)<br>
@@ -316,6 +582,30 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Flowers rained from the sky.
 > Gautama returned, and the family was whole again.
 > Next, a box that five thousand men pulled. Part ten.
+
+</details>
+<details><summary><b>EP10 · Shiva's Bow and the Girl in the Furrow</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** इस धनुष को अंदर लाने में ही पाँच हज़ार आदमी लगे।
+
+> इस धनुष को अंदर लाने में ही पाँच हज़ार आदमी लगे।
+> यह स्वयं शिव का धनुष था।
+> राजा जनक इसकी रक्षा करते थे।
+> बरसों पहले, वे एक पवित्र खेत जोत रहे थे।
+> हल रुक गया। कूँड़ में कुछ पड़ा था।
+> एक चमकती हुई नन्ही बच्ची।
+> उन्होंने नाम रखा सीता, यानी हल की रेखा।
+> राजा उनका हाथ माँगने आने लगे।
+> जनक बोले, शिव का धनुष चढ़ाओ, और सीता तुम्हारी।
+> एक भी राजा उसे उठा तक न सका।
+> क्रोध में उन्होंने पूरे एक साल मिथिला को घेरे रखा।
+> देवताओं ने जनक को बचाया।
+> धनुष आठ पहियों वाले लोहे के संदूक में रखा था।
+> पाँच हज़ार आदमी उसे खींचकर लाए।
+> हर राजा चुप हो गया।
+> तब राम आगे बढ़े और उसे एक हाथ से उठा लिया।
+> और फिर वे प्रत्यंचा की ओर बढ़े। आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP10 · Shiva's Bow and the Girl in the Furrow</b> (live, music: bansuri)</summary>
@@ -342,6 +632,28 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > And then he reached for the string. Part eleven.
 
 </details>
+<details><summary><b>EP11 · The Bow Breaks and Four Weddings</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** उसने बस शिव का धनुष चढ़ाया, और उसकी आवाज़ से लोग ज़मीन पर गिर पड़े।
+
+> उसने बस शिव का धनुष चढ़ाया, और उसकी आवाज़ से लोग ज़मीन पर गिर पड़े।
+> पाँच हज़ार आदमी इसे खींचकर लाए थे।
+> राम ने उसे खिलौने की तरह उठा लिया।
+> उन्होंने प्रत्यंचा चढ़ाई। फिर खींचा।
+> कड़ाक! धनुष बीच से टूट गया, बादलों की गड़गड़ाहट जैसी गर्जना के साथ।
+> पूरी सभा गिर पड़ी।
+> सिर्फ़ चार खड़े रहे: जनक, विश्वामित्र, राम और लक्ष्मण।
+> जनक खुशी से रो पड़े। मेरा वचन पूरा हुआ। सीता तुम्हारी हैं।
+> घुड़सवार अयोध्या दौड़े, दशरथ को बुलाने।
+> वे अपने पुत्र भरत और शत्रुघ्न के साथ आए।
+> जनक ने अपनी बाकी तीन बेटियाँ भी दीं।
+> सीता राम की। उर्मिला लक्ष्मण की।
+> मांडवी भरत की। श्रुतकीर्ति शत्रुघ्न की।
+> चार भाई, चार बहनें, एक विवाह।
+> आकाश काला पड़ गया। कुल्हाड़ी वाले मुनि ने घर का रास्ता रोका। आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP11 · The Bow Breaks and Four Weddings</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/2JcrztS8y3c/mqdefault.jpg)<br>
@@ -362,6 +674,29 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Mandavi for Bharat. Shrutakirti for Shatrughna.
 > Four brothers, four sisters, one wedding.
 > The sky turned black. An axe-wielding sage blocked the road home. Part twelve.
+
+</details>
+<details><summary><b>EP12 · Parashurama Challenges Ram</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** इस ऋषि ने इक्कीस बार योद्धा राजाओं का नाश किया। अब उसे राम चाहिए थे।
+
+> इस ऋषि ने इक्कीस बार योद्धा राजाओं का नाश किया। अब उसे राम चाहिए थे।
+> घर लौटते समय, आँधी आ गई।
+> पेड़ गिर पड़े। आकाश काला हो गया।
+> तभी एक ऋषि ने फरसा उठाए रास्ता रोक लिया।
+> वे परशुराम थे, और बहुत क्रोधित थे।
+> तुमने शिव का धनुष तोड़ा। अब मेरा चढ़ाओ।
+> दशरथ ने उनसे रुकने की विनती की।
+> उन्होंने विष्णु का धनुष बढ़ाया। चढ़ाओ, अगर साहस है।
+> राम मुस्कुराए, और उसे ले लिया।
+> उन्होंने एक ही पल में धनुष चढ़ा दिया।
+> बाण चढ़ाया। बताइए, कहाँ प्रहार करूँ।
+> उनकी शक्ति राम में समा गई।
+> उन्होंने राम में विष्णु को देखा, और अपने लोक त्याग दिए।
+> वे प्रणाम करके महेंद्र पर्वत चले गए।
+> सालों बाद, दशरथ ने राम को राजा बनाने का निर्णय लिया,
+> पर महल की एक दासी मुस्कुरा नहीं रही थी। आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP12 · Parashurama Challenges Ram</b> (live, music: santoor)</summary>
@@ -387,6 +722,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > but one maid in the palace was not smiling. Part thirteen.
 
 </details>
+<details><summary><b>EP13 · Manthara Poisons Kaikeyi</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** एक फुसफुसाहट ने राम के चौदह साल छीन लिए।
+
+> एक फुसफुसाहट ने राम के चौदह साल छीन लिए।
+> सब कुछ एक खुशखबरी से शुरू हुआ।
+> कल राम का राज्याभिषेक होगा!
+> हर दीया जला। हर झंडा लहराया।
+> छत से बूढ़ी मंथरा सब देख रही थी।
+> वो दौड़कर रानी कैकेयी के पास गई।
+> कैकेयी ने खुश होकर उसे हार दिया।
+> मंथरा ने उसे फेंक दिया।
+> मूर्ख! तेरा बेटा भरत दास बनेगा।
+> और तू कौशल्या की सेवा करेगी।
+> कैकेयी की मुस्कान मर गई।
+> खुशी पर अंधेरा छा गया।
+> उसने गहने उतार फेंके, और ज़मीन पर लेट गई।
+> रात को राजा को कीमत चुकानी थी। आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP13 · Manthara Poisons Kaikeyi</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/wnZ3Mm32CME/mqdefault.jpg)<br>
@@ -406,6 +762,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Joy turned to shadow.
 > She tore off her jewels, and lay on the floor.
 > By night, the king would pay. Part fourteen.
+
+</details>
+<details><summary><b>EP14 · Kaikeyi Asks for Two Boons</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** उसने कभी राजा की जान बचाई थी। आज रात उसने कीमत माँगी।
+
+> उसने कभी राजा की जान बचाई थी। आज रात उसने कीमत माँगी।
+> दशरथ ने उसे ज़मीन पर पड़ा पाया।
+> माँगो, और वो पूरा होगा।
+> कसम खाइए, उसने कहा। राम की कसम।
+> उन्होंने कसम खा ली।
+> देव-असुर युद्ध याद है?
+> मैंने आपका रथ चलाया था। आपकी जान बचाई थी।
+> दो वरदान। मुझे अभी चाहिए।
+> पहला, भरत को राजा बनाइए।
+> दूसरा, राम को चौदह साल के लिए वन भेजिए।
+> राजा बेहोश होकर गिर पड़े।
+> वो रात भर चुप पड़े रहे।
+> भोर में राम को बुलाया गया,
+> और उन्हें कुछ पता नहीं था। आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP14 · Kaikeyi Asks for Two Boons</b> (live, music: sitar)</summary>
@@ -429,6 +806,26 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > and he had no idea why. Part fifteen.
 
 </details>
+<details><summary><b>EP15 · Ram Accepts Exile</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** एक वाक्य में उसने राज्य खो दिया, और फिर भी मुस्कुराए।
+
+> एक वाक्य में उसने राज्य खो दिया, और फिर भी मुस्कुराए।
+> सुमंत्र राम को राजा के पास ले आए।
+> राजा बस फुसफुसा सके, राम।
+> कैकेयी ने उनकी ओर से कहा।
+> भरत राजा हैं। तुम वन जाओ।
+> चौदह साल।
+> न गुस्सा। माथे पर शिकन तक नहीं।
+> उन्होंने मुकुट एक ओर रख दिया।
+> माँ, मैं आज ही जाऊँगा।
+> उन्होंने दोनों को प्रणाम किया।
+> ये उसे भेजिए जो हर हाल में शांत रहता है।
+> लक्ष्मण ने सुना, और धनुष उठा लिया।
+> लक्ष्मण ने पूरे महल से लड़ने की कसम खाई। आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP15 · Ram Accepts Exile</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/ZfAJS7svIsE/mqdefault.jpg)<br>
@@ -447,6 +844,28 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Send this to someone who stays calm.
 > Lakshman heard, and grabbed his bow.
 > Lakshman swore to fight the whole palace. Part sixteen.
+
+</details>
+<details><summary><b>EP16 · Lakshman's Rage</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** लक्ष्मण अपने ही पिता से लड़ने को तैयार थे।
+
+> लक्ष्मण अपने ही पिता से लड़ने को तैयार थे।
+> राम का राजसिंहासन अभी छिन गया था।
+> कौशल्या ने सुना, और गिर पड़ीं।
+> लक्ष्मण की आँखें लाल हो गईं।
+> राजा को बहकाया गया है! मैं लड़ूँगा!
+> उन्होंने धनुष कसकर पकड़ा।
+> राम ने हाथ उठाया। रुको।
+> कैकेयी का दोष नहीं। ये भाग्य है, और पिता का वचन।
+> लक्ष्मण का क्रोध ठंडा हुआ।
+> कौशल्या ने राम से रुकने की विनती की।
+> माँ, वचन तो वचन है।
+> उन्होंने आँसू पोंछे, और आशीर्वाद दिया।
+> सुरक्षित जाना, मेरे बेटे।
+> राम सीता से विदा लेने गए,
+> पर उनका जवाब सुनकर वो दंग रह गए। आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP16 · Lakshman's Rage</b> (live, music: cinematic)</summary>
@@ -471,6 +890,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > but her answer stunned him. Part seventeen.
 
 </details>
+<details><summary><b>EP17 · Sita Chooses the Forest</b> (rendered, music: piano)</summary>
+
+
+**Hook:** राम ने कहा रुको। सीता ने कहा नहीं, और वन को चुना।
+
+> राम ने कहा रुको। सीता ने कहा नहीं, और वन को चुना।
+> राम ने सीता से कहा, यहीं रहो।
+> मेरी माँ की सेवा करो। वन कठिन है।
+> सीता की आँखें चमक उठीं।
+> पत्नी की जगह पति के साथ होती है।
+> आपके साथ वन भी महल से बढ़कर है।
+> राम फिर भी मना करते रहे।
+> तो वो उनसे आगे चल पड़ीं।
+> लक्ष्मण ने भी साथ चलने की विनती की।
+> मैं आप दोनों की सेवा करूँगा।
+> राम मान गए।
+> ये उसे भेजिए जो आपके साथ कहीं भी चले।
+> उन्होंने अपना सब कुछ दान कर दिया,
+> और एक गरीब बूढ़े ने अपनी लाठी फेंकी। आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP17 · Sita Chooses the Forest</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/KTzZ4PZJXc8/mqdefault.jpg)<br>
@@ -492,6 +932,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > and a poor old man threw his stick. Part eighteen.
 
 </details>
+<details><summary><b>EP18 · Bark Clothes</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** एक लाठी फेंकने से इस गरीब को गायों का झुंड मिल गया।
+
+> एक लाठी फेंकने से इस गरीब को गायों का झुंड मिल गया।
+> राम ने सब कुछ दान कर दिया।
+> बूढ़े त्रिजट अपनी लाठी लेकर आए।
+> राम बोले, इसे जितनी दूर हो सके फेंको।
+> उसने पूरे ज़ोर से घुमाकर फेंकी।
+> वो सरयू के पार जा गिरी।
+> जहाँ तक वो गिरी, वहाँ तक की हर गाय उसकी हो गई।
+> फिर कैकेयी ने उन्हें वल्कल वस्त्र थमाए।
+> रेशम की जगह खुरदुरी छाल।
+> राम और लक्ष्मण ने उसी क्षण उन्हें पहन लिया।
+> सीता ने कभी छाल नहीं पहनी थी।
+> पूरी सभा सन्न रह गई।
+> फिर रथ निकल पड़ा,
+> और पूरा नगर उसके पीछे दौड़ा। आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP18 · Bark Clothes</b> (live, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/aAK4n2n-uro/mqdefault.jpg)<br>
@@ -511,6 +972,28 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > The whole court gasped.
 > Then the chariot rolled out,
 > and the whole city ran after it. Part nineteen.
+
+</details>
+<details><summary><b>EP19 · The City That Ran After One Chariot</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** एक पूरा शहर, एक रथ के पीछे दौड़ पड़ा।
+
+> एक पूरा शहर, एक रथ के पीछे दौड़ पड़ा।
+> राम वन के लिए निकल पड़े।
+> सुमंत्र ने रथ तेज़ भगाया।
+> राजा दशरथ धूल में दौड़ते गए।
+> कौशल्या भी दौड़ीं, राम को पुकारती हुईं।
+> राम से ये देखा न गया।
+> उन्होंने सुमंत्र से कहा, और तेज़!
+> लोग लौटने को तैयार न थे।
+> हज़ारों लोग तमसा नदी तक पीछे आए।
+> उस रात वे सब सो गए।
+> राम ने फुसफुसाकर कहा, अभी चलो। इनके जागने से पहले।
+> रथ अँधेरे में चुपचाप निकल गया।
+> सुमंत्र ने पहियों के निशान मिटा दिए।
+> सुबह हुई, तो सड़क सूनी थी।
+> गंगा किनारे एक निषाद राजा राह देख रहा था। दोस्त या दुश्मन? आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP19 · The City That Ran After One Chariot</b> (live, music: cinematic)</summary>
@@ -535,6 +1018,27 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > At the Ganga, a hunter king waited. Friend or enemy? Part twenty.
 
 </details>
+<details><summary><b>EP20 · A Hunter King Offers Ram His Kingdom</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** एक निषाद राजा ने राम को अपना पूरा राज्य दे दिया।
+
+> एक निषाद राजा ने राम को अपना पूरा राज्य दे दिया।
+> गुह, निषादों के राजा।
+> वो भोजन और शहद लाए।
+> राम बोले, धन्यवाद मित्र। हमारे लिए बस वन का भोजन।
+> राम सिर्फ़ घास पर सो गए।
+> लक्ष्मण धनुष लिए जागते बैठे रहे।
+> गुह ने पूछा, आप सोते क्यों नहीं?
+> मेरे भैया ज़मीन पर सोते हैं।
+> गुह दोनों के लिए रो पड़े।
+> सुबह उन्होंने जटाएँ बाँध लीं।
+> नाव ने उन्हें गंगा पार कराई।
+> ये उसे भेजिए, जो आपके लिए जागता रहे।
+> सुमंत्र खाली रथ लेकर घर लौटे।
+> अब राजा को क्या बताएँगे? आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP20 · A Hunter King Offers Ram His Kingdom</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/FdrEjBin9mE/mqdefault.jpg)<br>
@@ -554,6 +1058,26 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Send this to someone who'd stay awake for you.
 > Sumantra turned home, chariot empty.
 > Now he must tell the king. Part twenty-one.
+
+</details>
+<details><summary><b>EP21 · Crossing the Yamuna on a Raft</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** उन्होंने खुद बनाए बेड़े पर नदी पार की।
+
+> उन्होंने खुद बनाए बेड़े पर नदी पार की।
+> दो नदियों के संगम पर ऋषि भरद्वाज ने आशीर्वाद दिया।
+> उन्होंने कहा, शांत चित्रकूट जाओ।
+> यमुना चौड़ी थी। कोई नाव नहीं।
+> लक्ष्मण ने बाँस काटे। राम ने लट्ठे बाँधे।
+> सीता ने प्रार्थना की, हमें सुरक्षित पार लगाना।
+> धारा बहुत तेज़ खींच रही थी।
+> दूसरा किनारा पास आने लगा।
+> चित्रकूट में मोर नाच रहे थे।
+> लक्ष्मण ने पत्तों की कुटिया बनाई।
+> आखिर कुछ पल की शांति।
+> पर अयोध्या में राजा को नींद नहीं आ रही थी।
+> उन्होंने कौशल्या को पास बुलाया, एक पाप कबूल करने। आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP21 · Crossing the Yamuna on a Raft</b> (live, music: santoor)</summary>
@@ -576,6 +1100,26 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > He called Kausalya close, to confess a sin. Part twenty-two.
 
 </details>
+<details><summary><b>EP22 · Dasharatha's Curse</b> (rendered, music: piano)</summary>
+
+
+**Hook:** अँधेरे में आवाज़ पर तीर चला, और वो एक बालक निकला।
+
+> अँधेरे में आवाज़ पर तीर चला, और वो एक बालक निकला।
+> मरते समय दशरथ ने आख़िर सब कह दिया।
+> बरसों पहले, वो रात में शिकार पर निकले थे।
+> नदी से गुड़-गुड़ की आवाज़ आई।
+> उन्होंने सोचा, हाथी है। और तीर चला दिया।
+> तभी एक इंसान की चीख़ सुनाई दी।
+> एक ऋषिकुमार, घड़े में पानी भर रहा था।
+> उसके अंधे माता-पिता प्यासे इंतज़ार कर रहे थे।
+> दशरथ उनके लिए पानी लेकर गए।
+> पिता रोए, फिर उन्हें श्राप दिया।
+> तुम भी बेटे के शोक में मरोगे।
+> आज वो श्राप सच हो गया था।
+> उस रात उन्होंने आख़िरी बार राम का नाम लिया। आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP22 · Dasharatha's Curse</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/om97mkeSAW8/mqdefault.jpg)<br>
@@ -594,6 +1138,26 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > You too will die grieving for your son.
 > Now it had come true.
 > That night, he said Ram's name one last time. Part twenty-three.
+
+</details>
+<details><summary><b>EP23 · Bharat Returns</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** वो राजा बनने घर लौटा, और अपनी ही माँ को श्राप दे बैठा।
+
+> वो राजा बनने घर लौटा, और अपनी ही माँ को श्राप दे बैठा।
+> राजा नहीं रहे। भरत को किसी ने नहीं बताया।
+> घुड़सवार उन्हें कैकेय देश से बुलाने दौड़े।
+> भरत ने बुरे सपने देखे।
+> वो घर लौटे। पूरा नगर चुप था।
+> न दीये, न संगीत, न राम।
+> कैकेयी मुस्कुराईं और सब बता दिया।
+> पिता चले गए। राम वनवास में हैं। राजगद्दी अब तुम्हारी है।
+> तुमने मेरे पिता को मार डाला!
+> ये राजमुकुट शापित है!
+> ये उसे भेजिए, जो आपके लिए राजगद्दी छोड़ दे।
+> भरत ने राजमुकुट ठुकरा दिया।
+> भरत राम को वापस लाने निकल पड़े। आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP23 · Bharat Returns</b> (live, music: sitar)</summary>
@@ -616,6 +1180,26 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Bharat set out to bring Ram back. Part twenty-four.
 
 </details>
+<details><summary><b>EP24 · The Army at Chitrakoot</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** लक्ष्मण ने भाई की सेना देखी और धनुष उठा लिया।
+
+> लक्ष्मण ने भाई की सेना देखी और धनुष उठा लिया।
+> चित्रकूट पर धूल उठी।
+> पेड़ की चोटी से उन्हें एक विशाल सेना दिखी।
+> वो कोविदार ध्वज अयोध्या का था।
+> भरत हमें मारने आ रहा है!
+> भैया, लड़ने के लिए तैयार हो जाइए!
+> राम शांत रहे। भरत ऐसा नहीं है।
+> लक्ष्मण ने धनुष नीचे कर लिया।
+> भरत राजगद्दी खाली छोड़ आए, और पूरा नगर साथ ले आए।
+> गुह को भी युद्ध का डर था, जब तक भरत के आँसू न देखे।
+> भरत सबसे आगे दौड़े।
+> वो राम के चरणों में गिर पड़े।
+> भरत ने बस एक चीज़ माँगी। आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP24 · The Army at Chitrakoot</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/sr3MGdwPZq0/mqdefault.jpg)<br>
@@ -634,6 +1218,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Bharat ran ahead of everyone.
 > He fell at Ram's feet.
 > Bharat begged for one thing. Part twenty-five.
+
+</details>
+<details><summary><b>EP25 · The King Who Died of a Promise</b> (rendered, music: piano)</summary>
+
+
+**Hook:** एक टूटे वचन से राजा मर सकता है। यहाँ यही हुआ।
+
+> एक टूटे वचन से राजा मर सकता है। यहाँ यही हुआ।
+> राम वन की कुटिया में रहते थे।
+> उनके भाई भरत आए, धूल में सने हुए।
+> भरत से साँस भी न ली जा रही थी।
+> भैया, पिताजी चले गए। राजा दशरथ नहीं रहे।
+> राम ऐसे गिरे, जैसे किसी ने चोट की हो।
+> सीता और लक्ष्मण दौड़कर उनके पास पहुँचे।
+> बूढ़े राजा बेटे का नाम पुकारते हुए चल बसे।
+> राम वचन निभाने गए। फिर कभी नहीं मिले।
+> कुटिया में देर तक सन्नाटा रहा।
+> राम मंदाकिनी नदी तक गए।
+> उन्होंने पिता के लिए बार-बार जल चढ़ाया।
+> चावल न थे, तो वन के फल चढ़ाए।
+> काली नदी प्रार्थनाएँ बहा ले गई।
+> भरत काँपते हुए उनके पास खड़े थे।
+> फिर उन्होंने विनती की, घर चलिए, और हमारे राजा बनिए।
+> राम देर तक उन्हें देखते रहे।
+> और उनका जवाब भरत का दिल तोड़ गया।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP25 · The King Who Died of a Promise</b> (live, music: piano)</summary>
@@ -660,6 +1270,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Ram looked at him for a long time.
 > And his answer broke Bharat's heart.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP26 · Ram Refuses the Throne</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** चौदह साल का कष्ट, बस पिता का वचन निभाने के लिए।
+
+> चौदह साल का कष्ट, बस पिता का वचन निभाने के लिए।
+> भरत ने भाई राम से घर लौटने की विनती की।
+> राम जंगल की कुटिया में रहते थे।
+> उनके पीछे रानियाँ और राजपुरोहित खड़े थे।
+> ऋषि वशिष्ठ बोले, राज बड़े बेटे को ही करना चाहिए।
+> माता कौशल्या रो पड़ीं, हमें छोड़कर मत जाओ।
+> भरत ज़मीन पर गिर पड़े और गिड़गिड़ाए।
+> राम ने उन्हें प्यार से उठा लिया।
+> पिताजी ने वचन दिया था, वे बोले।
+> वचन मरने से खत्म नहीं होता।
+> भरत हार मानने वाले नहीं थे।
+> वे कुटिया के आगे चटाई पर लेट गए, अन्न छोड़ दिया।
+> सारी भीड़ चुप हो गई।
+> राम कोमल भी रहे, और अटल भी।
+> मैं पिताजी का वचन नहीं तोड़ूँगा।
+> भरत रोए, फिर शांत हो गए।
+> राम नहीं, तो राजा कौन?
+> फिर उन्होंने एक छोटी सी चीज़ माँगी।
+> भरत ने राम की खड़ाऊँ माँगी।
+> आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP26 · Ram Refuses the Throne</b> (live, music: sitar)</summary>
@@ -689,6 +1326,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP27 · The Sandals That Ruled a Kingdom</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** चौदह साल तक, खड़ाऊँ ने राज चलाया।
+
+> चौदह साल तक, खड़ाऊँ ने राज चलाया।
+> राम ने भरत को अपनी सोने की खड़ाऊँ दीं।
+> मेरी जगह, यही राज करेंगी।
+> भरत ने उन्हें आँसुओं से भरे सिर पर रखा।
+> वे अयोध्या चले, पर महल में नहीं गए।
+> वे नंदिग्राम नाम के गाँव में रुक गए।
+> वहाँ उन्होंने राजसी कपड़े उतार दिए।
+> साधु की तरह छाल के वस्त्र पहने।
+> खड़ाऊँ सोने के सिंहासन पर विराजीं।
+> हर आज्ञा उन्हीं के नाम से लिखी गई।
+> भरत खाली गद्दी पर राजछत्र थामे रहते।
+> वे एक ही इंसान की राह देखते रहे।
+> वे हर एक दिन गिनते रहे।
+> फिर उन्होंने एक भयानक प्रण लिया।
+> राम एक दिन भी देर करें, तो मैं आग में कूद जाऊँगा।
+> चित्रकूट में नगर से लोग राम को खोजने आने लगे।
+> तो राम, सीता और लक्ष्मण घने जंगल की ओर चल दिए।
+> और एक ऋषि की पत्नी के पास सीता के लिए उपहार था।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP27 · The Sandals That Ruled a Kingdom</b> (live, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/X-e0Ho77eTw/mqdefault.jpg)<br>
@@ -713,6 +1376,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > So Ram, Sita and Lakshman left for the deep forest.
 > And a sage's wife had a gift waiting for Sita.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP28 · Anasuya's Gift to Sita</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** एक उपहार कभी फीका नहीं पड़ता। एक पवित्र स्त्री ने उसे रानी को दिया।
+
+> एक उपहार कभी फीका नहीं पड़ता। एक पवित्र स्त्री ने उसे रानी को दिया।
+> सीता और राम वनवास में जंगल पहुँचे।
+> वे ऋषि अत्रि के आश्रम पहुँचे।
+> उनकी पत्नी अनसूया अपनी तपस्या से प्रसिद्ध थीं।
+> सूखे में उनकी तपस्या से नदी बही, फल लगे।
+> सीता ने प्रणाम किया। अनसूया की आँखें भर आईं।
+> तुमने महल छोड़कर कठिनाई चुनी।
+> फिर उन्होंने सीता को उपहार दिया।
+> दिव्य माला, गहने और एक लेप।
+> इनमें से कुछ भी कभी फीका नहीं पड़ेगा।
+> इन्हें पहनो, और राम के पास चमको।
+> उन्होंने सीता की कहानी पूछी।
+> सीता बोलीं, राजा को मैं हल की लकीर में मिली थी।
+> एक नन्ही बच्ची, जिसे धरती से उठाया गया।
+> वे एक राजा की बेटी बनकर पलीं।
+> अनसूया ने सुना, और मुस्कुराईं।
+> भोर में ऋषियों ने आशीष दिया, जानवरों से सावधान किया।
+> वे दंडकवन पहुँचे, पेड़ों में कुछ इंतज़ार कर रहा था।
+> आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP28 · Anasuya's Gift to Sita</b> (live, music: bansuri)</summary>
@@ -741,6 +1430,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP29 · Viradha, the Giant No Weapon Could Kill</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** कोई हथियार इस राक्षस को न मार सका, तो उसे दफ़ना दिया।
+
+> कोई हथियार इस राक्षस को न मार सका, तो उसे दफ़ना दिया।
+> निर्वासित राम, लक्ष्मण और सीता जंगल में चल रहे थे।
+> एक दहाड़ से पेड़ काँप उठे।
+> विराध नाम का पहाड़ जैसा राक्षस धड़धड़ाता निकला।
+> उसने सीता को पकड़ लिया।
+> वह हँसा। ब्रह्मा का वरदान हर हथियार से मुझे बचाता है।
+> राम-लक्ष्मण ने फिर भी धनुष खींचे।
+> उसने सीता को छोड़ दिया।
+> और दोनों भाइयों को कंधों पर झपट लिया।
+> उन्होंने बाँहें तोड़ दीं, और वह धड़ाम से गिरा।
+> राम ने सोचा: हथियार नहीं, पर कब्र मार सकती है।
+> लक्ष्मण, गड्ढा खोदो!
+> वह चिल्लाया: रुको, मैं जानता हूँ तुम कौन हो!
+> मैं स्वर्ग का गायक था, शाप से राक्षस बना।
+> सिर्फ़ राम मुझे मुक्त कर सकते थे।
+> उन्होंने उसे गड्ढे में दफ़ना दिया।
+> एक चमकता रूप आकाश में उठ गया।
+> मुक्त होकर उसने एक ऋषि का पता दिया, जो आग में जाने वाले थे।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP29 · Viradha, the Giant No Weapon Could Kill</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/v_kMSoHB6Xo/mqdefault.jpg)<br>
@@ -765,6 +1480,31 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > A shining figure rose to the sky.
 > Free, he pointed them to a sage about to walk into fire.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP30 · The Sage Who Waited for Ram</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** देवताओं के राजा उनके द्वार आए, और वे किसी और की प्रतीक्षा में थे।
+
+> देवताओं के राजा उनके द्वार आए, और वे किसी और की प्रतीक्षा में थे।
+> घने जंगल में शरभंग नाम के वृद्ध ऋषि रहते थे, बड़ी तपस्या वाले।
+> राजकुमार राम उनके आश्रम आए।
+> उन्होंने आकाश में एक दमकता रथ खड़ा देखा।
+> उसमें देवराज इंद्र बैठे थे।
+> वे ऋषि को स्वर्ग ले जाने आए थे।
+> पर राम को देखकर इंद्र रुक गए।
+> बोले: अभी नहीं राम, पहले जंगल का अपना काम पूरा करो।
+> रथ ओझल हो गया।
+> मैंने स्वर्ग ठुकराया, पहले आपसे मिलने को।
+> फिर वृद्ध ऋषि ने पवित्र अग्नि जलाई।
+> शांत भाव से वे लपटों में उतर गए।
+> आग ने उन्हें जलाया नहीं, उठा लिया।
+> वे जवान और सोने जैसे चमकते उठे।
+> वे देवताओं से आगे ब्रह्मलोक उड़ गए।
+> तब तपस्वियों ने राम से मदद माँगी।
+> वे उन्हें एक पहाड़ तक ले गए, जो पत्थर का नहीं था।
+> आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP30 · The Sage Who Waited for Ram</b> (live, music: sitar)</summary>
@@ -792,6 +1532,31 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP31 · The Hill of Bones</b> (rendered, music: piano)</summary>
+
+
+**Hook:** सीता ने चेताया: हथियार चुपचाप मन बदल देता है।
+
+> सीता ने चेताया: हथियार चुपचाप मन बदल देता है।
+> राजकुमार राम, सीता और लक्ष्मण जंगल में चल रहे थे।
+> एक दिन तपस्वी उन्हें एक पीले पहाड़ पर ले गए।
+> वह हड्डियों का पहाड़ था।
+> राक्षस बरसों से ऋषियों का शिकार कर रहे थे।
+> तपस्वियों ने राम से रक्षा की गुहार की।
+> राम ने सिर झुकाया, और वचन दिया।
+> बाद में, नदी किनारे, सीता धीरे से बोलीं।
+> एक ऋषि ने तलवार सँभालकर रखी थी।
+> वह उसे हर जगह ले जाता, और तलवार ने उसका मन बदल दिया।
+> वह गुस्सैल हो गया, शांति खो गई।
+> हथियार वाला लड़ाई ढूँढने लगता है, सीता बोलीं।
+> राम, बिना कारण कभी वार न करना।
+> राम मुस्कुराए, और धन्यवाद दिया।
+> पर ऋषियों से किया वचन भी एक कर्तव्य है।
+> तो वे रुके, और जंगल में दस साल बीत गए।
+> फिर वे उस ऋषि से मिले, जिसने राक्षस निगल लिया था।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP31 · The Hill of Bones</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/G3sCbt0EHwM/mqdefault.jpg)<br>
@@ -815,6 +1580,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > So they stayed, and ten years passed in the forest.
 > Then they met a sage who swallowed a demon.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP32 · The Sage Who Ate a Demon</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** एक ऋषि ने राक्षस को खा लिया, और राक्षस कभी बाहर नहीं आया।
+
+> एक ऋषि ने राक्षस को खा लिया, और राक्षस कभी बाहर नहीं आया।
+> बहुत पहले जंगल में दो राक्षस भाई थे, इल्वल और वातापि।
+> वे ऋषियों से घृणा करते थे।
+> इल्वल ने एक ऋषि को बड़े भोज पर बुलाया।
+> मुख्य व्यंजन उसका भाई वातापि था, जो रूप बदल सकता था।
+> ऋषि ने खाया। तब इल्वल चिल्लाया, वातापि, बाहर आओ!
+> वातापि दहाड़ता लौटता, और कोई ऋषि न बचता।
+> कितने ऋषि ऐसे मारे गए।
+> फिर महान ऋषि अगस्त्य को बुलाया गया।
+> अगस्त्य शांति से बैठे, हर कौर खाया।
+> इल्वल चिल्लाया, वातापि, बाहर आओ!
+> कुछ नहीं आया। बस एक गड़गड़ाहट।
+> अगस्त्य ने पेट थपथपाया। वह पच चुका है।
+> इल्वल झपटा, पर ऋषि की दृष्टि ने उसे राख कर दिया।
+> जंगल फिर सुरक्षित हो गया।
+> सालों बाद, वनवासी राजकुमार राम उनके आश्रम आए।
+> अगस्त्य ने राम को देखा, और मुस्कुराए।
+> बोले, तुम्हारे लिए मैंने कुछ रखा है।
+> आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP32 · The Sage Who Ate a Demon</b> (live, music: santoor)</summary>
@@ -843,6 +1634,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP33 · Weapons of the Gods</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** कभी खाली न होने वाले दो तरकश। एक ऋषि ने ये राम को दिए।
+
+> कभी खाली न होने वाले दो तरकश। एक ऋषि ने ये राम को दिए।
+> निर्वासित राजकुमार राम, महान ऋषि अगस्त्य के आश्रम पहुँचे।
+> अगस्त्य ने उनका आदर से स्वागत किया।
+> फिर वे देवताओं के उपहार लाए।
+> पहले, विष्णु का एक विशाल धनुष।
+> फिर ब्रह्मा का दिया सुनहरा बाण।
+> देवराज इंद्र के दो तरकश।
+> राम जितने भी बाण चलाएँ, वे कभी खाली न होते।
+> और सुनहरी म्यान में एक तलवार।
+> अगस्त्य ने ये सब राम के हाथों में रखे।
+> इन्हें लो राम, और शत्रुओं को हराओ।
+> राम ने हाथ जोड़कर ऋषि को प्रणाम किया।
+> फिर अगस्त्य ने उन्हें गोदावरी किनारे पंचवटी का रास्ता बताया।
+> बोले, सुंदर जगह है, सीता वहाँ खुश रहेंगी।
+> राम ने धन्यवाद किया, और वे चल पड़े।
+> वे सुनहरे आसमान के नीचे चले।
+> अचानक, एक विशाल पक्षी ने रास्ता रोक लिया।
+> मित्र, या शत्रु?
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP33 · Weapons of the Gods</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/W_Xa83Vm-_Y/mqdefault.jpg)<br>
@@ -867,6 +1684,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Suddenly, a giant bird blocked their path.
 > Friend, or enemy?
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP34 · Jatayu Guards Sita</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** इस विशाल पक्षी ने सीता की रक्षा का वचन दिया। और निभाया।
+
+> इस विशाल पक्षी ने सीता की रक्षा का वचन दिया। और निभाया।
+> राजकुमार राम को रास्ते में एक विशाल गिद्ध मिला।
+> राम ने अपना धनुष उठाया।
+> डरो मत, पक्षी बोला। मैं जटायु हूँ।
+> मैं तुम्हारे पिता दशरथ का मित्र था।
+> गिद्धों के राजा जटायु ने झुककर प्रणाम किया।
+> मैं सीता की रक्षा करूँगा, उसने वचन दिया।
+> राम ने उन्हें परिवार जैसा गले लगाया।
+> वे गोदावरी किनारे पंचवटी पहुँचे।
+> राम के भाई लक्ष्मण ने घर बनाना शुरू किया।
+> उन्होंने बाँस काटे, और पत्तों की छत डाली।
+> कुछ दिनों में एक सुंदर कुटिया खड़ी हो गई।
+> राम ने अपने भाई को गले लगाया।
+> सीता ने द्वार पर दीपक जलाया।
+> हिरन खेलते थे, और नदी गाती थी।
+> शरद बीता, फिर सर्दी, शांति से।
+> हर सुबह, जटायु आसमान से पहरा देते।
+> एक सुबह, जंगल से एक अनजान स्त्री निकली।
+> उसने राम को देखा, और उन पर मोहित हो गई।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP34 · Jatayu Guards Sita</b> (live, music: bansuri)</summary>
@@ -896,6 +1740,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP35 · One Rejected Proposal</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** एक ठुकराए प्रस्ताव से रामायण का सबसे बड़ा युद्ध शुरू हुआ।
+
+> एक ठुकराए प्रस्ताव से रामायण का सबसे बड़ा युद्ध शुरू हुआ।
+> रावण लंका का दस सिरों वाला राजा था।
+> उसकी बहन शूर्पणखा जंगल में भटकती थी।
+> वहाँ उसने कुटिया में रहते राम को देखा।
+> वह सुंदर युवती बन गई, उन्हें लुभाने को।
+> मुझसे विवाह करो, उसने मीठे स्वर में कहा।
+> राम मुस्कुराए। मेरी तो पत्नी है, सीता।
+> मेरे भाई लक्ष्मण से पूछो, वे अकेले हैं।
+> लक्ष्मण हँसे। मैं तो बस राम का सेवक हूँ।
+> शूर्पणखा का मीठा चेहरा क्रोध से भर गया।
+> उसका असली रूप सामने आया।
+> वह सीता को मारने झपटी।
+> राम चिल्लाए, लक्ष्मण, रोको उसे!
+> लक्ष्मण ने तलवार खींची, वार चमका।
+> वह चीखती हुई भागी।
+> वह अपने भाई खर के पास दौड़ी, जो भयंकर राक्षस सेनापति था।
+> मुझे बदला दिलाओ, वह रोई।
+> सबको मार डालो।
+> एक अपमान ने वो आग लगाई, जो पूरी लंका जला देगी।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP35 · One Rejected Proposal</b> (live, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/AbGCSVOTLwM/mqdefault.jpg)<br>
@@ -921,6 +1792,35 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Kill them all.
 > One insult had lit a fire that would burn all of Lanka.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP36 · Fourteen Arrows</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** चौदह राक्षसों ने हमला किया। राम को ठीक चौदह बाण चाहिए थे।
+
+> चौदह राक्षसों ने हमला किया। राम को ठीक चौदह बाण चाहिए थे।
+> राक्षस राजकुमारी शूर्पणखा ने भाई खर से बदला माँगा।
+> खर ने अपने सबसे बलवान चौदह राक्षस भेजे।
+> हर एक विशाल था।
+> वे भाले और गदाएँ लिए राम की कुटिया पर दौड़े।
+> राम द्वार पर अकेले खड़े थे, हाथ में धनुष।
+> चले जाओ, उन्होंने चेताया, वरना मेरे बाण झेलो।
+> वे हँसे, और आगे झपटे।
+> राम शांत रहे, हाथ स्थिर।
+> राम ने एक बाण उठाया, आग सा चमकता।
+> वह उड़ा, और पहला राक्षस गिरा।
+> फिर दूसरा। फिर तीसरा।
+> बाण पर बाण ने साँझ को रोशन कर दिया।
+> चार। पाँच। छह। सात।
+> आठ। नौ। दस।
+> ग्यारह। बारह।
+> तेरह। और चौदह।
+> एक भी बाण नहीं चूका।
+> एक भी राक्षस खड़ा नहीं बचा।
+> शूर्पणखा ने सब देखा, और चीखती खर के पास भागी।
+> खर भाई दूषण और चौदह हज़ार की सेना के साथ उठा।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP36 · Fourteen Arrows</b> (live, music: cinematic)</summary>
@@ -952,6 +1852,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP37 · One Man vs Fourteen Thousand</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** एक अकेला चौदह हज़ार के सामने खड़ा था। देवता देखने उतर आए।
+
+> एक अकेला चौदह हज़ार के सामने खड़ा था। देवता देखने उतर आए।
+> वन में रहते राजकुमार राम ने अभी चौदह राक्षस मारे थे।
+> उनका सेनापति राक्षस खर आग-बबूला हो गया।
+> उसने भाई दूषण और चौदह हज़ार की सेना बुलाई।
+> चौदह हज़ार एक के विरुद्ध।
+> आसमान काला पड़ गया। अपशकुन दिखने लगे।
+> राम ने लक्ष्मण और सीता को पर्वत की गुफ़ा में भेजा।
+> भाई, इनकी रक्षा करना।
+> लक्ष्मण मान गए, और राम अकेले रह गए।
+> उन्होंने कवच बाँधा और धनुष उठाया।
+> ऊपर बादलों में देवता और ऋषि देखने जुटे।
+> उन्होंने राम के लिए प्रार्थना की।
+> फिर राक्षस आए, गरजते हुए, काले सागर जैसे।
+> मशालों से पूरा जंगल जगमगा उठा।
+> राम ने उन्हें देखा और हिले नहीं।
+> उन्होंने धनुष खींचा, और प्रत्यंचा बिजली सी गूँजी।
+> एक पल को पूरा जंगल चुप हो गया।
+> फिर युद्ध छिड़ा, और दो घंटे से भी कम में सब ख़त्म हो गया।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP37 · One Man vs Fourteen Thousand</b> (scheduled, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/2mKZ4AVb2YU/mqdefault.jpg)<br>
@@ -976,6 +1902,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > For a moment, the whole forest went silent.
 > Then the battle began, and in under two hours, it was over.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP38 · He Beat an Army Before Lunch</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** एक राजकुमार ने भोजन से पहले चौदह हज़ार की सेना मिटा दी।
+
+> एक राजकुमार ने भोजन से पहले चौदह हज़ार की सेना मिटा दी।
+> वनवासी राम अकेले खड़े थे।
+> उनके बाण इतने तेज़ थे कि एक तूफ़ान लगे।
+> दो घंटे से कम में सेना ख़त्म हो गई।
+> उनका राजा खर दहाड़ा और रथ पर टूट पड़ा।
+> राम ने उसकी ध्वजा काटी, फिर धनुष।
+> दूषण झपटकर आया।
+> दूषण गिरा, और डर फैल गया।
+> फिर तीन सिरों वाला त्रिशिरा दहाड़ता आया।
+> तीन बाण, और त्रिशिरा भी गिर गया।
+> अब सिर्फ़ खर बचा था।
+> उसका रथ टूटा, और वह गदा लिए पैदल लड़ा।
+> राम ने इंद्र का दिया एक दहकता बाण निकाला।
+> उन्होंने छोड़ा, और खर गिर पड़ा।
+> सूरज एक शांत मैदान पर उगा।
+> ऋषि बाहर आए और उन्हें आशीर्वाद दिया।
+> सीता दौड़कर राम से लिपट गईं।
+> पर एक राक्षस, अकंपन, बच निकला था।
+> वह उड़कर लंका गया, सीधे दस सिरों वाले राजा के पास।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP38 · He Beat an Army Before Lunch</b> (scheduled, music: bansuri)</summary>
@@ -1005,6 +1958,31 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP39 · The Spy's Dangerous Advice</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** एक जासूस ने राक्षस राजा को बताया, राम को बिना लड़े कैसे हराएँ।
+
+> एक जासूस ने राक्षस राजा को बताया, राम को बिना लड़े कैसे हराएँ।
+> अकंपन नाम का राक्षस राम के बाणों से बच निकला था।
+> वह उड़कर राजा रावण की सोने की लंका गया।
+> राजा रावण के दस सिर थे।
+> अकंपन काँपता उसके पैरों में गिरा।
+> खर मारा गया, उसने कहा। चौदह हज़ार नहीं रहे।
+> रावण के दसों चेहरे क्रोध से काले पड़ गए।
+> वह तुरंत राम को कुचलना चाहता था।
+> पर अकंपन ने चेताया। राम युद्ध में अजेय हैं।
+> फिर, वह फुसफुसाया, एक और रास्ता है।
+> राम की पत्नी सीता सबसे सुंदर स्त्री हैं।
+> उन्हें चुरा लो, तो राम जीने की इच्छा खो देंगे।
+> रावण धीरे से मुस्कुराया।
+> वह उड़कर मारीच के पास गया, जो तपस्वी बन चुका था।
+> मारीच ने गिड़गिड़ाकर कहा, राम से दूर रहो।
+> रावण लौट गया, पर योजना कभी नहीं भूला।
+> फिर उसकी बहन दरबार पहुँची, और क्रोध में अकेली नहीं थी।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP39 · The Spy's Dangerous Advice</b> (scheduled, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/yZU6BpWc_cI/mqdefault.jpg)<br>
@@ -1028,6 +2006,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Ravan went home, but he never forgot the plan.
 > Then his sister arrived at court, and she was not alone in her rage.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP40 · A Sister Shames the King</b> (rendered, music: piano)</summary>
+
+
+**Hook:** एक घायल बहन ने सबसे शक्तिशाली राजा को चोर बना दिया।
+
+> एक घायल बहन ने सबसे शक्तिशाली राजा को चोर बना दिया।
+> दस सिरों वाला लंकापति रावण दरबार में बैठा था।
+> उसकी बहन शूर्पणखा काँपती हुई घुस आई।
+> उसने वनवासी राम से विवाह चाहा था।
+> उसे अपमानित करके भगा दिया गया।
+> वह सिंहासन के सामने खड़ी रही, झुकी नहीं।
+> तुम लापरवाह राजा हो, उसने कहा।
+> तुम्हारे गुप्तचर सोते हैं।
+> चौदह हज़ार योद्धा मारे गए, खबर तक नहीं।
+> दुश्मन को अनदेखा करने वाला राजा सिंहासन खोता है।
+> पूरा दरबार चुप हो गया।
+> रावण के दसों सिर उसकी ओर घूमे।
+> फिर उसने राम की पत्नी सीता की बात की।
+> तीनों लोकों में सबसे तेजस्वी।
+> ले लो उसे, भैया। उसे अपनी रानी बनाओ।
+> रावण की कई आँखों में चमक आ गई।
+> एक राजा ने चोरी करने की ठानी।
+> उसने उड़ने वाला रथ, पुष्पक बुलाया।
+> वह उठा, उस राक्षस की ओर जिसने राम का बाण झेला था।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP40 · A Sister Shames the King</b> (scheduled, music: piano)</summary>
@@ -1057,6 +2062,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP41 · The Demon Who Became a Monk</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** यह राक्षस राम से इतना डरा कि संन्यासी बन गया।
+
+> यह राक्षस राम से इतना डरा कि संन्यासी बन गया।
+> रावण ने अपना उड़ता रथ शांत वन में उतारा।
+> वहाँ मारीच रहता था, छाल के वस्त्रों में एक राक्षस।
+> उसने बुराई का रास्ता छोड़ दिया था।
+> रावण बोला, सीता को चुराने में मेरी मदद करो।
+> मारीच का चेहरा पीला पड़ गया।
+> मैंने एक बार ऋषि का यज्ञ बिगाड़ा था, उसने कहा।
+> राम नाम के एक बालक ने बस एक बाण चलाया।
+> उसने मुझे सौ योजन दूर समुद्र में फेंक दिया।
+> मैं बच गया, पर कभी भूला नहीं।
+> हर पेड़ आज भी उसका नाम फुसफुसाता है।
+> मारीच ने गिड़गिड़ाकर कहा, रावण, लौट जाओ।
+> राम से लड़ा नहीं जाता।
+> तुम्हारा पूरा राज्य जल जाएगा।
+> रावण के सिर क्रोध से काँप उठे।
+> मेरी मदद करो, या मेरे हाथों मरो।
+> मारीच देर तक चुप रहा।
+> फिर उसने सिर झुका लिया।
+> राम के हाथों मरना बेहतर, तुम्हारे नहीं, वह बोला।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP41 · The Demon Who Became a Monk</b> (scheduled, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/lnLW2wkQ4Ms/mqdefault.jpg)<br>
@@ -1084,6 +2116,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP42 · The Golden Deer</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** यह सुनहरा हिरण असल में हिरण नहीं था।
+
+> यह सुनहरा हिरण असल में हिरण नहीं था।
+> राम और सीता वन की कुटिया में रहते थे।
+> एक सुबह पेड़ों के बीच कुछ चमका।
+> सोने का हिरण, चाँदी जैसे धब्बे, रत्नों वाले सींग।
+> सीता ने इतना सुंदर कुछ कभी नहीं देखा था।
+> स्वामी, उन्होंने कहा, इसे मेरे लिए पकड़ लाइए।
+> राम के छोटे भाई लक्ष्मण ने भौंहें सिकोड़ीं।
+> कोई हिरण सोने का नहीं होता, उन्होंने चेताया।
+> यह मारीच है, राक्षस, छल कर रहा है।
+> पर सीता को बस वही हिरण चाहिए था।
+> राम मुस्कुराए। राक्षस हुआ तो उसे मार दूँगा।
+> असली हुआ तो हम उसे रख लेंगे।
+> लक्ष्मण, सीता की रक्षा करना, राम बोले।
+> वह धनुष लेकर पीछे चल पड़े।
+> हिरण छलाँग लगाकर भागा।
+> वह पत्तों के बीच कौंध गया।
+> वह रुका, फिर दौड़ पड़ा।
+> वह उन्हें दूर ले जा रहा था।
+> राम उसके पीछे गए, और कुटिया दूर होती गई।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP42 · The Golden Deer</b> (scheduled, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/98MM8aEnWH8/mqdefault.jpg)<br>
@@ -1109,6 +2168,34 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > It was luring him away.
 > Ram chased it deep into the forest, and the deer began to run away from the hut.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP43 · A Stolen Voice</b> (rendered, music: piano)</summary>
+
+
+**Hook:** मरते राक्षस ने आखिरी चाल चली: चुराई हुई आवाज़।
+
+> मरते राक्षस ने आखिरी चाल चली: चुराई हुई आवाज़।
+> वनवासी राम ने अभी सुनहरे हिरण पर तीर चलाया था।
+> वह असल में मारीच था, हिरण के रूप में।
+> गिरते हुए उसने राम की आवाज़ हूबहू उतार दी।
+> हा सीते! हा लक्ष्मण!
+> वह पुकार पूरे वन में गूँज उठी।
+> कुटिया में सीता ठिठक गईं।
+> मेरे स्वामी मर रहे हैं, वह चीख़ीं।
+> जाइए लक्ष्मण, उनके पास जाइए!
+> राम के छोटे भाई लक्ष्मण शांत रहे।
+> राम को कोई हानि नहीं पहुँचा सकता, उन्होंने कहा।
+> यह राक्षस की चाल है।
+> सीता ने नहीं सुनी।
+> पर डर ने उन्हें कठोर बना दिया।
+> उन्होंने लक्ष्मण पर बुरी नीयत का आरोप लगाया।
+> लक्ष्मण का चेहरा पीला पड़ गया, जैसे चोट लगी हो।
+> उन्होंने हाथ जोड़े, और दुखी होकर चल पड़े।
+> उन्होंने सीता की रक्षा माँगी।
+> अब सीता अकेली थीं, और कुटिया सूनी थी।
+> तभी एक साधु द्वार पर आया।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP43 · A Stolen Voice</b> (scheduled, music: piano)</summary>
@@ -1139,6 +2226,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP44 · The False Sage</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** सबसे खतरनाक मेहमान साधु के वेश में आया।
+
+> सबसे खतरनाक मेहमान साधु के वेश में आया।
+> राम की पत्नी सीता वन की कुटिया में अकेली थीं।
+> एक घूमता संन्यासी उनके द्वार पर रुका।
+> सीता ने अतिथि का स्वागत किया।
+> उन्होंने उसे जल, आसन और फल दिए।
+> फिर उसने पूछा, रानी वन में क्यों रहती हैं?
+> सीता ने राम के वनवास और वचन की बात बताई।
+> संन्यासी ने उनकी सुंदरता की कुछ ज़्यादा ही प्रशंसा की।
+> सीता को सिहरन हुई।
+> फिर वह हँसा, और भगवा वस्त्र काँपने लगे।
+> उसके पीछे मुकुट पहने दस सिर उठे, घूरते हुए।
+> मैं लंका का राजा रावण हूँ, उसने कहा।
+> मेरी रानी बनो, और सोने की नगरी पर राज करो।
+> सीता काँपीं, पर झुकीं नहीं।
+> राम सिंह हैं, उन्होंने कहा। तुम गीदड़ हो।
+> रावण का चेहरा क्रोध से काला पड़ गया।
+> उसने उन्हें पकड़ लिया, और धरती हिल उठी।
+> उसका उड़ता रथ पेड़ों के ऊपर उठा।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP44 · The False Sage</b> (scheduled, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/G1IBziGUC3A/mqdefault.jpg)<br>
@@ -1163,6 +2276,34 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > He seized her, and the ground shook.
 > His flying chariot rose from the trees.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP45 · The Old Bird Who Fought Ravan</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** एक बूढ़े पक्षी ने दस सिर वाले राजा से युद्ध किया।
+
+> एक बूढ़े पक्षी ने दस सिर वाले राजा से युद्ध किया।
+> रावण सीता को उड़ते रथ पर ले गया।
+> उन्होंने पेड़ों, नदी, हर जीव को पुकारा।
+> राम को बताना कि रावण मुझे ले गया!
+> नीचे एक बूढ़ा गिद्ध जागा।
+> राम के पिता के मित्र जटायु ने रथ देखा।
+> रुक जा रावण! वह गरजा।
+> रावण बूढ़े पक्षी पर बस हँसा।
+> जटायु बूढ़ा था, पर डरा नहीं।
+> वह पंजे आगे किए रथ पर झपटा।
+> पंख लकड़ी और सोने से टकराए।
+> रथ चटका, और रावण का धनुष टूट गया।
+> एक पल को दस सिर वाला राजा लड़खड़ाया।
+> रावण ने क्रोध में तलवार खींच ली।
+> उसने जटायु के पंखों पर वार किया।
+> पंख गिरते पत्तों की तरह बिखर गए।
+> वीर बूढ़ा पक्षी धरती पर गिर पड़ा।
+> सीता ने निशान के लिए गहने गिराए।
+> रथ उन्हें लेकर ऊपर उठ गया।
+> और नीचे राम घर की ओर दौड़ रहे थे।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP45 · The Old Bird Who Fought Ravan</b> (scheduled, music: cinematic)</summary>
@@ -1193,6 +2334,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP46 · The Empty Hut</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** राम घर दौड़े, और सन्नाटे ने सब कह दिया।
+
+> राम घर दौड़े, और सन्नाटे ने सब कह दिया।
+> राजकुमार राम वन में अपनी पत्नी सीता के साथ रहते थे।
+> उन्होंने अभी उस राक्षस को मारा था जो उनकी आवाज़ में चीखा।
+> उनकी बायीं ओर गीदड़ चीखे और पक्षी चिल्लाए।
+> रास्ते में भाई लक्ष्मण मिले।
+> उसे अकेला क्यों छोड़ा? राम ने पूछा।
+> लक्ष्मण ने सिर झुका लिया।
+> उन्होंने बताया कि सीता ने ही उन्हें भेजा था।
+> राम जानते थे पुकार छल थी, पर देर हो चुकी थी।
+> वे अँधेरे पेड़ों के बीच वापस दौड़े।
+> पगडंडी के अंत में कुटिया चुप खड़ी थी।
+> द्वार खुला था।
+> बगीचा रौंदा हुआ था, और फूल बिखरे पड़े थे।
+> सीता! राम ने पुकारा।
+> कुटिया खाली थी।
+> राम के हाथ काँपने लगे।
+> वन का सबसे बलवान पुरुष खड़ा न रह सका।
+> फिर वे पेड़ों की ओर मुड़े, और उनसे पूछने लगे।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP46 · The Empty Hut</b> (scheduled, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/n0LOADOreSE/mqdefault.jpg)<br>
@@ -1217,6 +2384,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > The strongest man in the forest could not stand.
 > Then he turned to the trees, and began to ask them.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP47 · Ram Asks the Trees</b> (rendered, music: piano)</summary>
+
+
+**Hook:** दुख में बलवान भी पेड़ों से बातें करने लगता है।
+
+> दुख में बलवान भी पेड़ों से बातें करने लगता है।
+> अयोध्या के राजकुमार राम ने सीता को खो दिया था।
+> वो जंगल में भागे।
+> “कदम्ब, क्या तुमने उन्हें देखा?” वो पुकारे।
+> “अशोक के पेड़, मेरा शोक हर लो।”
+> नदी, पहाड़ और फूलों से पूछा।
+> किसी ने जवाब नहीं दिया।
+> फिर हिरण दिखे, एक कतार में।
+> हिरणों ने राम को देखा, और दक्षिण मुड़ गए।
+> ज़मीन पर फूल बिखरे थे। सीता के फूल।
+> पास में दानव के पैरों के निशान, और टूटा धनुष।
+> टूटा रथ टुकड़ों में पड़ा था।
+> राम का दुख क्रोध में बदल गया।
+> “मैं सारी दुनिया जला दूँगा!” वो गरजे।
+> पेड़ काँप उठे, और पक्षी उड़ गए।
+> भाई लक्ष्मण ने उनके हाथ थाम लिए।
+> “शांत हो जाइए भैया। क्रोध से वो नहीं लौटेंगी।”
+> राम ने साँस ली, और धनुष नीचे कर लिया।
+> तभी आगे एक विशाल आकृति साँस ले रही थी।
+> आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP47 · Ram Asks the Trees</b> (scheduled, music: piano)</summary>
@@ -1246,6 +2440,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP48 · Jatayu's Last Words</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** इस पक्षी ने बस एक नाम कहने तक साँसें थामे रखीं।
+
+> इस पक्षी ने बस एक नाम कहने तक साँसें थामे रखीं।
+> राम और भाई लक्ष्मण सीता को खोज रहे थे।
+> जंगल में लाल धरती पर एक विशाल आकृति दिखी।
+> राम ने सोचा, कोई भेष बदले दानव है।
+> उन्होंने धनुष उठाया।
+> “तुम कौन हो?” उन्होंने पूछा।
+> वो जटायु थे, बूढ़े गिद्धराज।
+> उनके पंख कटे हुए थे।
+> राम को डर लगा, इसने सीता को चोट पहुँचाई।
+> पर जटायु ने फुसफुसाया, रावण।
+> लंका का दानव राजा उन्हें दक्षिण ले गया था।
+> “मैंने युद्ध किया, पर उसने मेरे पंख काट दिए।”
+> राम ने धनुष गिरा दिया।
+> वो झुके, और मरते पक्षी को थाम लिया।
+> पर उनकी साँस जा रही थी।
+> वो बस वही नाम कहने को रुके थे।
+> बूढ़े पक्षी ने राम की गोद में आँखें मूँद लीं।
+> राम ऐसे रोए, जैसे अपने पिता के लिए।
+> फिर उन्होंने वो किया, जो राजकुमार पक्षी के लिए नहीं करते।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP48 · Jatayu's Last Words</b> (scheduled, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/fUa7MSyWpMI/mqdefault.jpg)<br>
@@ -1273,6 +2494,31 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** एक राजकुमार ने पक्षी के लिए वो किया, जो बेटे पिता के लिए करते हैं।
+
+> एक राजकुमार ने पक्षी के लिए वो किया, जो बेटे पिता के लिए करते हैं।
+> वनवासी राजकुमार राम ने अभी-अभी सीता को खोया था।
+> राक्षस राजा रावण उन्हें हर ले गया था।
+> बूढ़े गिद्ध जटायु उन्हें बचाते हुए मर गए थे।
+> राम ने उन्हें गले लगाया, और बेटे की तरह रोए।
+> वो बोले, ये पक्षी मुझे पिता जितना प्रिय है।
+> राम ने अपने हाथों से चिता बनाई।
+> उन्होंने धीरे से महान पक्षी को उस पर लिटाया।
+> एक राजकुमार एक पक्षी के आगे झुका।
+> उन्होंने आग जलाई, और धुआँ सुनहरे आकाश में उठा।
+> फिर पक्षी की आत्मा के लिए जल अर्पित किया।
+> बेटा यही तो करता है।
+> जाओ, महान मित्र, ऊँचे लोकों में।
+> और लपटों से प्रकाश का एक पक्षी उठा।
+> राम ने आँसू पोंछे।
+> फिर वो और भाई लक्ष्मण दक्षिण की ओर मुड़े।
+> आगे घना जंगल था, जहाँ पेड़ उन्हें जकड़ने को लपकते थे।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (scheduled, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/rAQSU7z82Y4/mqdefault.jpg)<br>
@@ -1296,6 +2542,31 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Then he and his brother Lakshman turned south.
 > Ahead lay a dark forest, where trees seemed to grab at them.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP50 · The Giant With No Head</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** इस दानव का सिर नहीं था, और मुँह उसके पेट में था।
+
+> इस दानव का सिर नहीं था, और मुँह उसके पेट में था।
+> वनवासी राजकुमार राम चुराई गई पत्नी सीता को खोज रहे थे।
+> भाई लक्ष्मण के साथ वो घने, सुनसान जंगल में गए।
+> अचानक पेड़ों के बीच से दो विशाल भुजाएँ झपटीं।
+> हर भुजा मीलों तक फैल गई।
+> वो कबंध था, बिना सिर का दानव।
+> उसकी छाती में एक चमकती आँख थी।
+> उसके पेट में एक मुँह खुला था।
+> उसने दोनों भाइयों को पकड़ा, और मुँह की ओर घसीटा।
+> लक्ष्मण चीख उठे, पर राम शांत रहे।
+> राम बोले, भैया, इसकी भुजाएँ काटनी होंगी।
+> अँधेरे में दो तलवारें चमकीं।
+> दानव की भुजाएँ परछाइयों की तरह गिर गईं।
+> “कौन हो तुम वीरो?” वो हाँफा।
+> राम ने अपना नाम और उद्देश्य बताया।
+> एक श्राप ने उसे ऐसा बना दिया था।
+> वो फुसफुसाया, मेरा शरीर जला दो, मैं बताऊँगा सीता को कौन खोज सकता है।
+> आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP50 · The Giant With No Head</b> (scheduled, music: cinematic)</summary>
@@ -1323,6 +2594,31 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Follow for the next secret of the Ramayan.
 
 </details>
+<details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** एक दानव के आख़िरी शब्दों ने राम को सीता की राह दिखाई।
+
+> एक दानव के आख़िरी शब्दों ने राम को सीता की राह दिखाई।
+> राम ने एक बिना सिर के दानव को हराया था।
+> दानव कबंध ने एक अजीब माँग रखी।
+> मेरा शरीर जला दो, तो मैं मुक्त हो जाऊँगा।
+> कभी वो गंधर्व था, स्वर्ग का गायक।
+> उसने ऋषियों को डराया, और श्राप से दानव बन गया।
+> राम ने आग जलाई, और कबंध जल गया।
+> आग से रथ पर एक दिव्य आकृति उठी।
+> मुक्त होकर वो सूरज की तरह चमका।
+> उसने कहा, राम, अब सुनो।
+> वानर राजा सुग्रीव के पास जाओ, भाई ने जिसे निकाल दिया।
+> वो पंपा सरोवर के पास ऋष्यमूक पर छिपा है।
+> उससे मित्रता करो, वो सीता को खोज लेगा।
+> उसके वानर पूरी धरती खोज डालेंगे।
+> उसने दूर पहाड़ी की ओर इशारा किया, और आकाश में उठ गया।
+> राम ने ऊपर देखा, और आशा लौट आई।
+> पहले, एक बूढ़ी स्त्री उम्र भर उनकी राह देखती रही।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
 <details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (scheduled, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/8HNnTdrHRts/mqdefault.jpg)<br>
@@ -1346,6 +2642,32 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > Ram looked up, and hope returned.
 > First, an old woman had waited her whole life for him.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP52 · The Woman Who Waited for Ram</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** उन्होंने पूरी ज़िंदगी एक अतिथि की राह देखी। वो आए।
+
+> उन्होंने पूरी ज़िंदगी एक अतिथि की राह देखी। वो आए।
+> शबरी जंगल की एक बूढ़ी स्त्री थीं, ऋषि मतंग की शिष्या।
+> उनके गुरु बहुत पहले जा चुके थे।
+> जाने से पहले उन्होंने कहा था, राम आएँगे।
+> तो हर दिन वो रास्ता बुहारती थीं।
+> वो फल चुनतीं, और राह देखतीं।
+> साल बीते, और उनके बाल सफ़ेद हो गए।
+> एक सुबह पेड़ों के बीच से दो यात्री आए।
+> राम और लक्ष्मण, खोई हुई पत्नी को खोजते हुए।
+> शबरी की आँखें भर आईं।
+> उन्होंने झुककर टोकरी से बेर दिए।
+> कहते हैं, उन्होंने मीठा चुनने को हर बेर चखा।
+> राम ने खुशी से उन्हें खाया।
+> उन्होंने दिखाया, जहाँ गुरु प्रार्थना करते थे।
+> उनकी इच्छा पूरी हुई, और उन्होंने जाना चुना।
+> वो पवित्र अग्नि में उतरीं, और प्रकाश बनकर उठीं।
+> उन्होंने राम से कहा, पंपा सरोवर पर सुग्रीव को खोजो।
+> राम पहाड़ियों में छिपे एक राजा की ओर चले।
+> आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP52 · The Woman Who Waited for Ram</b> (scheduled, music: bansuri)</summary>
@@ -1372,6 +2694,30 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > She told Ram to seek Sugriva, at Lake Pampa.
 > Ram walked toward a king hiding in the hills.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** एक वानर ने दो धनुर्धारी राजकुमारों को अपने कंधों पर उठाया, और पहाड़ पर चढ़ गया।
+
+> एक वानर ने दो धनुर्धारी राजकुमारों को अपने कंधों पर उठाया, और पहाड़ पर चढ़ गया।
+> ये थे हनुमान, एक निर्वासित वानर राजा के सेवक।
+> वो राजा, सुग्रीव, अपने भाई बाली से छिपकर पहाड़ी पर रहते थे।
+> राम अपनी खोई हुई पत्नी को खोज रहे थे।
+> हनुमान भिक्षु बनकर आए, राम की शांत वाणी सुनी, और समझ गए, ये गुप्तचर नहीं हैं।
+> उन्होंने दोनों भाइयों को कंधों पर बिठाया, और चढ़ने लगे।
+> चोटी पर सुग्रीव प्रतीक्षा में थे, डरे हुए, पर आशा से भरे।
+> हनुमान ने उनके बीच अग्नि जलाई।
+> राम और सुग्रीव ने अग्नि के सामने हाथ थामा।
+> तुम्हारा मित्र मेरा मित्र। तुम्हारा शत्रु मेरा शत्रु।
+> फिर सुग्रीव एक पोटली लाए।
+> उसमें गहने थे, जो एक स्त्री ने आकाश से गिराए थे।
+> राम उन्हें देखकर कुछ बोल न सके।
+> उन्होंने लक्ष्मण से पूछा, क्या तुम इन्हें पहचानते हो?
+> लक्ष्मण बोले, मैं केवल उनके नूपुर पहचानता हूँ। मैं रोज़ उनके चरण छूता था।
+> राम रो पड़े, पर अब उनके पास एक मित्र था, और एक सुराग।
+> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
 <details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (scheduled, music: bansuri)</summary>
