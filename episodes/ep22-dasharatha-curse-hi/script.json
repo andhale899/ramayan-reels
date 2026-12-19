@@ -1,0 +1,212 @@
+{
+  "title": "Dasharatha's Curse",
+  "episode": 22,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 63-64 (Dasharatha tells Kausalya of the night hunt by the Sarayu, the hermit couple's curse; Valmiki does not name the young hermit)",
+    "Ram's exile and the king's grief: Ayodhya Kanda, sargas 12-63 (set up)"
+  ],
+  "lines": [
+    {
+      "text": "अँधेरे में आवाज़ पर तीर चला, और वो एक बालक निकला।",
+      "en": "He shot at a sound in the dark, and it was a boy.",
+      "mood": "urgent"
+    },
+    {
+      "text": "मरते समय दशरथ ने आख़िर सब कह दिया।",
+      "en": "Dying, Dasharatha finally confessed.",
+      "mood": "grave"
+    },
+    {
+      "text": "बरसों पहले, वो रात में शिकार पर निकले थे।",
+      "en": "Years ago, he hunted by night.",
+      "mood": "calm"
+    },
+    {
+      "text": "नदी से गुड़-गुड़ की आवाज़ आई।",
+      "en": "A gurgle came from the river.",
+      "mood": "urgent"
+    },
+    {
+      "text": "उन्होंने सोचा, हाथी है। और तीर चला दिया।",
+      "en": "He thought: an elephant. He shot.",
+      "mood": "urgent"
+    },
+    {
+      "text": "तभी एक इंसान की चीख़ सुनाई दी।",
+      "en": "Then came a human cry.",
+      "mood": "urgent"
+    },
+    {
+      "text": "एक ऋषिकुमार, घड़े में पानी भर रहा था।",
+      "en": "A hermit boy, filling a water pot.",
+      "mood": "calm"
+    },
+    {
+      "text": "उसके अंधे माता-पिता प्यासे इंतज़ार कर रहे थे।",
+      "en": "His blind parents waited, thirsty.",
+      "mood": "grave"
+    },
+    {
+      "text": "दशरथ उनके लिए पानी लेकर गए।",
+      "en": "He carried water to them.",
+      "mood": "calm"
+    },
+    {
+      "text": "पिता रोए, फिर उन्हें श्राप दिया।",
+      "en": "The father wept, then cursed him.",
+      "mood": "grave"
+    },
+    {
+      "text": "तुम भी बेटे के शोक में मरोगे।",
+      "en": "You too will die grieving for your son.",
+      "mood": "grave"
+    },
+    {
+      "text": "आज वो श्राप सच हो गया था।",
+      "en": "Now it had come true.",
+      "mood": "grave"
+    },
+    {
+      "text": "उस रात उन्होंने आख़िरी बार राम का नाम लिया। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "That night, he said Ram's name one last time. Part twenty-three.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "epic"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "tense"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "piano",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "दशरथ का श्राप",
+  "en_id": "ep22-dasharatha-curse",
+  "ambience": [
+    {
+      "file": "crickets_loop",
+      "from_line": 0,
+      "to_line": 12,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 2,
+      "to_line": 8,
+      "db": -32
+    }
+  ],
+  "sfx": [
+    {
+      "word": "तीर",
+      "line": 0,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -23
+    },
+    {
+      "word": "आवाज़",
+      "line": 0,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "दशरथ",
+      "line": 1,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "शिकार",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 2.0
+    },
+    {
+      "word": "तीर",
+      "line": 4,
+      "dt": -0.3,
+      "file": "arrow_nock",
+      "db": -24
+    },
+    {
+      "word": "चला",
+      "line": 4,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -22
+    },
+    {
+      "word": "ऋषि",
+      "line": 6,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "गए",
+      "line": 8,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 2.0
+    },
+    {
+      "word": "नाम",
+      "line": 12,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -31
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "title": "Fourteen Arrows",
+  "episode": 36,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 19-20 (Khara sends fourteen rakshasas; Ram defeats them with fourteen arrows). The arrow-by-arrow counting is a retelling device."
+  ],
+  "lines": [
+    {
+      "text": "चौदह राक्षसों ने हमला किया। राम को ठीक चौदह बाण चाहिए थे।",
+      "mood": "wonder",
+      "en": "Fourteen demons attacked. Ram needed exactly fourteen arrows."
+    },
+    {
+      "text": "राक्षस राजकुमारी शूर्पणखा ने भाई खर से बदला माँगा।",
+      "mood": "urgent",
+      "en": "Shurpanakha, a demon princess, begged her brother Khara for revenge."
+    },
+    {
+      "text": "खर ने अपने सबसे बलवान चौदह राक्षस भेजे।",
+      "mood": "urgent",
+      "en": "Khara sent fourteen of his strongest demons."
+    },
+    {
+      "text": "हर एक विशाल था।",
+      "mood": "grave",
+      "en": "Each was a giant."
+    },
+    {
+      "text": "वे भाले और गदाएँ लिए राम की कुटिया पर दौड़े।",
+      "mood": "urgent",
+      "en": "They stormed toward Ram's forest hut, with spears and clubs."
+    },
+    {
+      "text": "राम द्वार पर अकेले खड़े थे, हाथ में धनुष।",
+      "mood": "grave",
+      "en": "Ram, a prince in exile, stood alone at the door, bow in hand."
+    },
+    {
+      "text": "चले जाओ, उन्होंने चेताया, वरना मेरे बाण झेलो।",
+      "mood": "grave",
+      "en": "Leave now, he warned them, or face my arrows."
+    },
+    {
+      "text": "वे हँसे, और आगे झपटे।",
+      "mood": "urgent",
+      "en": "They laughed, and rushed forward."
+    },
+    {
+      "text": "राम शांत रहे, हाथ स्थिर।",
+      "mood": "calm",
+      "en": "Ram stayed calm, his hand steady."
+    },
+    {
+      "text": "राम ने एक बाण उठाया, आग सा चमकता।",
+      "mood": "grave",
+      "en": "Ram drew one arrow, bright as fire."
+    },
+    {
+      "text": "वह उड़ा, और पहला राक्षस गिरा।",
+      "mood": "urgent",
+      "en": "It flew, and the first demon fell."
+    },
+    {
+      "text": "फिर दूसरा। फिर तीसरा।",
+      "mood": "urgent",
+      "en": "Then a second. Then a third."
+    },
+    {
+      "text": "बाण पर बाण ने साँझ को रोशन कर दिया।",
+      "mood": "wonder",
+      "en": "Arrow after arrow lit up the dusk."
+    },
+    {
+      "text": "चार। पाँच। छह। सात।",
+      "mood": "calm",
+      "en": "Four. Five. Six. Seven."
+    },
+    {
+      "text": "आठ। नौ। दस।",
+      "mood": "calm",
+      "en": "Eight. Nine. Ten."
+    },
+    {
+      "text": "ग्यारह। बारह।",
+      "mood": "calm",
+      "en": "Eleven. Twelve."
+    },
+    {
+      "text": "तेरह। और चौदह।",
+      "mood": "calm",
+      "en": "Thirteen. And fourteen."
+    },
+    {
+      "text": "एक भी बाण नहीं चूका।",
+      "mood": "grave",
+      "en": "Not one arrow missed."
+    },
+    {
+      "text": "एक भी राक्षस खड़ा नहीं बचा।",
+      "mood": "grave",
+      "en": "Not one demon was left standing."
+    },
+    {
+      "text": "शूर्पणखा ने सब देखा, और चीखती खर के पास भागी।",
+      "mood": "urgent",
+      "en": "Shurpanakha saw it all, and ran screaming back to Khara."
+    },
+    {
+      "text": "खर भाई दूषण और चौदह हज़ार की सेना के साथ उठा।",
+      "mood": "urgent",
+      "en": "Khara rose with his brother Dushana, and an army of fourteen thousand."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "epic"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    },
+    {
+      "line": 19,
+      "mood": "tense"
+    },
+    {
+      "line": 21,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "cinematic",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 9,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 10,
+      "to_line": 18,
+      "db": -31
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 19,
+      "to_line": 21,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "दौड़े",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26
+    },
+    {
+      "word": "भाले",
+      "line": 4,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -28
+    },
+    {
+      "word": "धनुष",
+      "line": 5,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -27
+    },
+    {
+      "word": "हाथ",
+      "line": 8,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "बाण",
+      "line": 9,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -25
+    },
+    {
+      "word": "उड़ा",
+      "line": 10,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -24
+    },
+    {
+      "word": "दूसरा",
+      "line": 11,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -27
+    },
+    {
+      "word": "बाण",
+      "line": 12,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -28
+    },
+    {
+      "word": "दस",
+      "line": 14,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -29
+    },
+    {
+      "word": "चौदह",
+      "line": 16,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -26
+    },
+    {
+      "word": "भागी",
+      "line": 19,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27
+    },
+    {
+      "word": "सेना",
+      "line": 20,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -30
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "चौदह राक्षस, चौदह बाण",
+  "en_id": "ep36-fourteen-demons"
+}

@@ -1,0 +1,261 @@
+{
+  "title": "The King Who Died of a Promise",
+  "episode": 25,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 99-104 (Bharat tells Ram of Dasharatha's death; Ram's grief; the water and pinda offering on the Mandakini with ingudi fruit pulp; Bharat asks him to return). Floating lamps are a visual flourish."
+  ],
+  "lines": [
+    {
+      "text": "एक टूटे वचन से राजा मर सकता है। यहाँ यही हुआ।",
+      "en": "A king can die of one broken promise. This one did.",
+      "mood": "grave"
+    },
+    {
+      "text": "राम वन की कुटिया में रहते थे।",
+      "en": "Ram, a prince, lived in a forest hut.",
+      "mood": "calm"
+    },
+    {
+      "text": "उनके भाई भरत आए, धूल में सने हुए।",
+      "en": "His brother Bharat came, covered in dust.",
+      "mood": "urgent"
+    },
+    {
+      "text": "भरत से साँस भी न ली जा रही थी।",
+      "en": "Bharat could barely breathe.",
+      "mood": "urgent"
+    },
+    {
+      "text": "भैया, पिताजी चले गए। राजा दशरथ नहीं रहे।",
+      "en": "Brother, our father is gone. King Dasharatha is dead.",
+      "mood": "grave"
+    },
+    {
+      "text": "राम ऐसे गिरे, जैसे किसी ने चोट की हो।",
+      "en": "Ram fell to the ground, as if struck.",
+      "mood": "grave"
+    },
+    {
+      "text": "सीता और लक्ष्मण दौड़कर उनके पास पहुँचे।",
+      "en": "Sita and Lakshman ran to him.",
+      "mood": "urgent"
+    },
+    {
+      "text": "बूढ़े राजा बेटे का नाम पुकारते हुए चल बसे।",
+      "en": "The old king died calling his son's name.",
+      "mood": "grave"
+    },
+    {
+      "text": "राम वचन निभाने गए। फिर कभी नहीं मिले।",
+      "en": "Ram left to keep his promise. He never saw him again.",
+      "mood": "grave"
+    },
+    {
+      "text": "कुटिया में देर तक सन्नाटा रहा।",
+      "en": "Nobody in the hut spoke for a long time.",
+      "mood": "calm"
+    },
+    {
+      "text": "राम मंदाकिनी नदी तक गए।",
+      "en": "At last Ram walked to the river Mandakini.",
+      "mood": "calm"
+    },
+    {
+      "text": "उन्होंने पिता के लिए बार-बार जल चढ़ाया।",
+      "en": "He poured water for his father, again and again.",
+      "mood": "calm"
+    },
+    {
+      "text": "चावल न थे, तो वन के फल चढ़ाए।",
+      "en": "He had no rice, so he offered forest fruit.",
+      "mood": "calm"
+    },
+    {
+      "text": "काली नदी प्रार्थनाएँ बहा ले गई।",
+      "en": "The dark river carried his prayers away.",
+      "mood": "wonder"
+    },
+    {
+      "text": "भरत काँपते हुए उनके पास खड़े थे।",
+      "en": "Bharat stood beside him, shaking.",
+      "mood": "grave"
+    },
+    {
+      "text": "फिर उन्होंने विनती की, घर चलिए, और हमारे राजा बनिए।",
+      "en": "Then he begged: come home, and be our king.",
+      "mood": "urgent"
+    },
+    {
+      "text": "राम देर तक उन्हें देखते रहे।",
+      "en": "Ram looked at him for a long time.",
+      "mood": "calm"
+    },
+    {
+      "text": "और उनका जवाब भरत का दिल तोड़ गया।",
+      "en": "And his answer broke Bharat's heart.",
+      "mood": "grave"
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "en": "Follow for the next secret of the Ramayan.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "piano",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "वचन से मरने वाला राजा",
+  "en_id": "ep25-fathers-death",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 9,
+      "db": -31
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 10,
+      "to_line": 14,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 10,
+      "to_line": 15,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 18,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "कुटिया",
+      "line": 1,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "आए",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 2.0
+    },
+    {
+      "word": "गिरे",
+      "line": 5,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -24
+    },
+    {
+      "word": "दौड़",
+      "line": 6,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 1.8
+    },
+    {
+      "word": "कुटिया",
+      "line": 9,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -31
+    },
+    {
+      "word": "गए",
+      "line": 10,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 2.5
+    },
+    {
+      "word": "चढ़ाया",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "फल",
+      "line": 12,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -27
+    },
+    {
+      "word": "खड़े",
+      "line": 14,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -30,
+      "dur": 1.0
+    },
+    {
+      "word": "विनती",
+      "line": 15,
+      "dt": -0.1,
+      "file": "hand_clasp",
+      "db": -28
+    },
+    {
+      "word": "देखते",
+      "line": 16,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -31
+    }
+  ]
+}

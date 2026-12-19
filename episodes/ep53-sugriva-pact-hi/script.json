@@ -224,5 +224,6 @@
   "title_hi": "वो वानर जिसने दो राजकुमारों को उठाया",
   "voice_dir": "data/voices/cbmulti_omegaref",
   "note": "Hindi SAMPLE of EP53 (test only, not scheduled). Voices: tools/hindi/voices.py; \"engine\": \"lines\" assembles data/voices/<key>/NN.wav.",
-  "tempo": 1.15
+  "tempo": 1.15,
+  "en_id": "ep53-sugriva-pact"
 }

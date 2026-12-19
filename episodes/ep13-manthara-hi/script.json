@@ -1,0 +1,211 @@
+{
+  "title": "Manthara Poisons Kaikeyi",
+  "episode": 13,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 1-6 (Dasharatha decides to crown Ram; the city is decorated)",
+    "Ayodhya Kanda, sargas 7-9 (Manthara sees the preparations, Kaikeyi gives her a gift, Manthara turns her mind; Kaikeyi goes to the anger room)",
+    "Details of the roof view and the thrown necklace follow the text and popular retellings"
+  ],
+  "lines": [
+    {
+      "text": "एक फुसफुसाहट ने राम के चौदह साल छीन लिए।",
+      "en": "One whisper from this maid cost Ram fourteen years.",
+      "mood": "urgent"
+    },
+    {
+      "text": "सब कुछ एक खुशखबरी से शुरू हुआ।",
+      "en": "It began with good news.",
+      "mood": "calm"
+    },
+    {
+      "text": "कल राम का राज्याभिषेक होगा!",
+      "en": "Ram will be crowned tomorrow!",
+      "mood": "wonder"
+    },
+    {
+      "text": "हर दीया जला। हर झंडा लहराया।",
+      "en": "Every lamp lit. Every flag raised.",
+      "mood": "wonder"
+    },
+    {
+      "text": "छत से बूढ़ी मंथरा सब देख रही थी।",
+      "en": "From a rooftop, old Manthara watched.",
+      "mood": "grave"
+    },
+    {
+      "text": "वो दौड़कर रानी कैकेयी के पास गई।",
+      "en": "She ran to Queen Kaikeyi.",
+      "mood": "urgent"
+    },
+    {
+      "text": "कैकेयी ने खुश होकर उसे हार दिया।",
+      "en": "Kaikeyi, delighted, gave her a necklace.",
+      "mood": "calm"
+    },
+    {
+      "text": "मंथरा ने उसे फेंक दिया।",
+      "en": "Manthara threw it down.",
+      "mood": "urgent"
+    },
+    {
+      "text": "मूर्ख! तेरा बेटा भरत दास बनेगा।",
+      "en": "Fool! Your son Bharat will be a servant.",
+      "mood": "urgent"
+    },
+    {
+      "text": "और तू कौशल्या की सेवा करेगी।",
+      "en": "And you will serve Kausalya.",
+      "mood": "grave"
+    },
+    {
+      "text": "कैकेयी की मुस्कान मर गई।",
+      "en": "Kaikeyi's smile died.",
+      "mood": "grave"
+    },
+    {
+      "text": "खुशी पर अंधेरा छा गया।",
+      "en": "Joy turned to shadow.",
+      "mood": "grave"
+    },
+    {
+      "text": "उसने गहने उतार फेंके, और ज़मीन पर लेट गई।",
+      "en": "She tore off her jewels, and lay on the floor.",
+      "mood": "urgent"
+    },
+    {
+      "text": "रात को राजा को कीमत चुकानी थी। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "By night, the king would pay. Part fourteen.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 4,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "cinematic",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "एक फुसफुसाहट, राम के चौदह साल",
+  "en_id": "ep13-manthara",
+  "ambience": [
+    {
+      "file": "crickets_loop",
+      "from_line": 0,
+      "to_line": 10,
+      "db": -32
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 3,
+      "to_line": 4,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 11,
+      "to_line": 13,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "फुसफुसा",
+      "line": 0,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "दीया",
+      "line": 3,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -27
+    },
+    {
+      "word": "झंडा",
+      "line": 3,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "दौड़कर",
+      "line": 5,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 1.6
+    },
+    {
+      "word": "हार",
+      "line": 6,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -27
+    },
+    {
+      "word": "फेंक",
+      "line": 7,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -25
+    },
+    {
+      "word": "गहने",
+      "line": 12,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -26
+    },
+    {
+      "word": "उतार",
+      "line": 12,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "ज़मीन",
+      "line": 12,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    }
+  ]
+}

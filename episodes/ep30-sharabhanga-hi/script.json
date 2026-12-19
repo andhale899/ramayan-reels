@@ -1,0 +1,278 @@
+{
+  "title": "The Sage Who Waited for Ram",
+  "episode": 30,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 5 (Sharabhanga's hermitage; Indra's chariot; the sage waits only for Ram, enters the fire and rises to Brahma's world; the hermits ask Ram for protection)"
+  ],
+  "lines": [
+    {
+      "text": "देवताओं के राजा उनके द्वार आए, और वे किसी और की प्रतीक्षा में थे।",
+      "mood": "wonder",
+      "en": "The king of the gods came to his door, and he waited for someone else."
+    },
+    {
+      "text": "घने जंगल में शरभंग नाम के वृद्ध ऋषि रहते थे, बड़ी तपस्या वाले।",
+      "mood": "calm",
+      "en": "Deep in the forest lived Sharabhanga, an old sage of great prayer."
+    },
+    {
+      "text": "राजकुमार राम उनके आश्रम आए।",
+      "mood": "calm",
+      "en": "Ram, a prince, came to the hermitage."
+    },
+    {
+      "text": "उन्होंने आकाश में एक दमकता रथ खड़ा देखा।",
+      "mood": "wonder",
+      "en": "They saw a blazing chariot waiting in the sky."
+    },
+    {
+      "text": "उसमें देवराज इंद्र बैठे थे।",
+      "mood": "wonder",
+      "en": "In it sat Indra, king of the gods."
+    },
+    {
+      "text": "वे ऋषि को स्वर्ग ले जाने आए थे।",
+      "mood": "calm",
+      "en": "He came to take the sage to heaven."
+    },
+    {
+      "text": "पर राम को देखकर इंद्र रुक गए।",
+      "mood": "urgent",
+      "en": "But when Indra saw Ram, he stopped."
+    },
+    {
+      "text": "बोले: अभी नहीं राम, पहले जंगल का अपना काम पूरा करो।",
+      "mood": "grave",
+      "en": "He said: not yet, Ram. First finish your work in the forest."
+    },
+    {
+      "text": "रथ ओझल हो गया।",
+      "mood": "grave",
+      "en": "The chariot vanished."
+    },
+    {
+      "text": "मैंने स्वर्ग ठुकराया, पहले आपसे मिलने को।",
+      "mood": "grave",
+      "en": "I refused heaven to see you first."
+    },
+    {
+      "text": "फिर वृद्ध ऋषि ने पवित्र अग्नि जलाई।",
+      "mood": "calm",
+      "en": "Then the old sage lit a sacred fire."
+    },
+    {
+      "text": "शांत भाव से वे लपटों में उतर गए।",
+      "mood": "grave",
+      "en": "Calmly, he stepped into the flames."
+    },
+    {
+      "text": "आग ने उन्हें जलाया नहीं, उठा लिया।",
+      "mood": "wonder",
+      "en": "The fire did not burn him. It lifted him."
+    },
+    {
+      "text": "वे जवान और सोने जैसे चमकते उठे।",
+      "mood": "wonder",
+      "en": "He rose, young and shining like gold."
+    },
+    {
+      "text": "वे देवताओं से आगे ब्रह्मलोक उड़ गए।",
+      "mood": "wonder",
+      "en": "He flew past the gods to Brahma's world."
+    },
+    {
+      "text": "तब तपस्वियों ने राम से मदद माँगी।",
+      "mood": "urgent",
+      "en": "Then hermits begged Ram for help."
+    },
+    {
+      "text": "वे उन्हें एक पहाड़ तक ले गए, जो पत्थर का नहीं था।",
+      "mood": "grave",
+      "en": "They would lead him to a hill, and it was not made of stone."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "sitar",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -29
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 9,
+      "db": -32
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 10,
+      "to_line": 14,
+      "db": -28
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 17,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "द्वार",
+      "line": 0,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "जंगल",
+      "line": 1,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "आए",
+      "line": 2,
+      "dt": 0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0
+    },
+    {
+      "word": "दमकता",
+      "line": 3,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -26
+    },
+    {
+      "word": "रथ",
+      "line": 3,
+      "dt": 0,
+      "file": "jewel_clink",
+      "db": -31,
+      "pan": 0.3
+    },
+    {
+      "word": "रुक",
+      "line": 6,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "ओझल",
+      "line": 8,
+      "dt": 0.0,
+      "file": "fire_whoosh",
+      "db": -29
+    },
+    {
+      "word": "जलाई",
+      "line": 10,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25
+    },
+    {
+      "word": "उतर",
+      "line": 11,
+      "dt": 0,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.2
+    },
+    {
+      "word": "उठा",
+      "line": 12,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "सोने",
+      "line": 13,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -29
+    },
+    {
+      "word": "उड़",
+      "line": 14,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "पहाड़",
+      "line": 16,
+      "dt": 0,
+      "file": "climb_steps_gravel",
+      "db": -27,
+      "dur": 2.0
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "देवराज आए, ऋषि राम की राह देखते रहे",
+  "en_id": "ep30-sharabhanga"
+}

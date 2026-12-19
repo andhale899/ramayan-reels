@@ -1,0 +1,254 @@
+{
+  "title": "The Giant With No Head",
+  "episode": 50,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 69-70 (Kabandha: huge headless giant, eye in his chest, mouth in his belly, arms a yojana long; the brothers cut off his arms; he asks to be burned and promises to help; curse told in sarga 71)"
+  ],
+  "lines": [
+    {
+      "text": "इस दानव का सिर नहीं था, और मुँह उसके पेट में था।",
+      "mood": "wonder",
+      "en": "This monster had no head, and his mouth was in his stomach."
+    },
+    {
+      "text": "वनवासी राजकुमार राम चुराई गई पत्नी सीता को खोज रहे थे।",
+      "mood": "calm",
+      "en": "Ram, a prince in exile, was hunting for his stolen wife, Sita."
+    },
+    {
+      "text": "भाई लक्ष्मण के साथ वो घने, सुनसान जंगल में गए।",
+      "mood": "urgent",
+      "en": "With his brother Lakshman, he walked into a dark, silent forest."
+    },
+    {
+      "text": "अचानक पेड़ों के बीच से दो विशाल भुजाएँ झपटीं।",
+      "mood": "urgent",
+      "en": "Suddenly, two huge arms swung out of the trees."
+    },
+    {
+      "text": "हर भुजा मीलों तक फैल गई।",
+      "mood": "urgent",
+      "en": "Each arm stretched for miles."
+    },
+    {
+      "text": "वो कबंध था, बिना सिर का दानव।",
+      "mood": "urgent",
+      "en": "It was Kabandha, a giant with no head."
+    },
+    {
+      "text": "उसकी छाती में एक चमकती आँख थी।",
+      "mood": "grave",
+      "en": "One glowing eye shone in his chest."
+    },
+    {
+      "text": "उसके पेट में एक मुँह खुला था।",
+      "mood": "grave",
+      "en": "A mouth gaped in his belly."
+    },
+    {
+      "text": "उसने दोनों भाइयों को पकड़ा, और मुँह की ओर घसीटा।",
+      "mood": "urgent",
+      "en": "He seized both brothers, and dragged them toward his mouth."
+    },
+    {
+      "text": "लक्ष्मण चीख उठे, पर राम शांत रहे।",
+      "mood": "grave",
+      "en": "Lakshman cried out, but Ram stayed calm."
+    },
+    {
+      "text": "राम बोले, भैया, इसकी भुजाएँ काटनी होंगी।",
+      "mood": "grave",
+      "en": "Brother, he said, we must cut his arms."
+    },
+    {
+      "text": "अँधेरे में दो तलवारें चमकीं।",
+      "mood": "urgent",
+      "en": "Two swords flashed in the dark."
+    },
+    {
+      "text": "दानव की भुजाएँ परछाइयों की तरह गिर गईं।",
+      "mood": "wonder",
+      "en": "The giant's arms fell away like shadows."
+    },
+    {
+      "text": "“कौन हो तुम वीरो?” वो हाँफा।",
+      "mood": "grave",
+      "en": "Who are you, brave ones? he gasped."
+    },
+    {
+      "text": "राम ने अपना नाम और उद्देश्य बताया।",
+      "mood": "calm",
+      "en": "Ram told him his name, and his quest."
+    },
+    {
+      "text": "एक श्राप ने उसे ऐसा बना दिया था।",
+      "mood": "grave",
+      "en": "A curse had once made him this way."
+    },
+    {
+      "text": "वो फुसफुसाया, मेरा शरीर जला दो, मैं बताऊँगा सीता को कौन खोज सकता है।",
+      "mood": "grave",
+      "en": "Burn my body, he whispered, and I will tell you who can find Sita."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "epic"
+    },
+    {
+      "line": 9,
+      "mood": "tense"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "cinematic",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "crickets_loop",
+      "from_line": 0,
+      "to_line": 10,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 3,
+      "to_line": 17,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "खोज",
+      "line": 1,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": -0.3
+    },
+    {
+      "word": "गए",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": 0.3
+    },
+    {
+      "word": "झपटीं",
+      "line": 3,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.2
+    },
+    {
+      "word": "पेड़ों",
+      "line": 3,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.2
+    },
+    {
+      "word": "पकड़ा",
+      "line": 8,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": -0.3
+    },
+    {
+      "word": "घसीटा",
+      "line": 8,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0,
+      "pan": 0.3
+    },
+    {
+      "word": "चमकीं",
+      "line": 11,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": 0.2
+    },
+    {
+      "word": "गिर",
+      "line": 12,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.2
+    },
+    {
+      "word": "जला",
+      "line": 16,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": -0.3
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "बिना सिर वाला दानव",
+  "en_id": "ep50-kabandha"
+}

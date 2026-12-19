@@ -1,0 +1,254 @@
+{
+  "title": "Jatayu's Last Words",
+  "episode": 48,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 67-68 (Ram and Lakshman find the wounded Jatayu; Ram suspects him; Jatayu names Ravan and dies)"
+  ],
+  "lines": [
+    {
+      "text": "इस पक्षी ने बस एक नाम कहने तक साँसें थामे रखीं।",
+      "mood": "wonder",
+      "en": "This bird stayed alive just long enough to say one name."
+    },
+    {
+      "text": "राम और भाई लक्ष्मण सीता को खोज रहे थे।",
+      "mood": "calm",
+      "en": "Ram and his brother Lakshman were searching for Sita."
+    },
+    {
+      "text": "जंगल में लाल धरती पर एक विशाल आकृति दिखी।",
+      "mood": "grave",
+      "en": "In the forest, they saw a huge shape on the red earth."
+    },
+    {
+      "text": "राम ने सोचा, कोई भेष बदले दानव है।",
+      "mood": "urgent",
+      "en": "Ram thought it was a demon in disguise."
+    },
+    {
+      "text": "उन्होंने धनुष उठाया।",
+      "mood": "urgent",
+      "en": "He raised his bow."
+    },
+    {
+      "text": "“तुम कौन हो?” उन्होंने पूछा।",
+      "mood": "grave",
+      "en": "\"Who are you?\" he asked."
+    },
+    {
+      "text": "वो जटायु थे, बूढ़े गिद्धराज।",
+      "mood": "grave",
+      "en": "It was Jatayu, the old vulture king."
+    },
+    {
+      "text": "उनके पंख कटे हुए थे।",
+      "mood": "grave",
+      "en": "His wings were cut."
+    },
+    {
+      "text": "राम को डर लगा, इसने सीता को चोट पहुँचाई।",
+      "mood": "urgent",
+      "en": "Ram feared this bird had harmed Sita."
+    },
+    {
+      "text": "पर जटायु ने फुसफुसाया, रावण।",
+      "mood": "grave",
+      "en": "But Jatayu whispered one name: Ravan."
+    },
+    {
+      "text": "लंका का दानव राजा उन्हें दक्षिण ले गया था।",
+      "mood": "grave",
+      "en": "The demon king of Lanka had carried her south."
+    },
+    {
+      "text": "“मैंने युद्ध किया, पर उसने मेरे पंख काट दिए।”",
+      "mood": "grave",
+      "en": "\"I fought him, but he cut my wings.\""
+    },
+    {
+      "text": "राम ने धनुष गिरा दिया।",
+      "mood": "grave",
+      "en": "Ram dropped his bow."
+    },
+    {
+      "text": "वो झुके, और मरते पक्षी को थाम लिया।",
+      "mood": "grave",
+      "en": "He knelt, and held the dying bird."
+    },
+    {
+      "text": "पर उनकी साँस जा रही थी।",
+      "mood": "grave",
+      "en": "But his breath was leaving him."
+    },
+    {
+      "text": "वो बस वही नाम कहने को रुके थे।",
+      "mood": "grave",
+      "en": "He had waited only to say that name."
+    },
+    {
+      "text": "बूढ़े पक्षी ने राम की गोद में आँखें मूँद लीं।",
+      "mood": "grave",
+      "en": "The old bird closed his eyes, in Ram's arms."
+    },
+    {
+      "text": "राम ऐसे रोए, जैसे अपने पिता के लिए।",
+      "mood": "grave",
+      "en": "Ram wept as if for his own father."
+    },
+    {
+      "text": "फिर उन्होंने वो किया, जो राजकुमार पक्षी के लिए नहीं करते।",
+      "mood": "wonder",
+      "en": "Then he did something no prince ever did for a bird."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "epic"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    },
+    {
+      "line": 16,
+      "mood": "calm"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "sitar",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 12,
+      "db": -30
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 13,
+      "to_line": 19,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "खोज",
+      "line": 1,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": -0.3
+    },
+    {
+      "word": "जंगल",
+      "line": 2,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": 0.3
+    },
+    {
+      "word": "उठाया",
+      "line": 4,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -26,
+      "pan": 0.2
+    },
+    {
+      "word": "धनुष",
+      "line": 4,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -27,
+      "pan": -0.2
+    },
+    {
+      "word": "पंख",
+      "line": 7,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": -0.3
+    },
+    {
+      "word": "गिरा",
+      "line": 12,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -27,
+      "pan": 0.3
+    },
+    {
+      "word": "झुके",
+      "line": 13,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.2
+    },
+    {
+      "word": "मूँद",
+      "line": 16,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": -0.2
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "जटायु के आख़िरी शब्द",
+  "en_id": "ep48-jatayu-last-words"
+}

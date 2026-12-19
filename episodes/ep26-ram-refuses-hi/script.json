@@ -1,0 +1,248 @@
+{
+  "title": "Ram Refuses the Throne",
+  "episode": 26,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 105-111 (Bharat, the queens and Vashishtha plead; Bharat threatens to fast; Ram holds to his father's word). Bharat's request for the sandals is from sarga 112."
+  ],
+  "lines": [
+    {
+      "text": "चौदह साल का कष्ट, बस पिता का वचन निभाने के लिए।",
+      "mood": "wonder",
+      "en": "Fourteen years of hardship, just to keep a dead man's word."
+    },
+    {
+      "text": "भरत ने भाई राम से घर लौटने की विनती की।",
+      "mood": "calm",
+      "en": "Bharat, a prince, begged his brother Ram to come home."
+    },
+    {
+      "text": "राम जंगल की कुटिया में रहते थे।",
+      "mood": "calm",
+      "en": "Ram, sent away by his father, lived in a forest hut."
+    },
+    {
+      "text": "उनके पीछे रानियाँ और राजपुरोहित खड़े थे।",
+      "mood": "calm",
+      "en": "Behind him stood the queens and the royal priest."
+    },
+    {
+      "text": "ऋषि वशिष्ठ बोले, राज बड़े बेटे को ही करना चाहिए।",
+      "mood": "grave",
+      "en": "Sage Vashishtha said, The eldest son must rule."
+    },
+    {
+      "text": "माता कौशल्या रो पड़ीं, हमें छोड़कर मत जाओ।",
+      "mood": "grave",
+      "en": "Mother Kausalya cried, Do not leave us."
+    },
+    {
+      "text": "भरत ज़मीन पर गिर पड़े और गिड़गिड़ाए।",
+      "mood": "urgent",
+      "en": "Bharat fell to the ground and begged."
+    },
+    {
+      "text": "राम ने उन्हें प्यार से उठा लिया।",
+      "mood": "calm",
+      "en": "Ram gently lifted him up."
+    },
+    {
+      "text": "पिताजी ने वचन दिया था, वे बोले।",
+      "mood": "grave",
+      "en": "Our father gave his word, he said."
+    },
+    {
+      "text": "वचन मरने से खत्म नहीं होता।",
+      "mood": "grave",
+      "en": "A promise does not end when the man dies."
+    },
+    {
+      "text": "भरत हार मानने वाले नहीं थे।",
+      "mood": "urgent",
+      "en": "Bharat would not give up."
+    },
+    {
+      "text": "वे कुटिया के आगे चटाई पर लेट गए, अन्न छोड़ दिया।",
+      "mood": "grave",
+      "en": "He lay on a mat before Ram's hut and refused food."
+    },
+    {
+      "text": "सारी भीड़ चुप हो गई।",
+      "mood": "grave",
+      "en": "The whole crowd went silent."
+    },
+    {
+      "text": "राम कोमल भी रहे, और अटल भी।",
+      "mood": "calm",
+      "en": "Ram stayed gentle, and he stayed firm."
+    },
+    {
+      "text": "मैं पिताजी का वचन नहीं तोड़ूँगा।",
+      "mood": "grave",
+      "en": "I will not break our father's word."
+    },
+    {
+      "text": "भरत रोए, फिर शांत हो गए।",
+      "mood": "grave",
+      "en": "Bharat wept, then went still."
+    },
+    {
+      "text": "राम नहीं, तो राजा कौन?",
+      "mood": "grave",
+      "en": "If not Ram, then who would rule?"
+    },
+    {
+      "text": "फिर उन्होंने एक छोटी सी चीज़ माँगी।",
+      "mood": "calm",
+      "en": "Then he asked for something small."
+    },
+    {
+      "text": "भरत ने राम की खड़ाऊँ माँगी।",
+      "mood": "wonder",
+      "en": "Bharat asked for Ram's sandals."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "sitar",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 10,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 3,
+      "to_line": 12,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 11,
+      "to_line": 19,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "जंगल",
+      "line": 2,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29
+    },
+    {
+      "word": "ज़मीन",
+      "line": 6,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "उठा",
+      "line": 7,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "चटाई",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "कुटिया",
+      "line": 11,
+      "dt": 0.2,
+      "file": "footsteps_leaves",
+      "db": -29,
+      "dur": 1.2
+    },
+    {
+      "word": "भीड़",
+      "line": 12,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -31
+    },
+    {
+      "word": "रोए",
+      "line": 15,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "खड़ाऊँ",
+      "line": 18,
+      "dt": -0.3,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.6
+    },
+    {
+      "word": "खड़ाऊँ",
+      "line": 18,
+      "dt": 0.3,
+      "file": "hand_clasp",
+      "db": -28
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "राम ने राजगद्दी क्यों ठुकराई",
+  "en_id": "ep26-ram-refuses"
+}

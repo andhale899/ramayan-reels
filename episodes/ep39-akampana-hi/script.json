@@ -1,0 +1,248 @@
+{
+  "title": "The Spy's Dangerous Advice",
+  "episode": 39,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 31 (Akampana reports to Ravan and advises abducting Sita) and sargas 35-36 (Ravan visits Maricha, who warns him)"
+  ],
+  "lines": [
+    {
+      "text": "एक जासूस ने राक्षस राजा को बताया, राम को बिना लड़े कैसे हराएँ।",
+      "mood": "wonder",
+      "en": "One spy told the demon king how to beat Ram without a fight."
+    },
+    {
+      "text": "अकंपन नाम का राक्षस राम के बाणों से बच निकला था।",
+      "mood": "calm",
+      "en": "Akampana, a demon, had escaped Ram's arrows."
+    },
+    {
+      "text": "वह उड़कर राजा रावण की सोने की लंका गया।",
+      "mood": "wonder",
+      "en": "He flew to Lanka, the golden island of King Ravan."
+    },
+    {
+      "text": "राजा रावण के दस सिर थे।",
+      "mood": "grave",
+      "en": "Ravan, the king, had ten heads."
+    },
+    {
+      "text": "अकंपन काँपता उसके पैरों में गिरा।",
+      "mood": "urgent",
+      "en": "Akampana fell at his feet, shaking."
+    },
+    {
+      "text": "खर मारा गया, उसने कहा। चौदह हज़ार नहीं रहे।",
+      "mood": "grave",
+      "en": "Khara is dead, he said. Fourteen thousand are gone."
+    },
+    {
+      "text": "रावण के दसों चेहरे क्रोध से काले पड़ गए।",
+      "mood": "urgent",
+      "en": "Ravan's ten faces turned dark with rage."
+    },
+    {
+      "text": "वह तुरंत राम को कुचलना चाहता था।",
+      "mood": "urgent",
+      "en": "He wanted to march out and crush Ram at once."
+    },
+    {
+      "text": "पर अकंपन ने चेताया। राम युद्ध में अजेय हैं।",
+      "mood": "grave",
+      "en": "But Akampana warned him. Ram cannot be beaten in battle."
+    },
+    {
+      "text": "फिर, वह फुसफुसाया, एक और रास्ता है।",
+      "mood": "grave",
+      "en": "Then, he whispered, there is another way."
+    },
+    {
+      "text": "राम की पत्नी सीता सबसे सुंदर स्त्री हैं।",
+      "mood": "calm",
+      "en": "Ram's wife Sita is the most beautiful woman alive."
+    },
+    {
+      "text": "उन्हें चुरा लो, तो राम जीने की इच्छा खो देंगे।",
+      "mood": "grave",
+      "en": "Steal her, and Ram will lose his will to live."
+    },
+    {
+      "text": "रावण धीरे से मुस्कुराया।",
+      "mood": "calm",
+      "en": "Ravan smiled slowly."
+    },
+    {
+      "text": "वह उड़कर मारीच के पास गया, जो तपस्वी बन चुका था।",
+      "mood": "urgent",
+      "en": "He flew to Maricha, a demon turned hermit."
+    },
+    {
+      "text": "मारीच ने गिड़गिड़ाकर कहा, राम से दूर रहो।",
+      "mood": "urgent",
+      "en": "Maricha begged him to stay away from Ram."
+    },
+    {
+      "text": "रावण लौट गया, पर योजना कभी नहीं भूला।",
+      "mood": "calm",
+      "en": "Ravan went home, but he never forgot the plan."
+    },
+    {
+      "text": "फिर उसकी बहन दरबार पहुँची, और क्रोध में अकेली नहीं थी।",
+      "mood": "urgent",
+      "en": "Then his sister arrived at court, and she was not alone in her rage."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 2,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "epic"
+    },
+    {
+      "line": 8,
+      "mood": "tense"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    },
+    {
+      "line": 13,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "sitar",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 5,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 6,
+      "to_line": 15,
+      "db": -31
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 16,
+      "to_line": 17,
+      "db": -28,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "उड़कर",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -30
+    },
+    {
+      "word": "गिर",
+      "line": 4,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "पैरों",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -29
+    },
+    {
+      "word": "कुचलना",
+      "line": 7,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26
+    },
+    {
+      "word": "फुसफुसाया",
+      "line": 9,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "मुस्कुराया",
+      "line": 12,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "उड़कर",
+      "line": 13,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -28
+    },
+    {
+      "word": "लौट",
+      "line": 15,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -27
+    },
+    {
+      "word": "पहुँची",
+      "line": 16,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "जासूस की सलाह, जिसने रावण को डुबोया",
+  "en_id": "ep39-akampana"
+}

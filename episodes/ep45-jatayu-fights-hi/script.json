@@ -1,0 +1,267 @@
+{
+  "title": "The Old Bird Who Fought Ravan",
+  "episode": 45,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 49-51 (Sita's cries; Jatayu confronts Ravan, breaks his chariot and bow; Ravan cuts his wings)"
+  ],
+  "lines": [
+    {
+      "text": "एक बूढ़े पक्षी ने दस सिर वाले राजा से युद्ध किया।",
+      "mood": "wonder",
+      "en": "An old bird fought the ten-headed king, and almost won."
+    },
+    {
+      "text": "रावण सीता को उड़ते रथ पर ले गया।",
+      "mood": "urgent",
+      "en": "Ravan had dragged Sita onto his flying chariot."
+    },
+    {
+      "text": "उन्होंने पेड़ों, नदी, हर जीव को पुकारा।",
+      "mood": "urgent",
+      "en": "She cried out to the trees, the river, and every animal."
+    },
+    {
+      "text": "राम को बताना कि रावण मुझे ले गया!",
+      "mood": "urgent",
+      "en": "Tell Ram that Ravan has taken me!"
+    },
+    {
+      "text": "नीचे एक बूढ़ा गिद्ध जागा।",
+      "mood": "calm",
+      "en": "Far below, an old vulture woke."
+    },
+    {
+      "text": "राम के पिता के मित्र जटायु ने रथ देखा।",
+      "mood": "grave",
+      "en": "Jatayu, a friend of Ram's father, saw the chariot."
+    },
+    {
+      "text": "रुक जा रावण! वह गरजा।",
+      "mood": "urgent",
+      "en": "Stop, Ravan! he roared."
+    },
+    {
+      "text": "रावण बूढ़े पक्षी पर बस हँसा।",
+      "mood": "grave",
+      "en": "Ravan only laughed at the old bird."
+    },
+    {
+      "text": "जटायु बूढ़ा था, पर डरा नहीं।",
+      "mood": "grave",
+      "en": "Jatayu was weak with age, but he did not fear."
+    },
+    {
+      "text": "वह पंजे आगे किए रथ पर झपटा।",
+      "mood": "urgent",
+      "en": "He dived at the chariot, claws first."
+    },
+    {
+      "text": "पंख लकड़ी और सोने से टकराए।",
+      "mood": "urgent",
+      "en": "Wings crashed against wood and gold."
+    },
+    {
+      "text": "रथ चटका, और रावण का धनुष टूट गया।",
+      "mood": "urgent",
+      "en": "The chariot cracked, and Ravan's bow snapped."
+    },
+    {
+      "text": "एक पल को दस सिर वाला राजा लड़खड़ाया।",
+      "mood": "wonder",
+      "en": "For a moment, the ten-headed king stumbled."
+    },
+    {
+      "text": "रावण ने क्रोध में तलवार खींच ली।",
+      "mood": "urgent",
+      "en": "Ravan lost his temper, and drew his sword."
+    },
+    {
+      "text": "उसने जटायु के पंखों पर वार किया।",
+      "mood": "urgent",
+      "en": "He struck Jatayu's wings."
+    },
+    {
+      "text": "पंख गिरते पत्तों की तरह बिखर गए।",
+      "mood": "grave",
+      "en": "Feathers drifted down like falling leaves."
+    },
+    {
+      "text": "वीर बूढ़ा पक्षी धरती पर गिर पड़ा।",
+      "mood": "grave",
+      "en": "The brave old bird fell to the earth."
+    },
+    {
+      "text": "सीता ने निशान के लिए गहने गिराए।",
+      "mood": "grave",
+      "en": "Sita dropped her jewels, to leave a trail."
+    },
+    {
+      "text": "रथ उन्हें लेकर ऊपर उठ गया।",
+      "mood": "urgent",
+      "en": "The chariot rose, carrying her away."
+    },
+    {
+      "text": "और नीचे राम घर की ओर दौड़ रहे थे।",
+      "mood": "urgent",
+      "en": "And on the ground, Ram was running home."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 19,
+      "mood": "calm"
+    },
+    {
+      "line": 20,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "cinematic",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 20,
+      "db": -30
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 4,
+      "to_line": 9,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "पेड़ों",
+      "line": 2,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.3
+    },
+    {
+      "word": "झपटा",
+      "line": 9,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.3
+    },
+    {
+      "word": "पंख",
+      "line": 10,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.2
+    },
+    {
+      "word": "टूट",
+      "line": 11,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -27,
+      "pan": -0.2
+    },
+    {
+      "word": "तलवार",
+      "line": 13,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": -0.3
+    },
+    {
+      "word": "वार",
+      "line": 14,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": 0.3
+    },
+    {
+      "word": "पंख",
+      "line": 15,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": 0.2
+    },
+    {
+      "word": "गहने",
+      "line": 17,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -28,
+      "pan": -0.2
+    },
+    {
+      "word": "दौड़",
+      "line": 19,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": -0.3
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "रावण से लड़ने वाला बूढ़ा पक्षी",
+  "en_id": "ep45-jatayu-fights"
+}

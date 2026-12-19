@@ -1,0 +1,228 @@
+{
+  "title": "Kaikeyi Asks for Two Boons",
+  "episode": 14,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 10-12 (Dasharatha finds Kaikeyi, she makes him swear, recalls the war and the two boons, and names them)",
+    "Her driving his chariot in the war of the gods and demons is from the Ayodhya Kanda recollection (sarga 9-10); the exact scenes are shown in the popular-retelling style",
+    "Sarga 13 (dawn, Ram is summoned)"
+  ],
+  "lines": [
+    {
+      "text": "उसने कभी राजा की जान बचाई थी। आज रात उसने कीमत माँगी।",
+      "en": "She once saved the king's life. Tonight, she named her price.",
+      "mood": "grave"
+    },
+    {
+      "text": "दशरथ ने उसे ज़मीन पर पड़ा पाया।",
+      "en": "Dasharatha found her on the floor.",
+      "mood": "grave"
+    },
+    {
+      "text": "माँगो, और वो पूरा होगा।",
+      "en": "Ask, and it is done.",
+      "mood": "calm"
+    },
+    {
+      "text": "कसम खाइए, उसने कहा। राम की कसम।",
+      "en": "Swear it, she said. Swear by Ram.",
+      "mood": "urgent"
+    },
+    {
+      "text": "उन्होंने कसम खा ली।",
+      "en": "He swore.",
+      "mood": "grave"
+    },
+    {
+      "text": "देव-असुर युद्ध याद है?",
+      "en": "Remember the demon war?",
+      "mood": "wonder"
+    },
+    {
+      "text": "मैंने आपका रथ चलाया था। आपकी जान बचाई थी।",
+      "en": "I drove your chariot. I saved your life.",
+      "mood": "urgent"
+    },
+    {
+      "text": "दो वरदान। मुझे अभी चाहिए।",
+      "en": "Two boons. I want them now.",
+      "mood": "urgent"
+    },
+    {
+      "text": "पहला, भरत को राजा बनाइए।",
+      "en": "First, crown Bharat.",
+      "mood": "urgent"
+    },
+    {
+      "text": "दूसरा, राम को चौदह साल के लिए वन भेजिए।",
+      "en": "Second, send Ram to the forest for fourteen years.",
+      "mood": "grave"
+    },
+    {
+      "text": "राजा बेहोश होकर गिर पड़े।",
+      "en": "The king fell senseless.",
+      "mood": "grave"
+    },
+    {
+      "text": "वो रात भर चुप पड़े रहे।",
+      "en": "He lay silent all night.",
+      "mood": "grave"
+    },
+    {
+      "text": "भोर में राम को बुलाया गया,",
+      "en": "At dawn, Ram was summoned,",
+      "mood": "calm"
+    },
+    {
+      "text": "और उन्हें कुछ पता नहीं था। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "and he had no idea why. Part fifteen.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 5,
+      "mood": "epic"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "tense"
+    },
+    {
+      "line": 12,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "sitar",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "राजा की कसम, दो वरदान",
+  "en_id": "ep14-two-boons",
+  "ambience": [
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 1,
+      "to_line": 4,
+      "db": -33
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 5,
+      "to_line": 9,
+      "db": -32
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 0,
+      "to_line": 13,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "कीमत",
+      "line": 0,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "दशरथ",
+      "line": 1,
+      "dt": 0.0,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.5
+    },
+    {
+      "word": "कसम",
+      "line": 3,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -26
+    },
+    {
+      "word": "कसम",
+      "line": 4,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "युद्ध",
+      "line": 5,
+      "dt": 0.0,
+      "file": "bow_twang",
+      "db": -27
+    },
+    {
+      "word": "रथ",
+      "line": 6,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 2.0
+    },
+    {
+      "word": "वरदान",
+      "line": 7,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -27
+    },
+    {
+      "word": "भरत",
+      "line": 8,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "वन",
+      "line": 9,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 2.0
+    },
+    {
+      "word": "गिर",
+      "line": 10,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -24
+    },
+    {
+      "word": "बुलाया",
+      "line": 12,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28,
+      "dur": 1.5
+    }
+  ]
+}
