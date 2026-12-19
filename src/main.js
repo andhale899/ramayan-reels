@@ -159,7 +159,7 @@ function draw(tf) {
 
 (async () => {
   try {
-    await document.fonts.load('900 100px Inter');
+    await document.fonts.load('900 100px Inter'); await document.fonts.load('900 100px Inter', 'अ');   // Devanagari face (Hindi)
     const EP = 'episodes/' + (new URLSearchParams(location.search).get('ep') || 'ep00-test') + '/';
     const script = await (await fetch(EP + 'script.json', { cache: 'no-store' })).json();
     await loadTiming(EP);

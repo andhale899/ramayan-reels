@@ -14,7 +14,7 @@ import argparse, json, re, subprocess
 from difflib import SequenceMatcher
 from pathlib import Path
 
-norm = lambda w: re.sub(r'[^a-z0-9]+', '', w.lower())
+norm = lambda w: re.sub(r'[^\w\u0900-\u097F]+|_', '', w.lower())   # Unicode: Hindi words keep their vowel signs
 
 
 def align(script_words, heard, t0, t1):
@@ -41,7 +41,7 @@ def inline_fallback(P, S):
     L = json.loads((P / 'data/lines.json').read_text())['lines']; words = []
     for i, ln in enumerate(S['lines']):
         toks = [w for w in ln['text'].split() if norm(w)]
-        wts = [len(norm(w)) + 2.5 + (2.5 if w.endswith(',') else 4.5 if re.search(r'[.?!]$', w) and k < len(toks) - 1 else 0) for k, w in enumerate(toks)]
+        wts = [len(norm(w)) + 2.5 + (2.5 if w.endswith(',') else 4.5 if re.search(r'[.?!\u0964]$', w) and k < len(toks) - 1 else 0) for k, w in enumerate(toks)]
         lo, hi = L[i]['start'], L[i]['end']; c = lo; tot = sum(wts)
         for w, wt in zip(toks, wts):
             d = (hi - lo) * wt / tot; speak = d - (hi - lo) * (wt - len(norm(w)) - 2.5) / tot
@@ -54,6 +54,8 @@ def inline_fallback(P, S):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('project'); ap.add_argument('--audio'); a = ap.parse_args()
     P = Path(a.project); S = json.loads((P / 'script.json').read_text())
+    if S.get('lang', 'en') != 'en' and not a.audio and (P / 'data/lines.json').exists():   # small.en can't read Hindi: lines are exact, spread words
+        return inline_fallback(P, S)
     try:
         from faster_whisper import WhisperModel
         model = WhisperModel('small.en', device='cpu', compute_type='int8')
