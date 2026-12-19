@@ -123,6 +123,11 @@ def from_lines(P, S):
         w, sr = sf.read(vd / f'{i:02d}.wav', dtype='float64')
         if w.ndim > 1: w = w.mean(axis=1)
         if sr != SR: w = resample_poly(w, SR, sr)
+        if float(S.get('tempo', 1.0)) != 1.0:   # "tempo": 1.15 = 15% faster, same pitch (ffmpeg atempo)
+            import subprocess
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f"atempo={S['tempo']}", '-f', 'f32le', '-'],
+                                 input=w.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+            w = np.frombuffer(raw, np.float32).astype(np.float64)
         w = trim(w); rms = np.sqrt(np.mean(w ** 2) + 1e-12); target = target or rms; w = w * min(2.0, target / rms)
         g = float(ln.get('gap', gap)) if i < len(S['lines']) - 1 else 0.0
         lines.append({'i': i, 'text': ln['text'], 'start': round(t, 3), 'end': round(t + len(w) / SR, 3)})

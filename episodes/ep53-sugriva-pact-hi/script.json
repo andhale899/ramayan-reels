@@ -3,7 +3,7 @@
   "episode": 53,
   "lead": 0.3,
   "outro": 2.8,
-  "gap": 0.6,
+  "gap": 0.45,
   "music": "kaggle",
   "brand": {
     "name": "RAMAYAN RETOLD",
@@ -20,32 +20,32 @@
       "en": "A monkey carried two armed princes up a mountain, one on each shoulder."
     },
     {
-      "text": "उनका नाम था हनुमान, और वे एक निर्वासित वानर राजा की सेवा करते थे।",
+      "text": "ये थे हनुमान, एक निर्वासित वानर राजा के सेवक।",
       "mood": "calm",
       "en": "His name was Hanuman, and he served an exiled monkey king."
     },
     {
-      "text": "वे राजा, सुग्रीव, अपने ही भाई बाली से छिपकर एक पहाड़ी पर रहते थे।",
+      "text": "वो राजा, सुग्रीव, अपने भाई बाली से छिपकर पहाड़ी पर रहते थे।",
       "mood": "urgent",
       "en": "That king, Sugriva, was hiding on a hill from his own brother, Vali."
     },
     {
-      "text": "राम, एक राजकुमार जिन्होंने अपनी पत्नी को खो दिया था, उन्हें खोज रहे थे।",
+      "text": "राम अपनी खोई हुई पत्नी को खोज रहे थे।",
       "mood": "grave",
       "en": "Ram, a prince who had lost his wife, was searching for her."
     },
     {
-      "text": "हनुमान ने भिक्षु का वेश धरा, राम की शांत वाणी सुनी, और समझ गए कि ये गुप्तचर नहीं हैं।",
+      "text": "हनुमान भिक्षु बनकर आए, राम की शांत वाणी सुनी, और समझ गए, ये गुप्तचर नहीं हैं।",
       "mood": "calm",
       "en": "Hanuman, disguised as a beggar, heard Ram's calm voice, and knew these were no spies."
     },
     {
-      "text": "तब उन्होंने दोनों भाइयों को कंधों पर बिठाया, और चढ़ने लगे।",
+      "text": "उन्होंने दोनों भाइयों को कंधों पर बिठाया, और चढ़ने लगे।",
       "mood": "wonder",
       "en": "So he lifted both brothers onto his shoulders, and climbed."
     },
     {
-      "text": "चोटी पर सुग्रीव प्रतीक्षा कर रहे थे, डरे हुए, पर आशा से भरे।",
+      "text": "चोटी पर सुग्रीव प्रतीक्षा में थे, डरे हुए, पर आशा से भरे।",
       "mood": "urgent",
       "en": "At the top, Sugriva stood waiting, afraid and hopeful."
     },
@@ -55,7 +55,7 @@
       "en": "Hanuman lit a fire between them."
     },
     {
-      "text": "राम और सुग्रीव ने अग्नि के सामने एक-दूसरे का हाथ थामा।",
+      "text": "राम और सुग्रीव ने अग्नि के सामने हाथ थामा।",
       "mood": "calm",
       "en": "Ram and Sugriva clasped hands before the flames."
     },
@@ -65,17 +65,17 @@
       "en": "Your friend is my friend. Your enemy is my enemy."
     },
     {
-      "text": "फिर सुग्रीव कपड़े में बँधी एक पोटली लेकर आए।",
+      "text": "फिर सुग्रीव एक पोटली लाए।",
       "mood": "calm",
       "en": "Then Sugriva brought out a bundle wrapped in cloth."
     },
     {
-      "text": "उसमें वे गहने थे, जो एक स्त्री ने आकाश से गिराए थे।",
+      "text": "उसमें गहने थे, जो एक स्त्री ने आकाश से गिराए थे।",
       "mood": "wonder",
       "en": "Inside were jewels that a woman had dropped from the sky."
     },
     {
-      "text": "राम ने उन्हें देखा, और कुछ बोल न सके।",
+      "text": "राम उन्हें देखकर कुछ बोल न सके।",
       "mood": "grave",
       "en": "Ram looked at them, and could not speak."
     },
@@ -222,6 +222,7 @@
   "music_db": -14,
   "lang": "hi",
   "title_hi": "वो वानर जिसने दो राजकुमारों को उठाया",
-  "voice_dir": "data/voices/cbmulti_qwenref",
-  "note": "Hindi SAMPLE of EP53 (test only, not scheduled). Voices: tools/hindi/voices.py; \"engine\": \"lines\" assembles data/voices/<key>/NN.wav."
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "note": "Hindi SAMPLE of EP53 (test only, not scheduled). Voices: tools/hindi/voices.py; \"engine\": \"lines\" assembles data/voices/<key>/NN.wav.",
+  "tempo": 1.15
 }
