@@ -2,13 +2,13 @@
 // Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN_EN (English channel). Quota: ~1600 units per upload (10,000/day).
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import { env, j } from './lib.mjs';
+import { env, j, HI } from './lib.mjs';
 // The ONLY channel we post to: English "Ramayan Retold" (@ramayan.retold). The same Google account also owns the
 // Hindi channel (UChUBWQw9a-ZUILid1BQTYmg, reserved for month 2); a token picked for it uploads there. See docs/AUTOPOST.md.
-export const YT_CHANNEL = 'UCX6-yo5ABbBrcWcnQAiCSTA';
+export const YT_CHANNEL = HI ? 'UChUBWQw9a-ZUILid1BQTYmg' : 'UCX6-yo5ABbBrcWcnQAiCSTA';   // AP_LANG=hi: Hindi channel queue only
 // Keys (GitHub secrets): YT_REFRESH_TOKEN_EN = English channel (used here). YT_REFRESH_TOKEN = Hindi channel
 // UChUBWQw9a-ZUILid1BQTYmg, kept for month 2 (do NOT use it for English posts).
-export const YT_TOKEN_SECRET = 'YT_REFRESH_TOKEN_EN';
+export const YT_TOKEN_SECRET = HI ? 'YT_REFRESH_TOKEN' : 'YT_REFRESH_TOKEN_EN';
 // Short fingerprint of the refresh token, so a token known to be for the wrong channel can be held back.
 export const ytTokenTag = () => crypto.createHash('sha256').update(env(YT_TOKEN_SECRET)).digest('hex').slice(0, 12);
 async function accessToken() {
@@ -18,7 +18,7 @@ async function accessToken() {
 // privacy: 'private' + publishAtISO for scheduled; 'unlisted' / 'private' without publishAt for tests.
 export async function ytUpload({ file, title, description, publishAt, privacy = 'private' }) {
   const tok = await accessToken();
-  const meta = { snippet: { title, description, categoryId: '24', defaultLanguage: 'en' },
+  const meta = { snippet: { title, description, categoryId: '24', defaultLanguage: HI ? 'hi' : 'en' },
     status: { privacyStatus: privacy, selfDeclaredMadeForKids: false, ...(publishAt ? { publishAt } : {}) } };
   const size = fs.statSync(file).size;
   const r = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {

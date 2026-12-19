@@ -1,0 +1,274 @@
+{
+  "title": "Anasuya's Gift to Sita",
+  "episode": 28,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 117-119 (the hermitage of Atri; Anasuya gives Sita the divine garland, cloth, ornaments and cream; Sita tells of her birth from the furrow)"
+  ],
+  "lines": [
+    {
+      "text": "एक उपहार कभी फीका नहीं पड़ता। एक पवित्र स्त्री ने उसे रानी को दिया।",
+      "mood": "wonder",
+      "en": "One gift never fades. A holy woman gave it to a queen in exile."
+    },
+    {
+      "text": "सीता और राम वनवास में जंगल पहुँचे।",
+      "mood": "calm",
+      "en": "Sita and her husband Ram, a prince, were sent into the forest."
+    },
+    {
+      "text": "वे ऋषि अत्रि के आश्रम पहुँचे।",
+      "mood": "calm",
+      "en": "They reached the hermitage of the sage Atri."
+    },
+    {
+      "text": "उनकी पत्नी अनसूया अपनी तपस्या से प्रसिद्ध थीं।",
+      "mood": "calm",
+      "en": "His wife, Anasuya, was famous for her prayer."
+    },
+    {
+      "text": "सूखे में उनकी तपस्या से नदी बही, फल लगे।",
+      "mood": "wonder",
+      "en": "In a drought, her prayer brought a river and fruit."
+    },
+    {
+      "text": "सीता ने प्रणाम किया। अनसूया की आँखें भर आईं।",
+      "mood": "calm",
+      "en": "Sita bowed. Anasuya's eyes filled with love."
+    },
+    {
+      "text": "तुमने महल छोड़कर कठिनाई चुनी।",
+      "mood": "calm",
+      "en": "You chose hardship over a palace."
+    },
+    {
+      "text": "फिर उन्होंने सीता को उपहार दिया।",
+      "mood": "wonder",
+      "en": "Then she gave Sita a gift."
+    },
+    {
+      "text": "दिव्य माला, गहने और एक लेप।",
+      "mood": "wonder",
+      "en": "A divine garland, jewels, and a cream."
+    },
+    {
+      "text": "इनमें से कुछ भी कभी फीका नहीं पड़ेगा।",
+      "mood": "wonder",
+      "en": "None of it would ever fade."
+    },
+    {
+      "text": "इन्हें पहनो, और राम के पास चमको।",
+      "mood": "calm",
+      "en": "Wear them, and shine beside Ram."
+    },
+    {
+      "text": "उन्होंने सीता की कहानी पूछी।",
+      "mood": "calm",
+      "en": "She asked for Sita's story."
+    },
+    {
+      "text": "सीता बोलीं, राजा को मैं हल की लकीर में मिली थी।",
+      "mood": "calm",
+      "en": "Sita said a king found her in a furrow."
+    },
+    {
+      "text": "एक नन्ही बच्ची, जिसे धरती से उठाया गया।",
+      "mood": "wonder",
+      "en": "A baby, lifted from the earth."
+    },
+    {
+      "text": "वे एक राजा की बेटी बनकर पलीं।",
+      "mood": "calm",
+      "en": "She was raised as a king's daughter."
+    },
+    {
+      "text": "अनसूया ने सुना, और मुस्कुराईं।",
+      "mood": "calm",
+      "en": "Anasuya listened, and smiled."
+    },
+    {
+      "text": "भोर में ऋषियों ने आशीष दिया, जानवरों से सावधान किया।",
+      "mood": "urgent",
+      "en": "At dawn the sages blessed them, and warned of beasts."
+    },
+    {
+      "text": "वे दंडकवन पहुँचे, पेड़ों में कुछ इंतज़ार कर रहा था।",
+      "mood": "urgent",
+      "en": "They entered the Dandaka forest, where something waited in the trees."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 4,
+      "mood": "epic"
+    },
+    {
+      "line": 7,
+      "mood": "epic"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "bansuri",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -31
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 3,
+      "to_line": 5,
+      "db": -33
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 6,
+      "to_line": 15,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 16,
+      "to_line": 17,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 16,
+      "to_line": 18,
+      "db": -32,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "जंगल",
+      "line": 1,
+      "dt": -0.2,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 2.2
+    },
+    {
+      "word": "नदी",
+      "line": 4,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "dur": 2.0
+    },
+    {
+      "word": "प्रणाम",
+      "line": 5,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "दिया",
+      "line": 7,
+      "dt": 0.1,
+      "file": "hand_clasp",
+      "db": -26
+    },
+    {
+      "word": "माला",
+      "line": 8,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "गहने",
+      "line": 8,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -27
+    },
+    {
+      "word": "लकीर",
+      "line": 12,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "उठाया",
+      "line": 13,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -28
+    },
+    {
+      "word": "भोर",
+      "line": 16,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30,
+      "dur": 2.0
+    },
+    {
+      "word": "जानवरों",
+      "line": 16,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "पेड़ों",
+      "line": 17,
+      "dt": -0.2,
+      "file": "leaves_rustle",
+      "db": -28
+    },
+    {
+      "word": "पहुँचे",
+      "line": 17,
+      "dt": 0.0,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.4
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "वो उपहार जिससे सीता चौदह साल चमकीं",
+  "en_id": "ep28-anasuya-gift"
+}

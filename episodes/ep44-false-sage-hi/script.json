@@ -1,0 +1,241 @@
+{
+  "title": "The False Sage",
+  "episode": 44,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sargas 46-48 (Ravan as a mendicant; Sita's hospitality; the ten-headed reveal; Sita's refusal)"
+  ],
+  "lines": [
+    {
+      "text": "सबसे खतरनाक मेहमान साधु के वेश में आया।",
+      "mood": "wonder",
+      "en": "The most dangerous guest in history came dressed as a holy man."
+    },
+    {
+      "text": "राम की पत्नी सीता वन की कुटिया में अकेली थीं।",
+      "mood": "calm",
+      "en": "Sita, wife of Ram, was alone in the forest hut."
+    },
+    {
+      "text": "एक घूमता संन्यासी उनके द्वार पर रुका।",
+      "mood": "calm",
+      "en": "A wandering monk stopped at her door."
+    },
+    {
+      "text": "सीता ने अतिथि का स्वागत किया।",
+      "mood": "calm",
+      "en": "She welcomed him, as guests are honored."
+    },
+    {
+      "text": "उन्होंने उसे जल, आसन और फल दिए।",
+      "mood": "calm",
+      "en": "She gave him water, a seat, and fruit."
+    },
+    {
+      "text": "फिर उसने पूछा, रानी वन में क्यों रहती हैं?",
+      "mood": "grave",
+      "en": "Then he asked, why does a queen live in a forest?"
+    },
+    {
+      "text": "सीता ने राम के वनवास और वचन की बात बताई।",
+      "mood": "grave",
+      "en": "She told him of Ram's exile, and his promise."
+    },
+    {
+      "text": "संन्यासी ने उनकी सुंदरता की कुछ ज़्यादा ही प्रशंसा की।",
+      "mood": "grave",
+      "en": "The monk praised her beauty, a little too much."
+    },
+    {
+      "text": "सीता को सिहरन हुई।",
+      "mood": "grave",
+      "en": "Sita felt a chill."
+    },
+    {
+      "text": "फिर वह हँसा, और भगवा वस्त्र काँपने लगे।",
+      "mood": "urgent",
+      "en": "Then he laughed, and the saffron robes began to shake."
+    },
+    {
+      "text": "उसके पीछे मुकुट पहने दस सिर उठे, घूरते हुए।",
+      "mood": "urgent",
+      "en": "Ten heads rose behind him, crowned and glaring."
+    },
+    {
+      "text": "मैं लंका का राजा रावण हूँ, उसने कहा।",
+      "mood": "urgent",
+      "en": "I am Ravan, king of Lanka, he said."
+    },
+    {
+      "text": "मेरी रानी बनो, और सोने की नगरी पर राज करो।",
+      "mood": "grave",
+      "en": "Be my queen, and rule the golden city."
+    },
+    {
+      "text": "सीता काँपीं, पर झुकीं नहीं।",
+      "mood": "grave",
+      "en": "Sita trembled, but she did not bow."
+    },
+    {
+      "text": "राम सिंह हैं, उन्होंने कहा। तुम गीदड़ हो।",
+      "mood": "grave",
+      "en": "Ram is a lion, she said. You are a jackal."
+    },
+    {
+      "text": "रावण का चेहरा क्रोध से काला पड़ गया।",
+      "mood": "urgent",
+      "en": "Ravan's face turned dark with rage."
+    },
+    {
+      "text": "उसने उन्हें पकड़ लिया, और धरती हिल उठी।",
+      "mood": "urgent",
+      "en": "He seized her, and the ground shook."
+    },
+    {
+      "text": "उसका उड़ता रथ पेड़ों के ऊपर उठा।",
+      "mood": "wonder",
+      "en": "His flying chariot rose from the trees."
+    },
+    {
+      "text": "रामायण के अगले रहस्य के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "tense"
+    },
+    {
+      "line": 10,
+      "mood": "epic"
+    },
+    {
+      "line": 13,
+      "mood": "tense"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    },
+    {
+      "line": 17,
+      "mood": "tense"
+    },
+    {
+      "line": 18,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "sitar",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 8,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 9,
+      "to_line": 18,
+      "db": -29,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "वन",
+      "line": 1,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.3
+    },
+    {
+      "word": "घूमता",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0,
+      "pan": 0.3
+    },
+    {
+      "word": "स्वागत",
+      "line": 3,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.2
+    },
+    {
+      "word": "वस्त्र",
+      "line": 9,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": -0.2
+    },
+    {
+      "word": "मुकुट",
+      "line": 10,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -28,
+      "pan": -0.3
+    },
+    {
+      "word": "सोने",
+      "line": 12,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -28,
+      "pan": 0.3
+    },
+    {
+      "word": "पकड़",
+      "line": 16,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.2
+    },
+    {
+      "word": "पेड़ों",
+      "line": 17,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.2
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "ढोंगी साधु",
+  "en_id": "ep44-false-sage"
+}

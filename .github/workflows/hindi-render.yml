@@ -1,0 +1,64 @@
+name: hindi-render
+# Hindi episodes (docs/HINDI.md): Chatterbox Multilingual Hindi voice on a GitHub CPU runner -> exact line timing ->
+# SFX/ambience/scene music mix -> 1080x1920 render -> videos/hi/HI-EPNN-<slug>.mp4 committed to main.
+# One job per episode, up to 20 in parallel. Free on this public repo. Re-running an episode replaces its video.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: 'Hindi episode ids (ep01-first-poem-hi,...), comma-separated, or "all"', required: true }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { list: "${{ steps.p.outputs.list }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: episodes }
+      - id: p
+        run: |
+          echo "list=$(python3 -c '
+          import sys, json, pathlib
+          a = sys.argv[1].strip()
+          ids = sorted(p.name for p in pathlib.Path("episodes").glob("ep*-hi")) if a == "all" else [e.strip() for e in a.split(",") if e.strip()]
+          print(json.dumps(ids))' '${{ inputs.episode }}')" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { episode: "${{ fromJSON(needs.plan.outputs.list) }}" } }
+    env: { E: "${{ matrix.episode }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install
+        run: |
+          sudo apt-get update -qq > /dev/null && sudo apt-get install -y -qq ffmpeg > /dev/null || { sleep 30; sudo apt-get update -qq > /dev/null; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          uv venv -q -p 3.11 /tmp/v
+          uv pip install -q --python /tmp/v/bin/python numpy setuptools "torch==2.6.0" "torchaudio==2.6.0" --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
+          uv pip install -q --python /tmp/v/bin/python --no-build-isolation chatterbox-tts soundfile scipy librosa "torch==2.6.0" "torchaudio==2.6.0" --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
+      - name: Hindi voice (Chatterbox Multilingual, CPU)
+        run: CB_KEYS=cbmulti_omegaref /tmp/v/bin/python tools/hindi/voices.py cbmulti episodes/$E 2>&1 | grep -v Sampling
+      - name: Timing, mix, render
+        run: |
+          D=episodes/$E/data; cp -n episodes/ep02-ravan-boon/data/music_*.mp3 $D/
+          /tmp/v/bin/python tools/voice.py episodes/$E | tail -1
+          /tmp/v/bin/python tools/words.py episodes/$E | tail -1
+          export CHROME=$(which google-chrome || which chromium)
+          node tools/capture.mjs check | tail -1
+          node tools/capture.mjs cues | tail -1
+          /tmp/v/bin/python tools/mix.py episodes/$E | tail -2
+          mkdir -p episodes/$E/renders videos/hi
+          node tools/capture.mjs video episodes/$E/renders/$E.mp4 2>&1 | tail -c 300
+          n=HI-$(echo $E | sed -E 's/^ep([0-9]+)-(.*)-hi$/EP\1-\2/')
+          ffmpeg -loglevel error -y -i episodes/$E/renders/$E.mp4 -c:v libx264 -crf 23 -preset medium -c:a aac -b:a 160k -movflags +faststart videos/hi/$n.mp4
+          echo "$E -> videos/hi/$n.mp4 $(ffprobe -v error -show_entries format=duration -of csv=p=0 videos/hi/$n.mp4) s"
+        env: { EP: "${{ matrix.episode }}" }
+      - name: Commit
+        run: |
+          git config user.name "hindi-render bot"; git config user.email "actions@users.noreply.github.com"
+          D=episodes/$E/data
+          git add videos/hi/ $D/lines.json $D/words.json $D/cues.json
+          git commit -qm "Hindi render: $E"
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((RANDOM % 30 + 5)); done

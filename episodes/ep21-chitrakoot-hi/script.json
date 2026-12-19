@@ -1,0 +1,216 @@
+{
+  "title": "Crossing the Yamuna on a Raft",
+  "episode": 21,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 54-56 (Bharadvaja's ashram at Prayaga, the confluence; the raft over the Yamuna and Sita's prayer; arrival at Chitrakoot, the leaf hut)",
+    "Dasharatha's confession to Kausalya: Ayodhya Kanda, sargas 63-64 (set up for next episode)"
+  ],
+  "lines": [
+    {
+      "text": "उन्होंने खुद बनाए बेड़े पर नदी पार की।",
+      "en": "They crossed a river on a raft they built themselves.",
+      "mood": "wonder"
+    },
+    {
+      "text": "दो नदियों के संगम पर ऋषि भरद्वाज ने आशीर्वाद दिया।",
+      "en": "At two rivers, sage Bharadvaja blessed them.",
+      "mood": "calm"
+    },
+    {
+      "text": "उन्होंने कहा, शांत चित्रकूट जाओ।",
+      "en": "Go to peaceful Chitrakoot, he said.",
+      "mood": "calm"
+    },
+    {
+      "text": "यमुना चौड़ी थी। कोई नाव नहीं।",
+      "en": "The Yamuna was wide. No boat.",
+      "mood": "grave"
+    },
+    {
+      "text": "लक्ष्मण ने बाँस काटे। राम ने लट्ठे बाँधे।",
+      "en": "Lakshman cut bamboo. Ram tied the logs.",
+      "mood": "urgent"
+    },
+    {
+      "text": "सीता ने प्रार्थना की, हमें सुरक्षित पार लगाना।",
+      "en": "Sita prayed: bring us safely across.",
+      "mood": "calm"
+    },
+    {
+      "text": "धारा बहुत तेज़ खींच रही थी।",
+      "en": "The current pulled hard.",
+      "mood": "urgent"
+    },
+    {
+      "text": "दूसरा किनारा पास आने लगा।",
+      "en": "The far bank came near.",
+      "mood": "wonder"
+    },
+    {
+      "text": "चित्रकूट में मोर नाच रहे थे।",
+      "en": "At Chitrakoot, peacocks danced.",
+      "mood": "wonder"
+    },
+    {
+      "text": "लक्ष्मण ने पत्तों की कुटिया बनाई।",
+      "en": "Lakshman built a hut of leaves.",
+      "mood": "calm"
+    },
+    {
+      "text": "आखिर कुछ पल की शांति।",
+      "en": "For once, peace.",
+      "mood": "calm"
+    },
+    {
+      "text": "पर अयोध्या में राजा को नींद नहीं आ रही थी।",
+      "en": "But in Ayodhya, the king could not sleep.",
+      "mood": "grave"
+    },
+    {
+      "text": "उन्होंने कौशल्या को पास बुलाया, एक पाप कबूल करने। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "He called Kausalya close, to confess a sin. Part twenty-two.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "santoor",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "बेड़े पर यमुना पार",
+  "en_id": "ep21-chitrakoot",
+  "ambience": [
+    {
+      "file": "stream_water_loop",
+      "from_line": 0,
+      "to_line": 7,
+      "db": -31
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 2,
+      "db": -32
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 8,
+      "to_line": 10,
+      "db": -29
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 11,
+      "to_line": 12,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "आशीर्वाद",
+      "line": 1,
+      "dt": -0.1,
+      "file": "hand_clasp",
+      "db": -26
+    },
+    {
+      "word": "जाओ",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -28,
+      "dur": 1.5
+    },
+    {
+      "word": "बाँस",
+      "line": 4,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -27
+    },
+    {
+      "word": "बाँधे",
+      "line": 4,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "प्रार्थना",
+      "line": 5,
+      "dt": -0.1,
+      "file": "hand_clasp",
+      "db": -28
+    },
+    {
+      "word": "किनारा",
+      "line": 7,
+      "dt": -0.1,
+      "file": "climb_steps_gravel",
+      "db": -27,
+      "dur": 1.5
+    },
+    {
+      "word": "नाच",
+      "line": 8,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "पत्तों",
+      "line": 9,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -26,
+      "dur": 1.5
+    },
+    {
+      "word": "बनाई",
+      "line": 9,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -29
+    },
+    {
+      "word": "नींद",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -31
+    }
+  ]
+}

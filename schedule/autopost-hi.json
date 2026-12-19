@@ -1,0 +1,265 @@
+{
+  "_doc": "Hindi channel queue (docs/HINDI.md), read by the autopost-hi Action (AP_LANG=hi): YouTube @ramayanretoldhindi UChUBWQw9a-ZUILid1BQTYmg with secret YT_REFRESH_TOKEN, uploads private + publishAt = slot, max ~6 a day (API quota shared with the English channel); a slot missed for quota goes public as soon as it uploads, in order. slot = UTC. video = file in videos/ (rendered by the hindi-render Action). ig = Instagram @ramayan.retold.hindi status, scheduled in the browser (tools/ig-web), not by this Action. Catch-up plan (Pankaj 2026-12-19, ~1 week): Dec 21-23 8 a day (7, 9, 11 AM, 1, 3, 5, 7, 9 PM IST), Dec 24-27 7 a day (7, 9, 11 AM, 1, 4, 7, 9 PM IST).",
+  "episodes": [
+    {
+      "id": "ep01-first-poem-hi",
+      "slot": "2026-12-21T01:30:00Z",
+      "video": "hi/HI-EP01-first-poem.mp4"
+    },
+    {
+      "id": "ep02-ravan-boon-hi",
+      "slot": "2026-12-21T03:30:00Z",
+      "video": "hi/HI-EP02-ravan-boon.mp4"
+    },
+    {
+      "id": "ep03-four-princes-hi",
+      "slot": "2026-12-21T05:30:00Z",
+      "video": "hi/HI-EP03-four-princes.mp4"
+    },
+    {
+      "id": "ep04-two-mantras-hi",
+      "slot": "2026-12-21T07:30:00Z",
+      "video": "hi/HI-EP04-two-mantras.mp4"
+    },
+    {
+      "id": "ep05-tataka-hi",
+      "slot": "2026-12-21T09:30:00Z",
+      "video": "hi/HI-EP05-tataka.mp4"
+    },
+    {
+      "id": "ep06-divine-weapons-hi",
+      "slot": "2026-12-21T11:30:00Z",
+      "video": "hi/HI-EP06-divine-weapons.mp4"
+    },
+    {
+      "id": "ep07-maricha-spared-hi",
+      "slot": "2026-12-21T13:30:00Z",
+      "video": "hi/HI-EP07-maricha-spared.mp4"
+    },
+    {
+      "id": "ep08-ganga-falls-hi",
+      "slot": "2026-12-21T15:30:00Z",
+      "video": "hi/HI-EP08-ganga-falls.mp4"
+    },
+    {
+      "id": "ep09-ahalya-hi",
+      "slot": "2026-12-22T01:30:00Z",
+      "video": "hi/HI-EP09-ahalya.mp4"
+    },
+    {
+      "id": "ep10-shiva-bow-hi",
+      "slot": "2026-12-22T03:30:00Z",
+      "video": "hi/HI-EP10-shiva-bow.mp4"
+    },
+    {
+      "id": "ep11-bow-breaks-hi",
+      "slot": "2026-12-22T05:30:00Z",
+      "video": "hi/HI-EP11-bow-breaks.mp4"
+    },
+    {
+      "id": "ep12-parashurama-hi",
+      "slot": "2026-12-22T07:30:00Z",
+      "video": "hi/HI-EP12-parashurama.mp4"
+    },
+    {
+      "id": "ep13-manthara-hi",
+      "slot": "2026-12-22T09:30:00Z",
+      "video": "hi/HI-EP13-manthara.mp4"
+    },
+    {
+      "id": "ep14-two-boons-hi",
+      "slot": "2026-12-22T11:30:00Z",
+      "video": "hi/HI-EP14-two-boons.mp4"
+    },
+    {
+      "id": "ep15-ram-smiles-hi",
+      "slot": "2026-12-22T13:30:00Z",
+      "video": "hi/HI-EP15-ram-smiles.mp4"
+    },
+    {
+      "id": "ep16-lakshman-rage-hi",
+      "slot": "2026-12-22T15:30:00Z",
+      "video": "hi/HI-EP16-lakshman-rage.mp4"
+    },
+    {
+      "id": "ep17-sita-chooses-hi",
+      "slot": "2026-12-23T01:30:00Z",
+      "video": "hi/HI-EP17-sita-chooses.mp4"
+    },
+    {
+      "id": "ep18-bark-clothes-hi",
+      "slot": "2026-12-23T03:30:00Z",
+      "video": "hi/HI-EP18-bark-clothes.mp4"
+    },
+    {
+      "id": "ep19-city-follows-hi",
+      "slot": "2026-12-23T05:30:00Z",
+      "video": "hi/HI-EP19-city-follows.mp4"
+    },
+    {
+      "id": "ep20-guha-hi",
+      "slot": "2026-12-23T07:30:00Z",
+      "video": "hi/HI-EP20-guha.mp4"
+    },
+    {
+      "id": "ep21-chitrakoot-hi",
+      "slot": "2026-12-23T09:30:00Z",
+      "video": "hi/HI-EP21-chitrakoot.mp4"
+    },
+    {
+      "id": "ep22-dasharatha-curse-hi",
+      "slot": "2026-12-23T11:30:00Z",
+      "video": "hi/HI-EP22-dasharatha-curse.mp4"
+    },
+    {
+      "id": "ep23-bharat-returns-hi",
+      "slot": "2026-12-23T13:30:00Z",
+      "video": "hi/HI-EP23-bharat-returns.mp4"
+    },
+    {
+      "id": "ep24-army-at-chitrakoot-hi",
+      "slot": "2026-12-23T15:30:00Z",
+      "video": "hi/HI-EP24-army-at-chitrakoot.mp4"
+    },
+    {
+      "id": "ep25-fathers-death-hi",
+      "slot": "2026-12-24T01:30:00Z",
+      "video": "hi/HI-EP25-fathers-death.mp4"
+    },
+    {
+      "id": "ep26-ram-refuses-hi",
+      "slot": "2026-12-24T03:30:00Z",
+      "video": "hi/HI-EP26-ram-refuses.mp4"
+    },
+    {
+      "id": "ep27-sandals-hi",
+      "slot": "2026-12-24T05:30:00Z",
+      "video": "hi/HI-EP27-sandals.mp4"
+    },
+    {
+      "id": "ep28-anasuya-gift-hi",
+      "slot": "2026-12-24T07:30:00Z",
+      "video": "hi/HI-EP28-anasuya-gift.mp4"
+    },
+    {
+      "id": "ep29-viradha-hi",
+      "slot": "2026-12-24T10:30:00Z",
+      "video": "hi/HI-EP29-viradha.mp4"
+    },
+    {
+      "id": "ep30-sharabhanga-hi",
+      "slot": "2026-12-24T13:30:00Z",
+      "video": "hi/HI-EP30-sharabhanga.mp4"
+    },
+    {
+      "id": "ep31-hill-of-bones-hi",
+      "slot": "2026-12-24T15:30:00Z",
+      "video": "hi/HI-EP31-hill-of-bones.mp4"
+    },
+    {
+      "id": "ep32-agastya-vatapi-hi",
+      "slot": "2026-12-25T01:30:00Z",
+      "video": "hi/HI-EP32-agastya-vatapi.mp4"
+    },
+    {
+      "id": "ep33-agastya-weapons-hi",
+      "slot": "2026-12-25T03:30:00Z",
+      "video": "hi/HI-EP33-agastya-weapons.mp4"
+    },
+    {
+      "id": "ep34-jatayu-panchavati-hi",
+      "slot": "2026-12-25T05:30:00Z",
+      "video": "hi/HI-EP34-jatayu-panchavati.mp4"
+    },
+    {
+      "id": "ep35-shurpanakha-hi",
+      "slot": "2026-12-25T07:30:00Z",
+      "video": "hi/HI-EP35-shurpanakha.mp4"
+    },
+    {
+      "id": "ep36-fourteen-demons-hi",
+      "slot": "2026-12-25T10:30:00Z",
+      "video": "hi/HI-EP36-fourteen-demons.mp4"
+    },
+    {
+      "id": "ep37-one-vs-14000-hi",
+      "slot": "2026-12-25T13:30:00Z",
+      "video": "hi/HI-EP37-one-vs-14000.mp4"
+    },
+    {
+      "id": "ep38-khara-falls-hi",
+      "slot": "2026-12-25T15:30:00Z",
+      "video": "hi/HI-EP38-khara-falls.mp4"
+    },
+    {
+      "id": "ep39-akampana-hi",
+      "slot": "2026-12-26T01:30:00Z",
+      "video": "hi/HI-EP39-akampana.mp4"
+    },
+    {
+      "id": "ep40-sister-shames-hi",
+      "slot": "2026-12-26T03:30:00Z",
+      "video": "hi/HI-EP40-sister-shames.mp4"
+    },
+    {
+      "id": "ep41-maricha-warns-hi",
+      "slot": "2026-12-26T05:30:00Z",
+      "video": "hi/HI-EP41-maricha-warns.mp4"
+    },
+    {
+      "id": "ep42-golden-deer-hi",
+      "slot": "2026-12-26T07:30:00Z",
+      "video": "hi/HI-EP42-golden-deer.mp4"
+    },
+    {
+      "id": "ep43-voice-in-forest-hi",
+      "slot": "2026-12-26T10:30:00Z",
+      "video": "hi/HI-EP43-voice-in-forest.mp4"
+    },
+    {
+      "id": "ep44-false-sage-hi",
+      "slot": "2026-12-26T13:30:00Z",
+      "video": "hi/HI-EP44-false-sage.mp4"
+    },
+    {
+      "id": "ep45-jatayu-fights-hi",
+      "slot": "2026-12-26T15:30:00Z",
+      "video": "hi/HI-EP45-jatayu-fights.mp4"
+    },
+    {
+      "id": "ep46-empty-hut-hi",
+      "slot": "2026-12-27T01:30:00Z",
+      "video": "hi/HI-EP46-empty-hut.mp4"
+    },
+    {
+      "id": "ep47-ram-asks-trees-hi",
+      "slot": "2026-12-27T03:30:00Z",
+      "video": "hi/HI-EP47-ram-asks-trees.mp4"
+    },
+    {
+      "id": "ep48-jatayu-last-words-hi",
+      "slot": "2026-12-27T05:30:00Z",
+      "video": "hi/HI-EP48-jatayu-last-words.mp4"
+    },
+    {
+      "id": "ep49-jatayu-funeral-hi",
+      "slot": "2026-12-27T07:30:00Z",
+      "video": "hi/HI-EP49-jatayu-funeral.mp4"
+    },
+    {
+      "id": "ep50-kabandha-hi",
+      "slot": "2026-12-27T10:30:00Z",
+      "video": "hi/HI-EP50-kabandha.mp4"
+    },
+    {
+      "id": "ep51-kabandha-freed-hi",
+      "slot": "2026-12-27T13:30:00Z",
+      "video": "hi/HI-EP51-kabandha-freed.mp4"
+    },
+    {
+      "id": "ep52-shabari-hi",
+      "slot": "2026-12-27T15:30:00Z",
+      "video": "hi/HI-EP52-shabari.mp4"
+    }
+  ]
+}

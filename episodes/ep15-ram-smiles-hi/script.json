@@ -1,0 +1,196 @@
+{
+  "title": "Ram Accepts Exile",
+  "episode": 15,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 14-19 (Sumantra brings Ram; Dasharatha cannot speak; Kaikeyi tells him the boons; Ram accepts at once and bows)",
+    "Sarga 20-21 (Lakshman's anger, set up for the next episode)"
+  ],
+  "lines": [
+    {
+      "text": "एक वाक्य में उसने राज्य खो दिया, और फिर भी मुस्कुराए।",
+      "en": "He lost a kingdom in one sentence, and he smiled.",
+      "mood": "wonder"
+    },
+    {
+      "text": "सुमंत्र राम को राजा के पास ले आए।",
+      "en": "Sumantra brought Ram to the king.",
+      "mood": "calm"
+    },
+    {
+      "text": "राजा बस फुसफुसा सके, राम।",
+      "en": "The king could only whisper, Ram.",
+      "mood": "grave"
+    },
+    {
+      "text": "कैकेयी ने उनकी ओर से कहा।",
+      "en": "Kaikeyi spoke for him.",
+      "mood": "grave"
+    },
+    {
+      "text": "भरत राजा हैं। तुम वन जाओ।",
+      "en": "Bharat is king. You go to the forest.",
+      "mood": "urgent"
+    },
+    {
+      "text": "चौदह साल।",
+      "en": "Fourteen years.",
+      "mood": "grave"
+    },
+    {
+      "text": "न गुस्सा। माथे पर शिकन तक नहीं।",
+      "en": "No anger. Not even a frown.",
+      "mood": "calm"
+    },
+    {
+      "text": "उन्होंने मुकुट एक ओर रख दिया।",
+      "en": "He set his crown aside.",
+      "mood": "calm"
+    },
+    {
+      "text": "माँ, मैं आज ही जाऊँगा।",
+      "en": "I will go today, Mother.",
+      "mood": "calm"
+    },
+    {
+      "text": "उन्होंने दोनों को प्रणाम किया।",
+      "en": "He bowed to both.",
+      "mood": "calm"
+    },
+    {
+      "text": "ये उसे भेजिए जो हर हाल में शांत रहता है।",
+      "en": "Send this to someone who stays calm.",
+      "mood": "calm"
+    },
+    {
+      "text": "लक्ष्मण ने सुना, और धनुष उठा लिया।",
+      "en": "Lakshman heard, and grabbed his bow.",
+      "mood": "urgent"
+    },
+    {
+      "text": "लक्ष्मण ने पूरे महल से लड़ने की कसम खाई। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "Lakshman swore to fight the whole palace. Part sixteen.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 3,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    }
+  ],
+  "music_style": "bansuri",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "एक वाक्य में राज्य गया, फिर भी वो मुस्कुराए",
+  "en_id": "ep15-ram-smiles",
+  "ambience": [
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 1,
+      "to_line": 9,
+      "db": -31
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 12,
+      "db": -33,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "फुसफुसा",
+      "line": 2,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -31
+    },
+    {
+      "word": "सुमंत्र",
+      "line": 1,
+      "dt": 0.3,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.8
+    },
+    {
+      "word": "वन",
+      "line": 4,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -29
+    },
+    {
+      "word": "मुकुट",
+      "line": 7,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -26
+    },
+    {
+      "word": "जाऊँ",
+      "line": 8,
+      "dt": 0.0,
+      "file": "footsteps_gravel",
+      "db": -29,
+      "dur": 1.4
+    },
+    {
+      "word": "प्रणाम",
+      "line": 9,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "धनुष",
+      "line": 11,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -24
+    },
+    {
+      "word": "उठा",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "लड़ने",
+      "line": 12,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -29
+    }
+  ]
+}

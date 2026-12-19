@@ -84,9 +84,12 @@ def cbmulti():
             def apply_watermark(self, wav, sample_rate=None, **k): return wav
         perth.PerthImplicitWatermarker = getattr(perth, 'DummyWatermarker', None) or _NoWM
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-    m = ChatterboxMultilingualTTS.from_pretrained(device='cpu')
+    dev = 'cuda' if torch.cuda.is_available() else 'cpu'
+    if dev == 'cpu':   # the checkpoint was saved on CUDA
+        _tl = torch.load; torch.load = lambda *a, **k: _tl(*a, **{**k, 'map_location': 'cpu'})
+    m = ChatterboxMultilingualTTS.from_pretrained(device=dev)
     # refs: the English channel's voice-18 reference (Qwen3-designed, Apache 2.0) and a Kokoro hm_omega Hindi line (Apache 2.0)
-    refs = {'cbmulti_qwenref': ROOT / 'assets/voice/narrator_ref_qwen_indian.wav', 'cbmulti_omegaref': OUT / 'omega_ref.wav'}
+    refs = {'cbmulti_qwenref': ROOT / 'assets/voice/narrator_ref_qwen_indian.wav', 'cbmulti_omegaref': ROOT / 'assets/voice/hindi_ref_omega.wav'}   # = omega_ref below, committed 2026-12-19
     keys = os.environ.get('CB_KEYS', ','.join(refs)).split(',')
     for key in keys:
         ref = refs[key]

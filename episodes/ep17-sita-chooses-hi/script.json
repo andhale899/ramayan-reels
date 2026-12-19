@@ -1,0 +1,204 @@
+{
+  "title": "Sita Chooses the Forest",
+  "episode": 17,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 26-31 (Ram tells Sita to stay; Sita's refusal; Lakshman insists; Ram agrees)",
+    "Ayodhya Kanda, sarga 32: the giving away of wealth (set up for next part)"
+  ],
+  "lines": [
+    {
+      "text": "राम ने कहा रुको। सीता ने कहा नहीं, और वन को चुना।",
+      "en": "Ram said stay. Sita said no, and chose the forest.",
+      "mood": "urgent"
+    },
+    {
+      "text": "राम ने सीता से कहा, यहीं रहो।",
+      "en": "Ram found Sita. Stay here, he said.",
+      "mood": "calm"
+    },
+    {
+      "text": "मेरी माँ की सेवा करो। वन कठिन है।",
+      "en": "Serve my mother. The forest is hard.",
+      "mood": "grave"
+    },
+    {
+      "text": "सीता की आँखें चमक उठीं।",
+      "en": "Sita's eyes flashed.",
+      "mood": "wonder"
+    },
+    {
+      "text": "पत्नी की जगह पति के साथ होती है।",
+      "en": "A wife's place is beside her husband.",
+      "mood": "calm"
+    },
+    {
+      "text": "आपके साथ वन भी महल से बढ़कर है।",
+      "en": "With you, a forest beats a palace.",
+      "mood": "wonder"
+    },
+    {
+      "text": "राम फिर भी मना करते रहे।",
+      "en": "Ram still said no.",
+      "mood": "grave"
+    },
+    {
+      "text": "तो वो उनसे आगे चल पड़ीं।",
+      "en": "So she walked ahead of him.",
+      "mood": "wonder"
+    },
+    {
+      "text": "लक्ष्मण ने भी साथ चलने की विनती की।",
+      "en": "Lakshman begged to come too.",
+      "mood": "urgent"
+    },
+    {
+      "text": "मैं आप दोनों की सेवा करूँगा।",
+      "en": "I will serve you both.",
+      "mood": "calm"
+    },
+    {
+      "text": "राम मान गए।",
+      "en": "Ram agreed.",
+      "mood": "calm"
+    },
+    {
+      "text": "ये उसे भेजिए जो आपके साथ कहीं भी चले।",
+      "en": "Send this to someone who'd follow you anywhere.",
+      "mood": "calm"
+    },
+    {
+      "text": "उन्होंने अपना सब कुछ दान कर दिया,",
+      "en": "They gave away everything they owned,",
+      "mood": "grave"
+    },
+    {
+      "text": "और एक गरीब बूढ़े ने अपनी लाठी फेंकी। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "and a poor old man threw his stick. Part eighteen.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "epic"
+    },
+    {
+      "line": 7,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "calm"
+    },
+    {
+      "line": 12,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "piano",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "राम ने कहा रुको, सीता ने वन चुना",
+  "en_id": "ep17-sita-chooses",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 7,
+      "db": -30
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 7,
+      "to_line": 10,
+      "db": -33
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 8,
+      "to_line": 13,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "चुना",
+      "line": 0,
+      "dt": 0.0,
+      "file": "footsteps_leaves",
+      "db": -28,
+      "dur": 1.4
+    },
+    {
+      "word": "चमक",
+      "line": 3,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -33
+    },
+    {
+      "word": "वन",
+      "line": 5,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -30
+    },
+    {
+      "word": "चल",
+      "line": 7,
+      "dt": 0.0,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 2.0
+    },
+    {
+      "word": "विनती",
+      "line": 8,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -29
+    },
+    {
+      "word": "मान",
+      "line": 10,
+      "dt": 0.0,
+      "file": "hand_clasp",
+      "db": -27
+    },
+    {
+      "word": "दान",
+      "line": 12,
+      "dt": 0.0,
+      "file": "jewel_clink",
+      "db": -27
+    },
+    {
+      "word": "फेंकी",
+      "line": 13,
+      "dt": 0.0,
+      "file": "cloth_rustle",
+      "db": -26
+    }
+  ]
+}

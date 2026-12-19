@@ -1,0 +1,213 @@
+{
+  "title": "Bharat Returns",
+  "episode": 23,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Ayodhya Kanda, sargas 65-74 (Dasharatha's death, messengers to Kekaya, Bharat's dreams and return, Kaikeyi tells him, Bharat's anger at his mother, refuses the throne)"
+  ],
+  "lines": [
+    {
+      "text": "वो राजा बनने घर लौटा, और अपनी ही माँ को श्राप दे बैठा।",
+      "en": "He came home to be king, and he cursed his own mother.",
+      "mood": "urgent"
+    },
+    {
+      "text": "राजा नहीं रहे। भरत को किसी ने नहीं बताया।",
+      "en": "The king was dead. Nobody told Bharat.",
+      "mood": "grave"
+    },
+    {
+      "text": "घुड़सवार उन्हें कैकेय देश से बुलाने दौड़े।",
+      "en": "Riders raced to Kekaya to fetch him.",
+      "mood": "urgent"
+    },
+    {
+      "text": "भरत ने बुरे सपने देखे।",
+      "en": "Bharat had terrible dreams.",
+      "mood": "grave"
+    },
+    {
+      "text": "वो घर लौटे। पूरा नगर चुप था।",
+      "en": "He rode home. The city was silent.",
+      "mood": "grave"
+    },
+    {
+      "text": "न दीये, न संगीत, न राम।",
+      "en": "No lamps. No music. No Ram.",
+      "mood": "grave"
+    },
+    {
+      "text": "कैकेयी मुस्कुराईं और सब बता दिया।",
+      "en": "Kaikeyi smiled and told him everything.",
+      "mood": "urgent"
+    },
+    {
+      "text": "पिता चले गए। राम वनवास में हैं। राजगद्दी अब तुम्हारी है।",
+      "en": "Father is gone. Ram is exiled. The throne is yours.",
+      "mood": "grave"
+    },
+    {
+      "text": "तुमने मेरे पिता को मार डाला!",
+      "en": "You killed my father!",
+      "mood": "urgent"
+    },
+    {
+      "text": "ये राजमुकुट शापित है!",
+      "en": "This crown is cursed!",
+      "mood": "urgent"
+    },
+    {
+      "text": "ये उसे भेजिए, जो आपके लिए राजगद्दी छोड़ दे।",
+      "en": "Send this to someone who'd give up a throne.",
+      "mood": "calm"
+    },
+    {
+      "text": "भरत ने राजमुकुट ठुकरा दिया।",
+      "en": "Bharat refused the crown.",
+      "mood": "wonder"
+    },
+    {
+      "text": "भरत राम को वापस लाने निकल पड़े। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "Bharat set out to bring Ram back. Part twenty-four.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "epic"
+    },
+    {
+      "line": 4,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "tense"
+    },
+    {
+      "line": 8,
+      "mood": "epic"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    }
+  ],
+  "music_style": "sitar",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "राजा बनने लौटे भरत ने क्या किया",
+  "en_id": "ep23-bharat-returns",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 8,
+      "db": -31
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 9,
+      "to_line": 12,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "घर",
+      "line": 0,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28,
+      "dur": 1.5
+    },
+    {
+      "word": "राजा",
+      "line": 1,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -31
+    },
+    {
+      "word": "घुड़सवार",
+      "line": 2,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.5
+    },
+    {
+      "word": "लौटे",
+      "line": 4,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 2.0
+    },
+    {
+      "word": "मुस्कुरा",
+      "line": 6,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -30
+    },
+    {
+      "word": "राजगद्दी",
+      "line": 7,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -30
+    },
+    {
+      "word": "राजमु",
+      "line": 9,
+      "dt": -0.1,
+      "file": "jewel_clink",
+      "db": -26
+    },
+    {
+      "word": "राजमु",
+      "line": 11,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "निकल",
+      "line": 12,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 2.0
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "title": "The Bow Breaks and Four Weddings",
+  "episode": 11,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 67 (Ram lifts the bow, strings it, draws it and it breaks in the middle with a sound like thunder; all but Janaka, Vishwamitra, Ram and Lakshman fall down; Janaka offers Sita)",
+    "Bala Kanda, sargas 68-69 (messengers sent to Ayodhya; Dasharatha arrives with his sons and the court)",
+    "Bala Kanda, sargas 70-73 (Janaka offers his brother's daughters; weddings of Sita-Ram, Urmila-Lakshmana, Mandavi-Bharata, Shrutakirti-Shatrughna in one ceremony)",
+    "Popular retelling, NOT Valmiki: the swayamvara hall with the varmala garland is from later versions; in Valmiki the contest is the bow itself. Dasharatha's party meeting Parashurama on the road home is Bala Kanda sarga 74 (next episode)."
+  ],
+  "lines": [
+    {
+      "text": "उसने बस शिव का धनुष चढ़ाया, और उसकी आवाज़ से लोग ज़मीन पर गिर पड़े।",
+      "en": "He only tried to string Shiva's bow, and the sound knocked people to the ground.",
+      "mood": "urgent"
+    },
+    {
+      "text": "पाँच हज़ार आदमी इसे खींचकर लाए थे।",
+      "en": "Five thousand men had pulled it in.",
+      "mood": "calm"
+    },
+    {
+      "text": "राम ने उसे खिलौने की तरह उठा लिया।",
+      "en": "Ram lifted it like a toy.",
+      "mood": "wonder"
+    },
+    {
+      "text": "उन्होंने प्रत्यंचा चढ़ाई। फिर खींचा।",
+      "en": "He strung it. He pulled.",
+      "mood": "urgent"
+    },
+    {
+      "text": "कड़ाक! धनुष बीच से टूट गया, बादलों की गड़गड़ाहट जैसी गर्जना के साथ।",
+      "en": "Crack! The bow snapped in half, with a roar like thunder.",
+      "mood": "urgent"
+    },
+    {
+      "text": "पूरी सभा गिर पड़ी।",
+      "en": "The hall fell flat.",
+      "mood": "grave"
+    },
+    {
+      "text": "सिर्फ़ चार खड़े रहे: जनक, विश्वामित्र, राम और लक्ष्मण।",
+      "en": "Only four stood: Janaka, Vishwamitra, Ram and Lakshman.",
+      "mood": "grave"
+    },
+    {
+      "text": "जनक खुशी से रो पड़े। मेरा वचन पूरा हुआ। सीता तुम्हारी हैं।",
+      "en": "Janaka wept with joy. My promise is kept. Sita is yours.",
+      "mood": "wonder"
+    },
+    {
+      "text": "घुड़सवार अयोध्या दौड़े, दशरथ को बुलाने।",
+      "en": "Riders raced to Ayodhya to bring Dasharatha.",
+      "mood": "urgent"
+    },
+    {
+      "text": "वे अपने पुत्र भरत और शत्रुघ्न के साथ आए।",
+      "en": "He came with his sons Bharat and Shatrughna.",
+      "mood": "calm"
+    },
+    {
+      "text": "जनक ने अपनी बाकी तीन बेटियाँ भी दीं।",
+      "en": "Janaka offered his three other daughters too.",
+      "mood": "calm"
+    },
+    {
+      "text": "सीता राम की। उर्मिला लक्ष्मण की।",
+      "en": "Sita for Ram. Urmila for Lakshman.",
+      "mood": "wonder"
+    },
+    {
+      "text": "मांडवी भरत की। श्रुतकीर्ति शत्रुघ्न की।",
+      "en": "Mandavi for Bharat. Shrutakirti for Shatrughna.",
+      "mood": "wonder"
+    },
+    {
+      "text": "चार भाई, चार बहनें, एक विवाह।",
+      "en": "Four brothers, four sisters, one wedding.",
+      "mood": "wonder"
+    },
+    {
+      "text": "आकाश काला पड़ गया। कुल्हाड़ी वाले मुनि ने घर का रास्ता रोका। आगे की कहानी के लिए फ़ॉलो करें।",
+      "en": "The sky turned black. An axe-wielding sage blocked the road home. Part twelve.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "epic"
+    },
+    {
+      "line": 1,
+      "mood": "tense"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 10,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 14,
+      "mood": "tense"
+    }
+  ],
+  "music_style": "cinematic",
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "धनुष टूटा, और चार विवाह",
+  "en_id": "ep11-bow-breaks",
+  "ambience": [
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 0,
+      "to_line": 7,
+      "db": -32
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 8,
+      "to_line": 9,
+      "db": -31
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 10,
+      "to_line": 13,
+      "db": -28
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 13,
+      "to_line": 14,
+      "db": -29,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "गिर",
+      "line": 0,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "खींचकर",
+      "line": 1,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 1.8
+    },
+    {
+      "word": "उठा",
+      "line": 2,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -26
+    },
+    {
+      "word": "चढ़ाई",
+      "line": 3,
+      "dt": -0.1,
+      "file": "bow_handle",
+      "db": -27
+    },
+    {
+      "word": "खींचा",
+      "line": 3,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -27
+    },
+    {
+      "word": "कड़ाक",
+      "line": 4,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -21
+    },
+    {
+      "word": "गिर",
+      "line": 5,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -26
+    },
+    {
+      "word": "दौड़े",
+      "line": 8,
+      "dt": -0.2,
+      "file": "footsteps_gravel",
+      "db": -25,
+      "dur": 2.4
+    },
+    {
+      "word": "आए",
+      "line": 9,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -27,
+      "dur": 1.6
+    },
+    {
+      "word": "रास्ता",
+      "line": 14,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -28,
+      "dur": 1.2
+    }
+  ]
+}

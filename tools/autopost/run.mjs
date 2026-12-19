@@ -4,8 +4,8 @@
 //   node tools/autopost/run.mjs test-ig <file>  -> publish a test Reel to Instagram (it goes public!)
 // Videos are committed in the repo under videos/ (the GitHub API blocks release uploads for agents).
 import fs from 'node:fs';
-import { load, save, parsePost } from './lib.mjs';
-import { ytUpload, ytThumb, YT_CHANNEL, ytTokenTag } from './youtube.mjs';
+import { load, save, parsePost, HI } from './lib.mjs';
+import { ytUpload, ytThumb, YT_CHANNEL, ytTokenTag, YT_TOKEN_SECRET } from './youtube.mjs';
 import { igPublish } from './instagram.mjs';
 const [cmd, arg] = process.argv.slice(2);
 if (cmd === 'test-yt') { console.log('YT', await ytUpload({ file: arg, title: 'Auto-upload test (private)', description: 'test', privacy: 'private' })); process.exit(0); }
@@ -19,9 +19,9 @@ else delete s.ytBlockedUntil;
 // Wrong-channel guard: s.ytHold = true marks the CURRENT token as bad (saved as s.ytBadToken). No YouTube calls while
 // the token is that bad one; replacing the YT_REFRESH_TOKEN_EN secret resumes uploads by itself. Every upload is also checked:
 // if YouTube says it landed on another channel, the token is marked bad and the video id kept in e.ytWrong.
-if (!process.env.YT_REFRESH_TOKEN_EN) { ytStop = true; console.log('YouTube off: secret YT_REFRESH_TOKEN_EN (English channel key) is missing.'); }
+if (!process.env[YT_TOKEN_SECRET]) { ytStop = true; console.log(`YouTube off: secret ${YT_TOKEN_SECRET} is missing.`); }
 else if (s.ytHold) { s.ytBadToken = ytTokenTag(); delete s.ytHold; }
-if (!ytStop && s.ytBadToken && s.ytBadToken === ytTokenTag()) { ytStop = true; console.log('YouTube held: YT_REFRESH_TOKEN_EN is for the wrong channel. Replace it (docs/AUTOPOST.md).'); }
+if (!ytStop && s.ytBadToken && s.ytBadToken === ytTokenTag()) { ytStop = true; console.log(`YouTube held: ${YT_TOKEN_SECRET} is for the wrong channel. Replace it (docs/AUTOPOST.md).`); }
 function nextPacificMidnight() {
   const fmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', hour: 'numeric', hour12: false });
   const start = Math.ceil(now / 3600e3) * 3600e3;
@@ -58,7 +58,7 @@ for (const e of s.episodes) {
     try { e.thumb = await ytThumb(e.yt, thumb); console.log(e.id, 'YT thumbnail set'); } catch (x) { console.error(e.id, 'YT thumb', x.message); if (/ 403 /.test(x.message)) thumbFail(x); else e.thumbErr = x.message.slice(0, 200); }
   }
   // Instagram: publish when the slot arrives (up to 6 h late, otherwise leave for a human)
-  if (!e.ig && now >= slot && now - slot < 6 * 3600e3) {
+  if (!HI && !e.ig && now >= slot && now - slot < 6 * 3600e3) {
     try { e.ig = await igPublish({ file, caption: post.igCaption }); console.log(e.id, 'IG published', e.ig); } catch (x) { console.error(e.id, 'IG', x.message); failed++; }
   }
   save(s);

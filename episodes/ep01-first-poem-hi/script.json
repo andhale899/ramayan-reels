@@ -1,0 +1,269 @@
+{
+  "title": "How the Ramayan Began: The First Poem",
+  "episode": 1,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Bala Kanda, sarga 1 (Valmiki asks Narada about the ideal man; Narada names Rama)",
+    "Bala Kanda, sarga 2 (the pair of krauncha birds at the Tamasa, the hunter, the first shloka 'ma nishada', 'shoka became shloka', Brahma tells Valmiki to tell Rama's story)",
+    "Bala Kanda, sarga 2 and 4 (the poem will endure as long as mountains and rivers last; 24,000 verses)",
+    "Bala Kanda, sarga 15 (Ravana's boon: no god could kill him) sets up the cliffhanger"
+  ],
+  "lines": [
+    {
+      "text": "एक तीर ने एक पक्षी को मारा, और पहली कविता का जन्म हुआ।",
+      "en": "One arrow killed a bird, and the first poem was born.",
+      "mood": "wonder"
+    },
+    {
+      "text": "ऋषि वाल्मीकि ने नारद से पूछा,",
+      "en": "The sage Valmiki asked Narada,",
+      "mood": "calm"
+    },
+    {
+      "text": "क्या संसार में कोई पूर्ण पुरुष है?",
+      "en": "is there a perfect man alive?",
+      "mood": "wonder"
+    },
+    {
+      "text": "नारद मुस्कुराए। हाँ। उनका नाम है राम।",
+      "en": "Narada smiled. Yes. His name is Ram.",
+      "mood": "calm"
+    },
+    {
+      "text": "तमसा नदी के किनारे वाल्मीकि ने क्रौंच पक्षियों का एक प्रेमी जोड़ा देखा।",
+      "en": "By the Tamasa river, Valmiki saw two cranes in love.",
+      "mood": "calm"
+    },
+    {
+      "text": "अचानक एक शिकारी का तीर नर पक्षी को लगा।",
+      "en": "Suddenly, a hunter's arrow struck the male.",
+      "mood": "urgent"
+    },
+    {
+      "text": "उसकी साथिन चीख उठी।",
+      "en": "His mate screamed.",
+      "mood": "grave"
+    },
+    {
+      "text": "वाल्मीकि का क्रोध एक श्राप बनकर, सुर-ताल में फूट पड़ा।",
+      "en": "Rage burst out of Valmiki as a curse, in perfect rhythm.",
+      "mood": "urgent"
+    },
+    {
+      "text": "तुझे कभी शांति न मिले!",
+      "en": "May you never find peace!",
+      "mood": "urgent"
+    },
+    {
+      "text": "फिर वे ठिठक गए। उनका श्राप एक पूर्ण श्लोक था।",
+      "en": "Then he froze. His curse was a perfect verse.",
+      "mood": "wonder"
+    },
+    {
+      "text": "शोक बन गया श्लोक। दुख बन गया कविता।",
+      "en": "Shoka became shloka. Grief became poetry.",
+      "mood": "grave"
+    },
+    {
+      "text": "तभी सृष्टिकर्ता ब्रह्मा प्रकट हुए।",
+      "en": "Suddenly, Brahma, the creator, appeared.",
+      "mood": "wonder"
+    },
+    {
+      "text": "यह लय मेरा वरदान है। इससे राम की कथा कहो।",
+      "en": "That rhythm is my gift. Use it to tell Ram's story.",
+      "mood": "calm"
+    },
+    {
+      "text": "जब तक पर्वत और नदियाँ रहेंगी।",
+      "en": "As long as mountains and rivers last.",
+      "mood": "calm"
+    },
+    {
+      "text": "तब वाल्मीकि ने लिखना शुरू किया। चौबीस हज़ार श्लोक।",
+      "en": "So Valmiki began. Twenty four thousand verses.",
+      "mood": "wonder"
+    },
+    {
+      "text": "और कथा शुरू होती है एक ऐसे राक्षस से, जिसे कोई देवता न मार सका।",
+      "en": "And it begins with a demon no god could kill.",
+      "mood": "grave"
+    },
+    {
+      "text": "वो कौन था? आगे की कहानी के लिए फ़ॉलो करें।",
+      "gap": 0.4,
+      "en": "Who was he? Part two.",
+      "mood": "calm"
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "tense"
+    },
+    {
+      "line": 1,
+      "mood": "calm"
+    },
+    {
+      "line": 5,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 11,
+      "mood": "epic"
+    },
+    {
+      "line": 15,
+      "mood": "tense"
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "जब एक तीर से पहली कविता जन्मी",
+  "en_id": "ep01-first-poem",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 3,
+      "db": -31
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 4,
+      "to_line": 6,
+      "db": -32
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 4,
+      "to_line": 5,
+      "db": -30
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 7,
+      "to_line": 12,
+      "db": -32
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 13,
+      "to_line": 14,
+      "db": -31
+    },
+    {
+      "file": "crickets_loop",
+      "from_line": 15,
+      "to_line": 16,
+      "db": -31,
+      "fade": 2.0,
+      "tail": 2.4
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 15,
+      "to_line": 16,
+      "db": -33,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "तीर",
+      "line": 0,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -26
+    },
+    {
+      "word": "नारद",
+      "line": 1,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.6,
+      "pan": 0.3
+    },
+    {
+      "word": "राम",
+      "line": 3,
+      "dt": 0.0,
+      "file": "bow_handle",
+      "db": -29
+    },
+    {
+      "word": "जोड़ा",
+      "line": 4,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -30,
+      "pan": -0.2
+    },
+    {
+      "word": "शिकारी",
+      "line": 5,
+      "dt": -0.1,
+      "file": "arrow_nock",
+      "db": -26
+    },
+    {
+      "word": "तीर",
+      "line": 5,
+      "dt": -0.1,
+      "file": "bow_twang",
+      "db": -24
+    },
+    {
+      "word": "तुझे",
+      "line": 8,
+      "dt": 0.4,
+      "file": "footsteps_leaves",
+      "db": -27,
+      "dur": 1.6,
+      "pan": -0.3
+    },
+    {
+      "word": "लिखना",
+      "line": 14,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27
+    },
+    {
+      "word": "श्लोक",
+      "line": 14,
+      "dt": 0.0,
+      "file": "leaves_rustle",
+      "db": -31,
+      "pan": 0.3
+    },
+    {
+      "word": "राक्षस",
+      "line": 15,
+      "dt": -0.2,
+      "file": "fire_whoosh",
+      "db": -31
+    }
+  ]
+}

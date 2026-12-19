@@ -1,6 +1,8 @@
 // Shared helpers for the auto-poster. No dependencies (Node 22 fetch).
 import fs from 'node:fs';
-export const SCHEDULE = 'schedule/autopost.json';
+// AP_LANG=hi -> Hindi channel queue schedule/autopost-hi.json (workflow autopost-hi, docs/HINDI.md)
+export const HI = process.env.AP_LANG === 'hi';
+export const SCHEDULE = HI ? 'schedule/autopost-hi.json' : 'schedule/autopost.json';
 export const load = () => JSON.parse(fs.readFileSync(SCHEDULE, 'utf8'));
 export const save = (s) => fs.writeFileSync(SCHEDULE, JSON.stringify(s, null, 2) + '\n');
 export function env(name) { const v = process.env[name]; if (!v) throw new Error(`missing secret/env ${name}`); return v; }
