@@ -272,3 +272,24 @@ Read:
 - YT keeps growing (~+80 views/day). EP28 "The Gift That Made Sita Glow for 14 Years" is the best new-sound Short (47 in 2 days).
 - IG: every reel still stops at ~110-145. EP31 stuck at 12 views: Instagram likely did not push it (check it in the app).
 - EP32 Opening v2 is too young to judge; read it with EP37/EP42 after Dec 21.
+
+## 2026-12-19 22:35 UTC · Daily check EP26-36 (IG media/info JSON in Browser 1, YT public watch-page view counts; Browser 2 offline)
+| ep | IG views (likes) | YT views |
+|---|---|---|
+| EP26 | 115 (0) | 11 |
+| EP27 | 121 (2) | 17 |
+| EP28 Anasuya gift | 133 (1) | **47** |
+| EP29 Viradha | 131 (1) | 34 |
+| EP30 | 129 (1) | 4 |
+| EP31 | 12 (4) | 17 |
+| EP32 (YT Opening v2 test) | 140 (3) | 19 |
+| EP33 | 116 (1) | 11 |
+| EP34 Jatayu (21 h) | 133 (3) | 20 |
+| EP35 Shurpanakha (15 h) | 131 (1), 1 comment | 12 |
+| EP36 Fourteen demons (8 h) | **175** (3) | 1 |
+IG: 1 follower, 43 posts. YT subscribers not read (Studio for Ramayan Retold is only in Browser 2).
+
+Read:
+- IG: still stuck at ~115-145 per reel. EP36 at 175 after 8 h is the best non-EP4 start in a week; watch it. EP31 still 12 (not pushed).
+- YT: EP26-35 now ~200 views total, up ~+50 since yesterday. EP29 grew 23 -> 34. EP32 Opening v2 (19) is in line with its neighbours, too early to call; read with EP37/EP42 after Dec 21.
+- No YT Analytics token yet, so "stayed to watch" still unknown.
