@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sun 20 Dec 2026, 05:55 AM IST (09:25 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sun 20 Dec 2026, 07:11 AM IST (10:41 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -90,7 +90,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons-hi/script.json) · [post](../episodes/ep36-fourteen-demons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP36-fourteen-demons.mp4](../videos/EP36-fourteen-demons.mp4) | - |
 | 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sat 19 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/NvESPZ8GmaM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP36-fourteen-demons-v18.mp4](../videos/EP36-fourteen-demons-v18.mp4) | ig_views 175 / yt_views 1 / likes 3 |
 | 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000-hi/script.json) · [post](../episodes/ep37-one-vs-14000-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP37-one-vs-14000.mp4](../videos/EP37-one-vs-14000.mp4) | - |
-| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2mKZ4AVb2YU) · [IG](https://instagram.com/reel/scheduled-v18) | [EP37-one-vs-14000-v18.mp4](../videos/EP37-one-vs-14000-v18.mp4) | - |
+| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2mKZ4AVb2YU) · [IG](https://instagram.com/reel/scheduled-v18) | [EP37-one-vs-14000-v18.mp4](../videos/EP37-one-vs-14000-v18.mp4) | - |
 | 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls-hi/script.json) · [post](../episodes/ep38-khara-falls-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
 | 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/jkJXmHm9saE) · [IG](https://instagram.com/reel/scheduled-v18) | [EP38-khara-falls-v18.mp4](../videos/EP38-khara-falls-v18.mp4) | - |
 | 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana-hi/script.json) · [post](../episodes/ep39-akampana-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
@@ -126,10 +126,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Sat 19 Dec 07:00 AM IST · EP34 Jatayu Guards Sita (live)
 - Sat 19 Dec 01:00 PM IST · EP35 One Rejected Proposal (live)
 - Sat 19 Dec 08:00 PM IST · EP36 Fourteen Arrows (live)
-- Sun 20 Dec 07:00 AM IST · EP37 One Man vs Fourteen Thousand (scheduled)
+- Sun 20 Dec 07:00 AM IST · EP37 One Man vs Fourteen Thousand (live)
 - Sun 20 Dec 01:00 PM IST · EP38 He Beat an Army Before Lunch (scheduled)
 - Sun 20 Dec 08:00 PM IST · EP39 The Spy's Dangerous Advice (scheduled)
 - Mon 21 Dec 07:00 AM IST · EP40 A Sister Shames the King (scheduled)
@@ -1878,7 +1877,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP37 · One Man vs Fourteen Thousand</b> (scheduled, music: santoor)</summary>
+<details><summary><b>EP37 · One Man vs Fourteen Thousand</b> (live, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/2mKZ4AVb2YU/mqdefault.jpg)<br>
 **Hook:** One man stood against fourteen thousand. The gods came down to watch.
