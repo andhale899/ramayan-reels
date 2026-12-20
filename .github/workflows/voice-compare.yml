@@ -2,11 +2,9 @@ name: voice-compare
 # Test only: narrates one sample passage with many free TTS voices and builds a numbered MP4.
 # Does not touch any episode. Output = artifact "voice-compare" (mp4 + numbers.md + clips).
 permissions: { contents: write }
+# Manual only (2026-12-20): the voice tests are finished; push triggers fired on every new branch and emailed failures.
 on:
   workflow_dispatch:
-  push:
-    branches-ignore: [main]
-    paths: ['tools/voicecmp/**', '.github/workflows/voice-compare.yml']
 jobs:
   voice:
     runs-on: ubuntu-latest

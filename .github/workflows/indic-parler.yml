@@ -2,11 +2,9 @@ name: indic-parler
 # Test only: Indic Parler-TTS samples (model is gated on Hugging Face, so it needs the HF_TOKEN secret).
 # Commits the WAVs to docs/voice-compare/indian-clips/ on the pushing branch.
 permissions: { contents: write }
+# Manual only (2026-12-20): the voice tests are finished; push triggers fired on every new branch and emailed failures.
 on:
   workflow_dispatch:
-  push:
-    branches-ignore: [main]
-    paths: ['.github/workflows/indic-parler.yml', '.github/indic-parler.run']
 jobs:
   parler:
     runs-on: ubuntu-latest
