@@ -7,3 +7,6 @@ episodes/*/renders/
 episodes/*-hi/data/voices/
 episodes/*-hi/data/music_*.mp3
 episodes/*-hi/data/*.wav
+
+# Hindi cover build outputs (finals live in thumbs/hi/)
+promo/covers/out/*-hi*
