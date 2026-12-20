@@ -4,7 +4,15 @@ import fs from 'node:fs';
 export const HI = process.env.AP_LANG === 'hi';
 export const SCHEDULE = HI ? 'schedule/autopost-hi.json' : 'schedule/autopost.json';
 export const load = () => JSON.parse(fs.readFileSync(SCHEDULE, 'utf8'));
-export const save = (s) => fs.writeFileSync(SCHEDULE, JSON.stringify(s, null, 2) + '\n');
+// Instagram fields (ig, igUrl, igAt...) are written by Chrome runs through PRs while an Action may be running with an
+// older copy in memory. Keep any ig* field that is on disk but missing in memory, so a state save never erases a post.
+export const save = (s) => {
+  try {
+    const disk = JSON.parse(fs.readFileSync(SCHEDULE, 'utf8')), byId = new Map((disk.episodes || []).map((e) => [e.id, e]));
+    for (const e of s.episodes || []) for (const [k, v] of Object.entries(byId.get(e.id) || {})) if (k.startsWith('ig') && !(k in e)) e[k] = v;
+  } catch {}
+  fs.writeFileSync(SCHEDULE, JSON.stringify(s, null, 2) + '\n');
+};
 export function env(name) { const v = process.env[name]; if (!v) throw new Error(`missing secret/env ${name}`); return v; }
 // post.md -> {igCaption, ytTitle, ytDescription}
 export function parsePost(path) {
