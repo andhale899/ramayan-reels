@@ -1,0 +1,162 @@
+{
+ "duration": 61.624,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 0.534,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 4.467,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 8.308,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 8.612,
+   "type": "thud"
+  },
+  {
+   "t": 10.548,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 11.048,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 13.949,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 15.755,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 17.538,
+   "type": "sparkle",
+   "dur": 1.2,
+   "gain": 0.6
+  },
+  {
+   "t": 20.392,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 22.043,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 23.285,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 25.168,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 26.964,
+   "type": "thud"
+  },
+  {
+   "t": 28.815,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 30.306,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 30.991,
+   "type": "tock"
+  },
+  {
+   "t": 33.077,
+   "type": "pop"
+  },
+  {
+   "t": 34.698,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 35.198,
+   "type": "tock"
+  },
+  {
+   "t": 35.698,
+   "type": "tock"
+  },
+  {
+   "t": 36.75,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 41.28,
+   "type": "sparkle",
+   "dur": 1.6,
+   "gain": 0.5
+  },
+  {
+   "t": 42.849,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 44.382,
+   "type": "sparkle",
+   "dur": 1.4,
+   "gain": 0.5
+  },
+  {
+   "t": 47.142,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 47.842,
+   "type": "tock"
+  },
+  {
+   "t": 49.999,
+   "type": "sparkle",
+   "dur": 2.2,
+   "gain": 0.7
+  },
+  {
+   "t": 52.555,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 55.165,
+   "type": "tock"
+  },
+  {
+   "t": 56.87,
+   "type": "sparkle",
+   "dur": 2.4,
+   "gain": 0.35
+  }
+ ]
+}
