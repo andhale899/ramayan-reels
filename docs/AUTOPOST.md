@@ -58,3 +58,15 @@ The Google account andhale998 owns TWO channels: English **Ramayan Retold** `UCX
   4. "Exchange authorization code for tokens" > copy the **Refresh token**.
   5. https://github.com/andhale899/ramayan-reels/settings/secrets/actions/new > Name `YT_ANALYTICS_TOKEN` > paste > Add secret.
   6. Tell Claude; it runs the `yt-analytics` Action once to confirm.
+
+## No double uploads (guard added 2026-12-20)
+
+On Dec 20 we found 10 English episodes (EP36-39, EP48-53) uploaded to YouTube twice. The cause: an upload worked, but the run could not save the new video id back to the repo (the state push failed), so a later run uploaded the same file again. The 10 extra copies were deleted in Studio. `tools/autopost/run.mjs` now has a guard, for both channels (English and Hindi):
+
+1. Before each upload the run writes `ytClaim` (a time) on the queue entry and **pushes** the queue file. If that push fails, nothing is uploaded.
+2. Right after the upload, the video id is saved and pushed at once.
+3. A queue entry with `ytClaim` but no `yt` id means a run died or could not save after uploading. The robot will **never** upload it again. It logs `CHECK STUDIO` and adds the episode to `ytCheck` in the queue file. A person or agent must look in YouTube Studio, then either put the real id in `yt`, or (if there is no such video) delete `ytClaim` so it uploads on the next run. Then remove it from `ytCheck`.
+4. A video file that already has a YouTube id on another queue entry is never uploaded again.
+5. The workflows' final "Save state" step now retries the push 5 times.
+
+Agents: never clear `yt`, `ytClaim` or move ids around in the queue files by hand without checking Studio first. To replace a video on purpose, keep the old id in `ytPrev` and set the old video Private or delete it in Studio.
