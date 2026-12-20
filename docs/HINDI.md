@@ -13,6 +13,7 @@ accounts (YouTube @ramayanretoldhindi, Instagram @ramayan.retold.hindi), catchin
 - `tools/voice.py` (`"engine": "lines"`, `"tempo": 1.15`) joins them; `tools/words.py` spreads words over the exact
   line times (Whisper small.en can't read Hindi); then the usual cues -> mix -> render.
 - `tools/hindi/check_hi.py <id>|all`: checks a Hindi copy before voicing (anchors, leftover English, length).
+- Covers: `promo/covers/episodes-hi.js` (Hindi words), `node tools/covers.mjs build B all hi` -> `promo/covers/out/epNN-B-hi.png`, JPGs in `thumbs/hi/HI-EPNN.jpg` (YouTube via autopost-hi, Instagram cover via tools/ig-web).
 - Action `hindi-render`: renders a batch on GitHub CPU runners (public repo = free minutes) and commits
   `videos/hi/HI-EPNN-<slug>.mp4`. Music tracks are copied at run time from `episodes/ep02-ravan-boon/data` (all 5 styles).
 

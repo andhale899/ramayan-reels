@@ -5,16 +5,16 @@ import { createRequire } from 'node:module';
 const { chromium } = createRequire(import.meta.url)('playwright');
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const [mode = 'options', a1, a2] = process.argv.slice(2);
+const [mode = 'options', a1, a2, lang] = process.argv.slice(2);   // lang 'hi' = Hindi covers (promo/covers/episodes-hi.js)
 const OUT = path.join(ROOT, 'promo', 'covers', 'out'); fs.mkdirSync(OUT, { recursive: true });
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.otf': 'font/otf', '.json': 'application/json' };
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.otf': 'font/otf', '.ttf': 'font/ttf', '.json': 'application/json' };
 const srv = http.createServer((q, r) => { const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); if (!f.startsWith(ROOT) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
 await new Promise((r) => srv.listen(0, '127.0.0.1', r));
 const browser = await chromium.launch(); const page = await browser.newPage();
 page.on('pageerror', (e) => console.error('PAGE', e.message));
 await page.goto(`http://127.0.0.1:${srv.address().port}/promo/covers/cover.html`);
 await page.waitForFunction(() => window.COVER?.ready, null, { timeout: 20000 });
-const png = async (ep, st) => (await page.evaluate(([e, s]) => window.COVER.render(e, s), [ep, st]));
+const png = async (ep, st) => (await page.evaluate(([e, s, l]) => window.COVER.render(e, s, l), [ep, st, lang]));
 const save = (f, url) => { fs.writeFileSync(path.join(OUT, f), Buffer.from(url.split(',')[1], 'base64')); console.log('wrote', f); };
 // compose images in the page: urls side by side at scale k, optional dashed 3:4 grid-crop lines and labels
 const sheet = (urls, labels, crop) => page.evaluate(async ([urls, labels, crop]) => {
@@ -34,7 +34,7 @@ if (mode === 'options') {
   save(`${ep}-options.jpg`, await sheet(urls, st.map((s, i) => `${s}`), true));
 }
 if (mode === 'build') {
-  const all = await page.evaluate(() => window.COVER.episodes), eps = a2 ? a2.split(',') : all;
-  for (const ep of eps) { const st = a1 || 'B', sf = st === 'A' ? '' : '-' + st, u = await png(ep, st); save(`${ep}${sf}.png`, u); save(`${ep}${sf}-grid.jpg`, await grid(u)); }
+  const all = await page.evaluate(() => window.COVER.episodes), eps = a2 && a2 !== 'all' ? a2.split(',') : all;
+  for (const ep of eps) { const st = a1 || 'B', sf = (st === 'A' ? '' : '-' + st) + (lang ? '-' + lang : ''), u = await png(ep, st); save(`${ep}${sf}.png`, u); save(`${ep}${sf}-grid.jpg`, await grid(u)); }
 }
 await browser.close(); srv.close();
