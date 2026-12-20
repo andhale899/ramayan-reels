@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sun 20 Dec 2026, 07:11 AM IST (10:41 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sun 20 Dec 2026, 01:45 PM IST (05:15 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -92,7 +92,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000-hi/script.json) · [post](../episodes/ep37-one-vs-14000-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP37-one-vs-14000.mp4](../videos/EP37-one-vs-14000.mp4) | - |
 | 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2mKZ4AVb2YU) · [IG](https://instagram.com/reel/scheduled-v18) | [EP37-one-vs-14000-v18.mp4](../videos/EP37-one-vs-14000-v18.mp4) | - |
 | 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls-hi/script.json) · [post](../episodes/ep38-khara-falls-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
-| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/jkJXmHm9saE) · [IG](https://instagram.com/reel/scheduled-v18) | [EP38-khara-falls-v18.mp4](../videos/EP38-khara-falls-v18.mp4) | - |
+| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/jkJXmHm9saE) · [IG](https://instagram.com/reel/scheduled-v18) | [EP38-khara-falls-v18.mp4](../videos/EP38-khara-falls-v18.mp4) | - |
 | 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana-hi/script.json) · [post](../episodes/ep39-akampana-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
 | 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/yZU6BpWc_cI) · [IG](https://instagram.com/reel/scheduled-v18) | [EP39-akampana-v18.mp4](../videos/EP39-akampana-v18.mp4) | - |
 | 40 | [A Sister Shames the King](../episodes/ep40-sister-shames-hi/script.json) · [post](../episodes/ep40-sister-shames-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP40-sister-shames.mp4](../videos/EP40-sister-shames.mp4) | - |
@@ -126,10 +126,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Sat 19 Dec 01:00 PM IST · EP35 One Rejected Proposal (live)
 - Sat 19 Dec 08:00 PM IST · EP36 Fourteen Arrows (live)
 - Sun 20 Dec 07:00 AM IST · EP37 One Man vs Fourteen Thousand (live)
-- Sun 20 Dec 01:00 PM IST · EP38 He Beat an Army Before Lunch (scheduled)
+- Sun 20 Dec 01:00 PM IST · EP38 He Beat an Army Before Lunch (live)
 - Sun 20 Dec 08:00 PM IST · EP39 The Spy's Dangerous Advice (scheduled)
 - Mon 21 Dec 07:00 AM IST · EP40 A Sister Shames the King (scheduled)
 - Mon 21 Dec 01:00 PM IST · EP41 The Demon Who Became a Monk (scheduled)
@@ -1930,7 +1929,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP38 · He Beat an Army Before Lunch</b> (scheduled, music: bansuri)</summary>
+<details><summary><b>EP38 · He Beat an Army Before Lunch</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/jkJXmHm9saE/mqdefault.jpg)<br>
 **Hook:** One prince destroyed an army of fourteen thousand before lunch.
