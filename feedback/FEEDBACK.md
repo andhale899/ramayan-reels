@@ -309,3 +309,6 @@ What is different (best guess, no IG retention data to prove it):
 Copy cheaply (test on 2-3 upcoming scripts first, per the small-sample rule):
 - Number hook + on-screen countdown payoff: pick a scene with a countable thing (arrows, days, heads, steps, lamps) and count it out loud.
 - Prefer one action/feat scene per reel over multi-event recaps.
+
+## 2026-12-20 22:50 UTC · Pankaj: "Episode 34 is working really well, check why"
+Fresh numbers (IG media/info + YT Studio, Browser 2): **EP34 Jatayu = IG 133 views / 3 likes, YT 29 views**, the same as its neighbours (IG 116-140, YT 5-49). The reel that is actually working is **EP36 "Fourteen demons": IG 1,116 views, 22 likes** (was 609 at 04:40 UTC, still climbing; YT only 13). Likely a voice-call mishearing of 36 as 34; asked Pankaj to confirm. EP36 analysis: see the 2026-12-20 04:40 entry above. Unconfirmed until Pankaj answers.
