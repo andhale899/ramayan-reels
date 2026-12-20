@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sun 20 Dec 2026, 05:02 AM IST (08:32 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sun 20 Dec 2026, 05:55 AM IST (09:25 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -17,7 +17,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 | # | script | status | music | slot (IST / Buenos Aires) | links | video | stats (views / likes / shares / avg watch) |
 |---|---|---|---|---|---|---|---|
-| 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem-hi/script.json) · [post](../episodes/ep01-first-poem-hi/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | devotional | - | - · - | - | - |
+| 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem-hi/script.json) · [post](../episodes/ep01-first-poem-hi/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | devotional | - | - · - | - | - |
 | 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem/script.json) · [post](../episodes/ep01-first-poem/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Mon 07 Dec 05:00 PM IST<br>Mon 08:30 AM BA | [YT](https://youtube.com/shorts/QXZIy9vuCnA) · IG by hand | - | ig_views 117 / yt_views 16 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
 | 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon-hi/script.json) · [post](../episodes/ep02-ravan-boon-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | - |
 | 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon/script.json) · [post](../episodes/ep02-ravan-boon/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 AM IST<br>Mon 09:30 PM BA | [YT](https://youtube.com/shorts/l_d0cbe7soA) · IG by hand | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | ig_views 127 / yt_views 2 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
@@ -158,7 +158,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Scripts
 
-<details><summary><b>EP1 · How the Ramayan Began: The First Poem</b> (scripted, music: devotional)</summary>
+<details><summary><b>EP1 · How the Ramayan Began: The First Poem</b> (voiced, music: devotional)</summary>
 
 
 **Hook:** एक तीर ने एक पक्षी को मारा, और पहली कविता का जन्म हुआ।
