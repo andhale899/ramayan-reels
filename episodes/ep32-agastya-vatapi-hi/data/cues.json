@@ -1,0 +1,160 @@
+{
+ "duration": 68.597,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 1.04,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 4.7,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 10.558,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 11.455,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 12.689,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 15.572,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 16.024,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 19.547,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 21.458,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 23.712,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 24.287,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 27.335,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 29.187,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 30.159,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 32.006,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 36.401,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 37.034,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 39.982,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 41.62,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 42.599,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 46.023,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 47.808,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 48.265,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 51.626,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 53.672,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 58.382,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 59.996,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 60.877,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 62.917,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 63.854,
+   "type": "whoosh",
+   "gain": 0.4
+  }
+ ]
+}
