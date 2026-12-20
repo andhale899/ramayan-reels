@@ -14,13 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
-      - run: uv venv -q --seed -p 3.11 /tmp/v && uv pip install -q --python /tmp/v/bin/python "git+https://github.com/huggingface/parler-tts.git" numpy sentencepiece soundfile scipy "torch==2.5.1" --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match && uv pip install -q --python /tmp/v/bin/python --no-deps -U "protobuf>=5.28"
+      - run: uv venv -q --seed -p 3.11 /tmp/v && uv pip install -q --python /tmp/v/bin/python "git+https://github.com/huggingface/parler-tts.git" numpy sentencepiece soundfile scipy "torch==2.5.1" "torchaudio==2.5.1" --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match && uv pip install -q --python /tmp/v/bin/python --no-deps -U "protobuf>=5.28"
       - name: Generate
         env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
         run: |
           [ -n "$HF_TOKEN" ] || { echo "HF_TOKEN secret missing"; exit 1; }
           if grep -q '^hindi' .github/indic-parler.run 2>/dev/null; then   # Hindi EP53 sample: one WAV per line
-            /tmp/v/bin/python tools/hindi/voices.py indic_parler episodes/ep53-sugriva-pact-hi
+            ONLY="$(sed -n 's/^hindi.*only=\([0-9,]*\).*/\1/p' .github/indic-parler.run)" /tmp/v/bin/python tools/hindi/voices.py indic_parler episodes/ep53-sugriva-pact-hi
           else
             cd tools/voicecmp && /tmp/v/bin/python indian.py indic_parler ../../docs/voice-compare/indian-clips
           fi
@@ -28,4 +28,4 @@ jobs:
         run: |
           git config user.name "voice-compare bot"; git config user.email "actions@users.noreply.github.com"
           git pull -q --rebase origin ${{ github.ref_name }} || true
-          git add docs/voice-compare/indian-clips episodes/ep53-sugriva-pact-hi/data/voices 2>/dev/null; git add -A docs/voice-compare/indian-clips episodes/ep53-sugriva-pact-hi/data/voices && git commit -m "indic-parler: clips" && git push origin HEAD:${{ github.ref_name }}
+          git add -A docs/voice-compare/indian-clips || true; git add -f episodes/ep53-sugriva-pact-hi/data/voices/parler_* || true; git commit -m "indic-parler: clips" && git push origin HEAD:${{ github.ref_name }}

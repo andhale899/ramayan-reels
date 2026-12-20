@@ -42,6 +42,7 @@ Deleting a line's WAV makes voices.py regenerate only that line.
 
 Not included: Chatterbox Turbo (English only), Qwen3-TTS VoiceDesign (no Hindi in its language list), MMS-TTS Hindi and F5/IndicF5-style
 models with non-commercial or unclear licences. Faster-whisper (small, Hindi) heard every tested voice correctly on lines 0, 9 and 14.
+Indic Parler (31-32) was made for the 3 comparison lines only (`only=0,9,14` in .github/indic-parler.run); Divya (32) slurs a few words.
 The voice-18 clone (29) carries some English accent into Hindi; the clone of a Hindi reference (30) sounds more native.
 
 Pankaj's pick: (pending)
