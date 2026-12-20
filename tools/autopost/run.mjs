@@ -53,7 +53,7 @@ for (const e of s.episodes) {
     } catch (x) { console.error(e.id, 'YT', x.message); if (/quota|uploadLimitExceeded/i.test(x.message)) { ytStop = true; s.ytBlockedUntil = (/uploadLimit/i.test(x.message) ? new Date(now + 6 * 3600e3) : nextPacificMidnight()).toISOString(); console.log('YouTube paused until', s.ytBlockedUntil); } else failed++; }
   }
   // YouTube cover: thumbs/EPNN.jpg (2026-12-09, cover style B). 403 = retried daily (see thumbRetryAt); other errors recorded, not retried.
-  const thumb = `thumbs/${e.video.slice(0, 4)}.jpg`;
+  const thumb = HI ? `thumbs/hi/${e.video.slice(3, 10)}.jpg` : `thumbs/${e.video.slice(0, 4)}.jpg`;   // Hindi: thumbs/hi/HI-EPNN.jpg
   if (e.yt && !e.thumb && !e.thumbErr && !ytStop && thumbOk && fs.existsSync(thumb)) {
     try { e.thumb = await ytThumb(e.yt, thumb); console.log(e.id, 'YT thumbnail set'); } catch (x) { console.error(e.id, 'YT thumb', x.message); if (/ 403 /.test(x.message)) thumbFail(x); else e.thumbErr = x.message.slice(0, 200); }
   }
