@@ -293,3 +293,19 @@ Read:
 - IG: still stuck at ~115-145 per reel. EP36 at 175 after 8 h is the best non-EP4 start in a week; watch it. EP31 still 12 (not pushed).
 - YT: EP26-35 now ~200 views total, up ~+50 since yesterday. EP29 grew 23 -> 34. EP32 Opening v2 (19) is in line with its neighbours, too early to call; read with EP37/EP42 after Dec 21.
 - No YT Analytics token yet, so "stayed to watch" still unknown.
+
+## 2026-12-20 04:40 UTC · Why EP36 "Fourteen demons" broke out on IG (Pankaj asked)
+IG media/info (Browser 2): **EP36 609 views, 12 likes** in ~14 h (was 175 at 8 h, so it passed IG's ~120-view test batch into a second wave). Every other reel EP26-37 sits at 112-140 views, 0-3 likes. Only EP4 did this before.
+
+Same as neighbours (so NOT the cause): new voice 18 + SFX (all EP26+ have it), cinematic music (EP29/EP33 also cinematic, 131/116), 8 PM IST slot (EP30/EP33 same slot, 129/116), no Opening v2 (EP36 is a control), length 76 s (longer than most).
+
+What is different (best guess, no IG retention data to prove it):
+1. Hook is a concrete, checkable promise: "Fourteen demons attacked. Ram needed exactly fourteen arrows." Viewers stay to see if it's true.
+2. A live countdown pays it off: "Four. Five. Six. Seven... Thirteen. And fourteen." Counting makes people watch to the end (completion), and the count is short, rhythmic lines.
+3. One continuous action scene (warning, laugh, arrows) instead of plot summary; hero wins against odds.
+4. Ends on a bigger threat (army of fourteen thousand), so the story opens up instead of closing.
+5. Like rate ~2% vs ~1% elsewhere: people enjoyed it, which feeds the second push.
+
+Copy cheaply (test on 2-3 upcoming scripts first, per the small-sample rule):
+- Number hook + on-screen countdown payoff: pick a scene with a countable thing (arrows, days, heads, steps, lamps) and count it out loud.
+- Prefer one action/feat scene per reel over multi-event recaps.
