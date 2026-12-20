@@ -4,7 +4,8 @@
 //   node tools/autopost/run.mjs test-ig <file>  -> publish a test Reel to Instagram (it goes public!)
 // Videos are committed in the repo under videos/ (the GitHub API blocks release uploads for agents).
 import fs from 'node:fs';
-import { load, save, parsePost, HI } from './lib.mjs';
+import { execSync } from 'node:child_process';
+import { load, save, parsePost, HI, SCHEDULE } from './lib.mjs';
 import { ytUpload, ytThumb, YT_CHANNEL, ytTokenTag, YT_TOKEN_SECRET } from './youtube.mjs';
 import { igPublish } from './instagram.mjs';
 const [cmd, arg] = process.argv.slice(2);
@@ -29,6 +30,25 @@ function nextPacificMidnight() {
   return new Date(now + 8 * 3600e3);
 }
 s.episodes.sort((a, b) => Date.parse(a.slot) - Date.parse(b.slot));
+// NO-DOUBLE-UPLOAD GUARD (2026-12-20, after 10 English episodes were found uploaded twice):
+// 1) Before each YouTube upload the run writes e.ytClaim and PUSHES the queue file. If that push fails, no upload.
+// 2) After the upload the id is saved and pushed at once. A claim with no id left in the repo means a run died or
+//    could not save after uploading: that episode is NEVER uploaded again by the robot. It logs "CHECK STUDIO" and
+//    waits for a person/agent to look in Studio and then either fill e.yt with the real id or delete e.ytClaim.
+// 3) A video file that already has a YouTube id on another queue entry is never uploaded again.
+// Outside GitHub Actions (local runs) the push is skipped.
+const CI = !!process.env.GITHUB_ACTIONS;
+function pushState(msg) {
+  save(s); if (!CI) return true;
+  for (let i = 0; i < 5; i++) {
+    try {
+      execSync(`git add ${SCHEDULE} && (git diff --cached --quiet || git commit -q -m "${msg}") && git pull -q --rebase && git push -q`, { stdio: 'pipe' });
+      return true;
+    } catch (x) { console.error('push state failed', i + 1, String(x.stderr || x.message).slice(0, 200)); try { execSync('git rebase --abort', { stdio: 'pipe' }); } catch {} execSync(`sleep ${5 + i * 5}`); }
+  }
+  return false;
+}
+const ytDone = new Set(s.episodes.filter((x) => x.yt).map((x) => x.video));
 // Covers for videos not in the queue (EP1 was uploaded by hand): s.extraThumbs = { "EP01": "<yt id>" } -> set once, then marked done.
 // If YouTube refuses covers (403, channel not yet allowed custom thumbnails), all cover tries pause 24 h (s.thumbRetryAt).
 let thumbOk = !s.thumbRetryAt || now >= Date.parse(s.thumbRetryAt);
@@ -43,14 +63,20 @@ for (const e of s.episodes) {
   const post = parsePost(`episodes/${e.id}/post.md`);
   // YouTube: upload in slot order (private + publishAt = slot). A slot already missed (e.g. after a wrong-channel fix)
   // is uploaded PUBLIC right away, still in episode order, so the story never skips. Stop for the day on quota errors.
-  if (!e.yt && !ytStop && ytUploads < 6) {
+  if (!e.yt && e.ytClaim) { console.error(e.id, 'CHECK STUDIO: an upload was started', e.ytClaim, 'but no id was saved. Not uploading again (see guard note).'); (s.ytCheck ||= []).includes(e.id) || s.ytCheck.push(e.id); }
+  else if (!e.yt && ytDone.has(e.video)) { console.error(e.id, 'SKIP: this video file already has a YouTube id in the queue'); }
+  else if (!e.yt && !ytStop && ytUploads < 6) {
     const late = slot <= now + 20 * 60e3;
+    e.ytClaim = new Date().toISOString();
+    if (!pushState(`autopost: claim ${e.id}`)) { delete e.ytClaim; save(s); ytStop = true; failed++; console.error(e.id, 'could not save the claim, so no upload this run'); continue; }
     try {
       const v = await ytUpload({ file, title: post.ytTitle, description: post.ytDescription, ...(late ? { privacy: 'public' } : { publishAt: new Date(slot).toISOString() }) });
       ytUploads++;
       if (v.channelId !== YT_CHANNEL) { (e.ytWrong ||= []).push(v.id); s.ytBadToken = ytTokenTag(); ytStop = true; failed++; console.error(e.id, 'YT WRONG CHANNEL', v.channelId, v.id, '- holding YouTube until the token is replaced'); }
-      else { e.yt = v.id; if (late) e.ytLate = true; console.log(e.id, late ? 'YT published now (missed slot)' : 'YT scheduled', e.yt); }
-    } catch (x) { console.error(e.id, 'YT', x.message); if (/quota|uploadLimitExceeded/i.test(x.message)) { ytStop = true; s.ytBlockedUntil = (/uploadLimit/i.test(x.message) ? new Date(now + 6 * 3600e3) : nextPacificMidnight()).toISOString(); console.log('YouTube paused until', s.ytBlockedUntil); } else failed++; }
+      else { e.yt = v.id; ytDone.add(e.video); if (late) e.ytLate = true; console.log(e.id, late ? 'YT published now (missed slot)' : 'YT scheduled', e.yt); }
+      delete e.ytClaim; pushState(`autopost: ${e.id} uploaded`);
+    } catch (x) { console.error(e.id, 'YT', x.message); if (/^YT init /.test(x.message) || /missing secret|oauth2/.test(x.message)) delete e.ytClaim;   // init failed = nothing was created on YouTube
+      if (/quota|uploadLimitExceeded/i.test(x.message)) { ytStop = true; s.ytBlockedUntil = (/uploadLimit/i.test(x.message) ? new Date(now + 6 * 3600e3) : nextPacificMidnight()).toISOString(); console.log('YouTube paused until', s.ytBlockedUntil); } else failed++; }
   }
   // YouTube cover: thumbs/EPNN.jpg (2026-12-09, cover style B). 403 = retried daily (see thumbRetryAt); other errors recorded, not retried.
   const thumb = HI ? `thumbs/hi/${e.video.slice(3, 10)}.jpg` : `thumbs/${e.video.slice(0, 4)}.jpg`;   // Hindi: thumbs/hi/HI-EPNN.jpg
