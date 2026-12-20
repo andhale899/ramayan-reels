@@ -252,7 +252,7 @@
       "comments": 0,
       "updated": "2026-12-19T22:35Z",
       "yt_views": 17,
-      "yt_updated": "2026-12-19T22:35Z"
+      "yt_updated": "2026-12-20T22:50Z"
     },
     "ep23-bharat-returns": {
       "ig_views": 123,
@@ -287,15 +287,15 @@
       "shares": 0,
       "comments": 0,
       "updated": "2026-12-19T22:35Z",
-      "yt_views": 11,
-      "yt_updated": "2026-12-19T22:35Z"
+      "yt_views": 12,
+      "yt_updated": "2026-12-20T22:50Z"
     },
     "ep28-anasuya-gift": {
       "ig_views": 133,
-      "yt_views": 47,
+      "yt_views": 49,
       "likes": 1,
       "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z",
+      "yt_updated": "2026-12-20T22:50Z",
       "comments": 0
     },
     "ep29-viradha": {
@@ -303,66 +303,84 @@
       "yt_views": 34,
       "likes": 1,
       "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z",
+      "yt_updated": "2026-12-20T22:50Z",
       "comments": 0
     },
     "ep30-sharabhanga": {
       "ig_views": 129,
-      "yt_views": 4,
+      "yt_views": 5,
       "likes": 1,
       "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z",
+      "yt_updated": "2026-12-20T22:50Z",
       "comments": 0
     },
     "ep31-hill-of-bones": {
       "ig_views": 12,
-      "yt_views": 17,
+      "yt_views": 19,
       "likes": 4,
       "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z",
+      "yt_updated": "2026-12-20T22:50Z",
       "note": "IG stuck at 12 views after 21 h (likes 4): looks not distributed",
       "comments": 0
     },
     "ep32-agastya-vatapi": {
       "ig_views": 140,
-      "yt_views": 19,
+      "yt_views": 24,
       "likes": 3,
-      "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z",
+      "updated": "2026-12-20T22:50Z",
+      "yt_updated": "2026-12-20T22:50Z",
       "note": "YT = Opening v2 test, 15 h old at check",
       "comments": 0
     },
     "ep33-agastya-weapons": {
       "ig_views": 116,
-      "yt_views": 11,
+      "yt_views": 17,
       "likes": 1,
-      "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z",
+      "updated": "2026-12-20T22:50Z",
+      "yt_updated": "2026-12-20T22:50Z",
       "comments": 0
     },
     "ep34-jatayu-panchavati": {
       "ig_views": 133,
       "likes": 3,
       "comments": 0,
-      "yt_views": 20,
-      "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z"
+      "yt_views": 29,
+      "updated": "2026-12-20T22:50Z",
+      "yt_updated": "2026-12-20T22:50Z"
     },
     "ep35-shurpanakha": {
-      "ig_views": 131,
+      "ig_views": 132,
       "likes": 1,
       "comments": 1,
-      "yt_views": 12,
-      "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z"
+      "yt_views": 34,
+      "updated": "2026-12-20T22:50Z",
+      "yt_updated": "2026-12-20T22:50Z"
     },
     "ep36-fourteen-demons": {
-      "ig_views": 175,
-      "likes": 3,
+      "ig_views": 1116,
+      "likes": 22,
       "comments": 0,
-      "yt_views": 1,
-      "updated": "2026-12-19T22:35Z",
-      "yt_updated": "2026-12-19T22:35Z"
+      "yt_views": 13,
+      "updated": "2026-12-20T22:50Z",
+      "yt_updated": "2026-12-20T22:50Z"
+    },
+    "ep37-one-vs-14000": {
+      "ig_views": 132,
+      "updated": "2026-12-20T22:50Z",
+      "yt_views": 21,
+      "yt_updated": "2026-12-20T22:50Z"
+    },
+    "ep38-khara-falls": {
+      "ig_views": 132,
+      "updated": "2026-12-20T22:50Z",
+      "yt_views": 17,
+      "yt_updated": "2026-12-20T22:50Z"
+    },
+    "ep39-akampana": {
+      "ig_views": 135,
+      "updated": "2026-12-20T22:50Z",
+      "yt_views": 4,
+      "yt_updated": "2026-12-20T22:50Z"
     }
   }
 }
