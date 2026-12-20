@@ -1,0 +1,160 @@
+{
+ "duration": 66.647,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 0.651,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 3.475,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 7.1,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 7.863,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 10.31,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 11.371,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 12.424,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 15.989,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 17.292,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 19.758,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 23.196,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 27.296,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 27.944,
+   "type": "alarm",
+   "gain": 0.6
+  },
+  {
+   "t": 29.036,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 30.498,
+   "type": "alarm",
+   "gain": 0.6
+  },
+  {
+   "t": 31.951,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 33.794,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 35.703,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 39.007,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 42.79,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 44.969,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 46.77,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 47.292,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 52.046,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 53.397,
+   "type": "alarm",
+   "gain": 0.6
+  },
+  {
+   "t": 55.862,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 57.68,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 58.969,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 59.659,
+   "type": "slide",
+   "gain": 0.6
+  },
+  {
+   "t": 61.315,
+   "type": "whoosh",
+   "gain": 0.4
+  }
+ ]
+}
