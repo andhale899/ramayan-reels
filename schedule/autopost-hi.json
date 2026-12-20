@@ -37,7 +37,8 @@
       "id": "ep05-tataka-hi",
       "slot": "2026-12-21T09:30:00Z",
       "video": "hi/HI-EP05-tataka.mp4",
-      "ytBroken": "J7F5MwiQ2dw"
+      "ytBroken": "J7F5MwiQ2dw",
+      "ytClaim": "2026-12-20T14:56:56.105Z"
     },
     {
       "id": "ep06-divine-weapons-hi",
@@ -276,6 +277,5 @@
       "video": "hi/HI-EP52-shabari.mp4"
     }
   ],
-  "thumbRetryAt": "2026-12-21T08:49:34.894Z",
-  "ytBlockedUntil": "2026-12-20T14:49:34.894Z"
+  "thumbRetryAt": "2026-12-21T08:49:34.894Z"
 }
