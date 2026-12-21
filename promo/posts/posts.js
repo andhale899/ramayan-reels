@@ -8,6 +8,9 @@ import { logo } from '../../src/kit/brand.js';
 import { who, txt, brand, halftone, shade } from '../covers/cover.js';
 
 export const W = 1080, H = 1350;
+// Text that changes with the post's language (post.lang = 'hi' for the Hindi channel).
+const STR = { en: { handle: '@ramayan.retold', swipe: 'SWIPE  ›', comment: 'COMMENT YOUR ANSWER' }, hi: { handle: '@ramayan.retold.hindi', swipe: 'स्वाइप करें  ›', comment: 'कमेंट में जवाब दें' } };
+let L = STR.en;
 const INK = '#140E1A', CREAM = '#FFF4DC', RED = '#D62839', YEL = '#FFD23F', GOLD = '#FFD36A';
 
 function place(fn, o = {}, dy = -330) { ctx.save(); ctx.translate(0, dy); PL[fn](0, o); ctx.restore(); }
@@ -18,9 +21,9 @@ function para(str, x, y, size, col = CREAM, o = {}) {   // wrapped body text, re
   for (const w of str.split(' ')) { const t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > mw && cur) { lines.push(cur); cur = w; } else cur = t; }
   lines.push(cur); lines.forEach((l, i) => ctx.fillText(l, x, y + i * lh)); ctx.restore(); return y + lines.length * lh;
 }
-function handle(y = H - 60, col = CREAM) { ctx.save(); ctx.font = '900 30px Inter'; ctx.letterSpacing = '2px'; ctx.fillStyle = col; ctx.globalAlpha = 0.85; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('@ramayan.retold', W / 2, y); ctx.restore(); ctx.letterSpacing = '0px'; }
+function handle(y = H - 60, col = CREAM) { ctx.save(); ctx.font = '900 30px Inter'; ctx.letterSpacing = '2px'; ctx.fillStyle = col; ctx.globalAlpha = 0.85; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(L.handle, W / 2, y); ctx.restore(); ctx.letterSpacing = '0px'; }
 function dots(n, i, y = H - 110) { for (let k = 0; k < n; k++) { ctx.beginPath(); ctx.arc(W / 2 + (k - (n - 1) / 2) * 34, y, k === i ? 10 : 7, 0, TAU); ctx.fillStyle = k === i ? GOLD : 'rgba(255,244,220,0.45)'; ctx.fill(); } }
-function swipe(y = H - 160) { txt('SWIPE  ›', W - 170, y, 40, GOLD, { stroke: 0.1 }); }
+function swipe(y = H - 160) { txt(L.swipe, W - 170, y, 40, GOLD, { stroke: 0.1 }); }
 function panel(x, y, w, h, col = 'rgba(14,10,30,0.72)', edge = GOLD) { ctx.save(); ctx.fillStyle = col; ctx.beginPath(); ctx.roundRect(x, y, w, h, 28); ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = edge; ctx.stroke(); ctx.restore(); }
 
 // Each template takes one data object (see posts-data.js). Shared fields:
@@ -69,7 +72,7 @@ function quiz(d) {
   d.opts.forEach((v, i) => { const l = 'ABCD'[i], x = 80 + (i % 2) * 470, y = 880 + Math.floor(i / 2) * 170; panel(x, y, 450, 140, 'rgba(20,14,26,0.85)', CREAM);
     ctx.beginPath(); ctx.arc(x + 75, y + 70, 46, 0, TAU); ctx.fillStyle = RED; ctx.fill(); txt(l, x + 75, y + 72, 56, '#FFFFFF', { stroke: 0, shadow: false });
     txt(v, x + 280, y + 72, 72, CREAM, { stroke: 0, shadow: false, maxW: 300 }); });
-  txt('COMMENT YOUR ANSWER', 540, H - 70, 46, GOLD, { stroke: 0.1 });
+  txt(L.comment, 540, H - 70, 46, GOLD, { stroke: 0.1 });
 }
 // CAROUSEL (3 slides): hook → the secret as a list → what it led to + watch the reel.
 function hook(d) {
@@ -92,6 +95,7 @@ function cta(d) {
 }
 
 export const TEMPLATES = { fact, character, verse, quiz, hook, list, cta };
-import { POSTS } from './posts-data.js';
-export { POSTS };
-export function draw(id, i) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); const s = POSTS[id].slides[i]; TEMPLATES[s.t](s); }
+import { POSTS as EN } from './posts-data.js';
+import { POSTS_HI } from './posts-data-hi.js';
+export const POSTS = { ...EN, ...POSTS_HI };
+export function draw(id, i) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); L = STR[POSTS[id].lang || 'en']; const s = POSTS[id].slides[i]; TEMPLATES[s.t](s); }
