@@ -1,0 +1,13 @@
+{
+  "note": "Hindi IG image posts, 1 a day (Pankaj, Dec 21). Posted LIVE by the daily scheduled task, runbook tools/ig-web/HINDI_POSTS.md. Next = first entry with no ig. Files: promo/posts/out/<id>.png or <id>-1.png,-2.png,-3.png (carousel). Caption = caption field of promo/posts/posts-data-hi.js.",
+  "queue": [
+    { "id": "hi1-fact-ravan-boon", "slides": 1, "ig": "posted", "igUrl": "https://www.instagram.com/p/DhMt93ePlvT/", "igAt": "2026-12-21T05:45:00Z" },
+    { "id": "hi2-quiz-tataka", "slides": 1 },
+    { "id": "hi4-character-vishwamitra", "slides": 1 },
+    { "id": "hi5-verse-first-poem", "slides": 1 },
+    { "id": "hi3-carousel-bala-atibala", "slides": 3 },
+    { "id": "hi6-quiz-shiva-bow", "slides": 1 },
+    { "id": "hi7-fact-dasharatha-curse", "slides": 1 },
+    { "id": "hi8-carousel-sandals", "slides": 3 }
+  ]
+}
