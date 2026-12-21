@@ -313,3 +313,11 @@ Copy cheaply (test on 2-3 upcoming scripts first, per the small-sample rule):
 ## 2026-12-20 22:50 UTC · Pankaj: "Episode 34 is working really well, check why"
 Fresh numbers (IG media/info + YT Studio, Browser 2): **EP34 Jatayu = IG 133 views / 3 likes, YT 29 views**, the same as its neighbours (IG 116-140, YT 5-49). The reel that is actually working is **EP36 "Fourteen demons": IG 1,116 views, 22 likes** (was 609 at 04:40 UTC, still climbing; YT only 13). Likely a voice-call mishearing of 36 as 34; asked Pankaj to confirm. EP36 analysis: see the 2026-12-20 04:40 entry above. Unconfirmed until Pankaj answers.
 - Update 22:55 UTC: the reel Pankaj called "Episode 34" is **EP36 Fourteen demons** (his IG Insights PDF). Insights: 1.1K views, 1K viewers, **avg watch 19.1 s of 75 s (~25%)**, 22 likes, **4 shares (first shares on any reel)**, 1 save, 0 comments. Shares are the likely trigger for the second push; the 19 s average says most viewers still leave in the first third, so the hook and countdown pull, but the middle does not hold.
+
+## 2026-12-21 02:30 UTC · All four channels (IG media/info JSON + public YT Shorts pages, Browser 2, text only)
+**English IG** @ramayan.retold: 1 follower, 48 posts. EP31-41 sit at 103-140 views (EP31 still 12). **EP36 Fourteen demons 1,117 views / 22 likes**, now flat (1,116 at Dec 20 22:50).
+**English YT** @ramayan.retold: 5 subscribers, ~680 views on the public Shorts. Top: EP28 Anasuya gift 49, Guha river 39, EP35 Shurpanakha 36, EP29 Viradha 34, EP34 Jatayu 29. EP36 only 13 on YT. EP37 (Opening v2 test) 21, in line with neighbours.
+**Hindi IG** @ramayan.retold.hindi: 0 followers, 5 reels. HI-EP2 262 views / 6 likes, HI-EP3 147, HI-EP5 158 (live 00:59Z). **HI-EP1 and HI-EP4 show 0 views: media/info says integrity_review_decision "pending"** (Instagram is holding them in review, not showing them).
+**Hindi YT** @ramayanretoldhindi: only HI-EP1 public (2 views). 4 of 52 uploaded; channel upload limit pauses autopost-hi until 04:02Z, so YT will run days behind the 8/day slots.
+
+Read: same picture as last week. Every reel gets IG's ~120-view test batch and stops, except number-hook EP36. Hindi IG starts a bit higher (EP2 262) on a brand-new account.
