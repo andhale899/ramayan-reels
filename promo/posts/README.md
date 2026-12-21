@@ -26,5 +26,5 @@ Same look as reel cover style B: scene from `src/kit/places.js`, cast from `src/
   **Never use the `image/jpeg,image/png` input**: that is the PROFILE PICTURE input and changes the account picture at once (happened 2026-12-21; restored from `assets/brand/profile-picture.png` on that same input).
   Select Crop > 4:5, real click Next (~[972,108]), real click Next (~[1143,107]), paste caption (ClipboardEvent), 1 switch = no schedule, click Share, wait for "Your post has been shared".
 - Avoid the reel task's minutes (:55 of odd UTC hours): the same browser posts the Hindi reels then.
-- Log: hi1-fact-ravan-boon posted 2026-12-21 ~05:45Z → instagram.com/p/DhMt93ePlvT/. hi2 (quiz), hi3 (carousel) rendered, not posted yet.
+- Daily from 2026-12-21: queue schedule/posts-hi.json, runbook tools/ig-web/HINDI_POSTS.md, daily scheduled task at 12:25Z.
 - Hindi YT community posts: not done. Browser 2 is not signed in as the Hindi channel; the Hindi channel is under andhale998 (Browser 1). English YT uses text + Quiz posts (no images); same would apply.
