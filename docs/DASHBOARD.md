@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Mon 21 Dec 2026, 04:20 AM IST (07:50 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Mon 21 Dec 2026, 07:15 AM IST (10:45 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -95,7 +95,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana-hi/script.json) · [post](../episodes/ep39-akampana-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
 | 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/yZU6BpWc_cI) · [IG](https://instagram.com/reel/scheduled-v18) | [EP39-akampana-v18.mp4](../videos/EP39-akampana-v18.mp4) | ig_views 135 / yt_views 4 |
 | 40 | [A Sister Shames the King](../episodes/ep40-sister-shames-hi/script.json) · [post](../episodes/ep40-sister-shames-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP40-sister-shames.mp4](../videos/EP40-sister-shames.mp4) | - |
-| 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Mon 21 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/pDpdHrLc1wA) · [IG](https://instagram.com/reel/scheduled-v18) | [EP40-sister-shames-v18.mp4](../videos/EP40-sister-shames-v18.mp4) | - |
+| 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Mon 21 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/pDpdHrLc1wA) · [IG](https://instagram.com/reel/scheduled-v18) | [EP40-sister-shames-v18.mp4](../videos/EP40-sister-shames-v18.mp4) | - |
 | 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns-hi/script.json) · [post](../episodes/ep41-maricha-warns-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP41-maricha-warns.mp4](../videos/EP41-maricha-warns.mp4) | - |
 | 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 21 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/lnLW2wkQ4Ms) · [IG](https://instagram.com/reel/scheduled-v18) | [EP41-maricha-warns-v18.mp4](../videos/EP41-maricha-warns-v18.mp4) | - |
 | 42 | [The Golden Deer](../episodes/ep42-golden-deer-hi/script.json) · [post](../episodes/ep42-golden-deer-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP42-golden-deer.mp4](../videos/EP42-golden-deer.mp4) | - |
@@ -125,10 +125,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Sun 20 Dec 07:00 AM IST · EP37 One Man vs Fourteen Thousand (live)
 - Sun 20 Dec 01:00 PM IST · EP38 He Beat an Army Before Lunch (live)
 - Sun 20 Dec 08:00 PM IST · EP39 The Spy's Dangerous Advice (live)
-- Mon 21 Dec 07:00 AM IST · EP40 A Sister Shames the King (scheduled)
+- Mon 21 Dec 07:00 AM IST · EP40 A Sister Shames the King (live)
 - Mon 21 Dec 01:00 PM IST · EP41 The Demon Who Became a Monk (scheduled)
 - Mon 21 Dec 08:00 PM IST · EP42 The Golden Deer (scheduled)
 - Tue 22 Dec 07:00 AM IST · EP43 A Stolen Voice (scheduled)
@@ -2031,7 +2030,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP40 · A Sister Shames the King</b> (scheduled, music: piano)</summary>
+<details><summary><b>EP40 · A Sister Shames the King</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/pDpdHrLc1wA/mqdefault.jpg)<br>
 **Hook:** A wounded sister turned the most powerful king into a thief.
