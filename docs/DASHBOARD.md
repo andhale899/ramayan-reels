@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Mon 21 Dec 2026, 01:16 PM IST (04:46 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Mon 21 Dec 2026, 08:32 PM IST (12:02 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -99,7 +99,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns-hi/script.json) · [post](../episodes/ep41-maricha-warns-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP41-maricha-warns.mp4](../videos/EP41-maricha-warns.mp4) | - |
 | 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 21 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/lnLW2wkQ4Ms) · [IG](https://instagram.com/reel/scheduled-v18) | [EP41-maricha-warns-v18.mp4](../videos/EP41-maricha-warns-v18.mp4) | - |
 | 42 | [The Golden Deer](../episodes/ep42-golden-deer-hi/script.json) · [post](../episodes/ep42-golden-deer-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP42-golden-deer.mp4](../videos/EP42-golden-deer.mp4) | - |
-| 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Mon 21 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/98MM8aEnWH8) · [IG](https://instagram.com/reel/scheduled-v18) | [EP42-golden-deer-v18.mp4](../videos/EP42-golden-deer-v18.mp4) | - |
+| 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Mon 21 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/98MM8aEnWH8) · [IG](https://instagram.com/reel/scheduled-v18) | [EP42-golden-deer-v18.mp4](../videos/EP42-golden-deer-v18.mp4) | - |
 | 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest-hi/script.json) · [post](../episodes/ep43-voice-in-forest-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP43-voice-in-forest.mp4](../videos/EP43-voice-in-forest.mp4) | - |
 | 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Tue 22 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/cn1gmIqnrBo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP43-voice-in-forest-v18.mp4](../videos/EP43-voice-in-forest-v18.mp4) | - |
 | 44 | [The False Sage](../episodes/ep44-false-sage-hi/script.json) · [post](../episodes/ep44-false-sage-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP44-false-sage.mp4](../videos/EP44-false-sage.mp4) | - |
@@ -125,10 +125,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Sun 20 Dec 08:00 PM IST · EP39 The Spy's Dangerous Advice (live)
 - Mon 21 Dec 07:00 AM IST · EP40 A Sister Shames the King (live)
 - Mon 21 Dec 01:00 PM IST · EP41 The Demon Who Became a Monk (live)
-- Mon 21 Dec 08:00 PM IST · EP42 The Golden Deer (scheduled)
+- Mon 21 Dec 08:00 PM IST · EP42 The Golden Deer (live)
 - Tue 22 Dec 07:00 AM IST · EP43 A Stolen Voice (scheduled)
 - Tue 22 Dec 01:00 PM IST · EP44 The False Sage (scheduled)
 - Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (scheduled)
@@ -2137,7 +2136,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP42 · The Golden Deer</b> (scheduled, music: santoor)</summary>
+<details><summary><b>EP42 · The Golden Deer</b> (live, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/98MM8aEnWH8/mqdefault.jpg)<br>
 **Hook:** This golden deer was not a deer at all.
