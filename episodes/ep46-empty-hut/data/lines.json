@@ -1,121 +1,121 @@
 {
- "duration": 63.185,
- "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "duration": 68.44,
+ "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "Ram ran home, and the silence told him everything.",
    "start": 0.3,
-   "end": 3.647
+   "end": 3.419
   },
   {
    "i": 1,
    "text": "Ram, a prince, lived in the forest with his wife, Sita.",
-   "start": 4.247,
-   "end": 7.917
+   "start": 4.219,
+   "end": 7.791
   },
   {
    "i": 2,
    "text": "He had just killed a demon who cried out in his voice.",
-   "start": 8.517,
-   "end": 11.481
+   "start": 8.391,
+   "end": 11.712
   },
   {
    "i": 3,
    "text": "Jackals howled on his left, and birds screamed.",
-   "start": 12.081,
-   "end": 15.269
+   "start": 12.312,
+   "end": 17.329
   },
   {
    "i": 4,
    "text": "On the road, he met his brother Lakshman.",
-   "start": 15.869,
-   "end": 18.194
+   "start": 17.929,
+   "end": 20.673
   },
   {
    "i": 5,
    "text": "Why did you leave her alone? Ram asked.",
-   "start": 18.794,
-   "end": 21.226
+   "start": 21.273,
+   "end": 23.662
   },
   {
    "i": 6,
    "text": "Lakshman bowed his head.",
-   "start": 21.826,
-   "end": 23.598
+   "start": 24.462,
+   "end": 27.104
   },
   {
    "i": 7,
    "text": "He told Ram that Sita herself had sent him away.",
-   "start": 24.198,
-   "end": 27.024
+   "start": 27.703,
+   "end": 30.761
   },
   {
    "i": 8,
    "text": "Ram knew the cry was a trick, but it was too late.",
-   "start": 27.624,
-   "end": 31.163
+   "start": 31.361,
+   "end": 33.936
   },
   {
    "i": 9,
    "text": "They ran back through the dark trees.",
-   "start": 31.763,
-   "end": 33.923
+   "start": 34.736,
+   "end": 36.698
   },
   {
    "i": 10,
    "text": "The hut stood quiet at the end of the path.",
-   "start": 34.523,
-   "end": 37.074
+   "start": 37.298,
+   "end": 39.369
   },
   {
    "i": 11,
    "text": "The door was open.",
-   "start": 37.674,
-   "end": 38.946
+   "start": 39.969,
+   "end": 41.965
   },
   {
    "i": 12,
    "text": "The garden was trampled, and flowers lay scattered.",
-   "start": 39.546,
-   "end": 42.535
+   "start": 42.765,
+   "end": 46.41
   },
   {
    "i": 13,
    "text": "\"Sita!\" Ram called.",
-   "start": 43.135,
-   "end": 45.131
+   "start": 47.01,
+   "end": 49.061
   },
   {
    "i": 14,
    "text": "The hut was empty.",
-   "start": 45.731,
-   "end": 46.925
+   "start": 50.061,
+   "end": 51.795
   },
   {
    "i": 15,
    "text": "Ram's hands began to shake.",
-   "start": 47.525,
-   "end": 49.522
+   "start": 52.795,
+   "end": 54.339
   },
   {
    "i": 16,
    "text": "The strongest man in the forest could not stand.",
-   "start": 50.122,
-   "end": 52.577
+   "start": 54.939,
+   "end": 58.866
   },
   {
    "i": 17,
    "text": "Then he turned to the trees, and began to ask them.",
-   "start": 53.177,
-   "end": 56.778
+   "start": 59.466,
+   "end": 62.117
   },
   {
    "i": 18,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 57.378,
-   "end": 60.385
+   "start": 62.917,
+   "end": 65.64
   }
  ]
 }
