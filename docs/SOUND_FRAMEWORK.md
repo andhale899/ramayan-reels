@@ -145,5 +145,11 @@ Sample reel: `episodes/test-ep53-emotion` (copy of EP53 with a mood, intensity a
 - `tools/mix.py` switches in script.json (all off by default, old mixes are byte-identical): `"studio": 0.7` (polish blended with the raw voice; needs
   pedalboard + pyloudnorm), per line `"fx"` + `"fx_amount"`, `"duck_db": 7` / `"swell_db": 1.5` (music follows the narration), per line `"hush": 0.4` (music and beds drop out before a reveal).
 - 31 new effects `assets/sfx/sa3_*.ogg` (Action `sfxgen`, about 45 min on CPU). `sa3_scores.json` = CLAP match. Poor matches, do not use: hand_grip, anklet_bells, shimmer, armor_bow.
-- sa3 one-shots need `db` around -8 to -18 (louder than the old library values) or they vanish under the voice.
-- Final level: plain gain to -14 LUFS + `alimiter`, not one-pass `loudnorm`, which evens out the hushes.
+
+**v1 rejected by Pankaj ("something wrong" with the audio).** Measured faults, now lessons:
+- Studio polish blended with the raw voice: +3 to +5 dB above 2 kHz and only 0.88 correlation (phase colouring) = sharp, hollow. Keep the voice raw.
+- Deep thumps (drum, heartbeat, boom) and the generated wind bed (99 % below 150 Hz) sat under the voice as rumble. Do not use thumps.
+- Generated effects can start with silence (fire: 1.0 s), so they land late. `tools/soundlab/sfxclean.py` trims, high-passes and tames them; run it after every `sfxgen`.
+- The -30 dB hush sounded like a dropout. Pitched effects (bell, conch) can clash with the music.
+**v2** (`SAMPLE-EP53-full-sound-v2.mp4`, waiting for his OK): voice and music stems identical to the approved voice 44 sample, plus 14 quiet foley sounds.
+- Final level: plain gain to -14 LUFS + `alimiter`, not one-pass `loudnorm`.

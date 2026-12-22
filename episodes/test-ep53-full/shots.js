@@ -108,28 +108,20 @@ export function buildShots() {
   // ---- sample SFX (assets/sfx via tools/mix.py cue type "sfx"; db is relative to the voice). Ambience beds are in script.json "ambience".
   const sfx = (t, file, o = {}) => cue(t, 'sfx', { file, ...o });
   const at = (key, i, dt = 0) => Wd(key, i) + dt;
-  sfx(0.05, 'sa3_taiko_hit', { db: -8 });                                                     // hook: one war drum
-  sfx(at('monkey', 0, 0.3), 'sa3_monkeys_call', { db: -15, dur: 2.6, pan: -0.4 });
-  sfx(at('armed', 0, 0.1), 'bow_handle', { db: -17, pan: 0.2 });
-  sfx(at('mountain', 0, -0.2), 'sa3_climb_rock', { db: -14, dur: 2.4 });
-  sfx(at('exiled', 1, 0), 'sa3_eagle_cry', { db: -20, pan: 0.5 });
-  sfx(at('hiding', 2, 0.1), 'sa3_branch_snap', { db: -15, pan: -0.4 });
-  sfx(at('brother', 2, 0), 'sa3_heartbeat', { db: -9, dur: 2.4 });
-  sfx(L(3) + 0.1, 'sa3_walk_forest', { db: -14, dur: 3.4 });
-  sfx(at('beggar', 4, 0.1), 'sa3_staff_tap', { db: -14, pan: -0.3 });
-  sfx(at('lifted', 5, -0.1), 'sa3_cloth_swish', { db: -13 });
-  sfx(at('lifted', 5, 0.05), 'sa3_whoosh_air', { db: -13 });
-  sfx(at('climbed', 5, -0.1), 'sa3_climb_rock', { db: -12, dur: 3.2 });
-  sfx(at('afraid', 6, -0.2), 'sa3_heartbeat', { db: -10, dur: 1.8 });
-  sfx(at('lit', 7, -0.1), 'sa3_fire_ignite', { db: -6 });
-  sfx(at('clasped', 8, 0.0), 'hand_clasp', { db: -14 });
-  sfx(at('clasped', 8, 0.05), 'sa3_boom_deep', { db: -8 });                                   // the one big impact
-  sfx(L(9) - 0.05, 'sa3_temple_bell', { db: -16, dur: 4.5, fade: 1.5 });                       // the vow
-  sfx(at('bundle', 10, -0.1), 'sa3_cloth_unwrap', { db: -12 });
-  sfx(at('jewels', 11, 0.0), 'sa3_jewels_spill', { db: -12 });
-  sfx(Le(12) + 0.05, 'sa3_heartbeat', { db: -8, dur: 1.0, fade: 0.3 });                       // he cannot speak
-  sfx(at('anklets', 14, -0.05), 'jewel_clink', { db: -19, off: 0.3, dur: 1.2, pan: 0.2 });
-  sfx(at('bowed', 14, 0), 'sa3_cloth_swish', { db: -18 });
-  sfx(Le(16) - 0.2, 'sa3_conch', { db: -18, dur: 2.6, fade: 1.2 });                            // soft goodbye
+  // fixed 2026-12-22: no drum/heartbeat thumps, boom, bell or conch (they fought the voice and music); only foley of what we see
+  sfx(at('monkey', 0, 0.3), 'sa3_monkeys_call', { db: -18, dur: 2.0, pan: -0.4, fade: 0.5 });
+  sfx(at('mountain', 0, -0.1), 'sa3_climb_rock', { db: -16, dur: 1.6, fade: 0.3 });
+  sfx(at('exiled', 1, 0), 'sa3_eagle_cry', { db: -23, pan: 0.5, fade: 0.4 });
+  sfx(at('hiding', 2, 0), 'sa3_branch_snap', { db: -19, pan: -0.4 });
+  sfx(L(3) + 0.1, 'sa3_walk_forest', { db: -17, dur: 3.2, fade: 0.4 });
+  sfx(at('beggar', 4, 0), 'sa3_staff_tap', { db: -17, pan: -0.3 });
+  sfx(at('lifted', 5, 0), 'sa3_whoosh_air', { db: -18, fade: 0.3 });
+  sfx(at('climbed', 5, 0), 'sa3_climb_rock', { db: -15, dur: 2.4, fade: 0.4 });
+  sfx(at('waiting', 6, -0.3), 'leaves_rustle', { db: -24, pan: 0.3 });
+  sfx(at('fire', 7, 0), 'sa3_fire_ignite', { db: -14, fade: 0.4 });
+  sfx(at('clasped', 8, 0.0), 'hand_clasp', { db: -15 });
+  sfx(at('bundle', 10, 0), 'sa3_cloth_unwrap', { db: -18, dur: 1.4, fade: 0.4 });
+  sfx(at('jewels', 11, 0.0), 'sa3_jewels_spill', { db: -20, dur: 1.6, fade: 0.5 });
+  sfx(at('anklets', 14, 0), 'jewel_clink', { db: -26, off: 0.3, dur: 1.2, pan: 0.2 });
   return { shots: S, cues: CUES };
 }

@@ -87,9 +87,7 @@
    "text": "Your friend is my friend. Your enemy is my enemy.",
    "mood": "grave",
    "intensity": 0.9,
-   "pause_after": 0.9,
-   "fx": "divine",
-   "fx_amount": 0.45
+   "pause_after": 0.9
   },
   {
    "text": "Then Sugriva brought out a bundle wrapped in cloth.",
@@ -99,15 +97,13 @@
    "text": "Inside were jewels that a woman had dropped from the sky.",
    "mood": "wonder",
    "intensity": 0.7,
-   "pause_after": 0.7,
-   "hush": 0.35
+   "pause_after": 0.7
   },
   {
    "text": "Ram looked at them, and could not speak.",
    "mood": "grief",
    "intensity": 0.8,
-   "pause_after": 1.0,
-   "hush": 0.45
+   "pause_after": 1.0
   },
   {
    "text": "He asked Lakshman if he knew them.",
@@ -118,9 +114,7 @@
    "text": "Lakshman said, I only know her anklets. I bowed at her feet every day.",
    "mood": "grief",
    "intensity": 0.75,
-   "pause_after": 0.9,
-   "fx": "memory",
-   "fx_amount": 0.4
+   "pause_after": 0.9
   },
   {
    "text": "Ram wept, but now he had a friend, and a clue.",
@@ -184,16 +178,22 @@
  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh",
  "ambience": [
   {
-   "file": "sa3_mountain_wind_loop",
+   "file": "wind_mountain_loop",
    "from_line": 0,
    "to_line": 2,
-   "db": -28
+   "db": -30
   },
   {
-   "file": "sa3_jungle_day_loop",
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 2,
+   "db": -31
+  },
+  {
+   "file": "birds_forest_loop",
    "from_line": 3,
    "to_line": 4,
-   "db": -26
+   "db": -28
   },
   {
    "file": "stream_water_loop",
@@ -202,22 +202,46 @@
    "db": -33
   },
   {
-   "file": "sa3_mountain_wind_loop",
+   "file": "wind_mountain_loop",
    "from_line": 5,
    "to_line": 6,
+   "db": -29
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 5,
+   "to_line": 6,
+   "db": -33
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 7,
+   "to_line": 9,
    "db": -27
   },
   {
-   "file": "sa3_campfire_loop",
+   "file": "wind_mountain_loop",
    "from_line": 7,
+   "to_line": 14,
+   "db": -32
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 10,
+   "to_line": 11,
+   "db": -33
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 16,
    "to_line": 16,
-   "db": -26,
+   "db": -28,
    "fade": 2.0,
    "tail": 2.4
   },
   {
-   "file": "sa3_night_loop",
-   "from_line": 10,
+   "file": "crickets_loop",
+   "from_line": 15,
    "to_line": 16,
    "db": -31,
    "fade": 2.0,
@@ -230,8 +254,5 @@
   "calm_takes": 2,
   "seed": 9000
  },
- "tempo": 1.1,
- "studio": 0.7,
- "duck_db": 7,
- "swell_db": 1.5
+ "tempo": 1.1
 }
