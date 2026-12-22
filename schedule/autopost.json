@@ -586,7 +586,8 @@
         "8HNnTdrHRts"
       ],
       "sound": "v44-2026-12-22",
-      "yt": "PXho-c4gqY8"
+      "yt": "PXho-c4gqY8",
+      "thumb": true
     },
     {
       "id": "ep52-shabari",
@@ -609,7 +610,8 @@
       "sound": "v44-2026-12-22",
       "ytPrev": [
         "RlENs6O6TZ4"
-      ]
+      ],
+      "ytClaim": "2026-12-22T23:25:18.705Z"
     }
   ],
   "extraThumbs": {
