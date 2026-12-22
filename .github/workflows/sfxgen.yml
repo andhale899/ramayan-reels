@@ -1,0 +1,29 @@
+name: sfxgen
+# Wider sound-effect library: Stable Audio 3 Small SFX on a CPU runner (tools/soundlab/sfxgen.py). Manual only.
+on:
+  workflow_dispatch:
+    inputs:
+      names: { description: 'sound names from LIB, comma-separated (empty = all)', default: '' }
+permissions: { contents: write }
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Install
+        run: |
+          which ffmpeg || { sudo apt-get update -qq > /dev/null; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          git clone -q https://github.com/Stability-AI/stable-audio-3 /tmp/sa3 && git -C /tmp/sa3 checkout -q 4007b6f2987bcb760626c2b4ae3e3541753984e9
+          uv venv -q -p 3.11 /tmp/v
+          uv pip install -q --python /tmp/v/bin/python --no-sources --torch-backend cpu /tmp/sa3 scipy soundfile
+      - name: Generate
+        env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}", NAMES: "${{ inputs.names }}" }
+        run: /tmp/v/bin/python tools/soundlab/sfxgen.py assets/sfx "$NAMES"
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "sfxgen bot"; git config user.email "actions@users.noreply.github.com"
+          git add assets/sfx; git diff --cached --quiet && exit 0; git commit -qm "SFX library: Stable Audio 3 takes"
+          git checkout -q -- .; for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 15 + 3)); done; exit 1
