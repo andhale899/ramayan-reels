@@ -27,3 +27,4 @@ ep52-shabari yt_private=y ig_old_deleted=y ig_new=2026-12-24 10:30 PM (GMT-3)
 ep53-sugriva-pact yt_private=na ig_old_deleted=na ig_new=2026-12-26 11:30 AM (GMT-3)
 v44b/c: ep46-empty-hut v44 (5AbfpjeVu2Y, voice noise) private=y, v44b e0v4J7a_TkQ -> v44c (id in autopost.json) ig=PENDING (logged out)
 v44b: ep47-ram-asks-trees yt_new=A_k3DCPl9nQ, v44 (C9inuCSnatY, voice noise) private=y ig=PENDING (logged out)
+2026-12-22 23:30Z: ALL unreleased EP46-53 withdrawn on Pankaj's request: Instagram scheduled reels deleted (EP45 kept), YouTube uploads (old + v44) set Private, queue entries moved to autopost.json 'withdrawn'.
