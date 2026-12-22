@@ -16,3 +16,9 @@ Per episode:
 4. Re-schedule: YouTube = clear `yt` (old id -> `ytOld`) in schedule/autopost.json so the autopost Action uploads the new
    file to the same slot; set the old one Private in Studio. Instagram = delete the old scheduled post and schedule the
    new file (tools/ig-web). Video file name gets a `-v18` suffix in videos/.
+
+## Voice 44 swap (2026-12-22)
+Pankaj picked voice 44 for all unreleased English episodes. `convert44.py` sets the engine + per-line emotion for EP46-52;
+the `render44` Action renders `videos/EPNN-<slug>-v44.mp4` (posts nothing). EP53 comes from episodes/test-ep53-emotion.
+Order: EP46 + EP47 as samples -> Pankaj's OK -> the rest -> swap at the same slots, soonest first. Never remove an old
+scheduled post until its replacement file exists; if it is not ready in time, the old post stays.
