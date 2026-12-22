@@ -105,3 +105,26 @@ Applied to the narration before mixing, in this order:
 - MisoTTS: https://www.marktechpost.com/2026/06/04/miso-labs-releases-misotts-an-8b-emotive-text-to-speech-model-with-open-weights/
 - Stable Audio 3: https://the-decoder.com/stability-ai-launches-stable-audio-3-0-with-up-to-six-minute-tracks-and-open-weights/ and https://huggingface.co/stabilityai/stable-audio-3-small-sfx
 - Woosh (Sony): https://github.com/SonyResearch/Woosh
+
+## Bake-off result (2026-12-22, test only)
+
+Pankaj picked "Studio polish + voice bake-off". One passage with three feelings (grief, rage, wonder), 8 numbered clips:
+`docs/voice-compare/emotion/voice-bakeoff-emotion.mp4` (3.4 min; also project files `reels/voice-compare/`), list in `numbers.md`.
+
+| # | Option | Pitch movement (semitones) | Words correct |
+|---|---|---|---|
+| 40 / 41 | Voice 18 exactly as today (raw / with studio polish) | 7.7 | yes |
+| 42 / 43 | Voice 18 upgraded: mood reference clip per line + best of 3 takes + pause per line | 11.3 | yes |
+| 44 / 45 | Chatterbox original, same reference, exaggeration knob per line + best of 3 | 16.2 | yes |
+| 46 / 47 | ZONOS3-Mini, our reference cloned (embedding) + emotion steering | 23.7 | 1 slip ("three" heard as "free") |
+
+Pitch movement is a rough machine measure of how much the voice moves (more is not always better; very high can mean the voice cracks or overacts). Ears decide.
+The video levels every clip to the same loudness, so the studio versions differ in tone and clarity, not volume.
+
+How it was made (cloud sandbox, 4 CPU cores, no GPU):
+- `tools/soundlab/bakeoff.py` (`turbo_now`, `cb_orig`, `turbo_plus`, `studio`, `check`, `assemble`), `tools/soundlab/zonos.py`, studio chain `tools/soundlab/studio.py`.
+- Chatterbox venv: `uv venv -p 3.12 /tmp/cb && VIRTUAL_ENV=/tmp/cb uv pip install --torch-backend cpu chatterbox-tts scipy soundfile faster-whisper pedalboard pyloudnorm pillow`. **Use `--torch-backend cpu`**: the default pulls GBs of CUDA wheels and takes 30+ min here.
+- ZONOS3: clone `Zyphra/ZONOS3-Mini` + `git submodule update --init third_party/fusealign-multilingual`, then `uv pip install --torch-backend cpu -e model` (`uv sync --locked` wants CUDA). Steering needs this native runtime; the `-hf` Transformers port has no steering.
+- Speed on CPU per line: Turbo ~25 s, Chatterbox original ~75 s, ZONOS3 ~10 s (after a slow first line). Run one model at a time (two at once ran out of the 15 GB memory).
+- Svara-TTS was left out: 3B model, needs a Kaggle GPU, and it has fixed voices (not our narrator).
+- Mood reference clips for 42/43 were made by Chatterbox original from the same narrator reference (`ref_<mood>.wav`), so no real person is cloned.
