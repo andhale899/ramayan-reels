@@ -1,5 +1,5 @@
 {
- "duration": 63.323,
+ "duration": 62.984,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -91,31 +91,31 @@
    "i": 14,
    "text": "The hut was empty.",
    "start": 46.181,
-   "end": 47.915
+   "end": 47.576
   },
   {
    "i": 15,
    "text": "Ram's hands began to shake.",
-   "start": 48.915,
-   "end": 50.459
+   "start": 48.576,
+   "end": 50.12
   },
   {
    "i": 16,
    "text": "The strongest man in the forest could not stand.",
-   "start": 51.059,
-   "end": 53.749
+   "start": 50.72,
+   "end": 53.41
   },
   {
    "i": 17,
    "text": "Then he turned to the trees, and began to ask them.",
-   "start": 54.349,
-   "end": 57.0
+   "start": 54.01,
+   "end": 56.661
   },
   {
    "i": 18,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 57.8,
-   "end": 60.523
+   "start": 57.461,
+   "end": 60.184
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "duration": 69.365,
+ "duration": 68.991,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -43,85 +43,85 @@
    "i": 6,
    "text": "No one spoke.",
    "start": 21.366,
-   "end": 22.612
+   "end": 22.238
   },
   {
    "i": 7,
    "text": "Then he saw the deer, standing in a line.",
-   "start": 23.612,
-   "end": 25.7
+   "start": 23.238,
+   "end": 25.326
   },
   {
    "i": 8,
    "text": "They looked up at Ram, and turned south.",
-   "start": 26.3,
-   "end": 28.56
+   "start": 25.926,
+   "end": 28.186
   },
   {
    "i": 9,
    "text": "On the ground lay flowers. Sita's flowers.",
-   "start": 29.16,
-   "end": 32.803
+   "start": 28.786,
+   "end": 32.429
   },
   {
    "i": 10,
    "text": "Beside them, a giant's footprints and a broken bow.",
-   "start": 33.603,
-   "end": 37.107
+   "start": 33.229,
+   "end": 36.733
   },
   {
    "i": 11,
    "text": "A smashed chariot lay in pieces.",
-   "start": 37.707,
-   "end": 39.776
+   "start": 37.333,
+   "end": 39.402
   },
   {
    "i": 12,
    "text": "Ram's sorrow turned into rage.",
-   "start": 40.376,
-   "end": 42.591
+   "start": 40.002,
+   "end": 42.217
   },
   {
    "i": 13,
    "text": "\"I will burn the whole world!\" he roared.",
-   "start": 43.191,
-   "end": 46.593
+   "start": 42.817,
+   "end": 46.219
   },
   {
    "i": 14,
    "text": "The trees shook, and the birds flew up.",
-   "start": 47.393,
-   "end": 49.802
+   "start": 47.019,
+   "end": 49.428
   },
   {
    "i": 15,
    "text": "His brother Lakshman held his hands.",
-   "start": 50.402,
-   "end": 52.339
+   "start": 50.028,
+   "end": 51.965
   },
   {
    "i": 16,
    "text": "\"Be calm, brother. Anger will not bring her back.\"",
-   "start": 52.939,
-   "end": 55.89
+   "start": 52.565,
+   "end": 55.516
   },
   {
    "i": 17,
    "text": "Ram breathed, and lowered his bow.",
-   "start": 56.69,
-   "end": 58.581
+   "start": 56.316,
+   "end": 58.207
   },
   {
    "i": 18,
    "text": "Then, on the ground ahead, a huge shape lay breathing.",
-   "start": 59.181,
-   "end": 63.286
+   "start": 58.807,
+   "end": 62.912
   },
   {
    "i": 19,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 64.086,
-   "end": 66.565
+   "start": 63.712,
+   "end": 66.191
   }
  ]
 }
