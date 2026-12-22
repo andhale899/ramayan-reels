@@ -26,7 +26,8 @@ def junk_from(x, sr, text, model):
         if len(x) / sr - b < 0.06: continue
         y = resample_poly(x[:int(a * sr)], 16000, sr).astype(np.float32); y = np.concatenate([np.zeros(3200, np.float32), y, np.zeros(8000, np.float32)])
         got = _n(' '.join(s.text for s in model.transcribe(y, beam_size=3, language='en', condition_on_previous_text=False)[0]))
-        if len(got) >= len(want) - 1 and got and max(SequenceMatcher(None, last, g).ratio() for g in got[-2:]) >= .6 and SequenceMatcher(None, want, got).ratio() > .6: return a
+        end = SequenceMatcher(None, last, got[-1]).ratio() if got else 0   # one word short is only fine when the last word is clearly there
+        if (len(got) >= len(want) and end >= .6 or len(got) == len(want) - 1 and end >= .8) and SequenceMatcher(None, want, got).ratio() > .6: return a
     return None
 
 def lead_until(x, sr, text, model):
