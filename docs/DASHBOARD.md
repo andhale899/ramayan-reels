@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 04:59 AM IST (08:29 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 05:07 AM IST (08:37 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -12,6 +12,140 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
 - Nothing automatic is waiting.
 
+## Scripts to approve
+
+Full transcripts below (one line = one spoken sentence). Reply in the project chat with OK, or the episode number and what to change. Nothing is voiced or rendered until you approve.
+
+<details open><summary><b>EP46 · The Empty Hut</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** Ram ran home. And the silence told him everything.
+
+> Ram ran home. And the silence told him everything.
+> He was a prince, living in the forest with his wife, Sita.
+> A demon had just cried out in his voice.
+> Jackals howled. Birds screamed.
+> On the road, he met his brother, Lakshman.
+> Why did you leave her alone?
+> Lakshman bowed his head.
+> Sita herself had sent him away.
+> It was a trick. And it was too late.
+> They ran back through the dark trees.
+> The hut stood quiet.
+> The door was open.
+> The garden was trampled. Her flowers lay scattered.
+> Sita! Sita! Where are you?
+> The hut was empty.
+> Ram's hands began to shake.
+> The strongest man in the forest could not stand.
+> Then he turned to the trees, and began to ask them.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details open><summary><b>EP47 · Ram Asks the Trees</b> (rendered, music: piano)</summary>
+
+
+**Hook:** Grief can make the strongest man talk to trees.
+
+> Grief can make the strongest man talk to trees.
+> Ram had lost his wife, Sita.
+> He ran into the forest, calling her name.
+> Kadamba tree! Have you seen her?
+> Ashoka tree, take my sorrow away.
+> He asked the river. He asked the hills.
+> No one spoke.
+> Then he saw the deer, standing in a line.
+> They looked at Ram, and turned south.
+> On the ground lay flowers. Sita's flowers.
+> Beside them, giant footprints, and a broken bow.
+> A smashed chariot lay in pieces.
+> And Ram's sorrow turned into rage.
+> I will burn the whole world!
+> The trees shook. The birds fled.
+> His brother Lakshman held his hands.
+> Be calm, brother. Anger will not bring her back.
+> Ram breathed, and lowered his bow.
+> Then, ahead of them, something huge lay breathing.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details open><summary><b>EP48 · Jatayu's Last Words</b> (rendered, music: sitar)</summary>
+
+
+**Hook:** This bird stayed alive just long enough to say one name.
+
+> This bird stayed alive just long enough to say one name.
+> Ram and Lakshman were searching for Sita.
+> In the forest, a huge shape lay on the red earth.
+> A demon, Ram thought.
+> He raised his bow.
+> Who are you?
+> It was Jatayu, the old vulture king.
+> His wings were cut.
+> Ram feared the worst.
+> But the bird whispered one name. Ravan.
+> He carried her south.
+> I fought him. He cut my wings.
+> Ram dropped his bow.
+> He knelt, and held the dying bird.
+> But his breath was leaving him.
+> He had waited, only to say that name.
+> The old bird closed his eyes, in Ram's arms.
+> And Ram wept, as if for his own father.
+> Then he did what no prince had ever done for a bird.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details open><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** A king's son did for a bird what sons do for their fathers.
+
+> A king's son did for a bird what sons do for their fathers.
+> Ram had lost his wife, Sita.
+> A demon king had stolen her.
+> And the old vulture, Jatayu, died trying to save her.
+> Ram held him close, and wept.
+> This bird is as dear to me as my father.
+> He built the pyre with his own hands.
+> Gently, he lifted the great bird onto it.
+> A prince bowed to a bird.
+> He lit the fire. Smoke rose into a golden sky.
+> He poured water for the bird's spirit.
+> That is what a son does.
+> Go, noble friend. Go to the highest worlds.
+> And a bird of light rose from the flames.
+> Ram wiped his tears.
+> Then he and Lakshman turned south.
+> Ahead, a dark forest, where the trees seemed to grab at them.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details open><summary><b>EP50 · The Giant With No Head</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** This monster had no head. His mouth was in his stomach.
+
+> This monster had no head. His mouth was in his stomach.
+> Ram was hunting for his stolen wife, Sita.
+> With Lakshman, he walked into a dark, silent forest.
+> Suddenly, two huge arms swung out of the trees!
+> Each arm stretched for miles.
+> It was Kabandha. A giant with no head.
+> One glowing eye burned in his chest.
+> A mouth gaped in his belly.
+> He seized both brothers, and dragged them in.
+> Lakshman cried out. Ram stayed calm.
+> Brother. We must cut his arms.
+> Two swords flashed in the dark.
+> The giant's arms fell away like shadows.
+> Who are you, brave ones?
+> Ram told him his name, and his quest.
+> A curse had made him this way.
+> Burn my body, he whispered, and I will tell you who can find Sita.
+> Follow for the next secret of the Ramayan.
+
+</details>
 ## Episodes
 
 | # | script | status | music | slot (IST / Buenos Aires) | links | video | stats (views / likes / shares / avg watch) |
@@ -106,36 +240,33 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | yt_views 8 |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights-hi/script.json) · [post](../episodes/ep45-jatayu-fights-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
+| 46 | [The Empty Hut](../episodes/ep46-empty-hut-e2/script.json) · [post](../episodes/ep46-empty-hut-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered ⏳ needs your OK | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
-| 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Wed 23 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/8J6B3JyYwOw) · [IG](https://instagram.com/reel/replace) | [EP46-empty-hut-v44c.mp4](../videos/EP46-empty-hut-v44c.mp4) | - |
+| 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
+| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-e2/script.json) · [post](../episodes/ep47-ram-asks-trees-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered ⏳ needs your OK | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-hi/script.json) · [post](../episodes/ep47-ram-asks-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
-| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 23 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/A_k3DCPl9nQ) · [IG](https://instagram.com/reel/replace) | [EP47-ram-asks-trees-v44b.mp4](../videos/EP47-ram-asks-trees-v44b.mp4) | - |
+| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
+| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-e2/script.json) · [post](../episodes/ep48-jatayu-last-words-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered ⏳ needs your OK | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
-| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/ry1nSQ3D9Io) · [IG](https://instagram.com/reel/replace) | [EP48-jatayu-last-words-v44.mp4](../videos/EP48-jatayu-last-words-v44.mp4) | - |
+| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
+| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-e2/script.json) · [post](../episodes/ep49-jatayu-funeral-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered ⏳ needs your OK | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
-| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | santoor | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/DwZ2L2kgBaU) · [IG](https://instagram.com/reel/replace) | [EP49-jatayu-funeral-v44.mp4](../videos/EP49-jatayu-funeral-v44.mp4) | - |
+| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
+| 50 | [The Giant With No Head](../episodes/ep50-kabandha-e2/script.json) · [post](../episodes/ep50-kabandha-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered ⏳ needs your OK | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-hi/script.json) · [post](../episodes/ep50-kabandha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
-| 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 24 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/ytPNssphkh8) · [IG](https://instagram.com/reel/replace) | [EP50-kabandha-v44.mp4](../videos/EP50-kabandha-v44.mp4) | - |
+| 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-hi/script.json) · [post](../episodes/ep51-kabandha-freed-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
-| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/PXho-c4gqY8) · [IG](https://instagram.com/reel/replace) | [EP51-kabandha-freed-v44.mp4](../videos/EP51-kabandha-freed-v44.mp4) | - |
+| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-hi/script.json) · [post](../episodes/ep52-shabari-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
-| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/bIDxgREdagk) · [IG](https://instagram.com/reel/replace) | [EP52-shabari-v44.mp4](../videos/EP52-shabari-v44.mp4) | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
-| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/lg5n-7S6cNQ) · [IG](https://instagram.com/reel/replace) | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
+| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 
 ## Calendar (next posts)
 
 - Tue 22 Dec 07:00 AM IST · EP43 A Stolen Voice (live)
 - Tue 22 Dec 01:00 PM IST · EP44 The False Sage (live)
 - Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (live)
-- Wed 23 Dec 07:00 AM IST · EP46 The Empty Hut (scheduled)
-- Wed 23 Dec 01:00 PM IST · EP47 Ram Asks the Trees (scheduled)
-- Wed 23 Dec 08:00 PM IST · EP48 Jatayu's Last Words (scheduled)
-- Thu 24 Dec 07:00 AM IST · EP49 The Prince Who Gave a Bird a Funeral (scheduled)
-- Thu 24 Dec 01:00 PM IST · EP50 The Giant With No Head (scheduled)
-- Thu 24 Dec 08:00 PM IST · EP51 The Monster Who Showed Ram the Way (scheduled)
-- Fri 25 Dec 07:00 AM IST · EP52 The Woman Who Waited for Ram (scheduled)
-- Sat 26 Dec 08:00 PM IST · EP53 The Monkey Who Carried Two Princes (scheduled)
 
 ## What works (music style vs stats)
 
@@ -2350,9 +2481,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP46 · The Empty Hut</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP46 · The Empty Hut</b> (rendered, music: cinematic)</summary>
 
-![](https://i.ytimg.com/vi/8J6B3JyYwOw/mqdefault.jpg)<br>
+
 **Hook:** Ram ran home, and the silence told him everything.
 
 > Ram ran home, and the silence told him everything.
@@ -2403,9 +2534,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP47 · Ram Asks the Trees</b> (scheduled, music: piano)</summary>
+<details><summary><b>EP47 · Ram Asks the Trees</b> (rendered, music: piano)</summary>
 
-![](https://i.ytimg.com/vi/A_k3DCPl9nQ/mqdefault.jpg)<br>
+
 **Hook:** Grief can make even the strongest man talk to trees.
 
 > Grief can make even the strongest man talk to trees.
@@ -2457,9 +2588,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP48 · Jatayu's Last Words</b> (scheduled, music: sitar)</summary>
+<details><summary><b>EP48 · Jatayu's Last Words</b> (rendered, music: sitar)</summary>
 
-![](https://i.ytimg.com/vi/ry1nSQ3D9Io/mqdefault.jpg)<br>
+
 **Hook:** This bird stayed alive just long enough to say one name.
 
 > This bird stayed alive just long enough to say one name.
@@ -2509,9 +2640,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (scheduled, music: santoor)</summary>
+<details><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (rendered, music: santoor)</summary>
 
-![](https://i.ytimg.com/vi/DwZ2L2kgBaU/mqdefault.jpg)<br>
+
 **Hook:** A king's son did for a bird what sons do for their fathers.
 
 > A king's son did for a bird what sons do for their fathers.
@@ -2559,9 +2690,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP50 · The Giant With No Head</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP50 · The Giant With No Head</b> (rendered, music: cinematic)</summary>
 
-![](https://i.ytimg.com/vi/ytPNssphkh8/mqdefault.jpg)<br>
+
 **Hook:** This monster had no head, and his mouth was in his stomach.
 
 > This monster had no head, and his mouth was in his stomach.
@@ -2609,9 +2740,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (scheduled, music: sitar)</summary>
+<details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (rendered, music: sitar)</summary>
 
-![](https://i.ytimg.com/vi/PXho-c4gqY8/mqdefault.jpg)<br>
+
 **Hook:** A monster's dying words gave Ram the key to finding Sita.
 
 > A monster's dying words gave Ram the key to finding Sita.
@@ -2660,9 +2791,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > आगे की कहानी के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP52 · The Woman Who Waited for Ram</b> (scheduled, music: bansuri)</summary>
+<details><summary><b>EP52 · The Woman Who Waited for Ram</b> (rendered, music: bansuri)</summary>
 
-![](https://i.ytimg.com/vi/bIDxgREdagk/mqdefault.jpg)<br>
+
 **Hook:** She waited her whole life for one guest. He came.
 
 > She waited her whole life for one guest. He came.
@@ -2710,9 +2841,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (scheduled, music: bansuri)</summary>
+<details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (rendered, music: bansuri)</summary>
 
-![](https://i.ytimg.com/vi/lg5n-7S6cNQ/mqdefault.jpg)<br>
+
 **Hook:** A monkey carried two armed princes up a mountain, one on each shoulder.
 
 > A monkey carried two armed princes up a mountain, one on each shoulder.
