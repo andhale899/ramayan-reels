@@ -1,0 +1,283 @@
+{
+ "title": "The Empty Hut",
+ "episode": 46,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita": "Seeta",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 57-60 (Ram kills Maricha, sees omens, meets Lakshman and scolds him; the empty hut)"
+ ],
+ "lines": [
+  {
+   "text": "Ram ran home. And the silence told him everything.",
+   "mood": "fear",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "He was a prince, living in the forest with his wife, Sita.",
+   "mood": "tender",
+   "intensity": 0.7
+  },
+  {
+   "text": "A demon had just cried out in his voice.",
+   "mood": "urgent",
+   "intensity": 0.8
+  },
+  {
+   "text": "Jackals howled. Birds screamed.",
+   "mood": "fear",
+   "intensity": 0.9
+  },
+  {
+   "text": "On the road, he met his brother, Lakshman.",
+   "mood": "urgent",
+   "intensity": 0.7
+  },
+  {
+   "text": "Why did you leave her alone?",
+   "mood": "rage",
+   "intensity": 0.8,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Lakshman bowed his head.",
+   "mood": "grief",
+   "intensity": 0.7
+  },
+  {
+   "text": "Sita herself had sent him away.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "It was a trick. And it was too late.",
+   "mood": "grief",
+   "intensity": 0.9,
+   "pause_after": 0.9
+  },
+  {
+   "text": "They ran back through the dark trees.",
+   "mood": "urgent",
+   "intensity": 0.9
+  },
+  {
+   "text": "The hut stood quiet.",
+   "mood": "whisper",
+   "intensity": 0.8
+  },
+  {
+   "text": "The door was open.",
+   "mood": "fear",
+   "intensity": 0.8,
+   "pause_after": 1.0
+  },
+  {
+   "text": "The garden was trampled. Her flowers lay scattered.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "Sita! Sita! Where are you?",
+   "mood": "grief",
+   "intensity": 1.0,
+   "pause_after": 1.1
+  },
+  {
+   "text": "The hut was empty.",
+   "mood": "whisper",
+   "intensity": 0.9,
+   "pause_after": 1.0
+  },
+  {
+   "text": "Ram's hands began to shake.",
+   "mood": "grief",
+   "intensity": 0.8
+  },
+  {
+   "text": "The strongest man in the forest could not stand.",
+   "mood": "grief",
+   "intensity": 0.9
+  },
+  {
+   "text": "Then he turned to the trees, and began to ask them.",
+   "mood": "tender",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 4,
+   "mood": "calm"
+  },
+  {
+   "line": 8,
+   "mood": "tense"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  },
+  {
+   "line": 12,
+   "mood": "calm"
+  },
+  {
+   "line": 14,
+   "mood": "tense"
+  },
+  {
+   "line": 16,
+   "mood": "calm"
+  },
+  {
+   "line": 18,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "approved": false,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 9,
+   "db": -30
+  },
+  {
+   "file": "crickets_loop",
+   "from_line": 10,
+   "to_line": 18,
+   "db": -30,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "ran",
+   "line": 0,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.3
+  },
+  {
+   "word": "road",
+   "line": 4,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.3
+  },
+  {
+   "word": "bowed",
+   "line": 6,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "ran",
+   "line": 9,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.2
+  },
+  {
+   "word": "trees",
+   "line": 9,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.3
+  },
+  {
+   "word": "door",
+   "line": 11,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.3
+  },
+  {
+   "word": "trampled",
+   "line": 12,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.2
+  },
+  {
+   "word": "flowers",
+   "line": 12,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.2
+  },
+  {
+   "word": "hands",
+   "line": 15,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  },
+  {
+   "word": "trees",
+   "line": 17,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.3
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ }
+}

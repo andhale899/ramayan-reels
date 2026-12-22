@@ -1,0 +1,273 @@
+{
+ "title": "Jatayu's Last Words",
+ "episode": 48,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita": "Seeta",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Ravan": "Raavun",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 67-68 (Ram and Lakshman find the wounded Jatayu; Ram suspects him; Jatayu names Ravan and dies)"
+ ],
+ "lines": [
+  {
+   "text": "This bird stayed alive just long enough to say one name.",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram and Lakshman were searching for Sita.",
+   "mood": "urgent",
+   "intensity": 0.7
+  },
+  {
+   "text": "In the forest, a huge shape lay on the red earth.",
+   "mood": "fear",
+   "intensity": 0.8
+  },
+  {
+   "text": "A demon, Ram thought.",
+   "mood": "fear",
+   "intensity": 0.7
+  },
+  {
+   "text": "He raised his bow.",
+   "mood": "urgent",
+   "intensity": 0.9
+  },
+  {
+   "text": "Who are you?",
+   "mood": "rage",
+   "intensity": 0.7,
+   "pause_after": 0.8
+  },
+  {
+   "text": "It was Jatayu, the old vulture king.",
+   "mood": "wonder",
+   "intensity": 0.7
+  },
+  {
+   "text": "His wings were cut.",
+   "mood": "grief",
+   "intensity": 0.8,
+   "pause_after": 0.7
+  },
+  {
+   "text": "Ram feared the worst.",
+   "mood": "fear",
+   "intensity": 0.7
+  },
+  {
+   "text": "But the bird whispered one name. Ravan.",
+   "mood": "whisper",
+   "intensity": 0.9,
+   "pause_after": 1.0
+  },
+  {
+   "text": "He carried her south.",
+   "mood": "grave",
+   "intensity": 0.9
+  },
+  {
+   "text": "I fought him. He cut my wings.",
+   "mood": "grief",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram dropped his bow.",
+   "mood": "grave",
+   "intensity": 0.7
+  },
+  {
+   "text": "He knelt, and held the dying bird.",
+   "mood": "tender",
+   "intensity": 0.9
+  },
+  {
+   "text": "But his breath was leaving him.",
+   "mood": "grief",
+   "intensity": 0.8
+  },
+  {
+   "text": "He had waited, only to say that name.",
+   "mood": "tender",
+   "intensity": 0.9
+  },
+  {
+   "text": "The old bird closed his eyes, in Ram's arms.",
+   "mood": "whisper",
+   "intensity": 0.8,
+   "pause_after": 1.0
+  },
+  {
+   "text": "And Ram wept, as if for his own father.",
+   "mood": "grief",
+   "intensity": 1.0,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Then he did what no prince had ever done for a bird.",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "calm"
+  },
+  {
+   "line": 7,
+   "mood": "tense"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 12,
+   "mood": "tense"
+  },
+  {
+   "line": 13,
+   "mood": "calm"
+  },
+  {
+   "line": 15,
+   "mood": "tense"
+  },
+  {
+   "line": 16,
+   "mood": "calm"
+  },
+  {
+   "line": 18,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "sitar",
+ "approved": false,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 12,
+   "db": -30
+  },
+  {
+   "file": "crickets_loop",
+   "from_line": 13,
+   "to_line": 19,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "searching",
+   "line": 1,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.3
+  },
+  {
+   "word": "forest",
+   "line": 2,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.3
+  },
+  {
+   "word": "raised",
+   "line": 4,
+   "dt": -0.1,
+   "file": "arrow_nock",
+   "db": -26,
+   "pan": 0.2
+  },
+  {
+   "word": "bow",
+   "line": 4,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -27,
+   "pan": -0.2
+  },
+  {
+   "word": "wings",
+   "line": 7,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  },
+  {
+   "word": "dropped",
+   "line": 12,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -27,
+   "pan": 0.3
+  },
+  {
+   "word": "knelt",
+   "line": 13,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "closed",
+   "line": 16,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.2
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ }
+}

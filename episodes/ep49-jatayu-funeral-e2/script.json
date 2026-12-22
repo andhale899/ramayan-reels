@@ -1,0 +1,287 @@
+{
+ "title": "The Prince Who Gave a Bird a Funeral",
+ "episode": 49,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Dasharatha": "Dusharuth",
+  "Kabandha": "Kubundha"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sarga 68 (Ram calls Jatayu as dear as Dasharatha, builds the pyre, performs the last rites and offers water; Jatayu rises to the highest worlds); sarga 69 (they turn south)"
+ ],
+ "lines": [
+  {
+   "text": "A king's son did for a bird what sons do for their fathers.",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram had lost his wife, Sita.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "A demon king had stolen her.",
+   "mood": "fear",
+   "intensity": 0.7
+  },
+  {
+   "text": "And the old vulture, Jatayu, died trying to save her.",
+   "mood": "grief",
+   "intensity": 0.8,
+   "pause_after": 0.7
+  },
+  {
+   "text": "Ram held him close, and wept.",
+   "mood": "grief",
+   "intensity": 0.9
+  },
+  {
+   "text": "This bird is as dear to me as my father.",
+   "mood": "tender",
+   "intensity": 1.0,
+   "pause_after": 0.9
+  },
+  {
+   "text": "He built the pyre with his own hands.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "Gently, he lifted the great bird onto it.",
+   "mood": "tender",
+   "intensity": 0.9
+  },
+  {
+   "text": "A prince bowed to a bird.",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.9
+  },
+  {
+   "text": "He lit the fire. Smoke rose into a golden sky.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "He poured water for the bird's spirit.",
+   "mood": "tender",
+   "intensity": 0.8
+  },
+  {
+   "text": "That is what a son does.",
+   "mood": "whisper",
+   "intensity": 0.8,
+   "pause_after": 1.0
+  },
+  {
+   "text": "Go, noble friend. Go to the highest worlds.",
+   "mood": "grief",
+   "intensity": 0.9,
+   "pause_after": 0.9
+  },
+  {
+   "text": "And a bird of light rose from the flames.",
+   "mood": "wonder",
+   "intensity": 1.0,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram wiped his tears.",
+   "mood": "tender",
+   "intensity": 0.7
+  },
+  {
+   "text": "Then he and Lakshman turned south.",
+   "mood": "grave",
+   "intensity": 0.7
+  },
+  {
+   "text": "Ahead, a dark forest, where the trees seemed to grab at them.",
+   "mood": "fear",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 6,
+   "mood": "calm"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 12,
+   "mood": "calm"
+  },
+  {
+   "line": 13,
+   "mood": "epic"
+  },
+  {
+   "line": 14,
+   "mood": "calm"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 16,
+   "mood": "tense"
+  },
+  {
+   "line": 17,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "santoor",
+ "approved": false,
+ "opening": {
+  "next": "NEXT: A GIANT WITH | *NO HEAD"
+ },
+ "test": "v3 group 2026-12-12: Opening v2 + emotion hook",
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 8,
+   "db": -30
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 6,
+   "to_line": 13,
+   "db": -27
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 14,
+   "to_line": 17,
+   "db": -30,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "hands",
+   "line": 6,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  },
+  {
+   "word": "lifted",
+   "line": 7,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.3
+  },
+  {
+   "word": "bowed",
+   "line": 8,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "lit",
+   "line": 9,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.2
+  },
+  {
+   "word": "flames",
+   "line": 13,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.3
+  },
+  {
+   "word": "wiped",
+   "line": 14,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.3
+  },
+  {
+   "word": "turned",
+   "line": 15,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.2
+  },
+  {
+   "word": "trees",
+   "line": 16,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.2
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ }
+}
