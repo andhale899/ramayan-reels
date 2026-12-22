@@ -1,5 +1,5 @@
 {
- "duration": 77.848,
+ "duration": 74.925,
  "cues": [
   {
    "t": 0.1,
@@ -7,7 +7,7 @@
    "gain": 0.4
   },
   {
-   "t": 0.79,
+   "t": 0.77,
    "type": "sfx",
    "file": "monkey_chatter",
    "db": -26,
@@ -15,36 +15,36 @@
    "pan": -0.4
   },
   {
-   "t": 1.68,
+   "t": 1.6,
    "type": "sfx",
    "file": "bow_handle",
    "db": -27,
    "pan": 0.2
   },
   {
-   "t": 2.56,
+   "t": 2.44,
    "type": "sfx",
    "file": "climb_steps_gravel",
    "db": -26,
    "dur": 2.2
   },
   {
-   "t": 4.02,
+   "t": 4.1,
    "type": "slam",
    "gain": 0.6
   },
   {
-   "t": 5.174,
+   "t": 5.05,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 5.96,
+   "t": 5.82,
    "type": "pop",
    "gain": 0.6
   },
   {
-   "t": 9.15,
+   "t": 8.97,
    "type": "sfx",
    "file": "monkey_chatter",
    "db": -30,
@@ -53,41 +53,41 @@
    "pan": 0.5
   },
   {
-   "t": 10.043,
+   "t": 9.699,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 10.84,
+   "t": 11.26,
    "type": "pop",
    "gain": 0.6
   },
   {
-   "t": 12.44,
+   "t": 12.06,
    "type": "sfx",
    "file": "leaves_rustle",
    "db": -28,
    "pan": -0.3
   },
   {
-   "t": 15.665,
+   "t": 15.282,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 15.845,
+   "t": 15.462,
    "type": "sfx",
    "file": "footsteps_leaves",
    "db": -25,
    "dur": 3.2
   },
   {
-   "t": 19.986,
+   "t": 19.595,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 21.36,
+   "t": 20.94,
    "type": "sfx",
    "file": "footsteps_leaves",
    "db": -27,
@@ -95,35 +95,35 @@
    "pan": -0.3
   },
   {
-   "t": 21.86,
+   "t": 21.44,
    "type": "tock",
    "gain": 0.6
   },
   {
-   "t": 22.36,
+   "t": 21.94,
    "type": "sfx",
    "file": "leaves_rustle",
    "db": -30,
    "pan": 0.2
   },
   {
-   "t": 26.475,
+   "t": 26.2,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 27.04,
+   "t": 26.6,
    "type": "sfx",
    "file": "cloth_rustle",
    "db": -26
   },
   {
-   "t": 27.14,
+   "t": 26.7,
    "type": "whoosh",
    "gain": 0.6
   },
   {
-   "t": 27.39,
+   "t": 26.95,
    "type": "sfx",
    "file": "bow_handle",
    "db": -29,
@@ -131,115 +131,115 @@
    "dur": 0.5
   },
   {
-   "t": 29.74,
+   "t": 29.06,
    "type": "sfx",
    "file": "climb_steps_gravel",
    "db": -25,
    "dur": 3
   },
   {
-   "t": 31.145,
+   "t": 30.196,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 32.9,
+   "t": 31.82,
    "type": "sfx",
    "file": "leaves_rustle",
    "db": -30,
    "pan": 0.3
   },
   {
-   "t": 35.733,
+   "t": 34.292,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 36.14,
+   "t": 34.88,
    "type": "sfx",
    "file": "fire_whoosh",
    "db": -25
   },
   {
-   "t": 36.9,
+   "t": 35.58,
    "type": "pop",
    "gain": 0.6
   },
   {
-   "t": 38.502,
+   "t": 37.133,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 40.24,
+   "t": 38.5,
    "type": "slam",
    "gain": 0.6
   },
   {
-   "t": 40.24,
+   "t": 38.5,
    "type": "sfx",
    "file": "hand_clasp",
    "db": -22
   },
   {
-   "t": 42.897,
+   "t": 40.75,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 43.16,
+   "t": 41.1,
    "type": "slam",
    "gain": 0.6
   },
   {
-   "t": 47.137,
+   "t": 46.667,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 49.3,
+   "t": 48.44,
    "type": "tock",
    "gain": 0.6
   },
   {
-   "t": 49.3,
+   "t": 48.44,
    "type": "sfx",
    "file": "cloth_rustle",
    "db": -26
   },
   {
-   "t": 51.355,
+   "t": 50.072,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 52.18,
+   "t": 51.22,
    "type": "pop",
    "gain": 0.6
   },
   {
-   "t": 52.18,
+   "t": 51.22,
    "type": "sfx",
    "file": "jewel_clink",
    "db": -29
   },
   {
-   "t": 55.296,
+   "t": 54.211,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 58.402,
+   "t": 57.103,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 60.885,
+   "t": 59.331,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 63.46,
+   "t": 61.54,
    "type": "sfx",
    "file": "jewel_clink",
    "db": -33,
@@ -248,17 +248,17 @@
    "pan": 0.2
   },
   {
-   "t": 63.56,
+   "t": 61.64,
    "type": "tock",
    "gain": 0.6
   },
   {
-   "t": 67.751,
+   "t": 65.387,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 72.242,
+   "t": 69.397,
    "type": "whoosh",
    "gain": 0.4
   }

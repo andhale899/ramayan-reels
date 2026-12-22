@@ -604,11 +604,12 @@
     {
       "id": "ep53-sugriva-pact",
       "slot": "2026-12-26T14:30:00Z",
-      "video": "EP53-sugriva-pact-v18.mp4",
-      "ig": "scheduled-v18",
-      "sound": "v18-2026-12-16",
-      "yt": "RlENs6O6TZ4",
-      "thumb": true
+      "video": "EP53-sugriva-pact-v44.mp4",
+      "ig": "replace",
+      "sound": "v44-2026-12-22",
+      "ytPrev": [
+        "RlENs6O6TZ4"
+      ]
     }
   ],
   "extraThumbs": {
