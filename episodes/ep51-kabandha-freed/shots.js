@@ -43,12 +43,12 @@ function pyre(x, y, s, t, k = 1) {
 }
 function fireSky(t, u = 1) {   // fire orange at the bottom, sky blue at the top; u 0 = night, 1 = bright
   const g = ctx.createLinearGradient(0, -300, 0, 1500); g.addColorStop(0, `rgb(${lerp(20, 70, u)},${lerp(24, 150, u)},${lerp(48, 220, u)})`); g.addColorStop(0.6, `rgb(${lerp(70, 150, u)},${lerp(40, 190, u)},${lerp(60, 230, u)})`); g.addColorStop(1, '#F29A4A');
-  ctx.fillStyle = g; ctx.fillRect(-400, -400, 1900, 2000);
+  ctx.fillStyle = g; ctx.fillRect(-400, -400, 1900, 2800);
   PL.sky && 0; for (let i = 0; i < 5; i++) { const x = ((i * 460 + t * 20) % 1900) - 300; ctx.fillStyle = `rgba(255,255,255,${0.25 * u})`; ctx.beginPath(); ctx.ellipse(x, 260 + (i % 3) * 330, 230, 50, 0, 0, TAU); ctx.fill(); }
 }
 function hillBg(t, o = {}) {
   const g = ctx.createLinearGradient(0, -300, 0, 1300); g.addColorStop(0, '#7FB6E8'); g.addColorStop(0.7, '#F6D6A0'); g.addColorStop(1, '#F4B67A');
-  ctx.fillStyle = g; ctx.fillRect(-400, -400, 1900, 1750);
+  ctx.fillStyle = g; ctx.fillRect(-400, -400, 1900, 2800);
   FX.glow(820, 820, 380, '#FFF2C0', 0.5);
   ctx.fillStyle = '#7A8AA8'; ctx.beginPath(); ctx.moveTo(-100, 1100); ctx.lineTo(260, 760); ctx.lineTo(620, 1000); ctx.lineTo(1180, 1100); ctx.fill();
   ctx.fillStyle = '#5E7A6A'; ctx.beginPath(); ctx.moveTo(380, 1180); ctx.lineTo(760, 560 + (o.hillUp ? -40 : 0)); ctx.lineTo(1220, 1180); ctx.closePath(); ctx.fill();
