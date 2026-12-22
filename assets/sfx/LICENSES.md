@@ -12,3 +12,6 @@ Downloads were treated as untrusted data, converted to 48 kHz mono OGG, loudness
 
 No Kenney/BigSoundBank material was used (BigSoundBank's licence is "CC0-like", not verified, so skipped).
 The old procedural cue types alarm / sparkle / tock stay OFF (`mix_skip`).
+
+`sa3_*.ogg`: generated with Stable Audio 3 Small SFX (`tools/soundlab/sfxgen.py`), Stability AI Community License: commercial use is free
+while yearly revenue is under US$1M. No recordings of real people or copied samples. Prompts and match scores: `sa3_scores.json`.
