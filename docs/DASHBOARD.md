@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Tue 22 Dec 2026, 06:50 PM IST (10:20 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Tue 22 Dec 2026, 08:25 PM IST (11:55 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -105,7 +105,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 44 | [The False Sage](../episodes/ep44-false-sage-hi/script.json) · [post](../episodes/ep44-false-sage-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP44-false-sage.mp4](../videos/EP44-false-sage.mp4) | - |
 | 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | yt_views 8 |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights-hi/script.json) · [post](../episodes/ep45-jatayu-fights-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
-| 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
+| 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Wed 23 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/n0LOADOreSE) · [IG](https://instagram.com/reel/scheduled-v18) | [EP46-empty-hut-v18.mp4](../videos/EP46-empty-hut-v18.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-hi/script.json) · [post](../episodes/ep47-ram-asks-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
@@ -125,10 +125,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Mon 21 Dec 08:00 PM IST · EP42 The Golden Deer (live)
 - Tue 22 Dec 07:00 AM IST · EP43 A Stolen Voice (live)
 - Tue 22 Dec 01:00 PM IST · EP44 The False Sage (live)
-- Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (scheduled)
+- Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (live)
 - Wed 23 Dec 07:00 AM IST · EP46 The Empty Hut (scheduled)
 - Wed 23 Dec 01:00 PM IST · EP47 Ram Asks the Trees (scheduled)
 - Wed 23 Dec 08:00 PM IST · EP48 Jatayu's Last Words (scheduled)
@@ -2297,7 +2296,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP45 · The Old Bird Who Fought Ravan</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP45 · The Old Bird Who Fought Ravan</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/jDdEJriJi7Y/mqdefault.jpg)<br>
 **Hook:** An old bird fought the ten-headed king, and almost won.
