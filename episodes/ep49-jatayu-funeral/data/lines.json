@@ -1,115 +1,115 @@
 {
- "duration": 65.428,
- "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "duration": 66.305,
+ "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "A king's son did for a bird what sons do for their fathers.",
    "start": 0.3,
-   "end": 3.734
+   "end": 4.163
   },
   {
    "i": 1,
    "text": "Ram, a prince in exile, had just lost his wife Sita.",
-   "start": 4.334,
-   "end": 8.656
+   "start": 4.963,
+   "end": 9.061
   },
   {
    "i": 2,
    "text": "The demon king Ravan had stolen her.",
-   "start": 9.256,
-   "end": 11.741
+   "start": 9.661,
+   "end": 12.39
   },
   {
    "i": 3,
    "text": "The old vulture Jatayu had died trying to save her.",
-   "start": 12.341,
-   "end": 16.151
+   "start": 12.99,
+   "end": 16.371
   },
   {
    "i": 4,
    "text": "Ram held him close, and wept like a son.",
-   "start": 16.751,
-   "end": 19.946
+   "start": 16.971,
+   "end": 19.843
   },
   {
    "i": 5,
    "text": "He said, this bird is as dear to me as my father.",
-   "start": 20.546,
-   "end": 24.079
+   "start": 20.443,
+   "end": 24.342
   },
   {
    "i": 6,
    "text": "So Ram built the funeral pyre with his own hands.",
-   "start": 24.68,
-   "end": 27.941
+   "start": 25.142,
+   "end": 28.476
   },
   {
    "i": 7,
    "text": "Gently, he lifted the great bird onto it.",
-   "start": 28.541,
-   "end": 31.388
+   "start": 29.076,
+   "end": 31.815
   },
   {
    "i": 8,
    "text": "A prince bowed to a bird.",
-   "start": 31.988,
-   "end": 33.6
+   "start": 32.415,
+   "end": 34.067
   },
   {
    "i": 9,
    "text": "He lit the fire, and smoke rose into the golden sky.",
-   "start": 34.2,
-   "end": 37.759
+   "start": 34.867,
+   "end": 38.398
   },
   {
    "i": 10,
    "text": "Then he poured water for the bird's spirit.",
-   "start": 38.359,
-   "end": 41.037
+   "start": 38.998,
+   "end": 41.432
   },
   {
    "i": 11,
    "text": "That is what a son does.",
-   "start": 41.637,
-   "end": 43.099
+   "start": 42.032,
+   "end": 43.262
   },
   {
    "i": 12,
    "text": "Go, noble friend, to the highest worlds.",
-   "start": 43.699,
-   "end": 46.278
+   "start": 43.862,
+   "end": 46.867
   },
   {
    "i": 13,
    "text": "And a bird of light rose from the flames.",
-   "start": 46.878,
-   "end": 49.249
+   "start": 47.667,
+   "end": 50.258
   },
   {
    "i": 14,
    "text": "Ram wiped his tears.",
-   "start": 49.849,
-   "end": 51.309
+   "start": 50.958,
+   "end": 52.484
   },
   {
    "i": 15,
    "text": "Then he and his brother Lakshman turned south.",
-   "start": 51.909,
-   "end": 54.316
+   "start": 53.084,
+   "end": 55.479
   },
   {
    "i": 16,
    "text": "Ahead lay a dark forest, where trees seemed to grab at them.",
-   "start": 54.916,
-   "end": 59.063
+   "start": 56.079,
+   "end": 59.738
   },
   {
    "i": 17,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 59.663,
-   "end": 62.628
+   "start": 60.538,
+   "end": 63.505
   }
  ]
 }
