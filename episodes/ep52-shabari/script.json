@@ -37,7 +37,9 @@
  "lines": [
   {
    "text": "She waited her whole life for one guest. He came.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.7,
+   "pause_after": 0.8
   },
   {
    "text": "Shabari was an old forest woman, a student of sage Matanga.",
@@ -45,15 +47,18 @@
   },
   {
    "text": "Her teacher had long since left.",
-   "mood": "calm"
+   "mood": "grave",
+   "intensity": 0.5
   },
   {
    "text": "Before he went, he told her: Ram will come.",
-   "mood": "grave"
+   "mood": "tender",
+   "intensity": 0.7
   },
   {
    "text": "So every day, she swept the path.",
-   "mood": "calm"
+   "mood": "tender",
+   "intensity": 0.5
   },
   {
    "text": "She gathered fruit, and waited.",
@@ -61,11 +66,14 @@
   },
   {
    "text": "Years passed, and her hair turned white.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.6,
+   "pause_after": 0.8
   },
   {
    "text": "One morning, two travelers walked from the trees.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.7
   },
   {
    "text": "Ram, a prince, and Lakshman, searching for his lost wife.",
@@ -73,19 +81,23 @@
   },
   {
    "text": "Shabari's eyes filled with tears.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.6
   },
   {
    "text": "She bowed, and offered wild berries from her basket.",
-   "mood": "calm"
+   "mood": "tender",
+   "intensity": 0.7
   },
   {
    "text": "Some say she tasted each first, to find the sweetest.",
-   "mood": "calm"
+   "mood": "tender",
+   "intensity": 0.6
   },
   {
    "text": "Ram ate them with joy.",
-   "mood": "wonder"
+   "mood": "triumph",
+   "intensity": 0.5
   },
   {
    "text": "She showed them where her teachers had prayed.",
@@ -93,11 +105,14 @@
   },
   {
    "text": "Her wish was done, and she chose to leave.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.6
   },
   {
    "text": "She stepped into the sacred fire, and rose as light.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.9,
+   "pause_after": 0.8
   },
   {
    "text": "She told Ram to seek Sugriva, at Lake Pampa.",
@@ -105,7 +120,9 @@
   },
   {
    "text": "Ram walked toward a king hiding in the hills.",
-   "mood": "calm"
+   "mood": "grave",
+   "intensity": 0.6,
+   "pause_after": 0.8
   },
   {
    "text": "Follow for the next secret of the Ramayan.",
@@ -140,16 +157,13 @@
   "next": "NEXT: THE KING WHO | *HID IN THE HILLS"
  },
  "test": "v3 group 2026-12-12: Opening v2 + emotion hook",
- "engine": "turbo",
+ "engine": "cb",
  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
- "turbo": {
-  "seed": 5353
- },
  "music_xfade": 1.4,
  "music_boom": false,
  "music_db": -14,
  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
- "sound": "v18-2026-12-16",
+ "sound": "v44-2026-12-22",
  "ambience": [
   {
    "file": "birds_forest_loop",
@@ -262,5 +276,10 @@
    "dur": 2.0,
    "pan": 0.3
   }
- ]
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 9000
+ }
 }

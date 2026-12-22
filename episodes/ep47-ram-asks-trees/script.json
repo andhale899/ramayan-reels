@@ -26,71 +26,93 @@
  "lines": [
   {
    "text": "Grief can make even the strongest man talk to trees.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.8,
+   "pause_after": 0.8
   },
   {
    "text": "Ram, a prince of Ayodhya, had lost his wife, Sita.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.6
   },
   {
    "text": "He ran into the forest.",
-   "mood": "urgent"
+   "mood": "urgent",
+   "intensity": 0.7
   },
   {
    "text": "\"Kadamba tree, have you seen her?\" he cried.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.9
   },
   {
    "text": "\"Ashoka tree, take my sorrow away.\"",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.8
   },
   {
    "text": "He asked the river, the hills, and the flowers.",
-   "mood": "grave"
+   "mood": "tender",
+   "intensity": 0.6
   },
   {
    "text": "No one spoke.",
-   "mood": "grave"
+   "mood": "whisper",
+   "intensity": 0.8,
+   "pause_after": 1.0
   },
   {
    "text": "Then he saw the deer, standing in a line.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.5
   },
   {
    "text": "They looked up at Ram, and turned south.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.7
   },
   {
    "text": "On the ground lay flowers. Sita's flowers.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.7,
+   "pause_after": 0.8
   },
   {
    "text": "Beside them, a giant's footprints and a broken bow.",
-   "mood": "grave"
+   "mood": "fear",
+   "intensity": 0.7
   },
   {
    "text": "A smashed chariot lay in pieces.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.7
   },
   {
    "text": "Ram's sorrow turned into rage.",
-   "mood": "urgent"
+   "mood": "urgent",
+   "intensity": 0.8
   },
   {
    "text": "\"I will burn the whole world!\" he roared.",
-   "mood": "urgent"
+   "mood": "rage",
+   "intensity": 1.0,
+   "pause_after": 0.8
   },
   {
    "text": "The trees shook, and the birds flew up.",
-   "mood": "urgent"
+   "mood": "urgent",
+   "intensity": 0.7
   },
   {
    "text": "His brother Lakshman held his hands.",
-   "mood": "grave"
+   "mood": "tender",
+   "intensity": 0.6
   },
   {
    "text": "\"Be calm, brother. Anger will not bring her back.\"",
-   "mood": "calm"
+   "mood": "tender",
+   "intensity": 0.7,
+   "pause_after": 0.8
   },
   {
    "text": "Ram breathed, and lowered his bow.",
@@ -98,7 +120,9 @@
   },
   {
    "text": "Then, on the ground ahead, a huge shape lay breathing.",
-   "mood": "grave"
+   "mood": "fear",
+   "intensity": 0.6,
+   "pause_after": 0.8
   },
   {
    "text": "Follow for the next secret of the Ramayan.",
@@ -149,16 +173,13 @@
   "next": "NEXT: THE BIRD WHO | *WAITED TO DIE"
  },
  "test": "v3 group 2026-12-12: Opening v2 + emotion hook",
- "engine": "turbo",
+ "engine": "cb",
  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
- "turbo": {
-  "seed": 5353
- },
  "music_xfade": 1.4,
  "music_boom": false,
  "music_db": -14,
  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
- "sound": "v18-2026-12-16",
+ "sound": "v44-2026-12-22",
  "ambience": [
   {
    "file": "birds_forest_loop",
@@ -282,5 +303,10 @@
    "db": -27,
    "pan": -0.2
   }
- ]
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 9000
+ }
 }

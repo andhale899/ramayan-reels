@@ -22,7 +22,9 @@
  "lines": [
   {
    "text": "Ram ran home, and the silence told him everything.",
-   "mood": "grave"
+   "mood": "fear",
+   "intensity": 0.8,
+   "pause_after": 0.8
   },
   {
    "text": "Ram, a prince, lived in the forest with his wife, Sita.",
@@ -30,67 +32,89 @@
   },
   {
    "text": "He had just killed a demon who cried out in his voice.",
-   "mood": "urgent"
+   "mood": "urgent",
+   "intensity": 0.6
   },
   {
    "text": "Jackals howled on his left, and birds screamed.",
-   "mood": "grave"
+   "mood": "fear",
+   "intensity": 0.7
   },
   {
    "text": "On the road, he met his brother Lakshman.",
-   "mood": "urgent"
+   "mood": "urgent",
+   "intensity": 0.5
   },
   {
    "text": "Why did you leave her alone? Ram asked.",
-   "mood": "grave"
+   "mood": "rage",
+   "intensity": 0.4,
+   "pause_after": 0.8
   },
   {
    "text": "Lakshman bowed his head.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.5
   },
   {
    "text": "He told Ram that Sita herself had sent him away.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.6
   },
   {
    "text": "Ram knew the cry was a trick, but it was too late.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.7,
+   "pause_after": 0.8
   },
   {
    "text": "They ran back through the dark trees.",
-   "mood": "urgent"
+   "mood": "urgent",
+   "intensity": 0.8
   },
   {
    "text": "The hut stood quiet at the end of the path.",
-   "mood": "grave"
+   "mood": "whisper",
+   "intensity": 0.6
   },
   {
    "text": "The door was open.",
-   "mood": "grave"
+   "mood": "fear",
+   "intensity": 0.5,
+   "pause_after": 0.8
   },
   {
    "text": "The garden was trampled, and flowers lay scattered.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.7
   },
   {
    "text": "\"Sita!\" Ram called.",
-   "mood": "urgent"
+   "mood": "grief",
+   "intensity": 1.0,
+   "pause_after": 1.0
   },
   {
    "text": "The hut was empty.",
-   "mood": "grave"
+   "mood": "whisper",
+   "intensity": 0.8,
+   "pause_after": 1.0
   },
   {
    "text": "Ram's hands began to shake.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.7
   },
   {
    "text": "The strongest man in the forest could not stand.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.8
   },
   {
    "text": "Then he turned to the trees, and began to ask them.",
-   "mood": "grave"
+   "mood": "tender",
+   "intensity": 0.6,
+   "pause_after": 0.8
   },
   {
    "text": "Follow for the next secret of the Ramayan.",
@@ -141,16 +165,13 @@
  ],
  "music_style": "cinematic",
  "approved": true,
- "engine": "turbo",
+ "engine": "cb",
  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
- "turbo": {
-  "seed": 5353
- },
  "music_xfade": 1.4,
  "music_boom": false,
  "music_db": -14,
  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
- "sound": "v18-2026-12-16",
+ "sound": "v44-2026-12-22",
  "ambience": [
   {
    "file": "wind_mountain_loop",
@@ -252,5 +273,10 @@
    "db": -29,
    "pan": 0.3
   }
- ]
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 9000
+ }
 }

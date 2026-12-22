@@ -1,0 +1,57 @@
+name: render44
+# English episodes in voice 44 (Chatterbox original, script.json "engine": "cb") on GitHub CPU runners: voice -> word
+# timing -> cues -> mix -> 1080x1920 render -> videos/EPNN-<slug>-v44.mp4 committed to main. Posts nothing.
+# One parallel job per episode, about 1-1.5 h each. Same steps as tools/rerender/run.sh. Do not dispatch twice.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: 'episode ids, comma-separated (ep46-empty-hut,...)', required: true }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { list: "${{ steps.p.outputs.list }}" }
+    steps:
+      - id: p
+        env: { IDS: "${{ inputs.episode }}" }
+        run: echo "list=$(python3 -c 'import os,json;print(json.dumps([e.strip() for e in os.environ["IDS"].split(",") if e.strip()]))')" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy: { fail-fast: false, matrix: { episode: "${{ fromJSON(needs.plan.outputs.list) }}" } }
+    env: { EP: "${{ matrix.episode }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install
+        run: |
+          sudo apt-get update -qq > /dev/null && sudo apt-get install -y -qq ffmpeg > /dev/null || { sleep 30; sudo apt-get update -qq > /dev/null; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          uv venv -q -p 3.12 /tmp/v
+          uv pip install -q --python /tmp/v/bin/python --torch-backend cpu chatterbox-tts scipy soundfile faster-whisper librosa
+      - name: Voice 44
+        run: /tmp/v/bin/python tools/voice.py episodes/$EP 2>&1 | grep -v Sampling
+      - name: Timing, mix, render
+        run: |
+          set -eo pipefail
+          D=episodes/$EP/data
+          /tmp/v/bin/python tools/words.py episodes/$EP | tail -1
+          export CHROME=$(which google-chrome || which chromium)
+          node tools/capture.mjs check | tail -3
+          node tools/capture.mjs cues | tail -1
+          /tmp/v/bin/python tools/mix.py episodes/$EP | tail -2
+          mkdir -p episodes/$EP/renders docs/voice-compare/v44
+          node tools/capture.mjs sheet docs/voice-compare/v44/$EP.jpg 1 8 | tail -1
+          node tools/capture.mjs video episodes/$EP/renders/$EP.mp4 2>&1 | tail -c 300
+          n=$(echo $EP | sed -E 's/^ep([0-9]+)-(.*)/EP\1-\2/')-v44
+          ffmpeg -loglevel error -y -i episodes/$EP/renders/$EP.mp4 -c:v libx264 -crf 22 -preset medium -c:a aac -b:a 160k -movflags +faststart videos/$n.mp4
+          echo "$n $(ffprobe -v error -show_entries format=duration -of csv=p=0 videos/$n.mp4) s"
+      - name: Commit
+        run: |
+          git config user.name "render44 bot"; git config user.email "actions@users.noreply.github.com"
+          D=episodes/$EP/data
+          git add videos/*-v44.mp4 docs/voice-compare/v44 $D/narration.wav $D/lines.json $D/words.json $D/cues.json $D/takes.json
+          git commit -qm "Voice 44 render: $EP"
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 30 + 5)); done; exit 1

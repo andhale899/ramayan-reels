@@ -36,7 +36,9 @@
  "lines": [
   {
    "text": "A monster's dying words gave Ram the key to finding Sita.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.8
   },
   {
    "text": "Ram, a prince in exile, had defeated a headless giant.",
@@ -44,39 +46,49 @@
   },
   {
    "text": "Kabandha, the giant, made a strange request.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.6
   },
   {
    "text": "Burn my body, and I will be free.",
-   "mood": "grave"
+   "mood": "grief",
+   "intensity": 0.6,
+   "pause_after": 0.8
   },
   {
    "text": "Once, he was a gandharva, a heavenly singer.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.6
   },
   {
    "text": "But he frightened sages, and was cursed into a monster.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.7
   },
   {
    "text": "So Ram lit the fire, and Kabandha burned.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.6
   },
   {
    "text": "A shining figure rose from the fire, in a chariot.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.9
   },
   {
    "text": "Free at last, he glowed like the sun.",
-   "mood": "wonder"
+   "mood": "triumph",
+   "intensity": 0.7
   },
   {
    "text": "Now listen, Ram, he said.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.6
   },
   {
    "text": "Go to Sugriva, a monkey king banished by his brother.",
-   "mood": "grave"
+   "mood": "urgent",
+   "intensity": 0.5
   },
   {
    "text": "He hides on Rishyamuka hill, beside Lake Pampa.",
@@ -84,23 +96,29 @@
   },
   {
    "text": "Be his friend, and he will find Sita.",
-   "mood": "grave"
+   "mood": "grave",
+   "intensity": 0.8
   },
   {
    "text": "His monkeys search the whole earth.",
-   "mood": "calm"
+   "mood": "triumph",
+   "intensity": 0.6
   },
   {
    "text": "He pointed to a far hill, and rose into the sky.",
-   "mood": "wonder"
+   "mood": "wonder",
+   "intensity": 0.7
   },
   {
    "text": "Ram looked up, and hope returned.",
-   "mood": "calm"
+   "mood": "tender",
+   "intensity": 0.7
   },
   {
    "text": "First, an old woman had waited her whole life for him.",
-   "mood": "calm"
+   "mood": "tender",
+   "intensity": 0.6,
+   "pause_after": 0.8
   },
   {
    "text": "Follow for the next secret of the Ramayan.",
@@ -139,16 +157,13 @@
  ],
  "music_style": "sitar",
  "approved": true,
- "engine": "turbo",
+ "engine": "cb",
  "ref": "assets/voice/narrator_ref_qwen_indian.wav",
- "turbo": {
-  "seed": 5353
- },
  "music_xfade": 1.4,
  "music_boom": false,
  "music_db": -14,
  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
- "sound": "v18-2026-12-16",
+ "sound": "v44-2026-12-22",
  "ambience": [
   {
    "file": "wind_mountain_loop",
@@ -247,5 +262,10 @@
    "db": -27,
    "pan": -0.3
   }
- ]
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 9000
+ }
 }
