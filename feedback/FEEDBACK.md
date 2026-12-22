@@ -329,3 +329,7 @@ Read: same picture as last week. Every reel gets IG's ~120-view test batch and s
 **Instagram, both accounts: not read.** Browser 1 and Browser 2 both open on Instagram's "We locked your account" page. The page does not name the account; the Hindi one is known locked, the English one is unconfirmed. Did not touch the page. Last read is Dec 21 02:30 UTC, above.
 
 Read: Hindi gets ~19x the views per Short of English on YouTube with the same stories, on a brand-new channel. Views only: watch time is not available (no Analytics key).
+
+### 2026-12-22 13:20 UTC addendum · Instagram (public pages, Browser 2 logged out)
+**Hindi IG** is publicly visible: 1 follower, HI-EP7 to HI-EP18 = 1,509 views, 121-138 each except HI-EP8 213 and HI-EP15 0. HI-EP19 is NOT live (HI-EP18 is the newest reel).
+**English IG @ramayan.retold shows "Profile isn't available"** on two loads, while Hindi and an unrelated profile open normally. Browser 1 still shows the lock page after Pankaj said to try again. So the English account may be the one that is locked, or locked as well; the page doesn't name it. Its scheduled reels may not go out. No numbers readable.
