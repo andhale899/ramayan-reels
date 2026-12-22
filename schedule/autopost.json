@@ -507,112 +507,6 @@
       "sound": "v18-2026-12-16",
       "yt": "jDdEJriJi7Y",
       "thumb": true
-    },
-    {
-      "id": "ep46-empty-hut",
-      "slot": "2026-12-23T01:30:00Z",
-      "video": "EP46-empty-hut-v44c.mp4",
-      "ig": "replace",
-      "ytPrev": [
-        "hGumGXBPyOo",
-        "n0LOADOreSE",
-        "5AbfpjeVu2Y",
-        "e0v4J7a_TkQ"
-      ],
-      "sound": "v44c",
-      "yt": "8J6B3JyYwOw",
-      "thumb": true
-    },
-    {
-      "id": "ep47-ram-asks-trees",
-      "slot": "2026-12-23T07:30:00Z",
-      "video": "EP47-ram-asks-trees-v44b.mp4",
-      "ig": "replace",
-      "ytPrev": [
-        "BC2XF3nl1gw",
-        "kj30edWQ-Vc",
-        "C9inuCSnatY"
-      ],
-      "sound": "v44b",
-      "yt": "A_k3DCPl9nQ",
-      "thumb": true
-    },
-    {
-      "id": "ep48-jatayu-last-words",
-      "slot": "2026-12-23T14:30:00Z",
-      "video": "EP48-jatayu-last-words-v44.mp4",
-      "ig": "replace",
-      "ytPrev": [
-        "tCSp2MdnZ90",
-        "fUa7MSyWpMI"
-      ],
-      "sound": "v44-2026-12-22",
-      "yt": "ry1nSQ3D9Io",
-      "thumb": true
-    },
-    {
-      "id": "ep49-jatayu-funeral",
-      "slot": "2026-12-24T01:30:00Z",
-      "video": "EP49-jatayu-funeral-v44.mp4",
-      "ig": "replace",
-      "ytPrev": [
-        "Mxfqa3kejfU",
-        "rAQSU7z82Y4"
-      ],
-      "sound": "v44-2026-12-22",
-      "yt": "DwZ2L2kgBaU",
-      "thumb": true
-    },
-    {
-      "id": "ep50-kabandha",
-      "slot": "2026-12-24T07:30:00Z",
-      "video": "EP50-kabandha-v44.mp4",
-      "ig": "replace",
-      "ytPrev": [
-        "xiZ_wi202XY",
-        "kkBcYug6jxo"
-      ],
-      "sound": "v44-2026-12-22",
-      "yt": "ytPNssphkh8",
-      "thumb": true
-    },
-    {
-      "id": "ep51-kabandha-freed",
-      "slot": "2026-12-24T14:30:00Z",
-      "video": "EP51-kabandha-freed-v44.mp4",
-      "ig": "replace",
-      "ytPrev": [
-        "GM3kwIMhJOg",
-        "8HNnTdrHRts"
-      ],
-      "sound": "v44-2026-12-22",
-      "yt": "PXho-c4gqY8",
-      "thumb": true
-    },
-    {
-      "id": "ep52-shabari",
-      "slot": "2026-12-25T01:30:00Z",
-      "video": "EP52-shabari-v44.mp4",
-      "ig": "replace",
-      "ytPrev": [
-        "Jjd837Xym-k",
-        "_5ESFKm3cW8"
-      ],
-      "sound": "v44-2026-12-22",
-      "yt": "bIDxgREdagk",
-      "thumb": true
-    },
-    {
-      "id": "ep53-sugriva-pact",
-      "slot": "2026-12-26T14:30:00Z",
-      "video": "EP53-sugriva-pact-v44.mp4",
-      "ig": "replace",
-      "sound": "v44-2026-12-22",
-      "ytPrev": [
-        "RlENs6O6TZ4"
-      ],
-      "yt": "lg5n-7S6cNQ",
-      "thumb": true
     }
   ],
   "extraThumbs": {
@@ -622,5 +516,116 @@
   "ytHindiTest": "CSLU81nWNHs",
   "extraThumbsDone": {
     "EP01": true
+  },
+  "withdrawn": {
+    "note": "2026-12-22 Pankaj: unreleased EP46-53 taken down (YouTube Private, Instagram scheduled posts deleted). The robot ignores this list. Do not re-queue until Pankaj approves the 5 new emotion episodes; add those as new entries under episodes.",
+    "episodes": [
+      {
+        "id": "ep46-empty-hut",
+        "slot": "2026-12-23T01:30:00Z",
+        "video": "EP46-empty-hut-v44c.mp4",
+        "ig": "deleted",
+        "ytPrev": [
+          "hGumGXBPyOo",
+          "n0LOADOreSE",
+          "5AbfpjeVu2Y",
+          "e0v4J7a_TkQ",
+          "8J6B3JyYwOw"
+        ],
+        "sound": "v44c",
+        "thumb": true
+      },
+      {
+        "id": "ep47-ram-asks-trees",
+        "slot": "2026-12-23T07:30:00Z",
+        "video": "EP47-ram-asks-trees-v44b.mp4",
+        "ig": "deleted",
+        "ytPrev": [
+          "BC2XF3nl1gw",
+          "kj30edWQ-Vc",
+          "C9inuCSnatY",
+          "A_k3DCPl9nQ"
+        ],
+        "sound": "v44b",
+        "thumb": true
+      },
+      {
+        "id": "ep48-jatayu-last-words",
+        "slot": "2026-12-23T14:30:00Z",
+        "video": "EP48-jatayu-last-words-v44.mp4",
+        "ig": "deleted",
+        "ytPrev": [
+          "tCSp2MdnZ90",
+          "fUa7MSyWpMI",
+          "ry1nSQ3D9Io"
+        ],
+        "sound": "v44-2026-12-22",
+        "thumb": true
+      },
+      {
+        "id": "ep49-jatayu-funeral",
+        "slot": "2026-12-24T01:30:00Z",
+        "video": "EP49-jatayu-funeral-v44.mp4",
+        "ig": "deleted",
+        "ytPrev": [
+          "Mxfqa3kejfU",
+          "rAQSU7z82Y4",
+          "DwZ2L2kgBaU"
+        ],
+        "sound": "v44-2026-12-22",
+        "thumb": true
+      },
+      {
+        "id": "ep50-kabandha",
+        "slot": "2026-12-24T07:30:00Z",
+        "video": "EP50-kabandha-v44.mp4",
+        "ig": "deleted",
+        "ytPrev": [
+          "xiZ_wi202XY",
+          "kkBcYug6jxo",
+          "ytPNssphkh8"
+        ],
+        "sound": "v44-2026-12-22",
+        "thumb": true
+      },
+      {
+        "id": "ep51-kabandha-freed",
+        "slot": "2026-12-24T14:30:00Z",
+        "video": "EP51-kabandha-freed-v44.mp4",
+        "ig": "deleted",
+        "ytPrev": [
+          "GM3kwIMhJOg",
+          "8HNnTdrHRts",
+          "PXho-c4gqY8"
+        ],
+        "sound": "v44-2026-12-22",
+        "thumb": true
+      },
+      {
+        "id": "ep52-shabari",
+        "slot": "2026-12-25T01:30:00Z",
+        "video": "EP52-shabari-v44.mp4",
+        "ig": "deleted",
+        "ytPrev": [
+          "Jjd837Xym-k",
+          "_5ESFKm3cW8",
+          "bIDxgREdagk"
+        ],
+        "sound": "v44-2026-12-22",
+        "thumb": true
+      },
+      {
+        "id": "ep53-sugriva-pact",
+        "slot": "2026-12-26T14:30:00Z",
+        "video": "EP53-sugriva-pact-v44.mp4",
+        "ig": "deleted",
+        "sound": "v44-2026-12-22",
+        "ytPrev": [
+          "RlENs6O6TZ4",
+          "lg5n-7S6cNQ"
+        ],
+        "thumb": true
+      }
+    ]
   }
 }
