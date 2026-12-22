@@ -149,6 +149,11 @@ def cb(P, S):
         log.append({'i': i, 'mood': mood, 'exaggeration': round(ex, 2), 'take': k, 'err': err, 'ok': not bad, **{a: round(b, 2) for a, b in f.items()}})
         w = w.astype(np.float64)
         if m.sr != SR: w = resample_poly(w, SR, m.sr)
+        if float(S.get('tempo', 1.0)) != 1.0:   # "tempo": 1.1 = 10% faster, same pitch (this voice reads slower than Turbo)
+            import subprocess
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f"atempo={S['tempo']}", '-f', 'f32le', '-'],
+                                 input=w.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+            w = np.frombuffer(raw, np.float32).astype(np.float64)
         w = trim(w); rms = np.sqrt(np.mean(w ** 2) + 1e-12); target = target or rms; w = w * min(2.0, max(0.6, target / rms))
         g = float(ln.get('pause_after', ln.get('gap', gap))) if i < len(S['lines']) - 1 else 0.0
         lines.append({'i': i, 'text': ln['text'], 'start': round(t, 3), 'end': round(t + len(w) / SR, 3)})
