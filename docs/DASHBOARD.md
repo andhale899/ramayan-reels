@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Tue 22 Dec 2026, 08:32 AM IST (12:02 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Tue 22 Dec 2026, 02:17 PM IST (05:47 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -103,7 +103,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest-hi/script.json) · [post](../episodes/ep43-voice-in-forest-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP43-voice-in-forest.mp4](../videos/EP43-voice-in-forest.mp4) | - |
 | 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Tue 22 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/cn1gmIqnrBo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP43-voice-in-forest-v18.mp4](../videos/EP43-voice-in-forest-v18.mp4) | - |
 | 44 | [The False Sage](../episodes/ep44-false-sage-hi/script.json) · [post](../episodes/ep44-false-sage-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP44-false-sage.mp4](../videos/EP44-false-sage.mp4) | - |
-| 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | - |
+| 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights-hi/script.json) · [post](../episodes/ep45-jatayu-fights-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
@@ -125,10 +125,9 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 ## Calendar (next posts)
 
-- Mon 21 Dec 01:00 PM IST · EP41 The Demon Who Became a Monk (live)
 - Mon 21 Dec 08:00 PM IST · EP42 The Golden Deer (live)
 - Tue 22 Dec 07:00 AM IST · EP43 A Stolen Voice (live)
-- Tue 22 Dec 01:00 PM IST · EP44 The False Sage (scheduled)
+- Tue 22 Dec 01:00 PM IST · EP44 The False Sage (live)
 - Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (scheduled)
 - Wed 23 Dec 07:00 AM IST · EP46 The Empty Hut (scheduled)
 - Wed 23 Dec 01:00 PM IST · EP47 Ram Asks the Trees (scheduled)
@@ -2244,7 +2243,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 > रामायण के अगले रहस्य के लिए फ़ॉलो करें।
 
 </details>
-<details><summary><b>EP44 · The False Sage</b> (scheduled, music: sitar)</summary>
+<details><summary><b>EP44 · The False Sage</b> (live, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/G1IBziGUC3A/mqdefault.jpg)<br>
 **Hook:** The most dangerous guest in history came dressed as a holy man.
