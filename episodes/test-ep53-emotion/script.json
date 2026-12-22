@@ -253,5 +253,6 @@
   "takes": 3,
   "calm_takes": 2,
   "seed": 9000
- }
+ },
+ "tempo": 1.1
 }

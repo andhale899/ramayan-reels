@@ -128,3 +128,13 @@ How it was made (cloud sandbox, 4 CPU cores, no GPU):
 - Speed on CPU per line: Turbo ~25 s, Chatterbox original ~75 s, ZONOS3 ~10 s (after a slow first line). Run one model at a time (two at once ran out of the 15 GB memory).
 - Svara-TTS was left out: 3B model, needs a Kaggle GPU, and it has fixed voices (not our narrator).
 - Mood reference clips for 42/43 were made by Chatterbox original from the same narrator reference (`ref_<mood>.wav`), so no real person is cloned.
+
+## Voice 44 picked + EP53 sample (2026-12-22)
+
+Pankaj: "44 is best" = Chatterbox original, emotion knob, best of 3 takes, **no studio polish**. It is now `"engine": "cb"` in `tools/voice.py` (PR 157, AGENTS.md "Voice 44").
+Sample reel: `episodes/test-ep53-emotion` (copy of EP53 with a mood, intensity and pause per line), project files `reels/samples-voice44/SAMPLE-EP53-voice44-emotion.mp4`.
+- All 17 lines passed the Whisper word check on the kept take (`data/takes.json`).
+- This voice reads slower than Turbo: 84.7 s raw for the same script. The sample uses `"tempo": 1.1` (77.0 s). To stay inside 65-70 s, write about 12 % fewer words per script for this voice (about 150 words), or raise tempo.
+- Final file is levelled to -14 LUFS with ffmpeg `loudnorm=I=-14:TP=-1` at the encode step.
+- Recording took about 30 min on 4 CPU cores (45 takes).
+- Stable Audio 3 Small SFX: access granted on Pankaj's Hugging Face account 2026-12-22 (he approved the form), so the repo secret HF_TOKEN can download it. Not used yet.
