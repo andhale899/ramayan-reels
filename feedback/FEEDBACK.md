@@ -333,3 +333,9 @@ Read: Hindi gets ~19x the views per Short of English on YouTube with the same st
 ### 2026-12-22 13:20 UTC addendum · Instagram (public pages, Browser 2 logged out)
 **Hindi IG** is publicly visible: 1 follower, HI-EP7 to HI-EP18 = 1,509 views, 121-138 each except HI-EP8 213 and HI-EP15 0. HI-EP19 is NOT live (HI-EP18 is the newest reel).
 **English IG @ramayan.retold shows "Profile isn't available"** on two loads, while Hindi and an unrelated profile open normally. Browser 1 still shows the lock page after Pankaj said to try again. So the English account may be the one that is locked, or locked as well; the page doesn't name it. Its scheduled reels may not go out. No numbers readable.
+
+### 2026-12-22 19:33 UTC · Instagram is back (public pages, Browser 2 logged out)
+Both profiles open publicly again. Both browsers are logged out of Instagram, so scheduled posts can't be checked.
+**English IG**: 1 follower. **EP41 Maricha warns 548 views** (third reel to pass the ~120-150 test batch, after EP4 and EP36). EP39 156, EP43 151, EP42 139, EP40 114, EP36 1,119.
+**Missing: EP44 (Dec 22 07:30Z) and EP45 (14:30Z) are not on the profile**; the newest reel is EP43. Their slots fell while the profile was unavailable (likely cause, not confirmed). Check scheduled_content after login.
+**Hindi IG**: 1 follower, EP7-18 unchanged (~1,510 views), EP19 not live. Posting stays on hold until Pankaj says resume.
