@@ -321,3 +321,11 @@ Fresh numbers (IG media/info + YT Studio, Browser 2): **EP34 Jatayu = IG 133 vie
 **Hindi YT** @ramayanretoldhindi: only HI-EP1 public (2 views). 4 of 52 uploaded; channel upload limit pauses autopost-hi until 04:02Z, so YT will run days behind the 8/day slots.
 
 Read: same picture as last week. Every reel gets IG's ~120-view test batch and stops, except number-hook EP36. Hindi IG starts a bit higher (EP2 262) on a brand-new account.
+
+## 2026-12-22 13:15 UTC · All four channels (public YT Shorts pages, text only; Instagram NOT readable)
+**Hindi YT** @ramayanretoldhindi: 5 subscribers, 14 Shorts public, **~4,755 views in ~36 h** (avg ~340). HI-EP5 Tataka ~1.2K, HI-EP3 Four princes ~1.1K, HI-EP12 543, HI-EP2 541, HI-EP6 256. Lowest: HI-EP9 22, HI-EP14 40 (~2 h old), HI-EP4 41.
+**English YT** @ramayan.retold: 5 subscribers, 45 Shorts public, **794 views in total** (avg ~18; ~680 on Dec 21). Top: EP28 50, EP38 46, EP35 45, EP21 40, EP37 39.
+**Opening v2 test, English YT**: EP32 24 (neighbours EP31 20, EP33 17), EP37 39 (EP36 16, EP38 46), EP42 1 after ~23 h (EP41 10, EP43 2). No clear win.
+**Instagram, both accounts: not read.** Browser 1 and Browser 2 both open on Instagram's "We locked your account" page. The page does not name the account; the Hindi one is known locked, the English one is unconfirmed. Did not touch the page. Last read is Dec 21 02:30 UTC, above.
+
+Read: Hindi gets ~19x the views per Short of English on YouTube with the same stories, on a brand-new channel. Views only: watch time is not available (no Analytics key).
