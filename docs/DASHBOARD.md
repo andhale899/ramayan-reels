@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 04:51 AM IST (08:21 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 04:59 AM IST (08:29 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -10,8 +10,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
-- EP51: YouTube not uploaded yet (slot Thu 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP53: YouTube not uploaded yet (slot Sat 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- Nothing automatic is waiting.
 
 ## Episodes
 
@@ -118,11 +117,11 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-hi/script.json) · [post](../episodes/ep50-kabandha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Thu 24 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/ytPNssphkh8) · [IG](https://instagram.com/reel/replace) | [EP50-kabandha-v44.mp4](../videos/EP50-kabandha-v44.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-hi/script.json) · [post](../episodes/ep51-kabandha-freed-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
-| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP51-kabandha-freed-v44.mp4](../videos/EP51-kabandha-freed-v44.mp4) | - |
+| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/PXho-c4gqY8) · [IG](https://instagram.com/reel/replace) | [EP51-kabandha-freed-v44.mp4](../videos/EP51-kabandha-freed-v44.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-hi/script.json) · [post](../episodes/ep52-shabari-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/bIDxgREdagk) · [IG](https://instagram.com/reel/replace) | [EP52-shabari-v44.mp4](../videos/EP52-shabari-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
-| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
+| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/lg5n-7S6cNQ) · [IG](https://instagram.com/reel/replace) | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 
 ## Calendar (next posts)
 
@@ -2612,7 +2611,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/PXho-c4gqY8/mqdefault.jpg)<br>
 **Hook:** A monster's dying words gave Ram the key to finding Sita.
 
 > A monster's dying words gave Ram the key to finding Sita.
@@ -2713,7 +2712,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/lg5n-7S6cNQ/mqdefault.jpg)<br>
 **Hook:** A monkey carried two armed princes up a mountain, one on each shoulder.
 
 > A monkey carried two armed princes up a mountain, one on each shoulder.
