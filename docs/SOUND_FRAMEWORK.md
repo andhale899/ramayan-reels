@@ -153,3 +153,9 @@ Sample reel: `episodes/test-ep53-emotion` (copy of EP53 with a mood, intensity a
 - The -30 dB hush sounded like a dropout. Pitched effects (bell, conch) can clash with the music.
 **v2** (`SAMPLE-EP53-full-sound-v2.mp4`, waiting for his OK): voice and music stems identical to the approved voice 44 sample, plus 14 quiet foley sounds.
 - Final level: plain gain to -14 LUFS + `alimiter`, not one-pass `loudnorm`.
+
+## Junk after a line (found 2026-12-22)
+Chatterbox sometimes adds 1-2 s of squeal, groan or mumble after a line's last word. The Whisper word check misses it, because
+Whisper stretches the last word over the noise. It hit EP46, 47, 48, 51, 52 and the EP53 samples. `tools/voice.py` (engine cb) now
+cuts it from every take. For a finished narration run `tools/soundlab/junkcheck.py [--fix] episodes/<id>`, then words.py,
+capture cues, mix.py and render again. Always run junkcheck before posting a voice 44 episode.

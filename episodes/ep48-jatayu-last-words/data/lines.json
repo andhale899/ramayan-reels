@@ -1,5 +1,5 @@
 {
- "duration": 65.989,
+ "duration": 62.076,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -31,97 +31,97 @@
    "i": 4,
    "text": "He raised his bow.",
    "start": 13.486,
-   "end": 15.95
+   "end": 14.53
   },
   {
    "i": 5,
    "text": "\"Who are you?\" he asked.",
-   "start": 16.55,
-   "end": 18.013
+   "start": 15.13,
+   "end": 16.593
   },
   {
    "i": 6,
    "text": "It was Jatayu, the old vulture king.",
-   "start": 18.713,
-   "end": 20.988
+   "start": 17.293,
+   "end": 19.568
   },
   {
    "i": 7,
    "text": "His wings were cut.",
-   "start": 21.588,
-   "end": 22.832
+   "start": 20.168,
+   "end": 21.412
   },
   {
    "i": 8,
    "text": "Ram feared this bird had harmed Sita.",
-   "start": 23.432,
-   "end": 26.409
+   "start": 22.012,
+   "end": 24.989
   },
   {
    "i": 9,
    "text": "But Jatayu whispered one name: Ravan.",
-   "start": 27.009,
-   "end": 29.832
+   "start": 25.589,
+   "end": 28.412
   },
   {
    "i": 10,
    "text": "The demon king of Lanka had carried her south.",
-   "start": 30.732,
-   "end": 33.562
+   "start": 29.312,
+   "end": 32.142
   },
   {
    "i": 11,
    "text": "\"I fought him, but he cut my wings.\"",
-   "start": 34.162,
-   "end": 36.913
+   "start": 32.742,
+   "end": 35.493
   },
   {
    "i": 12,
    "text": "Ram dropped his bow.",
-   "start": 37.713,
-   "end": 38.994
+   "start": 36.293,
+   "end": 37.574
   },
   {
    "i": 13,
    "text": "He knelt, and held the dying bird.",
-   "start": 39.594,
-   "end": 41.692
+   "start": 38.174,
+   "end": 40.272
   },
   {
    "i": 14,
    "text": "But his breath was leaving him.",
-   "start": 42.292,
-   "end": 45.182
+   "start": 40.872,
+   "end": 42.2
   },
   {
    "i": 15,
    "text": "He had waited only to say that name.",
-   "start": 45.782,
-   "end": 48.851
+   "start": 42.8,
+   "end": 44.938
   },
   {
    "i": 16,
    "text": "The old bird closed his eyes, in Ram's arms.",
-   "start": 49.451,
-   "end": 52.759
+   "start": 45.538,
+   "end": 48.846
   },
   {
    "i": 17,
    "text": "Ram wept as if for his own father.",
-   "start": 53.759,
-   "end": 55.719
+   "start": 49.846,
+   "end": 51.806
   },
   {
    "i": 18,
    "text": "Then he did something no prince ever did for a bird.",
-   "start": 56.519,
-   "end": 59.911
+   "start": 52.606,
+   "end": 55.998
   },
   {
    "i": 19,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 60.711,
-   "end": 63.189
+   "start": 56.798,
+   "end": 59.276
   }
  ]
 }

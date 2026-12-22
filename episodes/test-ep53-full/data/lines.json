@@ -1,5 +1,5 @@
 {
- "duration": 77.033,
+ "duration": 74.915,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -37,73 +37,73 @@
    "i": 5,
    "text": "So he lifted both brothers onto his shoulders, and climbed.",
    "start": 26.28,
-   "end": 31.838
+   "end": 29.72
   },
   {
    "i": 6,
    "text": "At the top, Sugriva stood waiting, afraid and hopeful.",
-   "start": 32.384,
-   "end": 35.935
+   "start": 30.266,
+   "end": 33.817
   },
   {
    "i": 7,
    "text": "Hanuman lit a fire between them.",
-   "start": 36.48,
-   "end": 38.594
+   "start": 34.362,
+   "end": 36.476
   },
   {
    "i": 8,
    "text": "Ram and Sugriva clasped hands before the flames.",
-   "start": 39.321,
-   "end": 42.393
+   "start": 37.203,
+   "end": 40.275
   },
   {
    "i": 9,
    "text": "Your friend is my friend. Your enemy is my enemy.",
-   "start": 42.938,
-   "end": 48.036
+   "start": 40.82,
+   "end": 45.918
   },
   {
    "i": 10,
    "text": "Then Sugriva brought out a bundle wrapped in cloth.",
-   "start": 48.855,
-   "end": 51.715
+   "start": 46.737,
+   "end": 49.597
   },
   {
    "i": 11,
    "text": "Inside were jewels that a woman had dropped from the sky.",
-   "start": 52.26,
-   "end": 55.763
+   "start": 50.142,
+   "end": 53.645
   },
   {
    "i": 12,
    "text": "Ram looked at them, and could not speak.",
-   "start": 56.399,
-   "end": 58.382
+   "start": 54.281,
+   "end": 56.264
   },
   {
    "i": 13,
    "text": "He asked Lakshman if he knew them.",
-   "start": 59.291,
-   "end": 60.974
+   "start": 57.173,
+   "end": 58.856
   },
   {
    "i": 14,
    "text": "Lakshman said, I only know her anklets. I bowed at her feet every day.",
-   "start": 61.519,
-   "end": 66.757
+   "start": 59.401,
+   "end": 64.639
   },
   {
    "i": 15,
    "text": "Ram wept, but now he had a friend, and a clue.",
-   "start": 67.575,
-   "end": 70.858
+   "start": 65.457,
+   "end": 68.74
   },
   {
    "i": 16,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 71.585,
-   "end": 74.487
+   "start": 69.467,
+   "end": 72.369
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "duration": 68.44,
+ "duration": 63.323,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -25,97 +25,97 @@
    "i": 3,
    "text": "Jackals howled on his left, and birds screamed.",
    "start": 12.312,
-   "end": 17.329
+   "end": 15.52
   },
   {
    "i": 4,
    "text": "On the road, he met his brother Lakshman.",
-   "start": 17.929,
-   "end": 20.673
+   "start": 16.12,
+   "end": 18.864
   },
   {
    "i": 5,
    "text": "Why did you leave her alone? Ram asked.",
-   "start": 21.273,
-   "end": 23.662
+   "start": 19.464,
+   "end": 21.853
   },
   {
    "i": 6,
    "text": "Lakshman bowed his head.",
-   "start": 24.462,
-   "end": 27.104
+   "start": 22.653,
+   "end": 24.23
   },
   {
    "i": 7,
    "text": "He told Ram that Sita herself had sent him away.",
-   "start": 27.703,
-   "end": 30.761
+   "start": 24.829,
+   "end": 27.887
   },
   {
    "i": 8,
    "text": "Ram knew the cry was a trick, but it was too late.",
-   "start": 31.361,
-   "end": 33.936
+   "start": 28.487,
+   "end": 31.062
   },
   {
    "i": 9,
    "text": "They ran back through the dark trees.",
-   "start": 34.736,
-   "end": 36.698
+   "start": 31.862,
+   "end": 33.824
   },
   {
    "i": 10,
    "text": "The hut stood quiet at the end of the path.",
-   "start": 37.298,
-   "end": 39.369
+   "start": 34.424,
+   "end": 36.495
   },
   {
    "i": 11,
    "text": "The door was open.",
-   "start": 39.969,
-   "end": 41.965
+   "start": 37.095,
+   "end": 38.085
   },
   {
    "i": 12,
    "text": "The garden was trampled, and flowers lay scattered.",
-   "start": 42.765,
-   "end": 46.41
+   "start": 38.885,
+   "end": 42.53
   },
   {
    "i": 13,
    "text": "\"Sita!\" Ram called.",
-   "start": 47.01,
-   "end": 49.061
+   "start": 43.13,
+   "end": 45.181
   },
   {
    "i": 14,
    "text": "The hut was empty.",
-   "start": 50.061,
-   "end": 51.795
+   "start": 46.181,
+   "end": 47.915
   },
   {
    "i": 15,
    "text": "Ram's hands began to shake.",
-   "start": 52.795,
-   "end": 54.339
+   "start": 48.915,
+   "end": 50.459
   },
   {
    "i": 16,
    "text": "The strongest man in the forest could not stand.",
-   "start": 54.939,
-   "end": 58.866
+   "start": 51.059,
+   "end": 53.749
   },
   {
    "i": 17,
    "text": "Then he turned to the trees, and began to ask them.",
-   "start": 59.466,
-   "end": 62.117
+   "start": 54.349,
+   "end": 57.0
   },
   {
    "i": 18,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 62.917,
-   "end": 65.64
+   "start": 57.8,
+   "end": 60.523
   }
  ]
 }

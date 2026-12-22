@@ -1,5 +1,5 @@
 {
- "duration": 68.944,
+ "duration": 67.432,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -79,43 +79,43 @@
    "i": 12,
    "text": "Ram ate them with joy.",
    "start": 42.171,
-   "end": 45.252
+   "end": 43.74
   },
   {
    "i": 13,
    "text": "She showed them where her teachers had prayed.",
-   "start": 45.852,
-   "end": 48.16
+   "start": 44.34,
+   "end": 46.648
   },
   {
    "i": 14,
    "text": "Her wish was done, and she chose to leave.",
-   "start": 48.76,
-   "end": 51.785
+   "start": 47.248,
+   "end": 50.273
   },
   {
    "i": 15,
    "text": "She stepped into the sacred fire, and rose as light.",
-   "start": 52.385,
-   "end": 55.28
+   "start": 50.873,
+   "end": 53.768
   },
   {
    "i": 16,
    "text": "She told Ram to seek Sugriva, at Lake Pampa.",
-   "start": 56.08,
-   "end": 59.629
+   "start": 54.568,
+   "end": 58.117
   },
   {
    "i": 17,
    "text": "Ram walked toward a king hiding in the hills.",
-   "start": 60.229,
-   "end": 62.621
+   "start": 58.717,
+   "end": 61.109
   },
   {
    "i": 18,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 63.421,
-   "end": 66.144
+   "start": 61.909,
+   "end": 64.632
   }
  ]
 }

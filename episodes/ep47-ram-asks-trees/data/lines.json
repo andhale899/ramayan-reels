@@ -1,5 +1,5 @@
 {
- "duration": 72.103,
+ "duration": 69.365,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -55,73 +55,73 @@
    "i": 8,
    "text": "They looked up at Ram, and turned south.",
    "start": 26.3,
-   "end": 30.049
+   "end": 28.56
   },
   {
    "i": 9,
    "text": "On the ground lay flowers. Sita's flowers.",
-   "start": 30.649,
-   "end": 34.292
+   "start": 29.16,
+   "end": 32.803
   },
   {
    "i": 10,
    "text": "Beside them, a giant's footprints and a broken bow.",
-   "start": 35.092,
-   "end": 38.596
+   "start": 33.603,
+   "end": 37.107
   },
   {
    "i": 11,
    "text": "A smashed chariot lay in pieces.",
-   "start": 39.196,
-   "end": 41.265
+   "start": 37.707,
+   "end": 39.776
   },
   {
    "i": 12,
    "text": "Ram's sorrow turned into rage.",
-   "start": 41.865,
-   "end": 45.329
+   "start": 40.376,
+   "end": 42.591
   },
   {
    "i": 13,
    "text": "\"I will burn the whole world!\" he roared.",
-   "start": 45.929,
-   "end": 49.331
+   "start": 43.191,
+   "end": 46.593
   },
   {
    "i": 14,
    "text": "The trees shook, and the birds flew up.",
-   "start": 50.131,
-   "end": 52.54
+   "start": 47.393,
+   "end": 49.802
   },
   {
    "i": 15,
    "text": "His brother Lakshman held his hands.",
-   "start": 53.14,
-   "end": 55.077
+   "start": 50.402,
+   "end": 52.339
   },
   {
    "i": 16,
    "text": "\"Be calm, brother. Anger will not bring her back.\"",
-   "start": 55.677,
-   "end": 58.628
+   "start": 52.939,
+   "end": 55.89
   },
   {
    "i": 17,
    "text": "Ram breathed, and lowered his bow.",
-   "start": 59.428,
-   "end": 61.319
+   "start": 56.69,
+   "end": 58.581
   },
   {
    "i": 18,
    "text": "Then, on the ground ahead, a huge shape lay breathing.",
-   "start": 61.919,
-   "end": 66.024
+   "start": 59.181,
+   "end": 63.286
   },
   {
    "i": 19,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 66.824,
-   "end": 69.303
+   "start": 64.086,
+   "end": 66.565
   }
  ]
 }
