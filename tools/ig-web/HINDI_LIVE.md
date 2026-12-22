@@ -1,5 +1,10 @@
 # Hindi Instagram: post the next episode LIVE (every 2 hours)
 
+> **STOP: account locked (Dec 22, 05:00Z).** While posting EP19, Instagram showed "Post couldn't be shared", then
+> "We locked your account to protect you from a possible hack". Do not post, press "Try Again" or touch the recovery
+> page: only Pankaj can unlock it. Resume only after Pankaj says it is unlocked and how often to post; then delete this note.
+> EP19 may be live anyway (publish call returned 200, then a second one 400): check the profile for it before posting EP19.
+
 Why: @ramayan.retold.hindi is a new Creator account. Instagram web shows NO "Schedule" switch for it yet
 (checked Dec 20 twice) and instagram.com/scheduled_content/ is 404. Pankaj (Dec 20): "if it doesn't allow,
 keep uploading every 2 hours". A scheduled task runs this runbook every 2 hours until EP52 is posted.
