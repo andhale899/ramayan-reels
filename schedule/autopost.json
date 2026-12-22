@@ -540,38 +540,35 @@
     {
       "id": "ep48-jatayu-last-words",
       "slot": "2026-12-23T14:30:00Z",
-      "video": "EP48-jatayu-last-words-v18.mp4",
-      "ig": "scheduled-v18",
+      "video": "EP48-jatayu-last-words-v44.mp4",
+      "ig": "replace",
       "ytPrev": [
-        "tCSp2MdnZ90"
+        "tCSp2MdnZ90",
+        "fUa7MSyWpMI"
       ],
-      "sound": "v18-2026-12-16",
-      "yt": "fUa7MSyWpMI",
-      "thumb": true
+      "sound": "v44-2026-12-22"
     },
     {
       "id": "ep49-jatayu-funeral",
       "slot": "2026-12-24T01:30:00Z",
-      "video": "EP49-jatayu-funeral-v18.mp4",
-      "ig": "scheduled-v18",
+      "video": "EP49-jatayu-funeral-v44.mp4",
+      "ig": "replace",
       "ytPrev": [
-        "Mxfqa3kejfU"
+        "Mxfqa3kejfU",
+        "rAQSU7z82Y4"
       ],
-      "sound": "v18-2026-12-16",
-      "yt": "rAQSU7z82Y4",
-      "thumb": true
+      "sound": "v44-2026-12-22"
     },
     {
       "id": "ep50-kabandha",
       "slot": "2026-12-24T07:30:00Z",
-      "video": "EP50-kabandha-v18.mp4",
-      "ig": "scheduled-v18",
+      "video": "EP50-kabandha-v44.mp4",
+      "ig": "replace",
       "ytPrev": [
-        "xiZ_wi202XY"
+        "xiZ_wi202XY",
+        "kkBcYug6jxo"
       ],
-      "sound": "v18-2026-12-16",
-      "yt": "kkBcYug6jxo",
-      "thumb": true
+      "sound": "v44-2026-12-22"
     },
     {
       "id": "ep51-kabandha-freed",
@@ -588,14 +585,13 @@
     {
       "id": "ep52-shabari",
       "slot": "2026-12-25T01:30:00Z",
-      "video": "EP52-shabari-v18.mp4",
-      "ig": "scheduled-v18",
+      "video": "EP52-shabari-v44.mp4",
+      "ig": "replace",
       "ytPrev": [
-        "Jjd837Xym-k"
+        "Jjd837Xym-k",
+        "_5ESFKm3cW8"
       ],
-      "sound": "v18-2026-12-16",
-      "yt": "_5ESFKm3cW8",
-      "thumb": true
+      "sound": "v44-2026-12-22"
     },
     {
       "id": "ep53-sugriva-pact",
