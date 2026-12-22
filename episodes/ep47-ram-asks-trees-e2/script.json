@@ -1,0 +1,314 @@
+{
+ "title": "Ram Asks the Trees",
+ "episode": 47,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Ayodhya": "Uyodhyaa",
+  "Kadamba": "Kudumbu",
+  "Ashoka": "Ashoka"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 60-66 (Ram questions the trees, river and deer; the deer look south; Sita's flowers, the broken bow and chariot; Ram's rage; Lakshman calms him)"
+ ],
+ "lines": [
+  {
+   "text": "Grief can make the strongest man talk to trees.",
+   "mood": "grief",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram had lost his wife, Sita.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "He ran into the forest, calling her name.",
+   "mood": "urgent",
+   "intensity": 0.8
+  },
+  {
+   "text": "Kadamba tree! Have you seen her?",
+   "mood": "grief",
+   "intensity": 0.9
+  },
+  {
+   "text": "Ashoka tree, take my sorrow away.",
+   "mood": "grief",
+   "intensity": 1.0,
+   "pause_after": 0.8
+  },
+  {
+   "text": "He asked the river. He asked the hills.",
+   "mood": "tender",
+   "intensity": 0.8
+  },
+  {
+   "text": "No one spoke.",
+   "mood": "whisper",
+   "intensity": 0.9,
+   "pause_after": 1.0
+  },
+  {
+   "text": "Then he saw the deer, standing in a line.",
+   "mood": "wonder",
+   "intensity": 0.7
+  },
+  {
+   "text": "They looked at Ram, and turned south.",
+   "mood": "wonder",
+   "intensity": 0.8
+  },
+  {
+   "text": "On the ground lay flowers. Sita's flowers.",
+   "mood": "grief",
+   "intensity": 0.9,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Beside them, giant footprints, and a broken bow.",
+   "mood": "fear",
+   "intensity": 0.8
+  },
+  {
+   "text": "A smashed chariot lay in pieces.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "And Ram's sorrow turned into rage.",
+   "mood": "urgent",
+   "intensity": 0.9
+  },
+  {
+   "text": "I will burn the whole world!",
+   "mood": "rage",
+   "intensity": 0.85,
+   "pause_after": 0.9
+  },
+  {
+   "text": "The trees shook. The birds fled.",
+   "mood": "fear",
+   "intensity": 0.8
+  },
+  {
+   "text": "His brother Lakshman held his hands.",
+   "mood": "tender",
+   "intensity": 0.8
+  },
+  {
+   "text": "Be calm, brother. Anger will not bring her back.",
+   "mood": "tender",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram breathed, and lowered his bow.",
+   "mood": "grave",
+   "intensity": 0.6
+  },
+  {
+   "text": "Then, ahead of them, something huge lay breathing.",
+   "mood": "fear",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 7,
+   "mood": "calm"
+  },
+  {
+   "line": 9,
+   "mood": "tense"
+  },
+  {
+   "line": 12,
+   "mood": "epic"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 18,
+   "mood": "tense"
+  },
+  {
+   "line": 19,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "piano",
+ "approved": false,
+ "opening": {
+  "next": "NEXT: THE BIRD WHO | *WAITED TO DIE"
+ },
+ "test": "v3 group 2026-12-12: Opening v2 + emotion hook",
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 11,
+   "db": -30
+  },
+  {
+   "file": "stream_water_loop",
+   "from_line": 5,
+   "to_line": 8,
+   "db": -33
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 12,
+   "to_line": 19,
+   "db": -29,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "ran",
+   "line": 2,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.3
+  },
+  {
+   "word": "Kadamba",
+   "line": 3,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.3
+  },
+  {
+   "word": "Ashoka",
+   "line": 4,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.2
+  },
+  {
+   "word": "deer",
+   "line": 7,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.2
+  },
+  {
+   "word": "turned",
+   "line": 8,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.3
+  },
+  {
+   "word": "flowers",
+   "line": 9,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.3
+  },
+  {
+   "word": "footprints",
+   "line": 10,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.2
+  },
+  {
+   "word": "bow",
+   "line": 10,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -27,
+   "pan": -0.2
+  },
+  {
+   "word": "smashed",
+   "line": 11,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  },
+  {
+   "word": "trees",
+   "line": 14,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.3
+  },
+  {
+   "word": "held",
+   "line": 15,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "bow",
+   "line": 17,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -27,
+   "pan": -0.2
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ }
+}

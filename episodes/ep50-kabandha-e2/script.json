@@ -1,0 +1,280 @@
+{
+ "title": "The Giant With No Head",
+ "episode": 50,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Dasharatha": "Dusharuth",
+  "Kabandha": "Kubundha"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 69-70 (Kabandha: huge headless giant, eye in his chest, mouth in his belly, arms a yojana long; the brothers cut off his arms; he asks to be burned and promises to help; curse told in sarga 71)"
+ ],
+ "lines": [
+  {
+   "text": "This monster had no head. His mouth was in his stomach.",
+   "mood": "fear",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram was hunting for his stolen wife, Sita.",
+   "mood": "grave",
+   "intensity": 0.7
+  },
+  {
+   "text": "With Lakshman, he walked into a dark, silent forest.",
+   "mood": "fear",
+   "intensity": 0.7
+  },
+  {
+   "text": "Suddenly, two huge arms swung out of the trees!",
+   "mood": "urgent",
+   "intensity": 1.0
+  },
+  {
+   "text": "Each arm stretched for miles.",
+   "mood": "wonder",
+   "intensity": 0.8
+  },
+  {
+   "text": "It was Kabandha. A giant with no head.",
+   "mood": "fear",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "One glowing eye burned in his chest.",
+   "mood": "fear",
+   "intensity": 0.8
+  },
+  {
+   "text": "A mouth gaped in his belly.",
+   "mood": "fear",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "He seized both brothers, and dragged them in.",
+   "mood": "urgent",
+   "intensity": 0.9
+  },
+  {
+   "text": "Lakshman cried out. Ram stayed calm.",
+   "mood": "grave",
+   "intensity": 0.7
+  },
+  {
+   "text": "Brother. We must cut his arms.",
+   "mood": "grave",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "Two swords flashed in the dark.",
+   "mood": "triumph",
+   "intensity": 0.9
+  },
+  {
+   "text": "The giant's arms fell away like shadows.",
+   "mood": "triumph",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Who are you, brave ones?",
+   "mood": "wonder",
+   "intensity": 0.8
+  },
+  {
+   "text": "Ram told him his name, and his quest.",
+   "mood": "calm"
+  },
+  {
+   "text": "A curse had made him this way.",
+   "mood": "grief",
+   "intensity": 0.7
+  },
+  {
+   "text": "Burn my body, he whispered, and I will tell you who can find Sita.",
+   "mood": "whisper",
+   "intensity": 0.9,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 2,
+   "mood": "calm"
+  },
+  {
+   "line": 3,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "tense"
+  },
+  {
+   "line": 11,
+   "mood": "epic"
+  },
+  {
+   "line": 13,
+   "mood": "calm"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 16,
+   "mood": "tense"
+  },
+  {
+   "line": 17,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "approved": false,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "crickets_loop",
+   "from_line": 0,
+   "to_line": 10,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 3,
+   "to_line": 17,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "hunting",
+   "line": 1,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.3
+  },
+  {
+   "word": "walked",
+   "line": 2,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.3
+  },
+  {
+   "word": "swung",
+   "line": 3,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "word": "trees",
+   "line": 3,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.2
+  },
+  {
+   "word": "seized",
+   "line": 8,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  },
+  {
+   "word": "dragged",
+   "line": 8,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -26,
+   "dur": 2.0,
+   "pan": 0.3
+  },
+  {
+   "word": "flashed",
+   "line": 11,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": 0.2
+  },
+  {
+   "word": "fell",
+   "line": 12,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": -0.2
+  },
+  {
+   "word": "Burn",
+   "line": 16,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.3
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ }
+}
