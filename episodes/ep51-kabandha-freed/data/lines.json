@@ -1,5 +1,5 @@
 {
- "duration": 68.037,
+ "duration": 68.704,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -43,73 +43,73 @@
    "i": 6,
    "text": "So Ram lit the fire, and Kabandha burned.",
    "start": 23.754,
-   "end": 26.73
+   "end": 27.397
   },
   {
    "i": 7,
    "text": "A shining figure rose from the fire, in a chariot.",
-   "start": 27.33,
-   "end": 30.766
+   "start": 27.997,
+   "end": 31.433
   },
   {
    "i": 8,
    "text": "Free at last, he glowed like the sun.",
-   "start": 31.366,
-   "end": 34.671
+   "start": 32.033,
+   "end": 35.338
   },
   {
    "i": 9,
    "text": "Now listen, Ram, he said.",
-   "start": 35.271,
-   "end": 37.083
+   "start": 35.938,
+   "end": 37.75
   },
   {
    "i": 10,
    "text": "Go to Sugriva, a monkey king banished by his brother.",
-   "start": 37.683,
-   "end": 41.265
+   "start": 38.35,
+   "end": 41.932
   },
   {
    "i": 11,
    "text": "He hides on Rishyamuka hill, beside Lake Pampa.",
-   "start": 41.865,
-   "end": 45.397
+   "start": 42.532,
+   "end": 46.064
   },
   {
    "i": 12,
    "text": "Be his friend, and he will find Sita.",
-   "start": 45.997,
-   "end": 48.999
+   "start": 46.664,
+   "end": 49.666
   },
   {
    "i": 13,
    "text": "His monkeys search the whole earth.",
-   "start": 49.599,
-   "end": 51.271
+   "start": 50.266,
+   "end": 51.938
   },
   {
    "i": 14,
    "text": "He pointed to a far hill, and rose into the sky.",
-   "start": 51.871,
-   "end": 54.709
+   "start": 52.538,
+   "end": 55.376
   },
   {
    "i": 15,
    "text": "Ram looked up, and hope returned.",
-   "start": 55.309,
-   "end": 57.554
+   "start": 55.976,
+   "end": 58.221
   },
   {
    "i": 16,
    "text": "First, an old woman had waited her whole life for him.",
-   "start": 58.154,
-   "end": 61.47
+   "start": 58.821,
+   "end": 62.137
   },
   {
    "i": 17,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 62.27,
-   "end": 65.237
+   "start": 62.937,
+   "end": 65.904
   }
  ]
 }
