@@ -1,0 +1,237 @@
+{
+ "title": "The Monkey Who Carried Two Princes (full sound framework test)",
+ "episode": 53,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.6,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Hanuman": "Hunumaan",
+  "Sugriva": "Soogreeva",
+  "Vali": "Vaalee",
+  "Hanuman's": "Hunumaan's"
+ },
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda, sargas 3-6 (Hanuman meets Ram and Lakshman, carries them to Rishyamuka, the fire-witnessed friendship; Sugriva shows the jewels Sita dropped; Lakshman knows only the anklets)"
+ ],
+ "lines": [
+  {
+   "text": "A monkey carried two armed princes up a mountain, one on each shoulder.",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.6
+  },
+  {
+   "text": "His name was Hanuman, and he served an exiled monkey king.",
+   "mood": "calm"
+  },
+  {
+   "text": "That king, Sugriva, was hiding on a hill from his own brother, Vali.",
+   "mood": "fear",
+   "intensity": 0.6
+  },
+  {
+   "text": "Ram, a prince who had lost his wife, was searching for her.",
+   "mood": "grief",
+   "intensity": 0.6,
+   "pause_after": 0.7
+  },
+  {
+   "text": "Hanuman, disguised as a beggar, heard Ram's calm voice, and knew these were no spies.",
+   "mood": "tender",
+   "intensity": 0.6
+  },
+  {
+   "text": "So he lifted both brothers onto his shoulders, and climbed.",
+   "mood": "triumph",
+   "intensity": 0.75,
+   "pause_after": 0.6
+  },
+  {
+   "text": "At the top, Sugriva stood waiting, afraid and hopeful.",
+   "mood": "urgent",
+   "intensity": 0.6
+  },
+  {
+   "text": "Hanuman lit a fire between them.",
+   "mood": "calm",
+   "intensity": 0.7,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram and Sugriva clasped hands before the flames.",
+   "mood": "grave",
+   "intensity": 0.6
+  },
+  {
+   "text": "Your friend is my friend. Your enemy is my enemy.",
+   "mood": "grave",
+   "intensity": 0.9,
+   "pause_after": 0.9,
+   "fx": "divine",
+   "fx_amount": 0.45
+  },
+  {
+   "text": "Then Sugriva brought out a bundle wrapped in cloth.",
+   "mood": "calm"
+  },
+  {
+   "text": "Inside were jewels that a woman had dropped from the sky.",
+   "mood": "wonder",
+   "intensity": 0.7,
+   "pause_after": 0.7,
+   "hush": 0.35
+  },
+  {
+   "text": "Ram looked at them, and could not speak.",
+   "mood": "grief",
+   "intensity": 0.8,
+   "pause_after": 1.0,
+   "hush": 0.45
+  },
+  {
+   "text": "He asked Lakshman if he knew them.",
+   "mood": "tender",
+   "intensity": 0.6
+  },
+  {
+   "text": "Lakshman said, I only know her anklets. I bowed at her feet every day.",
+   "mood": "grief",
+   "intensity": 0.75,
+   "pause_after": 0.9,
+   "fx": "memory",
+   "fx_amount": 0.4
+  },
+  {
+   "text": "Ram wept, but now he had a friend, and a clue.",
+   "mood": "tender",
+   "intensity": 0.65,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 5,
+   "mood": "epic"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 7,
+   "mood": "calm"
+  },
+  {
+   "line": 8,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "tense"
+  },
+  {
+   "line": 12,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "bansuri",
+ "approved": false,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh",
+ "ambience": [
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 0,
+   "to_line": 2,
+   "db": -28
+  },
+  {
+   "file": "sa3_jungle_day_loop",
+   "from_line": 3,
+   "to_line": 4,
+   "db": -26
+  },
+  {
+   "file": "stream_water_loop",
+   "from_line": 3,
+   "to_line": 4,
+   "db": -33
+  },
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 5,
+   "to_line": 6,
+   "db": -27
+  },
+  {
+   "file": "sa3_campfire_loop",
+   "from_line": 7,
+   "to_line": 16,
+   "db": -26,
+   "fade": 2.0,
+   "tail": 2.4
+  },
+  {
+   "file": "sa3_night_loop",
+   "from_line": 10,
+   "to_line": 16,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "music_db": -14,
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 9000
+ },
+ "tempo": 1.1,
+ "studio": 0.7,
+ "duck_db": 7,
+ "swell_db": 1.5
+}

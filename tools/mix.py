@@ -252,12 +252,51 @@ def load_audio(f):
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
 
 
+def studio_voice(v):
+    """script.json "studio": true or 0..1 = studio polish on the narration (tools/soundlab/studio.py; needs pedalboard + pyloudnorm),
+    blended with the raw voice by that amount. Per line "fx": "divine|demon|whisper|memory" + "fx_amount" (default 0.5)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent / 'soundlab')); from studio import chain
+    x = v.mean(1); rms = np.sqrt(np.mean(x ** 2) + 1e-12); lines = json.loads((P / 'data/lines.json').read_text())['lines']
+    ren = lambda fx: (lambda y: y * rms / np.sqrt(np.mean(y ** 2) + 1e-12))(np.asarray(chain(x, SR, fx), dtype=np.float64).reshape(-1)[:N])
+    amt = float(script['studio']); out = x * (1 - amt) + ren('none') * amt; done = {}
+    for i, ln in enumerate(script['lines']):
+        fx = ln.get('fx', 'none')
+        if fx == 'none': continue
+        if fx not in done: done[fx] = ren(fx)
+        a = lines[i]['start'] - 0.05; b = (lines[i + 1]['start'] - 0.06) if i + 1 < len(lines) else DUR     # keep the reverb tail in the pause
+        t_ = np.arange(N) / SR; g = np.clip((t_ - a) / 0.04, 0, 1) * np.clip((b - t_) / 0.12, 0, 1) * float(ln.get('fx_amount', 0.5))
+        out = out * (1 - g) + done[fx] * g
+    return np.stack([out, out], 1)
+def smooth_db(target, att, rel):
+    """slew a dB curve at 100 Hz: fast down (att s per 10 dB), slow up (rel s per 10 dB)"""
+    y = target.copy(); dn, up = 0.1 / att, 0.1 / rel
+    for k in range(1, len(y)): y[k] = max(target[k], y[k - 1] - dn) if target[k] < y[k - 1] else min(target[k], y[k - 1] + up)
+    return y
+def line_gain(duck_db, swell_db, dips):
+    """music gain (linear, per sample) that follows the narration: -duck_db under each line, +swell_db in long pauses (>= 0.62 s; short ones stay
+    ducked so the music does not pump),
+    and near-silence for the last d seconds before each "hush" line (the reveal)."""
+    lines = json.loads((P / 'data/lines.json').read_text())['lines']; n = int(DUR * 100) + 20; g = np.full(n, 0.0)
+    for k, l in enumerate(lines): g[max(0, int((l['start'] - 0.12) * 100)):int((l['end'] + 0.02) * 100)] = -duck_db
+    for a, b in zip(lines, lines[1:]):
+        gap_ = b['start'] - a['end']; g[int(a['end'] * 100):int(b['start'] * 100)] = -duck_db
+        if gap_ >= 0.62: g[int((a['end'] + 0.02) * 100):int((b['start'] - 0.12) * 100)] = swell_db
+    g[int((lines[-1]['end'] + 0.02) * 100):] = swell_db
+    g = smooth_db(g, 0.12, 0.35)
+    for i, d in dips:                                                             # applied last, so the hush is always reached
+        s0 = lines[i]['start']; g[max(0, int((s0 - d) * 100)):int(s0 * 100)] = -30
+    k = np.hanning(9); g = np.convolve(np.pad(g, 4, mode='edge'), k / k.sum(), 'valid')
+    return db(np.interp(np.arange(N) / SR, np.arange(n) / 100, g))
+HUSH = [(i, float(l['hush'])) for i, l in enumerate(script['lines']) if l.get('hush')]   # per line "hush": 0.4 = music + beds drop out before it
+
+
 mix = np.zeros((N, 2))
 # voice
 vf = P / 'data/narration.wav'
 voice = None
 if vf.exists():
     v = load_audio(vf)[:N]; voice = np.zeros((N, 2)); voice[:len(v)] = v
+    if script.get('studio'): voice = studio_voice(voice)
     rms = np.sqrt(np.mean(voice ** 2) + 1e-12); voice *= db(-19) / rms
     mix += voice
 stem_voice = mix.copy()
@@ -268,7 +307,8 @@ if mus and mus != 'none':
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     m = np.stack([m, m], 1) * db(float(script.get('music_db', -22)) if voice is not None else -18)   # music_db: dBFS RMS-ish level (default -22)
-    if voice is not None:                                                        # duck under the voice
+    if voice is not None and script.get('duck_db'): m *= line_gain(float(script['duck_db']), float(script.get('swell_db', 0)), HUSH)[:, None]   # "duck_db": 9
+    elif voice is not None:                                                      # duck under the voice
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
         m *= (1 - 0.55 * np.clip(lev * 3, 0, 1))[:, None]
     mix += m
@@ -304,11 +344,13 @@ def sfx_put(name, t, db_, dur=None, loop=False, pan=0.0, fade=0.12, off=0.0, duc
     if n <= 0: return
     g = np.ones(n)
     if duck and voice is not None: g = 1 - duck * np.clip(lev[i:i + n] * 3, 0, 1)
+    if loop and HUSH: g = g * BEDHUSH[i:i + n]
     y = a[:n] * g
     mix[i:i + n, 0] += y * (1 - max(0, pan)); mix[i:i + n, 1] += y * (1 + min(0, pan))
 lev = None
 if voice is not None: lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
 LJ2 = json.loads((P / 'data/lines.json').read_text())['lines'] if (P / 'data/lines.json').exists() else []
+BEDHUSH = line_gain(0, 0, HUSH) if HUSH else None
 for b in script.get('ambience', []):
     t0 = b['from'] if 'from' in b else LJ2[b['from_line']]['start'] - 0.2
     t1 = b['to'] if 'to' in b else LJ2[b['to_line']]['end'] + b.get('tail', 0.3)

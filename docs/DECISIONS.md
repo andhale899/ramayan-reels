@@ -30,3 +30,4 @@
 - 2026-12-20 Pankaj: never share or cross-post anything to Facebook (Dec 13 suggestion dropped).
 
 - 2026-12-22 (Pankaj): narrator = **voice 44** (Chatterbox original, `"engine": "cb"`, emotion per line, best of 3 takes, no studio polish), `"tempo": 1.1`. He approved the EP53 sample (`episodes/test-ep53-emotion`, 77 s) and chose to keep this pace, so reels of about 75-80 s are OK with this voice. Details: docs/SOUND_FRAMEWORK.md.
+- 2026-12-22 (Pankaj, card): swap EP46 + EP47 to voice 44 at the same slots. EP48-53 wait for his answer on the full-sound sample.
