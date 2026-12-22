@@ -111,6 +111,57 @@ def turbo(P, S):
     (P / 'data/lines.json').write_text(json.dumps({'duration': round(len(y) / SR, 3), 'voice': 'turbo:' + ref.name, 'speed': 1.0, 'lines': lines}, indent=1))
     print(f'data/narration.wav ({len(y) / SR:.2f} s, turbo clone of {ref.name}) + data/lines.json. Next: words.py')
 
+CB_MOODS = {  # mood -> (exaggeration, cfg_weight, pick rule) for Chatterbox original (voice 44, picked 2026-12-22)
+    'calm': (0.5, 0.5, 'even'), 'tender': (0.55, 0.35, 'low'), 'whisper': (0.4, 0.3, 'low'), 'grave': (0.6, 0.35, 'low'), 'grief': (0.65, 0.3, 'low'),
+    'wonder': (0.75, 0.4, 'lift'), 'triumph': (0.85, 0.45, 'lift'), 'urgent': (0.8, 0.4, 'high'), 'fear': (0.8, 0.35, 'high'), 'rage': (0.95, 0.35, 'high')}
+
+
+def cb(P, S):
+    """Chatterbox ORIGINAL (MIT, CPU ~60 s/take), cloned from the same safe reference as Turbo, one line at a time.
+    Emotion: per line "mood" (see CB_MOODS) + optional "intensity" 0-1 (default 0.7) -> exaggeration / cfg_weight
+    (or explicit "exaggeration" / "cfg"). Several takes per line ("cb": {"takes": 3, "calm_takes": 2, "seed": 9000}); takes whose
+    words Whisper does not hear are dropped, then the take that fits the mood best is kept (tools/soundlab/bakeoff.py).
+    Per line "pause_after" (s) overrides "gap". script.json: "engine": "cb", "ref": "assets/voice/narrator_ref_qwen_indian.wav"."""
+    import torch
+    sys.path.insert(0, str(Path(__file__).resolve().parent / 'soundlab')); import bakeoff as B
+    B.patch()
+    from chatterbox.tts import ChatterboxTTS
+    from scipy.signal import resample_poly
+    cfg = S.get('cb', {}); ref = Path(os.environ.get('TURBO_REF') or S['ref'])
+    if not ref.is_absolute(): ref = Path(__file__).resolve().parent.parent / ref
+    m = ChatterboxTTS.from_pretrained(device='cpu')
+    PRON = S.get('pron', {}); names = {k.lower().replace("'s", '') for k in PRON} | {v.lower().replace("'s", '') for v in PRON.values()}
+    def fix(text):
+        for a_, b_ in PRON.items(): text = re.sub(r'\b' + re.escape(a_) + r'\b', b_, text)
+        return text
+    gap, lead = float(S.get('gap', 0.6)), float(cfg.get('lead', S.get('lead', 0.3)))
+    out, lines, t, target, log = [np.zeros(int(lead * SR))], [], lead, None, []
+    for i, ln in enumerate(S['lines']):
+        mood = ln.get('mood', 'calm'); ex, cw, rule = CB_MOODS.get(mood, CB_MOODS['calm'])
+        ex = float(ln.get('exaggeration', ex + 0.3 * (float(ln.get('intensity', 0.7)) - 0.7))); cw = float(ln.get('cfg', cw))
+        n = int(cfg.get('calm_takes', 2) if rule == 'even' else cfg.get('takes', 3)); t0 = time.time(); cands = []
+        for k in range(n):
+            torch.manual_seed(int(cfg.get('seed', 9000)) + 10 * i + k)
+            w = B.trim(m.generate(fix(ln['text']), audio_prompt_path=str(ref), exaggeration=ex, cfg_weight=cw).squeeze(0).numpy(), m.sr)
+            err = B.word_err(w, m.sr, ln['text'], names); f = B.feel(w, m.sr)
+            cands.append((err > 0.12, round(err, 2), -B.score(f, rule), k, w, f))
+        cands.sort(key=lambda c: c[:4]); bad, err, _, k, w, f = cands[0]
+        log.append({'i': i, 'mood': mood, 'exaggeration': round(ex, 2), 'take': k, 'err': err, 'ok': not bad, **{a: round(b, 2) for a, b in f.items()}})
+        w = w.astype(np.float64)
+        if m.sr != SR: w = resample_poly(w, SR, m.sr)
+        w = trim(w); rms = np.sqrt(np.mean(w ** 2) + 1e-12); target = target or rms; w = w * min(2.0, max(0.6, target / rms))
+        g = float(ln.get('pause_after', ln.get('gap', gap))) if i < len(S['lines']) - 1 else 0.0
+        lines.append({'i': i, 'text': ln['text'], 'start': round(t, 3), 'end': round(t + len(w) / SR, 3)})
+        print(f'{i:2d} {lines[-1]["start"]:6.2f}-{lines[-1]["end"]:6.2f} ({time.time() - t0:.0f}s) [{mood} ex {ex:.2f} take {k}/{n} err {err}] {ln["text"]}', flush=True)
+        out += [w, np.zeros(int(g * SR))]; t += len(w) / SR + g
+    out.append(np.zeros(int(float(S.get('outro', 0.9)) * SR)))
+    y = np.concatenate(out); y = y / (np.abs(y).max() + 1e-9) * 0.9
+    (P / 'data').mkdir(exist_ok=True)
+    wavfile.write(P / 'data/narration.wav', SR, (y * 32767).astype(np.int16))
+    (P / 'data/lines.json').write_text(json.dumps({'duration': round(len(y) / SR, 3), 'voice': 'cb:' + ref.name, 'speed': 1.0, 'lines': lines}, indent=1))
+    (P / 'data/takes.json').write_text(json.dumps(log, indent=1))
+    print(f'data/narration.wav ({len(y) / SR:.2f} s, chatterbox original clone of {ref.name}) + data/lines.json. Next: words.py')
+
 
 def from_lines(P, S):
     """"engine": "lines": narration from ready-made per-line WAVs (e.g. Hindi voices from tools/hindi/voices.py).
@@ -149,6 +200,9 @@ def main():
         return
     if not a.download and a.project and json.loads((Path(a.project) / 'script.json').read_text()).get('engine') == 'lines':
         return from_lines(Path(a.project), json.loads((Path(a.project) / 'script.json').read_text()))
+    if not a.download and a.project and json.loads((Path(a.project) / 'script.json').read_text()).get('engine') == 'cb':
+        if a.ref: os.environ['TURBO_REF'] = a.ref
+        return cb(Path(a.project), json.loads((Path(a.project) / 'script.json').read_text()))
     if not a.download and a.project and json.loads((Path(a.project) / 'script.json').read_text()).get('engine') == 'turbo':
         if a.ref: os.environ['TURBO_REF'] = a.ref
         return turbo(Path(a.project), json.loads((Path(a.project) / 'script.json').read_text()))   # no Kokoro download needed

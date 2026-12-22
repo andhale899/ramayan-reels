@@ -62,9 +62,9 @@ def heard(w, sr):
     return norm(' '.join(s.text for s in segs))
 
 
-def word_err(w, sr, text):
+def word_err(w, sr, text, names=None):
     """Fraction of the script's words Whisper did not hear (names are fuzzy, so compare as bags, ignoring names)."""
-    names = {'ram', 'sita', 'hanuman'}
+    names = names or {'ram', 'sita', 'hanuman'}
     want = [x for x in norm(text) if x not in names]; got = heard(w, sr)
     miss = 0; pool = list(got)
     for x in want:
@@ -88,8 +88,9 @@ def feel(w, sr):
 
 def score(f, mood):
     """Higher = fits the mood better. Simple, explainable rules."""
-    if mood == 'grief': return -0.02 * f['pitch'] + 0.6 * f['dur'] + 0.2 * f['range']          # lower, slower, still alive
-    if mood == 'rage': return 0.5 * f['range'] + 0.4 * f['swing'] - 0.2 * f['dur']              # wide, loud swings, driven
+    if mood == 'even': return -abs(f['range'] - 9.0)                                            # calm: steady, not flat
+    if mood in ('grief', 'low'): return -0.02 * f['pitch'] + 0.6 * f['dur'] + 0.2 * f['range']          # lower, slower, still alive
+    if mood in ('rage', 'high'): return 0.5 * f['range'] + 0.4 * f['swing'] - 0.2 * f['dur']              # wide, loud swings, driven
     return 0.6 * f['range'] + 0.02 * f['pitch'] + 0.1 * f['swing']                               # wonder: wide and lifted
 
 
