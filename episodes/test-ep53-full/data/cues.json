@@ -1,5 +1,5 @@
 {
- "duration": 77.033,
+ "duration": 74.915,
  "cues": [
   {
    "t": 0.1,
@@ -119,72 +119,72 @@
    "fade": 0.4
   },
   {
-   "t": 32.304,
+   "t": 30.186,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 33.92,
+   "t": 31.8,
    "type": "sfx",
    "file": "leaves_rustle",
    "db": -24,
    "pan": 0.3
   },
   {
-   "t": 36.4,
+   "t": 34.282,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 37.7,
+   "t": 35.56,
    "type": "pop",
    "gain": 0.6
   },
   {
-   "t": 37.7,
+   "t": 35.56,
    "type": "sfx",
    "file": "sa3_fire_ignite",
    "db": -14,
    "fade": 0.4
   },
   {
-   "t": 39.241,
+   "t": 37.123,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 40.6,
+   "t": 38.48,
    "type": "slam",
    "gain": 0.6
   },
   {
-   "t": 40.6,
+   "t": 38.48,
    "type": "sfx",
    "file": "hand_clasp",
    "db": -15
   },
   {
-   "t": 42.858,
+   "t": 40.74,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 43.22,
+   "t": 41.1,
    "type": "slam",
    "gain": 0.6
   },
   {
-   "t": 48.775,
+   "t": 46.657,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 50.54,
+   "t": 48.42,
    "type": "tock",
    "gain": 0.6
   },
   {
-   "t": 50.54,
+   "t": 48.42,
    "type": "sfx",
    "file": "sa3_cloth_unwrap",
    "db": -18,
@@ -192,17 +192,17 @@
    "fade": 0.4
   },
   {
-   "t": 52.18,
+   "t": 50.062,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 53.34,
+   "t": 51.22,
    "type": "pop",
    "gain": 0.6
   },
   {
-   "t": 53.34,
+   "t": 51.22,
    "type": "sfx",
    "file": "sa3_jewels_spill",
    "db": -20,
@@ -210,27 +210,27 @@
    "fade": 0.5
   },
   {
-   "t": 56.319,
+   "t": 54.201,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 59.211,
+   "t": 57.093,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 61.439,
+   "t": 59.321,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 63.76,
+   "t": 61.64,
    "type": "tock",
    "gain": 0.6
   },
   {
-   "t": 63.76,
+   "t": 61.64,
    "type": "sfx",
    "file": "jewel_clink",
    "db": -26,
@@ -239,12 +239,12 @@
    "pan": 0.2
   },
   {
-   "t": 67.495,
+   "t": 65.377,
    "type": "whoosh",
    "gain": 0.4
   },
   {
-   "t": 71.505,
+   "t": 69.387,
    "type": "whoosh",
    "gain": 0.4
   }

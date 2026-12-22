@@ -130,6 +130,8 @@ def cb(P, S):
     cfg = S.get('cb', {}); ref = Path(os.environ.get('TURBO_REF') or S['ref'])
     if not ref.is_absolute(): ref = Path(__file__).resolve().parent.parent / ref
     m = ChatterboxTTS.from_pretrained(device='cpu')
+    from faster_whisper import WhisperModel
+    from junkcheck import junk_from; asr = WhisperModel('small.en', device='cpu', compute_type='int8')
     PRON = S.get('pron', {}); names = {k.lower().replace("'s", '') for k in PRON} | {v.lower().replace("'s", '') for v in PRON.values()}
     def fix(text):
         for a_, b_ in PRON.items(): text = re.sub(r'\b' + re.escape(a_) + r'\b', b_, text)
@@ -143,6 +145,9 @@ def cb(P, S):
         for k in range(n):
             torch.manual_seed(int(cfg.get('seed', 9000)) + 10 * i + k)
             w = B.trim(m.generate(fix(ln['text']), audio_prompt_path=str(ref), exaggeration=ex, cfg_weight=cw).squeeze(0).numpy(), m.sr)
+            j = junk_from(w, m.sr, ln['text'], asr)   # squeal / groan / mumble after the last word: Whisper's word check never hears it
+            if j is not None:
+                w = w[:int((j + .04) * m.sr)].copy(); q = min(len(w), int(.02 * m.sr)); w[-q:] *= np.linspace(1, 0, q); print(f'   line {i} take {k}: cut junk after {j:.2f} s', flush=True)
             err = B.word_err(w, m.sr, ln['text'], names); f = B.feel(w, m.sr)
             cands.append((err > 0.12, round(err, 2), -B.score(f, rule), k, w, f))
         cands.sort(key=lambda c: c[:4]); bad, err, _, k, w, f = cands[0]
