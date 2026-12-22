@@ -1,0 +1,303 @@
+{
+ "duration": 77.033,
+ "cues": [
+  {
+   "t": 0.05,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -8
+  },
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 0.72,
+   "type": "sfx",
+   "file": "sa3_monkeys_call",
+   "db": -15,
+   "dur": 2.6,
+   "pan": -0.4
+  },
+  {
+   "t": 1.6,
+   "type": "sfx",
+   "file": "bow_handle",
+   "db": -17,
+   "pan": 0.2
+  },
+  {
+   "t": 2.44,
+   "type": "sfx",
+   "file": "sa3_climb_rock",
+   "db": -14,
+   "dur": 2.4
+  },
+  {
+   "t": 4.1,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 5.05,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 5.8,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 7.84,
+   "type": "sfx",
+   "file": "sa3_eagle_cry",
+   "db": -20,
+   "pan": 0.5
+  },
+  {
+   "t": 9.699,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 11.26,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 12.26,
+   "type": "sfx",
+   "file": "sa3_branch_snap",
+   "db": -15,
+   "pan": -0.4
+  },
+  {
+   "t": 13.78,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -9,
+   "dur": 2.4
+  },
+  {
+   "t": 15.282,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 15.462,
+   "type": "sfx",
+   "file": "sa3_walk_forest",
+   "db": -14,
+   "dur": 3.4
+  },
+  {
+   "t": 19.595,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 21.44,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 21.54,
+   "type": "sfx",
+   "file": "sa3_staff_tap",
+   "db": -14,
+   "pan": -0.3
+  },
+  {
+   "t": 26.2,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 26.6,
+   "type": "sfx",
+   "file": "sa3_cloth_swish",
+   "db": -13
+  },
+  {
+   "t": 26.7,
+   "type": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 26.75,
+   "type": "sfx",
+   "file": "sa3_whoosh_air",
+   "db": -13
+  },
+  {
+   "t": 29.06,
+   "type": "sfx",
+   "file": "sa3_climb_rock",
+   "db": -12,
+   "dur": 3.2
+  },
+  {
+   "t": 32.304,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 34.66,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -10,
+   "dur": 1.8
+  },
+  {
+   "t": 36.4,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 37,
+   "type": "sfx",
+   "file": "sa3_fire_ignite",
+   "db": -6
+  },
+  {
+   "t": 37.7,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 39.241,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 40.6,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 40.6,
+   "type": "sfx",
+   "file": "hand_clasp",
+   "db": -14
+  },
+  {
+   "t": 40.65,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -8
+  },
+  {
+   "t": 42.858,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 42.888,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -16,
+   "dur": 4.5,
+   "fade": 1.5
+  },
+  {
+   "t": 43.22,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 48.775,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 50.44,
+   "type": "sfx",
+   "file": "sa3_cloth_unwrap",
+   "db": -12
+  },
+  {
+   "t": 50.54,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 52.18,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 53.34,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 53.34,
+   "type": "sfx",
+   "file": "sa3_jewels_spill",
+   "db": -12
+  },
+  {
+   "t": 56.319,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 58.432,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -8,
+   "dur": 1,
+   "fade": 0.3
+  },
+  {
+   "t": 59.211,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 61.439,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 63.71,
+   "type": "sfx",
+   "file": "jewel_clink",
+   "db": -19,
+   "off": 0.3,
+   "dur": 1.2,
+   "pan": 0.2
+  },
+  {
+   "t": 63.76,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 65.04,
+   "type": "sfx",
+   "file": "sa3_cloth_swish",
+   "db": -18
+  },
+  {
+   "t": 67.495,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 71.505,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 74.287,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -18,
+   "dur": 2.6,
+   "fade": 1.2
+  }
+ ]
+}

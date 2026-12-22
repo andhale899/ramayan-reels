@@ -138,3 +138,12 @@ Sample reel: `episodes/test-ep53-emotion` (copy of EP53 with a mood, intensity a
 - Final file is levelled to -14 LUFS with ffmpeg `loudnorm=I=-14:TP=-1` at the encode step.
 - Recording took about 30 min on 4 CPU cores (45 takes).
 - Stable Audio 3 Small SFX: access granted on Pankaj's Hugging Face account 2026-12-22 (he approved the form), so the repo secret HF_TOKEN can download it. Not used yet.
+
+## Full framework sample (2026-12-22, EP53, awaiting Pankaj's ears)
+
+`episodes/test-ep53-full`, project files `reels/samples-voice44/SAMPLE-EP53-full-sound.mp4`. Same voice 44 narration and pictures as the approved sample, plus:
+- `tools/mix.py` switches in script.json (all off by default, old mixes are byte-identical): `"studio": 0.7` (polish blended with the raw voice; needs
+  pedalboard + pyloudnorm), per line `"fx"` + `"fx_amount"`, `"duck_db": 7` / `"swell_db": 1.5` (music follows the narration), per line `"hush": 0.4` (music and beds drop out before a reveal).
+- 31 new effects `assets/sfx/sa3_*.ogg` (Action `sfxgen`, about 45 min on CPU). `sa3_scores.json` = CLAP match. Poor matches, do not use: hand_grip, anklet_bells, shimmer, armor_bow.
+- sa3 one-shots need `db` around -8 to -18 (louder than the old library values) or they vanish under the voice.
+- Final level: plain gain to -14 LUFS + `alimiter`, not one-pass `loudnorm`, which evens out the hushes.
