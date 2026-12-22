@@ -1,0 +1,250 @@
+{
+ "climb_rock": {
+  "clap": 0.526,
+  "rank": 1,
+  "sounds_most_like": "climb_rock",
+  "seed": 1001,
+  "seconds": 3.25,
+  "prompt": "Heavy footsteps climbing up a rocky mountain slope, gravel and small stones sliding, close, dry"
+ },
+ "walk_forest": {
+  "clap": 0.343,
+  "rank": 1,
+  "sounds_most_like": "walk_forest",
+  "seed": 1002,
+  "seconds": 3.87,
+  "prompt": "Slow footsteps of one man walking on dry leaves and twigs in a forest, close recording"
+ },
+ "leap_land": {
+  "clap": 0.624,
+  "rank": 1,
+  "sounds_most_like": "leap_land",
+  "seed": 1001,
+  "seconds": 1.16,
+  "prompt": "Heavy body jumping and landing hard on earth, single deep thud with dust"
+ },
+ "cloth_swish": {
+  "clap": 0.685,
+  "rank": 1,
+  "sounds_most_like": "cloth_swish",
+  "seed": 1003,
+  "seconds": 0.98,
+  "prompt": "Quick swish of heavy cotton cloth, single movement, close, dry"
+ },
+ "cloth_unwrap": {
+  "clap": 0.496,
+  "rank": 2,
+  "sounds_most_like": "cloth_swish",
+  "seed": 1001,
+  "seconds": 2.56,
+  "prompt": "Hands slowly unwrapping a cloth bundle, soft fabric rustle, close"
+ },
+ "armor_bow": {
+  "clap": 0.178,
+  "rank": 5,
+  "sounds_most_like": "hand_grip",
+  "seed": 1003,
+  "seconds": 0.95,
+  "prompt": "Leather quiver and wooden bow creaking and rattling as a warrior moves, close, dry"
+ },
+ "hand_grip": {
+  "clap": -0.046,
+  "rank": 17,
+  "sounds_most_like": "fire_ignite",
+  "seed": 1000,
+  "seconds": 1.5,
+  "prompt": "Two hands clasping firmly, single skin slap and grip, close, dry"
+ },
+ "staff_tap": {
+  "clap": 0.447,
+  "rank": 1,
+  "sounds_most_like": "staff_tap",
+  "seed": 1003,
+  "seconds": 1.25,
+  "prompt": "Wooden walking staff tapping on packed earth twice, close, dry"
+ },
+ "fire_ignite": {
+  "clap": 0.49,
+  "rank": 1,
+  "sounds_most_like": "fire_ignite",
+  "seed": 1000,
+  "seconds": 1.96,
+  "prompt": "Fire igniting with a big soft whoosh, then crackling wood"
+ },
+ "jewels_spill": {
+  "clap": 0.321,
+  "rank": 1,
+  "sounds_most_like": "jewels_spill",
+  "seed": 1000,
+  "seconds": 2.56,
+  "prompt": "Gold jewelry and coins gently spilling onto cloth, delicate metallic clinks"
+ },
+ "anklet_bells": {
+  "clap": 0.08,
+  "rank": 6,
+  "sounds_most_like": "sword_draw",
+  "seed": 1002,
+  "seconds": 2.17,
+  "prompt": "Indian dancer ankle bells, ghungroo, soft delicate jingle, slow"
+ },
+ "sword_draw": {
+  "clap": 0.36,
+  "rank": 1,
+  "sounds_most_like": "sword_draw",
+  "seed": 1000,
+  "seconds": 0.72,
+  "prompt": "Metal sword drawn from a scabbard, single long ring"
+ },
+ "branch_snap": {
+  "clap": 0.422,
+  "rank": 1,
+  "sounds_most_like": "branch_snap",
+  "seed": 1000,
+  "seconds": 0.5,
+  "prompt": "Dry branch snapping in a quiet forest, leaves rustling"
+ },
+ "horses_chariot": {
+  "clap": 0.667,
+  "rank": 1,
+  "sounds_most_like": "horses_chariot",
+  "seed": 1001,
+  "seconds": 4.48,
+  "prompt": "Horses galloping pulling a wooden chariot, wheels rattling on dirt road, passing by"
+ },
+ "monkeys_call": {
+  "clap": 0.577,
+  "rank": 1,
+  "sounds_most_like": "monkeys_call",
+  "seed": 1003,
+  "seconds": 3.72,
+  "prompt": "Troop of monkeys calling and hooting in a jungle, distant"
+ },
+ "eagle_cry": {
+  "clap": 0.507,
+  "rank": 1,
+  "sounds_most_like": "eagle_cry",
+  "seed": 1000,
+  "seconds": 2.28,
+  "prompt": "Single eagle screech, high in the open sky, echoing over mountains"
+ },
+ "demon_roar": {
+  "clap": 0.384,
+  "rank": 1,
+  "sounds_most_like": "demon_roar",
+  "seed": 1001,
+  "seconds": 1.69,
+  "prompt": "Huge monster roar, deep and guttural, cinematic"
+ },
+ "boom_deep": {
+  "clap": 0.54,
+  "rank": 1,
+  "sounds_most_like": "boom_deep",
+  "seed": 1003,
+  "seconds": 2.92,
+  "prompt": "Deep cinematic impact boom, sub bass hit with long soft tail"
+ },
+ "taiko_hit": {
+  "clap": 0.531,
+  "rank": 1,
+  "sounds_most_like": "taiko_hit",
+  "seed": 1001,
+  "seconds": 1.28,
+  "prompt": "Single huge low war drum hit with natural hall reverb"
+ },
+ "riser_soft": {
+  "clap": 0.55,
+  "rank": 1,
+  "sounds_most_like": "riser_soft",
+  "seed": 1003,
+  "seconds": 2.26,
+  "prompt": "Soft cinematic riser, airy reversed swell building tension, ends abruptly"
+ },
+ "heartbeat": {
+  "clap": 0.684,
+  "rank": 1,
+  "sounds_most_like": "heartbeat",
+  "seed": 1002,
+  "seconds": 4.0,
+  "prompt": "Slow human heartbeat, deep and muffled, two beats"
+ },
+ "whoosh_air": {
+  "clap": 0.34,
+  "rank": 3,
+  "sounds_most_like": "cloth_swish",
+  "seed": 1003,
+  "seconds": 1.32,
+  "prompt": "Fast deep air whoosh passing by, cinematic, no music"
+ },
+ "shimmer": {
+  "clap": 0.102,
+  "rank": 7,
+  "sounds_most_like": "sword_draw",
+  "seed": 1002,
+  "seconds": 2.4,
+  "prompt": "Gentle magical shimmer, soft airy bell sparkles fading out"
+ },
+ "conch": {
+  "clap": 0.54,
+  "rank": 1,
+  "sounds_most_like": "conch",
+  "seed": 1001,
+  "seconds": 4.27,
+  "prompt": "Conch shell horn blown once, long sustained note, Indian temple shankha"
+ },
+ "temple_bell": {
+  "clap": 0.443,
+  "rank": 1,
+  "sounds_most_like": "temple_bell",
+  "seed": 1001,
+  "seconds": 3.75,
+  "prompt": "Large bronze temple bell struck once, long ringing decay"
+ },
+ "campfire_loop": {
+  "clap": 0.662,
+  "rank": 1,
+  "sounds_most_like": "campfire_loop",
+  "seed": 1002,
+  "seconds": 20.0,
+  "prompt": "Campfire crackling at night, steady close wood fire, no voices"
+ },
+ "mountain_wind_loop": {
+  "clap": 0.559,
+  "rank": 1,
+  "sounds_most_like": "mountain_wind_loop",
+  "seed": 1002,
+  "seconds": 20.0,
+  "prompt": "Wind blowing across a high mountain ridge, steady, no music"
+ },
+ "jungle_day_loop": {
+  "clap": 0.43,
+  "rank": 1,
+  "sounds_most_like": "jungle_day_loop",
+  "seed": 1000,
+  "seconds": 20.0,
+  "prompt": "Indian forest in the daytime, exotic birds and insects, steady ambience"
+ },
+ "night_loop": {
+  "clap": 0.39,
+  "rank": 2,
+  "sounds_most_like": "jungle_day_loop",
+  "seed": 1003,
+  "seconds": 20.0,
+  "prompt": "Quiet night in the forest, crickets and a distant owl, steady ambience"
+ },
+ "rain_thunder_loop": {
+  "clap": 0.645,
+  "rank": 1,
+  "sounds_most_like": "rain_thunder_loop",
+  "seed": 1001,
+  "seconds": 20.0,
+  "prompt": "Heavy rain with rolling distant thunder, steady ambience"
+ },
+ "crowd_loop": {
+  "clap": 0.661,
+  "rank": 1,
+  "sounds_most_like": "crowd_loop",
+  "seed": 1002,
+  "seconds": 15.0,
+  "prompt": "Large ancient crowd murmuring in an open courtyard, no clear words"
+ }
+}
