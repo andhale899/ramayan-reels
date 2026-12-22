@@ -49,3 +49,4 @@ at a human pace (2 posts/day). No private API, no scraping. Keep it at that pace
 - The schedule date/time spinbuttons (Hours, Minutes, AM PM) ignore synthetic JS keys: click the field with `computer`, then real ArrowUp/ArrowDown presses (typing digits fails). The date calendar buttons accept JS clicks. Verify with aria-valuenow.
 - Caption: paste a ClipboardEvent with DataTransfer into the textbox (keeps line breaks). Schedule toggle is the 2nd `[role=switch]`.
 - Scheduled list: https://www.instagram.com/scheduled_content/ (weekly view, Next week button).
+- Overdue scheduled post (slot missed, e.g. account was locked): it stays in scheduled_content. Click its card: "Share" > "Share now" publishes it at once, or change Date/Time (Hours: click, ArrowDown/Up) and "Save". No re-upload needed (done for EP44/EP45, 2026-12-22, Browser 1).

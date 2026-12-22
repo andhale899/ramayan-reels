@@ -339,3 +339,6 @@ Both profiles open publicly again. Both browsers are logged out of Instagram, so
 **English IG**: 1 follower. **EP41 Maricha warns 548 views** (third reel to pass the ~120-150 test batch, after EP4 and EP36). EP39 156, EP43 151, EP42 139, EP40 114, EP36 1,119.
 **Missing: EP44 (Dec 22 07:30Z) and EP45 (14:30Z) are not on the profile**; the newest reel is EP43. Their slots fell while the profile was unavailable (likely cause, not confirmed). Check scheduled_content after login.
 **Hindi IG**: 1 follower, EP7-18 unchanged (~1,510 views), EP19 not live. Posting stays on hold until Pankaj says resume.
+
+### 2026-12-22 23:15 UTC · IG catch-up after the lock (Browser 1)
+EP44 published 23:13Z (reel DhPhS7TuE8W; review "pending" right after posting, same flag HI-EP1/EP4 had when stuck at 0 views, so check it). EP45 moved to Dec 23 04:30Z, 3 h after EP46 and 3 h before EP47, to keep posts spaced out.
