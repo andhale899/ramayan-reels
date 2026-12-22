@@ -1,127 +1,127 @@
 {
- "duration": 64.117,
- "voice": "turbo:narrator_ref_qwen_indian.wav",
+ "duration": 65.989,
+ "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
   {
    "i": 0,
    "text": "This bird stayed alive just long enough to say one name.",
    "start": 0.3,
-   "end": 3.37
+   "end": 3.495
   },
   {
    "i": 1,
    "text": "Ram and his brother Lakshman were searching for Sita.",
-   "start": 3.97,
-   "end": 6.946
+   "start": 4.295,
+   "end": 7.013
   },
   {
    "i": 2,
    "text": "In the forest, they saw a huge shape on the red earth.",
-   "start": 7.546,
-   "end": 11.119
+   "start": 7.613,
+   "end": 10.483
   },
   {
    "i": 3,
    "text": "Ram thought it was a demon in disguise.",
-   "start": 11.719,
-   "end": 13.904
+   "start": 11.083,
+   "end": 12.886
   },
   {
    "i": 4,
    "text": "He raised his bow.",
-   "start": 14.504,
-   "end": 15.61
+   "start": 13.486,
+   "end": 15.95
   },
   {
    "i": 5,
    "text": "\"Who are you?\" he asked.",
-   "start": 16.21,
-   "end": 17.837
+   "start": 16.55,
+   "end": 18.013
   },
   {
    "i": 6,
    "text": "It was Jatayu, the old vulture king.",
-   "start": 18.437,
-   "end": 22.0
+   "start": 18.713,
+   "end": 20.988
   },
   {
    "i": 7,
    "text": "His wings were cut.",
-   "start": 22.6,
-   "end": 23.684
+   "start": 21.588,
+   "end": 22.832
   },
   {
    "i": 8,
    "text": "Ram feared this bird had harmed Sita.",
-   "start": 24.284,
-   "end": 26.616
+   "start": 23.432,
+   "end": 26.409
   },
   {
    "i": 9,
    "text": "But Jatayu whispered one name: Ravan.",
-   "start": 27.216,
-   "end": 30.178
+   "start": 27.009,
+   "end": 29.832
   },
   {
    "i": 10,
    "text": "The demon king of Lanka had carried her south.",
-   "start": 30.778,
-   "end": 33.66
+   "start": 30.732,
+   "end": 33.562
   },
   {
    "i": 11,
    "text": "\"I fought him, but he cut my wings.\"",
-   "start": 34.26,
-   "end": 36.767
+   "start": 34.162,
+   "end": 36.913
   },
   {
    "i": 12,
    "text": "Ram dropped his bow.",
-   "start": 37.367,
-   "end": 38.697
+   "start": 37.713,
+   "end": 38.994
   },
   {
    "i": 13,
    "text": "He knelt, and held the dying bird.",
-   "start": 39.297,
-   "end": 41.813
+   "start": 39.594,
+   "end": 41.692
   },
   {
    "i": 14,
    "text": "But his breath was leaving him.",
-   "start": 42.413,
-   "end": 44.026
+   "start": 42.292,
+   "end": 45.182
   },
   {
    "i": 15,
    "text": "He had waited only to say that name.",
-   "start": 44.626,
-   "end": 47.013
+   "start": 45.782,
+   "end": 48.851
   },
   {
    "i": 16,
    "text": "The old bird closed his eyes, in Ram's arms.",
-   "start": 47.613,
-   "end": 51.088
+   "start": 49.451,
+   "end": 52.759
   },
   {
    "i": 17,
    "text": "Ram wept as if for his own father.",
-   "start": 51.688,
-   "end": 54.16
+   "start": 53.759,
+   "end": 55.719
   },
   {
    "i": 18,
    "text": "Then he did something no prince ever did for a bird.",
-   "start": 54.76,
-   "end": 57.506
+   "start": 56.519,
+   "end": 59.911
   },
   {
    "i": 19,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 58.106,
-   "end": 61.317
+   "start": 60.711,
+   "end": 63.189
   }
  ]
 }
