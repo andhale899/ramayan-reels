@@ -20,7 +20,7 @@ D = {
 for n, dirs in D.items():
     p = [x for x in glob.glob(f'episodes/ep{n}-*/script.json') if '-hi/' not in x][0]; s = json.load(open(p))
     assert len(dirs) == len(s['lines']), (n, len(dirs), len(s['lines']))
-    s.pop('turbo', None); s.update({'engine': 'cb', 'cb': {'takes': 3, 'calm_takes': 2, 'seed': 9000}, 'sound': 'v44-2026-12-22'})
+    s.pop('turbo', None); s.update({'engine': 'cb', 'cb': {'takes': 3, 'calm_takes': 2, 'seed': 9000}, 'sound': 'v44-2026-12-22', 'tempo': 1.1})
     for ln, d in zip(s['lines'], dirs):
         for k in ('mood', 'intensity', 'pause_after'): ln.pop(k, None)
         for k, v in zip(('mood', 'intensity', 'pause_after'), d.split()): ln[k] = v if k == 'mood' else float(v)

@@ -46,7 +46,7 @@ jobs:
           node tools/capture.mjs sheet docs/voice-compare/v44/$EP.jpg 1 8 | tail -1
           node tools/capture.mjs video episodes/$EP/renders/$EP.mp4 2>&1 | tail -c 300
           n=$(echo $EP | sed -E 's/^ep([0-9]+)-(.*)/EP\1-\2/')-v44
-          ffmpeg -loglevel error -y -i episodes/$EP/renders/$EP.mp4 -c:v libx264 -crf 22 -preset medium -c:a aac -b:a 160k -movflags +faststart videos/$n.mp4
+          ffmpeg -loglevel error -y -i episodes/$EP/renders/$EP.mp4 -c:v libx264 -crf 22 -preset medium -af loudnorm=I=-14:TP=-1 -ar 48000 -c:a aac -b:a 160k -movflags +faststart videos/$n.mp4
           echo "$n $(ffprobe -v error -show_entries format=duration -of csv=p=0 videos/$n.mp4) s"
       - name: Commit
         run: |
