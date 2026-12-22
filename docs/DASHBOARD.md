@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 03:46 AM IST (07:16 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 03:51 AM IST (07:21 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -10,7 +10,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
-- EP46: YouTube not uploaded yet (slot Wed 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- Nothing automatic is waiting.
 
 ## Episodes
 
@@ -107,7 +107,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights-hi/script.json) · [post](../episodes/ep45-jatayu-fights-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
-| 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Wed 23 Dec 07:00 AM IST<br>Tue 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/replace) | [EP46-empty-hut-v44b.mp4](../videos/EP46-empty-hut-v44b.mp4) | - |
+| 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Wed 23 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/e0v4J7a_TkQ) · [IG](https://instagram.com/reel/replace) | [EP46-empty-hut-v44b.mp4](../videos/EP46-empty-hut-v44b.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-hi/script.json) · [post](../episodes/ep47-ram-asks-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Wed 23 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/C9inuCSnatY) · [IG](https://instagram.com/reel/replace) | [EP47-ram-asks-trees-v44.mp4](../videos/EP47-ram-asks-trees-v44.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
@@ -2352,7 +2352,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 </details>
 <details><summary><b>EP46 · The Empty Hut</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/e0v4J7a_TkQ/mqdefault.jpg)<br>
 **Hook:** Ram ran home, and the silence told him everything.
 
 > Ram ran home, and the silence told him everything.
