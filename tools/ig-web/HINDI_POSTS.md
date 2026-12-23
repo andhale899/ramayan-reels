@@ -1,5 +1,9 @@
 # Hindi Instagram: post the next IMAGE post LIVE (1 a day)
 
+> **On hold until Dec 26 (UTC).** After the Dec 22 account lock, Pankaj chose (Dec 23) to resume image posts on Dec 26, 1 a day.
+> Before Dec 26: skip quietly, post nothing. From Dec 26: post normally and delete this note. Hindi reels stay on hold (HINDI_LIVE.md).
+> Both accounts were last logged in on Browser 1 (Dec 23), so if Browser 2 is logged out, check Browser 1. If the lock page shows, stop.
+
 Pankaj (Dec 21): one Hindi image post a day on @ramayan.retold.hindi, all 5 styles mixed. IG web can't schedule on this account, so a daily
 scheduled task posts it live at 12:25Z (5:55 PM IST), clear of the reel task (:55 of odd UTC hours, tools/ig-web/HINDI_LIVE.md).
 
