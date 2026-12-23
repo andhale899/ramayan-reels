@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 06:18 AM IST (09:48 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 06:26 AM IST (09:56 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -10,11 +10,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
-- EP46: YouTube not uploaded yet (slot Wed 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP47: YouTube not uploaded yet (slot Thu 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP48: YouTube not uploaded yet (slot Thu 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP49: YouTube not uploaded yet (slot Fri 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP50: YouTube not uploaded yet (slot Fri 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- Nothing automatic is waiting.
 
 ## Scripts to approve
 
@@ -22,7 +18,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 <details open><summary><b>EP46 · The Empty Hut</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/rtogYW6cGu4/mqdefault.jpg)<br>
 **Hook:** Ram ran home. And the silence told him everything.
 
 > Ram ran home. And the silence told him everything.
@@ -48,7 +44,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details open><summary><b>EP47 · Ram Asks the Trees</b> (scheduled, music: piano)</summary>
 
-
+![](https://i.ytimg.com/vi/x45m5GirXfw/mqdefault.jpg)<br>
 **Hook:** Grief can make the strongest man talk to trees.
 
 > Grief can make the strongest man talk to trees.
@@ -75,7 +71,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details open><summary><b>EP48 · Jatayu's Last Words</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/qb4gkDuAcrk/mqdefault.jpg)<br>
 **Hook:** This bird stayed alive just long enough to say one name.
 
 > This bird stayed alive just long enough to say one name.
@@ -102,7 +98,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details open><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (scheduled, music: santoor)</summary>
 
-
+![](https://i.ytimg.com/vi/JhomKMhBiCg/mqdefault.jpg)<br>
 **Hook:** A king's son did for a bird what sons do for their fathers.
 
 > A king's son did for a bird what sons do for their fathers.
@@ -127,7 +123,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details open><summary><b>EP50 · The Giant With No Head</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/yvehQki041o/mqdefault.jpg)<br>
 **Hook:** This monster had no head. His mouth was in his stomach.
 
 > This monster had no head. His mouth was in his stomach.
@@ -244,19 +240,19 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | yt_views 8 |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights-hi/script.json) · [post](../episodes/ep45-jatayu-fights-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
-| 46 | [The Empty Hut](../episodes/ep46-empty-hut-e2/script.json) · [post](../episodes/ep46-empty-hut-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP46-empty-hut-e2-v44.mp4](../videos/EP46-empty-hut-e2-v44.mp4) | - |
+| 46 | [The Empty Hut](../episodes/ep46-empty-hut-e2/script.json) · [post](../episodes/ep46-empty-hut-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/rtogYW6cGu4) · [IG](https://instagram.com/reel/to-schedule-e2) | [EP46-empty-hut-e2-v44.mp4](../videos/EP46-empty-hut-e2-v44.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
-| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-e2/script.json) · [post](../episodes/ep47-ram-asks-trees-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | piano | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP47-ram-asks-trees-e2-v44.mp4](../videos/EP47-ram-asks-trees-e2-v44.mp4) | - |
+| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-e2/script.json) · [post](../episodes/ep47-ram-asks-trees-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | piano | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/x45m5GirXfw) · [IG](https://instagram.com/reel/to-schedule-e2) | [EP47-ram-asks-trees-e2-v44.mp4](../videos/EP47-ram-asks-trees-e2-v44.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-hi/script.json) · [post](../episodes/ep47-ram-asks-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
-| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-e2/script.json) · [post](../episodes/ep48-jatayu-last-words-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP48-jatayu-last-words-e2-v44.mp4](../videos/EP48-jatayu-last-words-e2-v44.mp4) | - |
+| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-e2/script.json) · [post](../episodes/ep48-jatayu-last-words-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/qb4gkDuAcrk) · [IG](https://instagram.com/reel/to-schedule-e2) | [EP48-jatayu-last-words-e2-v44.mp4](../videos/EP48-jatayu-last-words-e2-v44.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
-| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-e2/script.json) · [post](../episodes/ep49-jatayu-funeral-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | santoor | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP49-jatayu-funeral-e2-v44.mp4](../videos/EP49-jatayu-funeral-e2-v44.mp4) | - |
+| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-e2/script.json) · [post](../episodes/ep49-jatayu-funeral-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | santoor | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/JhomKMhBiCg) · [IG](https://instagram.com/reel/to-schedule-e2) | [EP49-jatayu-funeral-e2-v44.mp4](../videos/EP49-jatayu-funeral-e2-v44.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
-| 50 | [The Giant With No Head](../episodes/ep50-kabandha-e2/script.json) · [post](../episodes/ep50-kabandha-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Fri 25 Dec 08:00 PM IST<br>Fri 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP50-kabandha-e2-v44.mp4](../videos/EP50-kabandha-e2-v44.mp4) | - |
+| 50 | [The Giant With No Head](../episodes/ep50-kabandha-e2/script.json) · [post](../episodes/ep50-kabandha-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Fri 25 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/yvehQki041o) · [IG](https://instagram.com/reel/to-schedule-e2) | [EP50-kabandha-e2-v44.mp4](../videos/EP50-kabandha-e2-v44.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-hi/script.json) · [post](../episodes/ep50-kabandha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-hi/script.json) · [post](../episodes/ep51-kabandha-freed-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
