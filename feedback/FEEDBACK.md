@@ -342,3 +342,12 @@ Both profiles open publicly again. Both browsers are logged out of Instagram, so
 
 ### 2026-12-22 23:15 UTC · IG catch-up after the lock (Browser 1)
 EP44 published 23:13Z (reel DhPhS7TuE8W; review "pending" right after posting, same flag HI-EP1/EP4 had when stuck at 0 views, so check it). EP45 moved to Dec 23 04:30Z, 3 h after EP46 and 3 h before EP47, to keep posts spaced out.
+
+## 2026-12-23 01:50 UTC · All four channels (YT public Shorts pages + IG grid and media/info JSON, Browser 1, text only)
+Compared with Dec 22 13:15 UTC (~12.5 h earlier).
+**Hindi YT**: 10 subscribers (was 5), 17 Shorts public, **~6,665 views** (was ~4,755 on 14). Same 14 Shorts: ~5,894 (+~1,140). EP5 Tataka ~1.4K, EP3 ~1.1K (YouTube rounds both), EP12 711, EP2 569, EP15 557, EP13 447. Low: EP9 28, EP4 51. EP17 2, only ~20 min old.
+**English YT**: 5 subscribers (same), 46 Shorts public, **840 views** (was 794 on 45). Top EP28 50, EP38 47, EP35 46, EP37 45. EP44 26 (was 8).
+**English IG**: 1 follower (same), 44 full episodes = ~8,070 views. EP44 False sage 186 about 2.5 h after posting, already above the usual 111-156. EP43 154, EP41 548 (flat, 13 likes, 4 shares), EP36 1,119 (flat, 22 likes, 4 shares). EP45 not due until 04:30 UTC.
+**Hindi IG**: 1 follower (same), 18 reels = 2,331 views; EP7-18 unchanged at 1,509. EP2 308, EP5 232, EP8 213. **EP1, EP4 and EP15 are still at 0.** Posting still on hold.
+**Correction**: integrity_review_decision is "pending" on all 23 reels checked, EP36 (1,119 views) included, so that flag does not explain the 0-view reels. Cause unknown.
+Views only: watch time is not available from these pages.
