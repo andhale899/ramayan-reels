@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 07:18 AM IST (10:48 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 07:27 AM IST (10:57 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -264,6 +264,8 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
+| 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
+| 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | cinematic | - | - · - | - | - |
 
 ## Calendar (next posts)
 
@@ -2944,6 +2946,56 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > He asked Lakshman if he knew them.
 > Lakshman said, I only know her anklets. I bowed at her feet every day.
 > Ram wept, but now he had a friend, and a clue.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP54 · One Arrow, Seven Trees</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** One arrow. Seven giant trees. And a king who did not believe.
+
+> One arrow. Seven giant trees. And a king who did not believe.
+> Sugriva, a monkey king, had lost everything to his brother, Vali.
+> No one can beat my brother, he whispered.
+> He killed a giant buffalo demon with his bare hands.
+> And he threw its body for miles!
+> Its bones still lay there, big as a hill.
+> Ram smiled. He touched the bones with one toe.
+> They flew across the sky!
+> But Sugriva shook his head. Dry bones are light.
+> Ram, can you pierce one of these trees?
+> Ram lifted his bow. He pulled the string.
+> One. Two. Three.
+> Four. Five. Six.
+> Seven trees! With one arrow!
+> It split the hill behind them, and came back to his side.
+> Sugriva fell at his feet. Forgive me for doubting you.
+> Now, said Ram, call your brother out to fight.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP55 · The Day Ram Could Not Shoot</b> (scripted, music: cinematic)</summary>
+
+
+**Hook:** Ram had his arrow ready. But he could not shoot.
+
+> Ram had his arrow ready. But he could not shoot.
+> Two monkey kings were fighting. And they looked exactly the same!
+> One was Sugriva, his friend.
+> The other was Vali, the brother who stole his throne and his wife.
+> Fists fell like thunder.
+> Help me, Ram! Where are you?
+> Ram looked at one. Then he looked at the other.
+> Which one is my friend?
+> One mistake, and he would kill the friend he swore to save.
+> So he lowered his bow.
+> Sugriva ran, beaten and broken.
+> Why did you not shoot? You promised me!
+> Forgive me, said Ram. I could not tell you apart.
+> Then Lakshman picked a vine, full of flowers.
+> He tied it around Sugriva's neck.
+> Now, I will know you.
+> So Sugriva walked back to his brother's gate, and roared.
 > Follow for the next secret of the Ramayan.
 
 </details>
