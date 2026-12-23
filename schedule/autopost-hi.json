@@ -270,8 +270,7 @@
     {
       "id": "ep35-shurpanakha-hi",
       "slot": "2026-12-25T07:30:00Z",
-      "video": "hi/HI-EP35-shurpanakha.mp4",
-      "ytClaim": "2026-12-23T19:41:29.687Z"
+      "video": "hi/HI-EP35-shurpanakha.mp4"
     },
     {
       "id": "ep36-fourteen-demons-hi",
@@ -359,5 +358,6 @@
       "video": "hi/HI-EP52-shabari.mp4"
     }
   ],
-  "thumbRetryAt": "2026-12-24T19:38:19.663Z"
+  "thumbRetryAt": "2026-12-24T19:38:19.663Z",
+  "ytBlockedUntil": "2026-12-24T01:38:19.663Z"
 }
