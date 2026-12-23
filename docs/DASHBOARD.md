@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 06:34 AM IST (10:04 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 07:18 AM IST (10:48 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -150,39 +150,39 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 | # | script | status | music | slot (IST / Buenos Aires) | links | video | stats (views / likes / shares / avg watch) |
 |---|---|---|---|---|---|---|---|
-| 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem-hi/script.json) · [post](../episodes/ep01-first-poem-hi/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | devotional | - | - · - | - | yt_views 203 |
-| 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem/script.json) · [post](../episodes/ep01-first-poem/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Mon 07 Dec 05:00 PM IST<br>Mon 08:30 AM BA | [YT](https://youtube.com/shorts/QXZIy9vuCnA) · IG by hand | - | ig_views 117 / yt_views 19 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon-hi/script.json) · [post](../episodes/ep02-ravan-boon-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | yt_views 541 |
+| 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem-hi/script.json) · [post](../episodes/ep01-first-poem-hi/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | devotional | - | - · - | - | ig_views 0 / yt_views 209 |
+| 1 | [How the Ramayan Began: The First Poem](../episodes/ep01-first-poem/script.json) · [post](../episodes/ep01-first-poem/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Mon 07 Dec 05:00 PM IST<br>Mon 08:30 AM BA | [YT](https://youtube.com/shorts/QXZIy9vuCnA) · IG by hand | - | ig_views 117 / yt_views 20 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
+| 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon-hi/script.json) · [post](../episodes/ep02-ravan-boon-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | ig_views 308 / yt_views 569 |
 | 2 | [Ravan's Boon and the Fire Ritual](../episodes/ep02-ravan-boon/script.json) · [post](../episodes/ep02-ravan-boon/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 AM IST<br>Mon 09:30 PM BA | [YT](https://youtube.com/shorts/l_d0cbe7soA) · IG by hand | [EP02-ravan-boon-v2.mp4](../videos/EP02-ravan-boon-v2.mp4) | ig_views 127 / yt_views 2 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 3 | [The Four Princes and the Sage's Demand](../episodes/ep03-four-princes-hi/script.json) · [post](../episodes/ep03-four-princes-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP03-four-princes-v2.mp4](../videos/EP03-four-princes-v2.mp4) | yt_views 1100 |
+| 3 | [The Four Princes and the Sage's Demand](../episodes/ep03-four-princes-hi/script.json) · [post](../episodes/ep03-four-princes-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP03-four-princes-v2.mp4](../videos/EP03-four-princes-v2.mp4) | ig_views 147 / yt_views 1100 |
 | 3 | [The Four Princes and the Sage's Demand](../episodes/ep03-four-princes/script.json) · [post](../episodes/ep03-four-princes/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Tue 08 Dec 06:00 PM IST<br>Tue 09:30 AM BA | [YT](https://youtube.com/shorts/TtgL7eW34h4) · IG by hand | [EP03-four-princes-v2.mp4](../videos/EP03-four-princes-v2.mp4) | ig_views 119 / yt_views 8 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras-hi/script.json) · [post](../episodes/ep04-two-mantras-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | yt_views 41 |
+| 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras-hi/script.json) · [post](../episodes/ep04-two-mantras-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | devotional | - | - · - | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | ig_views 0 / yt_views 51 |
 | 4 | [Two Secret Words: Bala and Atibala](../episodes/ep04-two-mantras/script.json) · [post](../episodes/ep04-two-mantras/post.md) | 🟢 🟢 🟢 🟢 🟢 live | devotional | Wed 09 Dec 06:00 AM IST<br>Tue 09:30 PM BA | [YT](https://youtube.com/shorts/BF2Zu65byIs) · IG by hand | [EP04-two-mantras-v2.mp4](../videos/EP04-two-mantras-v2.mp4) | ig_views 1130 / yt_views 16 / likes 16 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka-hi/script.json) · [post](../episodes/ep05-tataka-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | yt_views 1200 |
+| 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka-hi/script.json) · [post](../episodes/ep05-tataka-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | ig_views 232 / yt_views 1400 |
 | 5 | [Tataka, the Giant Demoness](../episodes/ep05-tataka/script.json) · [post](../episodes/ep05-tataka/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Wed 09 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/TRUViF_pb44) · IG by hand | [EP05-tataka-v3.mp4](../videos/EP05-tataka-v3.mp4) | ig_views 114 / yt_views 16 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons-hi/script.json) · [post](../episodes/ep06-divine-weapons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | yt_views 256 |
+| 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons-hi/script.json) · [post](../episodes/ep06-divine-weapons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | ig_views 134 / yt_views 306 |
 | 6 | [Divine Weapons With Faces](../episodes/ep06-divine-weapons/script.json) · [post](../episodes/ep06-divine-weapons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 09 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/YuJTROprljI) · IG scheduled | [EP06-divine-weapons-v3.mp4](../videos/EP06-divine-weapons-v3.mp4) | ig_views 143 / yt_views 8 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared-hi/script.json) · [post](../episodes/ep07-maricha-spared-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | ig_views 128 / yt_views 206 |
+| 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared-hi/script.json) · [post](../episodes/ep07-maricha-spared-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | ig_views 128 / yt_views 239 |
 | 7 | [Ram Spared This Demon](../episodes/ep07-maricha-spared/script.json) · [post](../episodes/ep07-maricha-spared/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Thu 10 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/eThBwVS0D64) · IG scheduled | [EP07-maricha-spared-v3.mp4](../videos/EP07-maricha-spared-v3.mp4) | ig_views 143 / yt_views 23 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
-| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls-hi/script.json) · [post](../episodes/ep08-ganga-falls-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | ig_views 213 / yt_views 163 |
-| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/mhqH-wWXly0) · IG scheduled | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | ig_views 173 / yt_views 16 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
-| 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya-hi/script.json) · [post](../episodes/ep09-ahalya-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | ig_views 138 / yt_views 22 |
+| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls-hi/script.json) · [post](../episodes/ep08-ganga-falls-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | ig_views 213 / yt_views 171 |
+| 8 | [How Ganga Came Down From Heaven](../episodes/ep08-ganga-falls/script.json) · [post](../episodes/ep08-ganga-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Thu 10 Dec 01:00 PM IST<br>Thu 04:30 AM BA | [YT](https://youtube.com/shorts/mhqH-wWXly0) · IG scheduled | [EP08-ganga-falls-v3.mp4](../videos/EP08-ganga-falls-v3.mp4) | ig_views 173 / yt_views 17 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
+| 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya-hi/script.json) · [post](../episodes/ep09-ahalya-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | ig_views 138 / yt_views 28 |
 | 9 | [She Did Not Turn to Stone](../episodes/ep09-ahalya/script.json) · [post](../episodes/ep09-ahalya/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Thu 10 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/1mN3jBQMN-4) · IG scheduled | [EP09-ahalya-v3.mp4](../videos/EP09-ahalya-v3.mp4) | ig_views 121 / yt_views 21 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: not read this check |
-| 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow-hi/script.json) · [post](../episodes/ep10-shiva-bow-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | ig_views 130 / yt_views 83 |
+| 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow-hi/script.json) · [post](../episodes/ep10-shiva-bow-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | ig_views 130 / yt_views 198 |
 | 10 | [Shiva's Bow and the Girl in the Furrow](../episodes/ep10-shiva-bow/script.json) · [post](../episodes/ep10-shiva-bow/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Fri 11 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/EiQSjSCU5z8) · IG scheduled | [EP10-shiva-bow-v3.mp4](../videos/EP10-shiva-bow-v3.mp4) | ig_views 137 / yt_views 20 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks-hi/script.json) · [post](../episodes/ep11-bow-breaks-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | ig_views 126 / yt_views 153 |
+| 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks-hi/script.json) · [post](../episodes/ep11-bow-breaks-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | ig_views 126 / yt_views 233 |
 | 11 | [The Bow Breaks and Four Weddings](../episodes/ep11-bow-breaks/script.json) · [post](../episodes/ep11-bow-breaks/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Fri 11 Dec 01:00 PM IST<br>Fri 04:30 AM BA | [YT](https://youtube.com/shorts/2JcrztS8y3c) · IG scheduled | [EP11-bow-breaks-v3.mp4](../videos/EP11-bow-breaks-v3.mp4) | ig_views 144 / yt_views 12 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama-hi/script.json) · [post](../episodes/ep12-parashurama-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | ig_views 138 / yt_views 543 |
+| 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama-hi/script.json) · [post](../episodes/ep12-parashurama-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | ig_views 138 / yt_views 711 |
 | 12 | [Parashurama Challenges Ram](../episodes/ep12-parashurama/script.json) · [post](../episodes/ep12-parashurama/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Fri 11 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/hYO2YTR4WLs) · IG scheduled | [EP12-parashurama-v3.mp4](../videos/EP12-parashurama-v3.mp4) | ig_views 128 / yt_views 21 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no data on new uploads |
-| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara-hi/script.json) · [post](../episodes/ep13-manthara-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | ig_views 121 / yt_views 204 |
+| 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara-hi/script.json) · [post](../episodes/ep13-manthara-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | ig_views 121 / yt_views 447 |
 | 13 | [Manthara Poisons Kaikeyi](../episodes/ep13-manthara/script.json) · [post](../episodes/ep13-manthara/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sat 12 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/wnZ3Mm32CME) · IG scheduled | [EP13-manthara.mp4](../videos/EP13-manthara.mp4) | ig_views 114 / yt_views 11 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
-| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons-hi/script.json) · [post](../episodes/ep14-two-boons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | ig_views 125 / yt_views 40 |
+| 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons-hi/script.json) · [post](../episodes/ep14-two-boons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | ig_views 125 / yt_views 232 |
 | 14 | [Kaikeyi Asks for Two Boons](../episodes/ep14-two-boons/script.json) · [post](../episodes/ep14-two-boons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 12 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/isCNDM7Cn_A) · IG scheduled | [EP14-two-boons.mp4](../videos/EP14-two-boons.mp4) | ig_views 137 / yt_views 24 / likes 1 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
-| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles-hi/script.json) · [post](../episodes/ep15-ram-smiles-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | ig_views 0 |
+| 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles-hi/script.json) · [post](../episodes/ep15-ram-smiles-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | ig_views 0 / yt_views 557 |
 | 15 | [Ram Accepts Exile](../episodes/ep15-ram-smiles/script.json) · [post](../episodes/ep15-ram-smiles/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sat 12 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/ZfAJS7svIsE) · IG scheduled | [EP15-ram-smiles.mp4](../videos/EP15-ram-smiles.mp4) | ig_views 126 / yt_views 17 / likes 4 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
-| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage-hi/script.json) · [post](../episodes/ep16-lakshman-rage-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | ig_views 127 |
+| 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage-hi/script.json) · [post](../episodes/ep16-lakshman-rage-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | ig_views 128 / yt_views 212 |
 | 16 | [Lakshman's Rage](../episodes/ep16-lakshman-rage/script.json) · [post](../episodes/ep16-lakshman-rage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 13 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/o2cPyLnsQ3Q) · IG scheduled | [EP16-lakshman-rage.mp4](../videos/EP16-lakshman-rage.mp4) | ig_views 139 / yt_views 5 / likes 2 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
-| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses-hi/script.json) · [post](../episodes/ep17-sita-chooses-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | ig_views 134 |
+| 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses-hi/script.json) · [post](../episodes/ep17-sita-chooses-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | ig_views 134 / yt_views 2 |
 | 17 | [Sita Chooses the Forest](../episodes/ep17-sita-chooses/script.json) · [post](../episodes/ep17-sita-chooses/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Sun 13 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/KTzZ4PZJXc8) · IG scheduled | [EP17-sita-chooses.mp4](../videos/EP17-sita-chooses.mp4) | ig_views 120 / yt_views 5 / likes 0 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
 | 18 | [Bark Clothes](../episodes/ep18-bark-clothes-hi/script.json) · [post](../episodes/ep18-bark-clothes-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP18-bark-clothes.mp4](../videos/EP18-bark-clothes.mp4) | ig_views 129 |
 | 18 | [Bark Clothes](../episodes/ep18-bark-clothes/script.json) · [post](../episodes/ep18-bark-clothes/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Sun 13 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/aAK4n2n-uro) · IG scheduled | [EP18-bark-clothes.mp4](../videos/EP18-bark-clothes.mp4) | ig_views 128 / yt_views 11 / likes 3 / shares 0 / avg_watch IG: phone app only; YT: no Analytics key yet |
@@ -199,7 +199,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot-hi/script.json) · [post](../episodes/ep24-army-at-chitrakoot-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | - |
 | 24 | [The Army at Chitrakoot](../episodes/ep24-army-at-chitrakoot/script.json) · [post](../episodes/ep24-army-at-chitrakoot/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 15 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/sr3MGdwPZq0) · IG scheduled | [EP24-army-at-chitrakoot.mp4](../videos/EP24-army-at-chitrakoot.mp4) | ig_views 116 / yt_views 4 / likes 1 / shares 0 |
 | 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death-hi/script.json) · [post](../episodes/ep25-fathers-death-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | - |
-| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · IG scheduled | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | ig_views 143 / yt_views 11 / likes 1 / shares 0 |
+| 25 | [The King Who Died of a Promise](../episodes/ep25-fathers-death/script.json) · [post](../episodes/ep25-fathers-death/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Wed 16 Dec 07:00 AM IST<br>Tue 10:30 PM BA | [YT](https://youtube.com/shorts/K1CFQEz5rbM) · IG scheduled | [EP25-fathers-death.mp4](../videos/EP25-fathers-death.mp4) | ig_views 146 / yt_views 11 / likes 1 / shares 0 |
 | 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses-hi/script.json) · [post](../episodes/ep26-ram-refuses-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP26-ram-refuses.mp4](../videos/EP26-ram-refuses.mp4) | - |
 | 26 | [Ram Refuses the Throne](../episodes/ep26-ram-refuses/script.json) · [post](../episodes/ep26-ram-refuses/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Wed 16 Dec 01:00 PM IST<br>Wed 04:30 AM BA | [YT](https://youtube.com/shorts/Mw3s1Y5VQ7A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP26-ram-refuses-v18.mp4](../videos/EP26-ram-refuses-v18.mp4) | ig_views 115 / yt_views 12 / likes 0 / shares 0 |
 | 27 | [The Sandals That Ruled a Kingdom](../episodes/ep27-sandals-hi/script.json) · [post](../episodes/ep27-sandals-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP27-sandals.mp4](../videos/EP27-sandals.mp4) | - |
@@ -219,27 +219,27 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati-hi/script.json) · [post](../episodes/ep34-jatayu-panchavati-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP34-jatayu-panchavati.mp4](../videos/EP34-jatayu-panchavati.mp4) | - |
 | 34 | [Jatayu Guards Sita](../episodes/ep34-jatayu-panchavati/script.json) · [post](../episodes/ep34-jatayu-panchavati/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sat 19 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/TVCkOQ9Pg3o) · [IG](https://instagram.com/reel/scheduled-v18) | [EP34-jatayu-panchavati-v18.mp4](../videos/EP34-jatayu-panchavati-v18.mp4) | ig_views 133 / yt_views 31 / likes 3 |
 | 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha-hi/script.json) · [post](../episodes/ep35-shurpanakha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP35-shurpanakha.mp4](../videos/EP35-shurpanakha.mp4) | - |
-| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/AbGCSVOTLwM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP35-shurpanakha-v18.mp4](../videos/EP35-shurpanakha-v18.mp4) | ig_views 132 / yt_views 45 / likes 1 |
+| 35 | [One Rejected Proposal](../episodes/ep35-shurpanakha/script.json) · [post](../episodes/ep35-shurpanakha/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 19 Dec 01:00 PM IST<br>Sat 04:30 AM BA | [YT](https://youtube.com/shorts/AbGCSVOTLwM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP35-shurpanakha-v18.mp4](../videos/EP35-shurpanakha-v18.mp4) | ig_views 132 / yt_views 46 / likes 1 |
 | 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons-hi/script.json) · [post](../episodes/ep36-fourteen-demons-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP36-fourteen-demons.mp4](../videos/EP36-fourteen-demons.mp4) | - |
 | 36 | [Fourteen Arrows](../episodes/ep36-fourteen-demons/script.json) · [post](../episodes/ep36-fourteen-demons/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sat 19 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/NvESPZ8GmaM) · [IG](https://instagram.com/reel/scheduled-v18) | [EP36-fourteen-demons-v18.mp4](../videos/EP36-fourteen-demons-v18.mp4) | ig_views 1119 / yt_views 16 / likes 22 / shares 4 / avg_watch IG 19.1 s of 75 s (Pankaj's Insights PDF, Dec 20 22:49Z) |
 | 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000-hi/script.json) · [post](../episodes/ep37-one-vs-14000-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP37-one-vs-14000.mp4](../videos/EP37-one-vs-14000.mp4) | - |
-| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2mKZ4AVb2YU) · [IG](https://instagram.com/reel/scheduled-v18) | [EP37-one-vs-14000-v18.mp4](../videos/EP37-one-vs-14000-v18.mp4) | ig_views 132 / yt_views 39 |
+| 37 | [One Man vs Fourteen Thousand](../episodes/ep37-one-vs-14000/script.json) · [post](../episodes/ep37-one-vs-14000/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Sun 20 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2mKZ4AVb2YU) · [IG](https://instagram.com/reel/scheduled-v18) | [EP37-one-vs-14000-v18.mp4](../videos/EP37-one-vs-14000-v18.mp4) | ig_views 132 / yt_views 45 |
 | 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls-hi/script.json) · [post](../episodes/ep38-khara-falls-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP38-khara-falls.mp4](../videos/EP38-khara-falls.mp4) | - |
-| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/jkJXmHm9saE) · [IG](https://instagram.com/reel/scheduled-v18) | [EP38-khara-falls-v18.mp4](../videos/EP38-khara-falls-v18.mp4) | ig_views 132 / yt_views 46 |
+| 38 | [He Beat an Army Before Lunch](../episodes/ep38-khara-falls/script.json) · [post](../episodes/ep38-khara-falls/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sun 20 Dec 01:00 PM IST<br>Sun 04:30 AM BA | [YT](https://youtube.com/shorts/jkJXmHm9saE) · [IG](https://instagram.com/reel/scheduled-v18) | [EP38-khara-falls-v18.mp4](../videos/EP38-khara-falls-v18.mp4) | ig_views 132 / yt_views 47 |
 | 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana-hi/script.json) · [post](../episodes/ep39-akampana-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP39-akampana.mp4](../videos/EP39-akampana.mp4) | - |
-| 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/yZU6BpWc_cI) · [IG](https://instagram.com/reel/scheduled-v18) | [EP39-akampana-v18.mp4](../videos/EP39-akampana-v18.mp4) | ig_views 156 / yt_views 17 |
+| 39 | [The Spy's Dangerous Advice](../episodes/ep39-akampana/script.json) · [post](../episodes/ep39-akampana/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sun 20 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/yZU6BpWc_cI) · [IG](https://instagram.com/reel/scheduled-v18) | [EP39-akampana-v18.mp4](../videos/EP39-akampana-v18.mp4) | ig_views 156 / yt_views 18 |
 | 40 | [A Sister Shames the King](../episodes/ep40-sister-shames-hi/script.json) · [post](../episodes/ep40-sister-shames-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP40-sister-shames.mp4](../videos/EP40-sister-shames.mp4) | - |
 | 40 | [A Sister Shames the King](../episodes/ep40-sister-shames/script.json) · [post](../episodes/ep40-sister-shames/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Mon 21 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/pDpdHrLc1wA) · [IG](https://instagram.com/reel/scheduled-v18) | [EP40-sister-shames-v18.mp4](../videos/EP40-sister-shames-v18.mp4) | ig_views 114 / yt_views 4 |
 | 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns-hi/script.json) · [post](../episodes/ep41-maricha-warns-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP41-maricha-warns.mp4](../videos/EP41-maricha-warns.mp4) | - |
-| 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 21 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/lnLW2wkQ4Ms) · [IG](https://instagram.com/reel/scheduled-v18) | [EP41-maricha-warns-v18.mp4](../videos/EP41-maricha-warns-v18.mp4) | ig_views 548 / yt_views 10 |
+| 41 | [The Demon Who Became a Monk](../episodes/ep41-maricha-warns/script.json) · [post](../episodes/ep41-maricha-warns/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 21 Dec 01:00 PM IST<br>Mon 04:30 AM BA | [YT](https://youtube.com/shorts/lnLW2wkQ4Ms) · [IG](https://instagram.com/reel/scheduled-v18) | [EP41-maricha-warns-v18.mp4](../videos/EP41-maricha-warns-v18.mp4) | ig_views 548 / yt_views 18 |
 | 42 | [The Golden Deer](../episodes/ep42-golden-deer-hi/script.json) · [post](../episodes/ep42-golden-deer-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP42-golden-deer.mp4](../videos/EP42-golden-deer.mp4) | - |
 | 42 | [The Golden Deer](../episodes/ep42-golden-deer/script.json) · [post](../episodes/ep42-golden-deer/post.md) | 🟢 🟢 🟢 🟢 🟢 live | santoor | Mon 21 Dec 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/98MM8aEnWH8) · [IG](https://instagram.com/reel/scheduled-v18) | [EP42-golden-deer-v18.mp4](../videos/EP42-golden-deer-v18.mp4) | ig_views 139 / yt_views 1 |
 | 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest-hi/script.json) · [post](../episodes/ep43-voice-in-forest-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP43-voice-in-forest.mp4](../videos/EP43-voice-in-forest.mp4) | - |
-| 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Tue 22 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/cn1gmIqnrBo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP43-voice-in-forest-v18.mp4](../videos/EP43-voice-in-forest-v18.mp4) | ig_views 151 / yt_views 2 |
+| 43 | [A Stolen Voice](../episodes/ep43-voice-in-forest/script.json) · [post](../episodes/ep43-voice-in-forest/post.md) | 🟢 🟢 🟢 🟢 🟢 live | piano | Tue 22 Dec 07:00 AM IST<br>Mon 10:30 PM BA | [YT](https://youtube.com/shorts/cn1gmIqnrBo) · [IG](https://instagram.com/reel/scheduled-v18) | [EP43-voice-in-forest-v18.mp4](../videos/EP43-voice-in-forest-v18.mp4) | ig_views 154 / yt_views 4 |
 | 44 | [The False Sage](../episodes/ep44-false-sage-hi/script.json) · [post](../episodes/ep44-false-sage-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP44-false-sage.mp4](../videos/EP44-false-sage.mp4) | - |
-| 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | yt_views 8 |
+| 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | ig_views 186 / yt_views 26 |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights-hi/script.json) · [post](../episodes/ep45-jatayu-fights-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
-| 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | - |
+| 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | yt_views 6 |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-e2/script.json) · [post](../episodes/ep46-empty-hut-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/rtogYW6cGu4) · [IG](https://instagram.com/reel/scheduled-e2) | [EP46-empty-hut-e2-v44.mp4](../videos/EP46-empty-hut-e2-v44.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
@@ -255,16 +255,18 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-e2/script.json) · [post](../episodes/ep50-kabandha-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Fri 25 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/yvehQki041o) · [IG](https://instagram.com/reel/scheduled-e2) | [EP50-kabandha-e2-v44.mp4](../videos/EP50-kabandha-e2-v44.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-hi/script.json) · [post](../episodes/ep50-kabandha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
+| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-e2/script.json) · [post](../episodes/ep51-kabandha-freed-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-hi/script.json) · [post](../episodes/ep51-kabandha-freed-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-e2/script.json) · [post](../episodes/ep52-shabari-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-hi/script.json) · [post](../episodes/ep52-shabari-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
+| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 
 ## Calendar (next posts)
 
-- Tue 22 Dec 07:00 AM IST · EP43 A Stolen Voice (live)
 - Tue 22 Dec 01:00 PM IST · EP44 The False Sage (live)
 - Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (live)
 - Wed 23 Dec 08:00 PM IST · EP46 The Empty Hut (scheduled)
@@ -275,12 +277,12 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## What works (music style vs stats)
 
-- bansuri: 10 episodes, avg 168 views
-- cinematic: 14 episodes, avg 338 views
-- devotional: 8 episodes, avg 427 views
-- piano: 9 episodes, avg 129 views
-- santoor: 11 episodes, avg 220 views
-- sitar: 10 episodes, avg 150 views
+- bansuri: 10 episodes, avg 238 views
+- cinematic: 15 episodes, avg 381 views
+- devotional: 8 episodes, avg 490 views
+- piano: 9 episodes, avg 131 views
+- santoor: 11 episodes, avg 237 views
+- sitar: 10 episodes, avg 208 views
 
 ## Scripts
 
@@ -2723,6 +2725,31 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 <details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (rendered, music: sitar)</summary>
 
 
+**Hook:** A monster's dying words led Ram to his stolen wife.
+
+> A monster's dying words led Ram to his stolen wife.
+> Ram had just beaten a headless giant.
+> But Kabandha did not beg for his life.
+> Burn my body. Please. Set me free.
+> Once, I was a gandharva. A singer of heaven.
+> But I frightened holy men, and was cursed.
+> So Ram lit the fire.
+> And out of the flames rose a shining man!
+> Free at last! He glowed like the sun.
+> Now listen to me, Ram.
+> Find Sugriva, a monkey king in hiding.
+> He hides on Rishyamuka hill, beside Lake Pampa.
+> Be his friend. And he will find her.
+> His monkeys will search the whole earth!
+> He pointed to a far hill, and was gone.
+> Ram looked up. And hope returned.
+> But first, an old woman was waiting for him.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (rendered, music: sitar)</summary>
+
+
 **Hook:** एक दानव के आख़िरी शब्दों ने राम को सीता की राह दिखाई।
 
 > एक दानव के आख़िरी शब्दों ने राम को सीता की राह दिखाई।
@@ -2767,6 +2794,32 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > He pointed to a far hill, and rose into the sky.
 > Ram looked up, and hope returned.
 > First, an old woman had waited her whole life for him.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP52 · The Woman Who Waited for Ram</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** She waited her whole life for one guest. And he came.
+
+> She waited her whole life for one guest. And he came.
+> Shabari lived alone in the forest.
+> Her teacher had left this world.
+> But he made her a promise. Ram will come.
+> So every morning, she swept the path.
+> She gathered sweet fruit. Maybe today?
+> Years passed. Her hair turned white. Still, she waited.
+> One morning, two travelers walked from the trees.
+> Is it you? Is it really Ram?
+> Her eyes filled with tears.
+> She bowed, and offered a basket of berries.
+> Some say she tasted each one, to find the sweetest.
+> And Ram, a prince, ate them with joy.
+> She showed him where her teachers prayed.
+> My wish is done, she said. Now I can go.
+> She stepped into the sacred fire, and rose as light.
+> Her last words? Find Sugriva.
+> So Ram walked on, toward a hidden king.
 > Follow for the next secret of the Ramayan.
 
 </details>
@@ -2819,6 +2872,30 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > She stepped into the sacred fire, and rose as light.
 > She told Ram to seek Sugriva, at Lake Pampa.
 > Ram walked toward a king hiding in the hills.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** One monkey carried two armed princes up a mountain, on his shoulders!
+
+> One monkey carried two armed princes up a mountain, on his shoulders!
+> His name was Hanuman. And he served a king in hiding.
+> King Sugriva, hiding from his own brother, Vali.
+> Then came Ram, searching for his stolen wife.
+> Are you spies? asked Hanuman, dressed as a beggar.
+> But Ram's voice won his heart. He lifted both brothers, and climbed!
+> At the top, Sugriva was waiting, afraid.
+> Hanuman lit a fire between them.
+> Ram and Sugriva clasped hands.
+> Your friend is my friend. Your enemy is my enemy!
+> Then Sugriva brought out a small bundle.
+> Inside were jewels. A woman had dropped them from the sky.
+> Sita's jewels! Ram could not speak.
+> Lakshman, do you know them?
+> Only the anklets. I bowed at her feet every day.
+> Ram wept. But now he had a friend, and a clue.
 > Follow for the next secret of the Ramayan.
 
 </details>
