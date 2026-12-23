@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 08:39 AM IST (12:09 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 08:45 AM IST (12:15 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -10,11 +10,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
-- EP51: YouTube not uploaded yet (slot Sat 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP52: YouTube not uploaded yet (slot Sat 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP53: YouTube not uploaded yet (slot Sun 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
-- EP54: YouTube not uploaded yet (slot Sun 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP55: YouTube not uploaded yet (slot Mon 07:00 AM IST). The autopost Action uploads it if the file is in videos/.
+- Nothing automatic is waiting.
 
 ## Scripts to approve
 
@@ -259,17 +255,17 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-e2/script.json) · [post](../episodes/ep50-kabandha-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Fri 25 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/yvehQki041o) · [IG](https://instagram.com/reel/scheduled-e2) | [EP50-kabandha-e2-v44.mp4](../videos/EP50-kabandha-e2-v44.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-hi/script.json) · [post](../episodes/ep50-kabandha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
-| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-e2/script.json) · [post](../episodes/ep51-kabandha-freed-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 26 Dec 07:00 AM IST<br>Fri 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP51-kabandha-freed-e2-v44.mp4](../videos/EP51-kabandha-freed-e2-v44.mp4) | - |
+| 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-e2/script.json) · [post](../episodes/ep51-kabandha-freed-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 26 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/oSCO4eg2Sr4) · [IG](https://instagram.com/reel/scheduled-e2) | [EP51-kabandha-freed-e2-v44.mp4](../videos/EP51-kabandha-freed-e2-v44.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-hi/script.json) · [post](../episodes/ep51-kabandha-freed-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
-| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-e2/script.json) · [post](../episodes/ep52-shabari-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP52-shabari-e2-v44.mp4](../videos/EP52-shabari-e2-v44.mp4) | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-e2/script.json) · [post](../episodes/ep52-shabari-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/j9YcrBNrl0U) · [IG](https://instagram.com/reel/scheduled-e2) | [EP52-shabari-e2-v44.mp4](../videos/EP52-shabari-e2-v44.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-hi/script.json) · [post](../episodes/ep52-shabari-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
-| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 27 Dec 07:00 AM IST<br>Sat 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP53-sugriva-pact-e2-v44.mp4](../videos/EP53-sugriva-pact-e2-v44.mp4) | - |
+| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 27 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2r2XK3qpAGI) · [IG](https://instagram.com/reel/scheduled-e2) | [EP53-sugriva-pact-e2-v44.mp4](../videos/EP53-sugriva-pact-e2-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
-| 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | - |
-| 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 28 Dec 07:00 AM IST<br>Sun 10:30 PM BA | YT pending · [IG](https://instagram.com/reel/to-schedule-e2) | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | - |
+| 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/sTWXSquM4Uw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | - |
+| 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 28 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/muMumpnzJXU) · [IG](https://instagram.com/reel/scheduled-e2) | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | - |
 
 ## Calendar (next posts)
 
@@ -2735,7 +2731,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details><summary><b>EP51 · The Monster Who Showed Ram the Way</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/oSCO4eg2Sr4/mqdefault.jpg)<br>
 **Hook:** A monster's dying words led Ram to his stolen wife.
 
 > A monster's dying words led Ram to his stolen wife.
@@ -2810,7 +2806,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details><summary><b>EP52 · The Woman Who Waited for Ram</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/j9YcrBNrl0U/mqdefault.jpg)<br>
 **Hook:** She waited her whole life for one guest. And he came.
 
 > She waited her whole life for one guest. And he came.
@@ -2888,7 +2884,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (scheduled, music: bansuri)</summary>
 
-
+![](https://i.ytimg.com/vi/2r2XK3qpAGI/mqdefault.jpg)<br>
 **Hook:** One monkey carried two armed princes up a mountain, on his shoulders!
 
 > One monkey carried two armed princes up a mountain, on his shoulders!
@@ -2960,7 +2956,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details><summary><b>EP54 · One Arrow, Seven Trees</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/sTWXSquM4Uw/mqdefault.jpg)<br>
 **Hook:** One arrow. Seven giant trees. And a king who did not believe.
 
 > One arrow. Seven giant trees. And a king who did not believe.
@@ -2985,7 +2981,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 </details>
 <details><summary><b>EP55 · The Day Ram Could Not Shoot</b> (scheduled, music: cinematic)</summary>
 
-
+![](https://i.ytimg.com/vi/muMumpnzJXU/mqdefault.jpg)<br>
 **Hook:** Ram had his arrow ready. But he could not shoot.
 
 > Ram had his arrow ready. But he could not shoot.
