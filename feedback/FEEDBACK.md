@@ -351,3 +351,26 @@ Compared with Dec 22 13:15 UTC (~12.5 h earlier).
 **Hindi IG**: 1 follower (same), 18 reels = 2,331 views; EP7-18 unchanged at 1,509. EP2 308, EP5 232, EP8 213. **EP1, EP4 and EP15 are still at 0.** Posting still on hold.
 **Correction**: integrity_review_decision is "pending" on all 23 reels checked, EP36 (1,119 views) included, so that flag does not explain the 0-view reels. Cause unknown.
 Views only: watch time is not available from these pages.
+
+## 2026-12-23 19:15 UTC · Why Hindi YouTube spiked (YouTube Studio, 28 days to Dec 22, read only)
+Studio totals: Hindi 7,779 views (Dec 21 ~3K, Dec 22 ~4.5K); English 898. Public pages now: Hindi ~10,500 on 24 Shorts.
+
+| | Hindi | English |
+|---|---|---|
+| Shorts feed views | 4,773 (61.4%) | ~45 (5.0%) |
+| Search views | 2,956 (38.0%) | ~805 (89.6%) |
+| Stayed to watch | 35.2% | 49.0% |
+| Top search terms (share of search) | ramayan 30.8%, रामायण 8.2%, new ramayan 1.7% | ahalya 1.2%, ramayan 0.9% |
+
+Per Short, since published (feed / search): EP5 Tataka 11.5 / 88.4 ("ramayan" = 53.5% of its search); EP3 83.3 / 15.8; EP12 83.8 / 15.6; EP15 68.6 / 30.8; EP19 73.5 / 26.3.
+Stay to watch / avg % viewed: EP3 57.3 / 52.9 (best on both); EP5 36.1 / 34.1; EP12 34.5 / 39.1; EP15 19.3 / 39.3.
+
+Read:
+1. Feed distribution is the biggest gap (~100x English). Cause of YouTube's choice is inferred: Hindi audience match.
+2. EP5 ranked for the broad search "ramayan": ~1,300 of ~2,956 search views. One-off so far: ~1,200 views Dec 21, ~270 Dec 22.
+3. EP3 earned its feed push with the best retention. But EP15 got views at 19% stay, so retention does not explain everything.
+4. 8 posts a day = more tries, not a proven boost (YouTube says volume itself doesn't help).
+5. Film Ramayana: Part 1 (Nov 5) probably lifts "ramayan" searches; "new ramayan" / "nai wali ramayan" show up but are small. Unproven.
+Not the cause: subscribers (0% of watch time) or a better hook (English has the higher stay rate, on very few feed views).
+Caution: only ~2.6K of 7.7K are engaged views; +10 subscribers; ~100% new viewers.
+Method: Studio opens in Browser 1 with `?authuser=1` on /channel/<id>/analytics/hub_content, no account switch needed. Per video: /video/<id>/analytics/tab-reach_viewers.
