@@ -25,7 +25,7 @@ Switch channels at https://www.youtube.com/channel_switcher. After working on th
 | Handle | `@ramayan.retold.hindi` (Instagram id 17841437058880569) | 2026-12-06 |
 | How | Pankaj created it in the Instagram app (signed in as @ramayan.retold: Profile → ☰ → Add account → Create new account). Same Meta account as the English one (andhale998 Google email), so it appears in the web account switcher. The website alone can't create it. | 2026-12-06 |
 | Name | रामायण \| Ramayan Retold (set in Accounts Center; 2 changes per 14 days) | 2026-12-06 |
-| Bio | 🏹 वाल्मीकि की रामायण, 60 सेकंड में। हर दिन नए एपिसोड के लिए फ़ॉलो करें 👇 (Hindi version of the English bio, so both accounts match. NOT YET APPLIED: on 2026-12-22 the live profile had an empty bio and no display name, and the account was logged out in Browser 1) | 2026-12-22 |
+| Bio | 🏹 वाल्मीकि की रामायण, 60 सेकंड में। हर दिन नए एपिसोड के लिए फ़ॉलो करें 👇 (Hindi version of the English bio, so both accounts match. Live, checked on the profile. If the English bio changes, change this one too) | 2026-12-22 |
 | Picture | badge from `assets/brand/profile-picture.js` | 2026-12-06 |
 | Account type | left as created (not switched to Creator yet). Switch to Creator before the first post in month 2. | |
 
