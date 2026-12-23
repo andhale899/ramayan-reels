@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 08:45 AM IST (12:15 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 02:08 PM IST (05:38 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -269,7 +269,6 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Tue 22 Dec 01:00 PM IST · EP44 The False Sage (live)
 - Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (live)
 - Wed 23 Dec 08:00 PM IST · EP46 The Empty Hut (scheduled)
 - Thu 24 Dec 07:00 AM IST · EP47 Ram Asks the Trees (scheduled)
