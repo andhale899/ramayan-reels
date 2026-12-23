@@ -1,0 +1,291 @@
+{
+ "title": "One Arrow, Seven Trees",
+ "episode": 54,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Hanuman": "Hunumaan",
+  "Sugriva": "Soogreeva",
+  "Vali": "Vaalee",
+  "Hanuman's": "Hunumaan's",
+  "Sugriva's": "Soogreeva's",
+  "Vali's": "Vaalee's"
+ },
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda, sargas 11-12 (Vali and the buffalo demon Dundubhi; Ram flicks the skeleton away with his toe; one arrow pierces seven sal trees and the hill and returns to the quiver)"
+ ],
+ "lines": [
+  {
+   "text": "One arrow. Seven giant trees. And a king who did not believe.",
+   "mood": "wonder",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Sugriva, a monkey king, had lost everything to his brother, Vali.",
+   "mood": "grief",
+   "intensity": 0.8
+  },
+  {
+   "text": "No one can beat my brother, he whispered.",
+   "mood": "fear",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "He killed a giant buffalo demon with his bare hands.",
+   "mood": "fear",
+   "intensity": 0.8
+  },
+  {
+   "text": "And he threw its body for miles!",
+   "mood": "urgent",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "Its bones still lay there, big as a hill.",
+   "mood": "whisper",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram smiled. He touched the bones with one toe.",
+   "mood": "tender",
+   "intensity": 0.8
+  },
+  {
+   "text": "They flew across the sky!",
+   "mood": "triumph",
+   "intensity": 1.0,
+   "pause_after": 0.8
+  },
+  {
+   "text": "But Sugriva shook his head. Dry bones are light.",
+   "mood": "grave",
+   "intensity": 0.7
+  },
+  {
+   "text": "Ram, can you pierce one of these trees?",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram lifted his bow. He pulled the string.",
+   "mood": "grave",
+   "intensity": 0.9,
+   "pause_after": 0.9
+  },
+  {
+   "text": "One. Two. Three.",
+   "mood": "urgent",
+   "intensity": 0.9
+  },
+  {
+   "text": "Four. Five. Six.",
+   "mood": "urgent",
+   "intensity": 1.0
+  },
+  {
+   "text": "Seven trees! With one arrow!",
+   "mood": "triumph",
+   "intensity": 1.0,
+   "pause_after": 0.9
+  },
+  {
+   "text": "It split the hill behind them, and came back to his side.",
+   "mood": "wonder",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Sugriva fell at his feet. Forgive me for doubting you.",
+   "mood": "grief",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Now, said Ram, call your brother out to fight.",
+   "mood": "grave",
+   "intensity": 0.9,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 6,
+   "mood": "calm"
+  },
+  {
+   "line": 7,
+   "mood": "epic"
+  },
+  {
+   "line": 8,
+   "mood": "calm"
+  },
+  {
+   "line": 9,
+   "mood": "tense"
+  },
+  {
+   "line": 13,
+   "mood": "epic"
+  },
+  {
+   "line": 15,
+   "mood": "calm"
+  },
+  {
+   "line": 16,
+   "mood": "tense"
+  },
+  {
+   "line": 17,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "approved": true,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 17,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.4
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 1,
+   "to_line": 9,
+   "db": -31
+  }
+ ],
+ "sfx": [
+  {
+   "word": "arrow",
+   "line": 0,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -26,
+   "pan": 0.25
+  },
+  {
+   "word": "threw",
+   "line": 4,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -27,
+   "pan": -0.25
+  },
+  {
+   "word": "flew",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "lifted",
+   "line": 10,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -26,
+   "pan": -0.25
+  },
+  {
+   "word": "string",
+   "line": 10,
+   "dt": -0.1,
+   "file": "arrow_nock",
+   "db": -25,
+   "pan": 0.25
+  },
+  {
+   "word": "One",
+   "line": 11,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -23,
+   "pan": -0.25
+  },
+  {
+   "word": "Four",
+   "line": 12,
+   "dt": -0.1,
+   "file": "sa3_branch_snap",
+   "db": -28,
+   "pan": 0.25
+  },
+  {
+   "word": "split",
+   "line": 14,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -28,
+   "pan": -0.25
+  },
+  {
+   "word": "fell",
+   "line": 15,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.25
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ }
+}
