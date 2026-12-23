@@ -1,0 +1,266 @@
+{
+ "duration": 76.806,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 1.13,
+   "type": "sfx",
+   "file": "monkey_chatter",
+   "db": -26,
+   "dur": 2.4,
+   "pan": -0.4
+  },
+  {
+   "t": 2.2,
+   "type": "sfx",
+   "file": "bow_handle",
+   "db": -27,
+   "pan": 0.2
+  },
+  {
+   "t": 3.5,
+   "type": "sfx",
+   "file": "climb_steps_gravel",
+   "db": -26,
+   "dur": 2.2
+  },
+  {
+   "t": 4.68,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 6.005,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 7.18,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 9.93,
+   "type": "sfx",
+   "file": "monkey_chatter",
+   "db": -30,
+   "off": 1.1,
+   "dur": 1.4,
+   "pan": 0.5
+  },
+  {
+   "t": 11.143,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 11.68,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 13.5,
+   "type": "sfx",
+   "file": "leaves_rustle",
+   "db": -28,
+   "pan": -0.3
+  },
+  {
+   "t": 16.356,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 16.536,
+   "type": "sfx",
+   "file": "footsteps_leaves",
+   "db": -25,
+   "dur": 3.2
+  },
+  {
+   "t": 19.899,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 23.42,
+   "type": "sfx",
+   "file": "footsteps_leaves",
+   "db": -27,
+   "dur": 1.4,
+   "pan": -0.3
+  },
+  {
+   "t": 23.92,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 24.42,
+   "type": "sfx",
+   "file": "leaves_rustle",
+   "db": -30,
+   "pan": 0.2
+  },
+  {
+   "t": 24.681,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 27.3,
+   "type": "sfx",
+   "file": "cloth_rustle",
+   "db": -26
+  },
+  {
+   "t": 27.4,
+   "type": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 27.65,
+   "type": "sfx",
+   "file": "bow_handle",
+   "db": -29,
+   "off": 0.4,
+   "dur": 0.5
+  },
+  {
+   "t": 28.82,
+   "type": "sfx",
+   "file": "climb_steps_gravel",
+   "db": -25,
+   "dur": 3
+  },
+  {
+   "t": 30.106,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 31.6,
+   "type": "sfx",
+   "file": "leaves_rustle",
+   "db": -30,
+   "pan": 0.3
+  },
+  {
+   "t": 33.602,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 33.96,
+   "type": "sfx",
+   "file": "fire_whoosh",
+   "db": -25
+  },
+  {
+   "t": 34.6,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 36.278,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 37.6,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 37.6,
+   "type": "sfx",
+   "file": "hand_clasp",
+   "db": -22
+  },
+  {
+   "t": 39.139,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 39.5,
+   "type": "slam",
+   "gain": 0.6
+  },
+  {
+   "t": 44.708,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 47.4,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 47.4,
+   "type": "sfx",
+   "file": "cloth_rustle",
+   "db": -26
+  },
+  {
+   "t": 48.362,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 49.46,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 49.46,
+   "type": "sfx",
+   "file": "jewel_clink",
+   "db": -29
+  },
+  {
+   "t": 53.578,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 57.892,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 60.411,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 61.12,
+   "type": "sfx",
+   "file": "jewel_clink",
+   "db": -33,
+   "off": 0.3,
+   "dur": 1.2,
+   "pan": 0.2
+  },
+  {
+   "t": 61.22,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 65.469,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 70.465,
+   "type": "whoosh",
+   "gain": 0.4
+  }
+ ]
+}
