@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 02:08 PM IST (05:38 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 10:01 PM IST (01:31 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -16,7 +16,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
 Full transcripts below (one line = one spoken sentence). Reply in the project chat with OK, or the episode number and what to change. Nothing is voiced or rendered until you approve.
 
-<details open><summary><b>EP46 · The Empty Hut</b> (scheduled, music: cinematic)</summary>
+<details open><summary><b>EP46 · The Empty Hut</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/rtogYW6cGu4/mqdefault.jpg)<br>
 **Hook:** Ram ran home. And the silence told him everything.
@@ -240,7 +240,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 44 | [The False Sage](../episodes/ep44-false-sage/script.json) · [post](../episodes/ep44-false-sage/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Tue 22 Dec 01:00 PM IST<br>Tue 04:30 AM BA | [YT](https://youtube.com/shorts/G1IBziGUC3A) · [IG](https://instagram.com/reel/scheduled-v18) | [EP44-false-sage-v18.mp4](../videos/EP44-false-sage-v18.mp4) | ig_views 186 / yt_views 26 |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights-hi/script.json) · [post](../episodes/ep45-jatayu-fights-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP45-jatayu-fights.mp4](../videos/EP45-jatayu-fights.mp4) | - |
 | 45 | [The Old Bird Who Fought Ravan](../episodes/ep45-jatayu-fights/script.json) · [post](../episodes/ep45-jatayu-fights/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Tue 22 Dec 08:00 PM IST<br>Tue 11:30 AM BA | [YT](https://youtube.com/shorts/jDdEJriJi7Y) · [IG](https://instagram.com/reel/scheduled-v18) | [EP45-jatayu-fights-v18.mp4](../videos/EP45-jatayu-fights-v18.mp4) | yt_views 6 |
-| 46 | [The Empty Hut](../episodes/ep46-empty-hut-e2/script.json) · [post](../episodes/ep46-empty-hut-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/rtogYW6cGu4) · [IG](https://instagram.com/reel/scheduled-e2) | [EP46-empty-hut-e2-v44.mp4](../videos/EP46-empty-hut-e2-v44.mp4) | - |
+| 46 | [The Empty Hut](../episodes/ep46-empty-hut-e2/script.json) · [post](../episodes/ep46-empty-hut-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live ⏳ needs your OK | cinematic | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/rtogYW6cGu4) · [IG](https://instagram.com/reel/scheduled-e2) | [EP46-empty-hut-e2-v44.mp4](../videos/EP46-empty-hut-e2-v44.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-e2/script.json) · [post](../episodes/ep47-ram-asks-trees-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | piano | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/x45m5GirXfw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP47-ram-asks-trees-e2-v44.mp4](../videos/EP47-ram-asks-trees-e2-v44.mp4) | - |
@@ -269,8 +269,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Tue 22 Dec 08:00 PM IST · EP45 The Old Bird Who Fought Ravan (live)
-- Wed 23 Dec 08:00 PM IST · EP46 The Empty Hut (scheduled)
+- Wed 23 Dec 08:00 PM IST · EP46 The Empty Hut (live)
 - Thu 24 Dec 07:00 AM IST · EP47 Ram Asks the Trees (scheduled)
 - Thu 24 Dec 08:00 PM IST · EP48 Jatayu's Last Words (scheduled)
 - Fri 25 Dec 07:00 AM IST · EP49 The Prince Who Gave a Bird a Funeral (scheduled)
