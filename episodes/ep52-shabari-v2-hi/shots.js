@@ -42,7 +42,7 @@ export function buildShots() {
       dawnHut(t, { hut: false }); FX.vignette(0.3); FX.glow(540, 900, 520, '#FFE08A', 0.35);
       hero(K.RAM, { x: 400, y: 1540, s: 1.45, t, armR: ARM.reach, eyes: 'n', mouth: 'smile', look: 0.3, holdR: (x, y) => berries(x, y + 30, 1.0) });
       FX.sparkles(540, 860, 400, t, 16, '#FFF0B0', 0.9);
-      FX.glowText('सिर्फ़ मीठे', 540, 430, 140, '#FFE08A', eob(seg(lt, w, w + 0.22)), 0);
+      FX.glowText('मीठे फल', 540, 430, 140, '#FFE08A', eob(seg(lt, w, w + 0.22)), 0);
     } });
     cue(st, 'pop'); cue(st + w, 'sparkle', { dur: 1.4 });
   }

@@ -38,7 +38,7 @@ export function buildShots() {
     PL.forest(t, { scroll: lt * 160, dark: 1 }); FX.vignette(0.5);
     hero(K.RAM, { x: 540, y: 1520, s: 1.6, t, armR: ARM.chest, eyes: 'sad', mouth: 'frown', brow: 0.6, look: 0.2 });
     for (let k = 0; k < 2; k++) { const u = (lt * 0.9 + k * 0.5) % 1; ctx.fillStyle = 'rgba(190,230,255,0.85)'; ctx.beginPath(); ctx.ellipse(500 + k * 80, 800 + u * 150, 7, 12, 0, 0, TAU); ctx.fill(); }
-    FX.glowText('पिता के लिए नहीं', 540, 430, 100, '#FFFFFF', eob(seg(lt, w, w + 0.22)), 0);
+    FX.glowText('पिता की चिता नहीं', 540, 430, 100, '#FFFFFF', eob(seg(lt, w, w + 0.22)), 0);
   });
   {
     const st = Wd('पर', 0) - 0.08, w = Wd('जलाई', 0) - st;
@@ -47,7 +47,7 @@ export function buildShots() {
       K.jatayu(540, 1010, 1.0, 0.05, t, false, 'n');
       if (f > 0) { FX.flames(540, 1230, 380 * f, 520 * f, t, 1); FX.sparkles(540, 800, 380, t, 12, '#FFD070', 0.8 * f); }
       hero(K.RAM, { x: 215, y: feet(0.8, 1330), s: 0.8, t, armR: ARM.bowHold, eyes: 'sad', mouth: 'flat', look: 0.6 });
-      FX.glowText('एक पक्षी के लिए', 540, 430, 104, '#FFD040', eob(seg(lt, 0.25, 0.5)), 0); FX.flash('#FFE08A', 0.35 * clamp(1 - Math.abs(lt - w) * 5));
+      FX.glowText('इस पक्षी की चिता', 540, 430, 104, '#FFD040', eob(seg(lt, 0.25, 0.5)), 0); FX.flash('#FFE08A', 0.35 * clamp(1 - Math.abs(lt - w) * 5));
     } });
     cue(st + w, 'slam', { gain: 0.6 });
   }

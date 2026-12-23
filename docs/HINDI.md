@@ -38,3 +38,12 @@ accounts (YouTube @ramayanretoldhindi, Instagram @ramayan.retold.hindi), catchin
    @ramayan.retold.hindi; title like "<Hindi hook> | रामायण Ramayan" (Latin "Ramayan" since Dec 23: most viewers search it that way); hashtags #रामायण #ramayan #ramayanhindi #shorts + 2 topic tags;
    say "रामायण क्रम से, भाग N" (episode number) in the caption.
 6. Run `python3 tools/hindi/check_hi.py <id>` until it prints OK.
+
+## Story and voice check (Pankaj's standing rule, 2026-12-23: nothing is uploaded before it passes)
+1. Before rendering: read every line aloud in order, as a listener who does not know the story. Each line must make sense
+   by itself AND follow from the line before: who is speaking, who "वो/उन्हें/इन्होंने" is, a cause joined to its result, whole
+   phrases ("इसीलिए राम को मीठे फल मिले", not "सिर्फ़ मीठे मिले"), no word-for-word English. Fix the script first.
+2. After rendering: read the "Voice check" step of the `hindi-render` log (or run the `voice-check` Action, any language,
+   `items: <episode id>=<video under videos/>`). It writes what was heard next to the script. Look at every LOOK row, and check
+   for doubled or dropped words. Whisper mishears names and Hindi vowels, so judge the sense, not the letters.
+3. Wrong or unclear? Fix the line, render again, check again. Only then put the video in `schedule/autopost*.json`.

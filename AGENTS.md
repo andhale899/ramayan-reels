@@ -79,6 +79,7 @@ Sita Haran (`episodes/ep00-test`) is ONLY a style test, not an upload. Real uplo
 - Sample files: `episodes/ep53-sugriva-pact/data/voice18|19/` hold each voice's narration/lines/words/mix; copy one into `data/` before cues/mix/render. Renders are git-ignored.
 
 ## Rules
+- **Story and voice check before ANY upload (Pankaj, 2026-12-23), English and Hindi:** read the script for sense line by line, then compare the rendered voice with it (`voice-check` Action, `tools/voicecheck.py`), fix, re-render, and only then queue. Steps: `docs/HINDI.md` "Story and voice check".
 - Depict revered figures respectfully. No gore. Popular-retelling details (e.g. Lakshman Rekha) are labelled in sources.
 - No AI images/video for characters (they must stay identical); backgrounds are code-drawn.
 - Everything lives in this repo: code, assets, decisions, feedback, renders. Never commit secrets.

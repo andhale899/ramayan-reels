@@ -93,10 +93,10 @@ function chariotSide(x, y, s, t, broken = 0, flip = false) {   // y = ground
 }
 const ramShoot = (t, x, s, lt, pull = 0.8, ground = 1440, o = {}) => hero(K.RAM, { x, y: feet(s, ground), s, t, armR: ARM.draw, armL: [-1.45, 0.05], holdR: (hx, hy) => K.bow(hx + 10, hy, 0, 1.4 * s, pull), eyes: 'angry', mouth: 'flat', brow: -0.6, look: 0.9, noQuiver: false, ...o });
 export function buildShots() {
-  shot(0, 'भोजन', { zoom: 0.16, cam: [540, 790], hit: 'slam', note: 'HOOK: Ram face close-up, gold dawn, arrows streaking behind, big text' }, (lt, d, t, w) => {
+  shot(0, 'दोपहर', { zoom: 0.16, cam: [540, 790], hit: 'slam', note: 'HOOK: Ram face close-up, gold dawn, arrows streaking behind, big text' }, (lt, d, t, w) => {
     dawnField(t, 0.6); arrowStream(t, 8, 0.8, 560, -1); FX.vignette(0.35);
     hero(K.RAM, { x: 540, y: 1530, s: 1.65, t, armR: ARM.chest, eyes: 'angry', mouth: 'flat', brow: -0.3, look: 0.1 });
-    FX.glowText('भोजन से पहले', 540, 280, 112, '#FFD040', eob(seg(lt, 0.1, 0.4)), 0);
+    FX.glowText('दोपहर से पहले', 540, 280, 112, '#FFD040', eob(seg(lt, 0.1, 0.4)), 0);
   });
   shot(1, 'अकेले', { pan: [-20, 0, 20, 0], note: 'Ram alone in a wide dark field, army far away' }, (lt, d, t, w) => {
     dawnField(t, 0.15); horde(t, { gy: 760, rows: 4, per: 12, s0: 0.4, depth: 160, col: '#1A0C24' }); FX.vignette(0.4);
