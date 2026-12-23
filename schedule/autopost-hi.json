@@ -207,7 +207,8 @@
     {
       "id": "ep25-fathers-death-hi",
       "slot": "2026-12-24T01:30:00Z",
-      "video": "hi/HI-EP25-fathers-death.mp4"
+      "video": "hi/HI-EP25-fathers-death.mp4",
+      "ytClaim": "2026-12-23T13:09:40.220Z"
     },
     {
       "id": "ep26-ram-refuses-hi",
@@ -345,6 +346,5 @@
       "video": "hi/HI-EP52-shabari.mp4"
     }
   ],
-  "thumbRetryAt": "2026-12-23T19:30:57.003Z",
-  "ytBlockedUntil": "2026-12-23T11:55:22.187Z"
+  "thumbRetryAt": "2026-12-23T19:30:57.003Z"
 }
