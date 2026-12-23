@@ -1,0 +1,121 @@
+{
+ "duration": 60.974,
+ "voice": "cb:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Ram ran home. And the silence told him everything.",
+   "start": 0.3,
+   "end": 3.774
+  },
+  {
+   "i": 1,
+   "text": "He was a prince, living in the forest with his wife, Sita.",
+   "start": 4.574,
+   "end": 8.321
+  },
+  {
+   "i": 2,
+   "text": "A demon had just cried out in his voice.",
+   "start": 8.821,
+   "end": 11.256
+  },
+  {
+   "i": 3,
+   "text": "Jackals howled. Birds screamed.",
+   "start": 11.756,
+   "end": 13.97
+  },
+  {
+   "i": 4,
+   "text": "On the road, he met his brother, Lakshman.",
+   "start": 14.47,
+   "end": 17.148
+  },
+  {
+   "i": 5,
+   "text": "Why did you leave her alone?",
+   "start": 17.648,
+   "end": 19.124
+  },
+  {
+   "i": 6,
+   "text": "Lakshman bowed his head.",
+   "start": 20.024,
+   "end": 21.53
+  },
+  {
+   "i": 7,
+   "text": "Sita herself had sent him away.",
+   "start": 22.03,
+   "end": 24.079
+  },
+  {
+   "i": 8,
+   "text": "It was a trick. And it was too late.",
+   "start": 24.579,
+   "end": 28.201
+  },
+  {
+   "i": 9,
+   "text": "They ran back through the dark trees.",
+   "start": 29.101,
+   "end": 30.999
+  },
+  {
+   "i": 10,
+   "text": "The hut stood quiet.",
+   "start": 31.499,
+   "end": 32.748
+  },
+  {
+   "i": 11,
+   "text": "The door was open.",
+   "start": 33.248,
+   "end": 34.45
+  },
+  {
+   "i": 12,
+   "text": "The garden was trampled. Her flowers lay scattered.",
+   "start": 35.45,
+   "end": 39.233
+  },
+  {
+   "i": 13,
+   "text": "Sita! Sita! Where are you?",
+   "start": 39.733,
+   "end": 42.527
+  },
+  {
+   "i": 14,
+   "text": "The hut was empty.",
+   "start": 43.627,
+   "end": 44.932
+  },
+  {
+   "i": 15,
+   "text": "Ram's hands began to shake.",
+   "start": 45.932,
+   "end": 47.503
+  },
+  {
+   "i": 16,
+   "text": "The strongest man in the forest could not stand.",
+   "start": 48.003,
+   "end": 50.519
+  },
+  {
+   "i": 17,
+   "text": "Then he turned to the trees, and began to ask them.",
+   "start": 51.019,
+   "end": 54.304
+  },
+  {
+   "i": 18,
+   "text": "Follow for the next secret of the Ramayan.",
+   "start": 55.104,
+   "end": 58.174
+  }
+ ]
+}
