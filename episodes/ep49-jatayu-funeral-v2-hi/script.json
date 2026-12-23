@@ -1,0 +1,263 @@
+{
+  "title": "The Prince Who Gave a Bird a Funeral",
+  "episode": 49,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 68 (Ram calls Jatayu as dear as Dasharatha, builds the pyre, performs the last rites and offers water; Jatayu rises to the highest worlds); sarga 69 (they turn south)"
+  ],
+  "lines": [
+    {
+      "text": "राम अपने पिता की चिता नहीं जला पाए, पर इस पक्षी की चिता उन्होंने खुद जलाई।",
+      "mood": "wonder",
+      "en": "Ram could not light his own father's pyre, but he lit this bird's pyre himself."
+    },
+    {
+      "text": "वनवासी राजकुमार राम ने अभी-अभी सीता को खोया था।",
+      "mood": "grave",
+      "en": "Ram, a prince in exile, had just lost his wife Sita."
+    },
+    {
+      "text": "राक्षस राजा रावण उन्हें हर ले गया था।",
+      "mood": "grave",
+      "en": "The demon king Ravan had stolen her."
+    },
+    {
+      "text": "बूढ़े गिद्ध जटायु उन्हें बचाते हुए मर गए थे।",
+      "mood": "grave",
+      "en": "The old vulture Jatayu had died trying to save her."
+    },
+    {
+      "text": "राम ने उन्हें गले लगाया, और बेटे की तरह रोए।",
+      "mood": "grave",
+      "en": "Ram held him close, and wept like a son."
+    },
+    {
+      "text": "वो बोले, ये पक्षी मुझे पिता जितना प्रिय है।",
+      "mood": "grave",
+      "en": "He said, this bird is as dear to me as my father."
+    },
+    {
+      "text": "राम ने अपने हाथों से चिता बनाई।",
+      "mood": "grave",
+      "en": "So Ram built the funeral pyre with his own hands."
+    },
+    {
+      "text": "उन्होंने धीरे से महान पक्षी को उस पर लिटाया।",
+      "mood": "calm",
+      "en": "Gently, he lifted the great bird onto it."
+    },
+    {
+      "text": "एक राजकुमार एक पक्षी के आगे झुका।",
+      "mood": "grave",
+      "en": "A prince bowed to a bird."
+    },
+    {
+      "text": "उन्होंने आग जलाई, और धुआँ सुनहरे आकाश में उठा।",
+      "mood": "grave",
+      "en": "He lit the fire, and smoke rose into the golden sky."
+    },
+    {
+      "text": "फिर पक्षी की आत्मा के लिए जल अर्पित किया।",
+      "mood": "calm",
+      "en": "Then he poured water for the bird's spirit."
+    },
+    {
+      "text": "बेटा यही तो करता है।",
+      "mood": "grave",
+      "en": "That is what a son does."
+    },
+    {
+      "text": "जाओ, महान मित्र, ऊँचे लोकों में।",
+      "mood": "calm",
+      "en": "Go, noble friend, to the highest worlds."
+    },
+    {
+      "text": "और लपटों से प्रकाश का एक पक्षी उठा।",
+      "mood": "wonder",
+      "en": "And a bird of light rose from the flames."
+    },
+    {
+      "text": "राम ने आँसू पोंछे।",
+      "mood": "calm",
+      "en": "Ram wiped his tears."
+    },
+    {
+      "text": "फिर वो और भाई लक्ष्मण दक्षिण की ओर मुड़े।",
+      "mood": "calm",
+      "en": "Then he and his brother Lakshman turned south."
+    },
+    {
+      "text": "आगे घना जंगल था, जहाँ पेड़ उन्हें जकड़ने को लपकते थे।",
+      "mood": "urgent",
+      "en": "Ahead lay a dark forest, where trees seemed to grab at them."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 2,
+      "mood": "tense"
+    },
+    {
+      "line": 3,
+      "mood": "calm"
+    },
+    {
+      "line": 6,
+      "mood": "calm"
+    },
+    {
+      "line": 9,
+      "mood": "epic"
+    },
+    {
+      "line": 12,
+      "mood": "calm"
+    },
+    {
+      "line": 13,
+      "mood": "epic"
+    },
+    {
+      "line": 14,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "calm"
+    },
+    {
+      "line": 16,
+      "mood": "tense"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "santoor",
+  "test": "v3 group 2026-12-12: Opening v2 + emotion hook",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 0,
+      "to_line": 8,
+      "db": -30
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 6,
+      "to_line": 13,
+      "db": -27
+    },
+    {
+      "file": "wind_mountain_loop",
+      "from_line": 14,
+      "to_line": 17,
+      "db": -30,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "जलाई",
+      "line": 0,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": 0.2
+    },
+    {
+      "word": "हाथों",
+      "line": 6,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": -0.3
+    },
+    {
+      "word": "लिटाया",
+      "line": 7,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.3
+    },
+    {
+      "word": "झुका",
+      "line": 8,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.2
+    },
+    {
+      "word": "जलाई",
+      "line": 9,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": -0.2
+    },
+    {
+      "word": "लपटों",
+      "line": 13,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": -0.3
+    },
+    {
+      "word": "पोंछे",
+      "line": 14,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.3
+    },
+    {
+      "word": "मुड़े",
+      "line": 15,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": 0.2
+    },
+    {
+      "word": "पेड़",
+      "line": 16,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.2
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "जिस राजकुमार ने पक्षी की चिता सजाई",
+  "en_id": "ep49-jatayu-funeral"
+}

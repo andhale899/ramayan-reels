@@ -1,0 +1,261 @@
+{
+  "title": "The Woman Who Waited for Ram",
+  "episode": 52,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.45,
+  "music": "kaggle",
+  "brand": {
+    "name": "RAMAYAN RETOLD",
+    "handle": "@ramayan.retold.hindi"
+  },
+  "sources": [
+    "Valmiki Ramayana, Aranya Kanda, sarga 74 (Shabari, disciple of Matanga, welcomes Ram and Lakshman, shows the hermitage, enters the fire and ascends; directs Ram to Pampa and Sugriva)",
+    "Popular retelling, NOT in Valmiki: Shabari tasting each berry first to offer only the sweetest"
+  ],
+  "lines": [
+    {
+      "text": "इन्होंने हर बेर पहले खुद चखा, इसीलिए राम को सिर्फ़ मीठे मिले।",
+      "mood": "wonder",
+      "en": "This woman tasted every berry first, and that is why Ram got only sweet ones."
+    },
+    {
+      "text": "शबरी जंगल की एक बूढ़ी स्त्री थीं, ऋषि मतंग की शिष्या।",
+      "mood": "calm",
+      "en": "Shabari was an old forest woman, a student of sage Matanga."
+    },
+    {
+      "text": "उनके गुरु बहुत पहले जा चुके थे।",
+      "mood": "calm",
+      "en": "Her teacher had long since left."
+    },
+    {
+      "text": "जाने से पहले उन्होंने कहा था, राम आएँगे।",
+      "mood": "grave",
+      "en": "Before he went, he told her: Ram will come."
+    },
+    {
+      "text": "तो हर दिन वो रास्ता बुहारती थीं।",
+      "mood": "calm",
+      "en": "So every day, she swept the path."
+    },
+    {
+      "text": "वो फल चुनतीं, और राह देखतीं।",
+      "mood": "calm",
+      "en": "She gathered fruit, and waited."
+    },
+    {
+      "text": "साल बीते, और उनके बाल सफ़ेद हो गए।",
+      "mood": "grave",
+      "en": "Years passed, and her hair turned white."
+    },
+    {
+      "text": "एक सुबह पेड़ों के बीच से दो यात्री आए।",
+      "mood": "wonder",
+      "en": "One morning, two travelers walked from the trees."
+    },
+    {
+      "text": "राम और लक्ष्मण, खोई हुई पत्नी को खोजते हुए।",
+      "mood": "calm",
+      "en": "Ram, a prince, and Lakshman, searching for his lost wife."
+    },
+    {
+      "text": "शबरी की आँखें भर आईं।",
+      "mood": "grave",
+      "en": "Shabari's eyes filled with tears."
+    },
+    {
+      "text": "उन्होंने झुककर टोकरी से बेर दिए।",
+      "mood": "calm",
+      "en": "She bowed, and offered wild berries from her basket."
+    },
+    {
+      "text": "कहते हैं, उन्होंने मीठा चुनने को हर बेर चखा।",
+      "mood": "calm",
+      "en": "Some say she tasted each first, to find the sweetest."
+    },
+    {
+      "text": "राम ने खुशी से उन्हें खाया।",
+      "mood": "wonder",
+      "en": "Ram ate them with joy."
+    },
+    {
+      "text": "उन्होंने दिखाया, जहाँ गुरु प्रार्थना करते थे।",
+      "mood": "calm",
+      "en": "She showed them where her teachers had prayed."
+    },
+    {
+      "text": "उनकी इच्छा पूरी हुई, और उन्होंने जाना चुना।",
+      "mood": "grave",
+      "en": "Her wish was done, and she chose to leave."
+    },
+    {
+      "text": "वो पवित्र अग्नि में उतरीं, और प्रकाश बनकर उठीं।",
+      "mood": "wonder",
+      "en": "She stepped into the sacred fire, and rose as light."
+    },
+    {
+      "text": "उन्होंने राम से कहा, पंपा सरोवर पर सुग्रीव को खोजो।",
+      "mood": "calm",
+      "en": "She told Ram to seek Sugriva, at Lake Pampa."
+    },
+    {
+      "text": "राम पहाड़ियों में छिपे एक राजा की ओर चले।",
+      "mood": "calm",
+      "en": "Ram walked toward a king hiding in the hills."
+    },
+    {
+      "text": "आगे की कहानी के लिए फ़ॉलो करें।",
+      "mood": "calm",
+      "en": "Follow for the next secret of the Ramayan."
+    }
+  ],
+  "moods": [
+    {
+      "line": 0,
+      "mood": "calm"
+    },
+    {
+      "line": 7,
+      "mood": "tense"
+    },
+    {
+      "line": 9,
+      "mood": "calm"
+    },
+    {
+      "line": 15,
+      "mood": "epic"
+    },
+    {
+      "line": 17,
+      "mood": "calm"
+    }
+  ],
+  "music_style": "bansuri",
+  "test": "v3 group 2026-12-12: Opening v2 + emotion hook",
+  "music_xfade": 1.4,
+  "music_boom": false,
+  "music_db": -14,
+  "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+  "ambience": [
+    {
+      "file": "birds_forest_loop",
+      "from_line": 0,
+      "to_line": 14,
+      "db": -30
+    },
+    {
+      "file": "stream_water_loop",
+      "from_line": 4,
+      "to_line": 6,
+      "db": -33
+    },
+    {
+      "file": "fire_crackle_loop",
+      "from_line": 15,
+      "to_line": 16,
+      "db": -27
+    },
+    {
+      "file": "birds_forest_loop",
+      "from_line": 17,
+      "to_line": 18,
+      "db": -30,
+      "fade": 2.0,
+      "tail": 2.4
+    }
+  ],
+  "sfx": [
+    {
+      "word": "जंगल",
+      "line": 1,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.3
+    },
+    {
+      "word": "बुहारती",
+      "line": 4,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": 0.3
+    },
+    {
+      "word": "चुनतीं",
+      "line": 5,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": 0.2
+    },
+    {
+      "word": "आए",
+      "line": 7,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": -0.2
+    },
+    {
+      "word": "पेड़ों",
+      "line": 7,
+      "dt": -0.1,
+      "file": "leaves_rustle",
+      "db": -29,
+      "pan": -0.3
+    },
+    {
+      "word": "झुककर",
+      "line": 10,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.3
+    },
+    {
+      "word": "टोकरी",
+      "line": 10,
+      "dt": -0.1,
+      "file": "cloth_rustle",
+      "db": -27,
+      "pan": 0.2
+    },
+    {
+      "word": "उतरीं",
+      "line": 15,
+      "dt": -0.1,
+      "file": "footsteps_gravel",
+      "db": -26,
+      "dur": 2.0,
+      "pan": -0.2
+    },
+    {
+      "word": "अग्नि",
+      "line": 15,
+      "dt": -0.1,
+      "file": "fire_whoosh",
+      "db": -25,
+      "pan": -0.3
+    },
+    {
+      "word": "चले",
+      "line": 17,
+      "dt": -0.1,
+      "file": "footsteps_leaves",
+      "db": -26,
+      "dur": 2.0,
+      "pan": 0.3
+    }
+  ],
+  "lang": "hi",
+  "engine": "lines",
+  "voice_dir": "data/voices/cbmulti_omegaref",
+  "tempo": 1.15,
+  "sound": "hi-cbmulti-2026-12-19",
+  "title_hi": "शबरी का इंतज़ार",
+  "en_id": "ep52-shabari"
+}

@@ -378,3 +378,8 @@ Method: Studio opens in Browser 1 with `?authuser=1` on /channel/<id>/analytics/
 ### 2026-12-23 19:55 UTC · Test started: "Ramayan" in English letters in every Hindi YouTube title
 Pankaj asked for it on scheduled and public Shorts. All 52 titles now end "| रामायण Ramayan" (EP1-34 edited or uploaded that way, EP35-52 on upload). Baseline: search = 38.0% of Hindi views (2,956 of 7,779, 28 days to Dec 22). Compare the search share around Dec 27.
 How: Studio > Content > Shorts, tick, Edit > Title > "Insert at end" (never "Replace all", it overwrites the whole title).
+
+### 2026-12-23 20:00 UTC · Test: EP3-style opening on 3 scheduled Hindi episodes (Pankaj's card pick)
+Copies `ep48-jatayu-last-words-v2-hi`, `ep49-jatayu-funeral-v2-hi`, `ep52-shabari-v2-hi`; only line 0 and shot 0 changed. NOT in the queue: Pankaj sees them first, then `video` in schedule/autopost-hi.json is pointed at the v2 file before the Dec 27 slots.
+What EP3 does (57% stayed): one concrete odd fact plus its result ("drank it twice, that is why twins"), an action with a prop from the first frame, two cuts inside the hook, a huge glowing word on the key word.
+New hooks: EP48 "both wings cut, yet it lived until it gave one name"; EP49 "Ram could not light his father's pyre, but lit this bird's himself"; EP52 "she tasted every berry first, that is why Ram got only sweet ones" (popular retelling, the episode says so).
