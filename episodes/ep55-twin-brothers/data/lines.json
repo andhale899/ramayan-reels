@@ -1,0 +1,115 @@
+{
+ "duration": 66.999,
+ "voice": "cb:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Ram had his arrow ready. But he could not shoot.",
+   "start": 0.3,
+   "end": 3.259
+  },
+  {
+   "i": 1,
+   "text": "Two monkey kings were fighting. And they looked exactly the same!",
+   "start": 4.159,
+   "end": 7.881
+  },
+  {
+   "i": 2,
+   "text": "One was Sugriva, his friend.",
+   "start": 8.381,
+   "end": 10.843
+  },
+  {
+   "i": 3,
+   "text": "The other was Vali, the brother who stole his throne and his wife.",
+   "start": 11.343,
+   "end": 15.752
+  },
+  {
+   "i": 4,
+   "text": "Fists fell like thunder.",
+   "start": 16.252,
+   "end": 17.676
+  },
+  {
+   "i": 5,
+   "text": "Help me, Ram! Where are you?",
+   "start": 18.176,
+   "end": 20.697
+  },
+  {
+   "i": 6,
+   "text": "Ram looked at one. Then he looked at the other.",
+   "start": 21.597,
+   "end": 24.306
+  },
+  {
+   "i": 7,
+   "text": "Which one is my friend?",
+   "start": 24.806,
+   "end": 26.422
+  },
+  {
+   "i": 8,
+   "text": "One mistake, and he would kill the friend he swore to save.",
+   "start": 27.422,
+   "end": 30.958
+  },
+  {
+   "i": 9,
+   "text": "So he lowered his bow.",
+   "start": 31.758,
+   "end": 32.953
+  },
+  {
+   "i": 10,
+   "text": "Sugriva ran, beaten and broken.",
+   "start": 33.753,
+   "end": 36.575
+  },
+  {
+   "i": 11,
+   "text": "Why did you not shoot? You promised me!",
+   "start": 37.075,
+   "end": 39.832
+  },
+  {
+   "i": 12,
+   "text": "Forgive me, said Ram. I could not tell you apart.",
+   "start": 40.732,
+   "end": 44.42
+  },
+  {
+   "i": 13,
+   "text": "Then Lakshman picked a vine, full of flowers.",
+   "start": 45.22,
+   "end": 48.687
+  },
+  {
+   "i": 14,
+   "text": "He tied it around Sugriva's neck.",
+   "start": 49.187,
+   "end": 51.539
+  },
+  {
+   "i": 15,
+   "text": "Now, I will know you.",
+   "start": 52.239,
+   "end": 54.878
+  },
+  {
+   "i": 16,
+   "text": "So Sugriva walked back to his brother's gate, and roared.",
+   "start": 55.778,
+   "end": 60.021
+  },
+  {
+   "i": 17,
+   "text": "Follow for the next secret of the Ramayan.",
+   "start": 60.921,
+   "end": 64.199
+  }
+ ]
+}
