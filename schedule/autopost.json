@@ -507,6 +507,69 @@
       "sound": "v18-2026-12-16",
       "yt": "jDdEJriJi7Y",
       "thumb": true
+    },
+    {
+      "id": "ep46-empty-hut-e2",
+      "slot": "2026-12-23T14:30:00Z",
+      "video": "EP46-empty-hut-e2-v44.mp4",
+      "ig": "to-schedule-e2",
+      "ytPrev": [
+        "hGumGXBPyOo",
+        "n0LOADOreSE",
+        "5AbfpjeVu2Y",
+        "e0v4J7a_TkQ",
+        "8J6B3JyYwOw"
+      ],
+      "sound": "v44-e2-2026-12-22"
+    },
+    {
+      "id": "ep47-ram-asks-trees-e2",
+      "slot": "2026-12-24T01:30:00Z",
+      "video": "EP47-ram-asks-trees-e2-v44.mp4",
+      "ig": "to-schedule-e2",
+      "ytPrev": [
+        "BC2XF3nl1gw",
+        "kj30edWQ-Vc",
+        "C9inuCSnatY",
+        "A_k3DCPl9nQ"
+      ],
+      "sound": "v44-e2-2026-12-22"
+    },
+    {
+      "id": "ep48-jatayu-last-words-e2",
+      "slot": "2026-12-24T14:30:00Z",
+      "video": "EP48-jatayu-last-words-e2-v44.mp4",
+      "ig": "to-schedule-e2",
+      "ytPrev": [
+        "tCSp2MdnZ90",
+        "fUa7MSyWpMI",
+        "ry1nSQ3D9Io"
+      ],
+      "sound": "v44-e2-2026-12-22"
+    },
+    {
+      "id": "ep49-jatayu-funeral-e2",
+      "slot": "2026-12-25T01:30:00Z",
+      "video": "EP49-jatayu-funeral-e2-v44.mp4",
+      "ig": "to-schedule-e2",
+      "ytPrev": [
+        "Mxfqa3kejfU",
+        "rAQSU7z82Y4",
+        "DwZ2L2kgBaU"
+      ],
+      "sound": "v44-e2-2026-12-22"
+    },
+    {
+      "id": "ep50-kabandha-e2",
+      "slot": "2026-12-25T14:30:00Z",
+      "video": "EP50-kabandha-e2-v44.mp4",
+      "ig": "to-schedule-e2",
+      "ytPrev": [
+        "xiZ_wi202XY",
+        "kkBcYug6jxo",
+        "ytPNssphkh8"
+      ],
+      "sound": "v44-e2-2026-12-22"
     }
   ],
   "extraThumbs": {
@@ -518,7 +581,7 @@
     "EP01": true
   },
   "withdrawn": {
-    "note": "2026-12-22 Pankaj: unreleased EP46-53 taken down (YouTube Private, Instagram scheduled posts deleted). The robot ignores this list. Do not re-queue until Pankaj approves the 5 new emotion episodes; add those as new entries under episodes.",
+    "note": "2026-12-22 Pankaj: unreleased EP46-53 taken down (YouTube Private, Instagram scheduled posts deleted). The robot ignores this list. Do not re-queue until Pankaj approves the 5 new emotion episodes; add those as new entries under episodes. 2026-12-23: Pankaj said \"Get them scheduled\" for the 5 emotion remakes (EP46-50 e2); they are queued under episodes.",
     "episodes": [
       {
         "id": "ep46-empty-hut",
