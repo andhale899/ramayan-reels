@@ -14,7 +14,7 @@
   ],
   "lines": [
     {
-      "text": "दोनों पंख कटे, फिर भी ये पक्षी एक नाम बताने तक ज़िंदा रहा।",
+      "text": "दोनों पंख कट गए, फिर भी ये पक्षी एक नाम बताने के लिए ज़िंदा रहा।",
       "mood": "wonder",
       "en": "Both wings were cut, yet this bird stayed alive until it gave one name."
     },
@@ -54,7 +54,7 @@
       "en": "His wings were cut."
     },
     {
-      "text": "राम को डर लगा, इसने सीता को चोट पहुँचाई।",
+      "text": "राम को डर था, इसी ने सीता को चोट पहुँचाई है।",
       "mood": "urgent",
       "en": "Ram feared this bird had harmed Sita."
     },
@@ -64,7 +64,7 @@
       "en": "But Jatayu whispered one name: Ravan."
     },
     {
-      "text": "लंका का दानव राजा उन्हें दक्षिण ले गया था।",
+      "text": "लंका का दानव राजा सीता को दक्षिण ले गया था।",
       "mood": "grave",
       "en": "The demon king of Lanka had carried her south."
     },
@@ -89,7 +89,7 @@
       "en": "But his breath was leaving him."
     },
     {
-      "text": "वो बस वही नाम कहने को रुके थे।",
+      "text": "वो बस यही नाम बताने को रुके थे।",
       "mood": "grave",
       "en": "He had waited only to say that name."
     },
@@ -104,7 +104,7 @@
       "en": "Ram wept as if for his own father."
     },
     {
-      "text": "फिर उन्होंने वो किया, जो राजकुमार पक्षी के लिए नहीं करते।",
+      "text": "फिर राम ने वो किया, जो राजकुमार पक्षी के लिए नहीं करते।",
       "mood": "wonder",
       "en": "Then he did something no prince ever did for a bird."
     },

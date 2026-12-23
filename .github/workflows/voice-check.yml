@@ -1,0 +1,30 @@
+name: voice-check
+# Transcribes finished videos and compares each line with the script (tools/voicecheck.py). Read the log, nothing is committed.
+# items = "episode id=video under videos/", comma-separated, e.g. ep27-sandals-hi=hi/HI-EP27-sandals.mp4
+on:
+  workflow_dispatch:
+    inputs:
+      items: { description: 'episode id=video path under videos/, comma-separated', required: true }
+permissions: { contents: read }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { list: "${{ steps.p.outputs.list }}" }
+    steps:
+      - id: p
+        env: { ITEMS: "${{ inputs.items }}" }
+        run: python3 -c "import os,json;print('list='+json.dumps([x.strip() for x in os.environ['ITEMS'].split(',') if x.strip()]))" >> "$GITHUB_OUTPUT"
+  check:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { item: "${{ fromJSON(needs.plan.outputs.list) }}" } }
+    env: { ITEM: "${{ matrix.item }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "tools\nepisodes" }
+      - run: |
+          sudo apt-get update -qq > /dev/null; sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q faster-whisper
+          curl -sfL -o v.mp4 "https://raw.githubusercontent.com/${{ github.repository }}/main/videos/${ITEM#*=}"
+          python3 tools/voicecheck.py "${ITEM%%=*}" v.mp4

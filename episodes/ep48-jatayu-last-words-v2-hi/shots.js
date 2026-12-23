@@ -38,7 +38,7 @@ export function buildShots() {
     earth(t); FX.vignette(0.45); const u = eo(seg(lt, 0, 0.55));
     JAT(lerp(560, 500, u), lerp(560, 1080, u), 1.35, t, 'norm', 0.5 * (1 - u) + 0.05);
     featherFall(t, 0.3 + lt * 0.35, 22);
-    FX.glowText('दोनों पंख कटे', 540, 440, 118, '#FFD040', eob(seg(lt, w, w + 0.22)), 0);
+    FX.glowText('दोनों पंख कट गए', 540, 440, 118, '#FFD040', eob(seg(lt, w, w + 0.22)), 0);
   });
   {
     const st = Wd('फिर', 0) - 0.08, w = Wd('नाम', 0) - st;

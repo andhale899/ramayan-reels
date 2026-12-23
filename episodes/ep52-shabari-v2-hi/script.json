@@ -15,9 +15,9 @@
   ],
   "lines": [
     {
-      "text": "इन्होंने हर बेर पहले खुद चखा, इसीलिए राम को सिर्फ़ मीठे मिले।",
+      "text": "शबरी ने हर बेर पहले खुद चखा, इसीलिए राम को मीठे फल मिले।",
       "mood": "wonder",
-      "en": "This woman tasted every berry first, and that is why Ram got only sweet ones."
+      "en": "Shabari tasted every berry first, and that is why Ram got sweet ones."
     },
     {
       "text": "शबरी जंगल की एक बूढ़ी स्त्री थीं, ऋषि मतंग की शिष्या।",
@@ -55,7 +55,7 @@
       "en": "One morning, two travelers walked from the trees."
     },
     {
-      "text": "राम और लक्ष्मण, खोई हुई पत्नी को खोजते हुए।",
+      "text": "वो राम और लक्ष्मण थे, सीता की खोज में।",
       "mood": "calm",
       "en": "Ram, a prince, and Lakshman, searching for his lost wife."
     },
@@ -70,7 +70,7 @@
       "en": "She bowed, and offered wild berries from her basket."
     },
     {
-      "text": "कहते हैं, उन्होंने मीठा चुनने को हर बेर चखा।",
+      "text": "कहते हैं, मीठे बेर चुनने को उन्होंने हर बेर चखा।",
       "mood": "calm",
       "en": "Some say she tasted each first, to find the sweetest."
     },
@@ -80,12 +80,12 @@
       "en": "Ram ate them with joy."
     },
     {
-      "text": "उन्होंने दिखाया, जहाँ गुरु प्रार्थना करते थे।",
+      "text": "फिर राम को गुरु का प्रार्थना स्थल दिखाया।",
       "mood": "calm",
       "en": "She showed them where her teachers had prayed."
     },
     {
-      "text": "उनकी इच्छा पूरी हुई, और उन्होंने जाना चुना।",
+      "text": "उनकी इच्छा पूरी हुई। अब वो जाने को तैयार थीं।",
       "mood": "grave",
       "en": "Her wish was done, and she chose to leave."
     },
@@ -95,7 +95,7 @@
       "en": "She stepped into the sacred fire, and rose as light."
     },
     {
-      "text": "उन्होंने राम से कहा, पंपा सरोवर पर सुग्रीव को खोजो।",
+      "text": "बोलीं, राम, पंपा सरोवर पर सुग्रीव से मिलो।",
       "mood": "calm",
       "en": "She told Ram to seek Sugriva, at Lake Pampa."
     },
