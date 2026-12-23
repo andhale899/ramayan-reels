@@ -383,3 +383,6 @@ How: Studio > Content > Shorts, tick, Edit > Title > "Insert at end" (never "Rep
 Copies `ep48-jatayu-last-words-v2-hi`, `ep49-jatayu-funeral-v2-hi`, `ep52-shabari-v2-hi`; only line 0 and shot 0 changed. NOT in the queue: Pankaj sees them first, then `video` in schedule/autopost-hi.json is pointed at the v2 file before the Dec 27 slots.
 What EP3 does (57% stayed): one concrete odd fact plus its result ("drank it twice, that is why twins"), an action with a prop from the first frame, two cuts inside the hook, a huge glowing word on the key word.
 New hooks: EP48 "both wings cut, yet it lived until it gave one name"; EP49 "Ram could not light his father's pyre, but lit this bird's himself"; EP52 "she tasted every berry first, that is why Ram got only sweet ones" (popular retelling, the episode says so).
+
+### 2026-12-23 23:30 UTC · EP3-style openings approved and queued
+Pankaj picked "Use all 3": EP48, 49, 52 now use the -v2 files in schedule/autopost-hi.json (YouTube Dec 27, same slots; Instagram takes the same `video` field). Compare from Dec 29: stayed-to-watch of EP48/49/52 against EP46/47/50/51 (old openings). Win = +10 points on average.
