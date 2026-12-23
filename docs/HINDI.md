@@ -35,6 +35,6 @@ accounts (YouTube @ramayanretoldhindi, Instagram @ramayan.retold.hindi), catchin
    `note:` texts or comments. Keep pills short so they fit (about the same number of letters as the English).
 5. `title_hi` in script.json = Hindi title. `post.md` in Hindi with the same headings (`## Instagram caption`,
    `## YouTube Shorts title (under 70 chars)`, `## YouTube description`, `## Pinned comment idea`); handle
-   @ramayan.retold.hindi; title like "<Hindi hook> | रामायण"; hashtags #रामायण #ramayan #ramayanhindi #shorts + 2 topic tags;
+   @ramayan.retold.hindi; title like "<Hindi hook> | रामायण Ramayan" (Latin "Ramayan" since Dec 23: most viewers search it that way); hashtags #रामायण #ramayan #ramayanhindi #shorts + 2 topic tags;
    say "रामायण क्रम से, भाग N" (episode number) in the caption.
 6. Run `python3 tools/hindi/check_hi.py <id>` until it prints OK.
