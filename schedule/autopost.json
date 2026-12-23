@@ -580,6 +580,55 @@
       "sound": "v44-e2-2026-12-22",
       "yt": "yvehQki041o",
       "thumb": true
+    },
+    {
+      "id": "ep51-kabandha-freed-e2",
+      "slot": "2026-12-26T01:30:00Z",
+      "video": "EP51-kabandha-freed-e2-v44.mp4",
+      "ig": "to-schedule-e2",
+      "sound": "v44-e2-2026-12-22",
+      "ytPrev": [
+        "GM3kwIMhJOg",
+        "8HNnTdrHRts",
+        "PXho-c4gqY8"
+      ]
+    },
+    {
+      "id": "ep52-shabari-e2",
+      "slot": "2026-12-26T14:30:00Z",
+      "video": "EP52-shabari-e2-v44.mp4",
+      "ig": "to-schedule-e2",
+      "sound": "v44-e2-2026-12-22",
+      "ytPrev": [
+        "Jjd837Xym-k",
+        "_5ESFKm3cW8",
+        "bIDxgREdagk"
+      ]
+    },
+    {
+      "id": "ep53-sugriva-pact-e2",
+      "slot": "2026-12-27T01:30:00Z",
+      "video": "EP53-sugriva-pact-e2-v44.mp4",
+      "ig": "to-schedule-e2",
+      "sound": "v44-e2-2026-12-22",
+      "ytPrev": [
+        "RlENs6O6TZ4",
+        "lg5n-7S6cNQ"
+      ]
+    },
+    {
+      "id": "ep54-seven-trees",
+      "slot": "2026-12-27T14:30:00Z",
+      "video": "EP54-seven-trees-v44.mp4",
+      "ig": "to-schedule-e2",
+      "sound": "v44-e2-2026-12-22"
+    },
+    {
+      "id": "ep55-twin-brothers",
+      "slot": "2026-12-28T01:30:00Z",
+      "video": "EP55-twin-brothers-v44.mp4",
+      "ig": "to-schedule-e2",
+      "sound": "v44-e2-2026-12-22"
     }
   ],
   "extraThumbs": {
