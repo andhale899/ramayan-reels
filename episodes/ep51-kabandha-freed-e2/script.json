@@ -1,0 +1,278 @@
+{
+ "title": "The Monster Who Showed Ram the Way",
+ "episode": 51,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Ayodhya": "Ayodhyaa",
+  "Kabandha": "Kubundha",
+  "Kabandha's": "Kubundha's",
+  "Sugriva": "Soogreeva",
+  "Sugriva's": "Soogreeva's",
+  "Rishyamuka": "Rishyamookha",
+  "Pampa": "Pumpaa",
+  "gandharva": "gundharva",
+  "Shabari": "Shubaree",
+  "Shabari's": "Shubaree's",
+  "Matanga": "Mutunga",
+  "Ravan": "Raavun"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 71-73 (Kabandha's curse and cremation, his shining form, advice to befriend Sugriva at Rishyamuka near Pampa, and to visit Shabari)"
+ ],
+ "lines": [
+  {
+   "text": "A monster's dying words led Ram to his stolen wife.",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram had just beaten a headless giant.",
+   "mood": "grave",
+   "intensity": 0.7
+  },
+  {
+   "text": "But Kabandha did not beg for his life.",
+   "mood": "wonder",
+   "intensity": 0.8
+  },
+  {
+   "text": "Burn my body. Please. Set me free.",
+   "mood": "grief",
+   "intensity": 1.0,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Once, I was a gandharva. A singer of heaven.",
+   "mood": "tender",
+   "intensity": 0.9
+  },
+  {
+   "text": "But I frightened holy men, and was cursed.",
+   "mood": "grief",
+   "intensity": 0.8,
+   "pause_after": 0.7
+  },
+  {
+   "text": "So Ram lit the fire.",
+   "mood": "grave",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "And out of the flames rose a shining man!",
+   "mood": "wonder",
+   "intensity": 1.0
+  },
+  {
+   "text": "Free at last! He glowed like the sun.",
+   "mood": "triumph",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "Now listen to me, Ram.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "Find Sugriva, a monkey king in hiding.",
+   "mood": "urgent",
+   "intensity": 0.8
+  },
+  {
+   "text": "He hides on Rishyamuka hill, beside Lake Pampa.",
+   "mood": "whisper",
+   "intensity": 0.7
+  },
+  {
+   "text": "Be his friend. And he will find her.",
+   "mood": "grave",
+   "intensity": 0.9,
+   "pause_after": 0.9
+  },
+  {
+   "text": "His monkeys will search the whole earth!",
+   "mood": "triumph",
+   "intensity": 0.9
+  },
+  {
+   "text": "He pointed to a far hill, and was gone.",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram looked up. And hope returned.",
+   "mood": "tender",
+   "intensity": 0.9
+  },
+  {
+   "text": "But first, an old woman was waiting for him.",
+   "mood": "tender",
+   "intensity": 0.8,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 7,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  },
+  {
+   "line": 14,
+   "mood": "epic"
+  },
+  {
+   "line": 16,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "sitar",
+ "approved": true,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 8,
+   "db": -31
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 6,
+   "to_line": 8,
+   "db": -27
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 9,
+   "to_line": 17,
+   "db": -29,
+   "fade": 2.0,
+   "tail": 2.4
+  }
+ ],
+ "sfx": [
+  {
+   "word": "Burn",
+   "line": 3,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": -0.3
+  },
+  {
+   "word": "lit",
+   "line": 6,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": 0.3
+  },
+  {
+   "word": "shining",
+   "line": 7,
+   "dt": -0.1,
+   "file": "jewel_clink",
+   "db": -28,
+   "pan": 0.2
+  },
+  {
+   "word": "glowed",
+   "line": 8,
+   "dt": -0.1,
+   "file": "jewel_clink",
+   "db": -28,
+   "pan": -0.2
+  },
+  {
+   "word": "monkey",
+   "line": 10,
+   "dt": -0.1,
+   "file": "monkey_chatter",
+   "db": -28,
+   "dur": 1.8,
+   "pan": -0.3
+  },
+  {
+   "word": "hides",
+   "line": 11,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -29,
+   "pan": 0.3
+  },
+  {
+   "word": "monkeys",
+   "line": 13,
+   "dt": -0.1,
+   "file": "monkey_chatter",
+   "db": -28,
+   "dur": 1.8,
+   "pan": 0.2
+  },
+  {
+   "word": "search",
+   "line": 13,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -26,
+   "dur": 2.0,
+   "pan": -0.2
+  },
+  {
+   "word": "pointed",
+   "line": 14,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": -0.3
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ }
+}
