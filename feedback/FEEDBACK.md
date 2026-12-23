@@ -374,3 +374,7 @@ Read:
 Not the cause: subscribers (0% of watch time) or a better hook (English has the higher stay rate, on very few feed views).
 Caution: only ~2.6K of 7.7K are engaged views; +10 subscribers; ~100% new viewers.
 Method: Studio opens in Browser 1 with `?authuser=1` on /channel/<id>/analytics/hub_content, no account switch needed. Per video: /video/<id>/analytics/tab-reach_viewers.
+
+### 2026-12-23 19:55 UTC · Test started: "Ramayan" in English letters in every Hindi YouTube title
+Pankaj asked for it on scheduled and public Shorts. All 52 titles now end "| रामायण Ramayan" (EP1-34 edited or uploaded that way, EP35-52 on upload). Baseline: search = 38.0% of Hindi views (2,956 of 7,779, 28 days to Dec 22). Compare the search share around Dec 27.
+How: Studio > Content > Shorts, tick, Edit > Title > "Insert at end" (never "Replace all", it overwrites the whole title).
