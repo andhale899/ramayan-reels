@@ -50,3 +50,4 @@ at a human pace (2 posts/day). No private API, no scraping. Keep it at that pace
 - Caption: paste a ClipboardEvent with DataTransfer into the textbox (keeps line breaks). Schedule toggle is the 2nd `[role=switch]`.
 - Scheduled list: https://www.instagram.com/scheduled_content/ (weekly view, Next week button).
 - Overdue scheduled post (slot missed, e.g. account was locked): it stays in scheduled_content. Click its card: "Share" > "Share now" publishes it at once, or change Date/Time (Hours: click, ArrowDown/Up) and "Save". No re-upload needed (done for EP44/EP45, 2026-12-22, Browser 1).
+- 2026-12-23: on the home page the create icon is now labelled "Post", not "New post", so `3-ig-attach.js` may need that label changed. Instagram also shows an "Add AI label" toggle (required for realistic AI-made video); it was left off for EP46-50 e2 because these are cartoon animations. Pankaj may want to decide on it.
