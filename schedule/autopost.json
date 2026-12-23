@@ -619,14 +619,16 @@
         "RlENs6O6TZ4",
         "lg5n-7S6cNQ"
       ],
-      "yt": "2r2XK3qpAGI"
+      "yt": "2r2XK3qpAGI",
+      "thumb": true
     },
     {
       "id": "ep54-seven-trees",
       "slot": "2026-12-27T14:30:00Z",
       "video": "EP54-seven-trees-v44.mp4",
       "ig": "to-schedule-e2",
-      "sound": "v44-e2-2026-12-22"
+      "sound": "v44-e2-2026-12-22",
+      "ytClaim": "2026-12-23T03:12:20.485Z"
     },
     {
       "id": "ep55-twin-brothers",
