@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Wed 23 Dec 2026, 10:01 PM IST (01:31 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 01:25 AM IST (04:55 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -248,9 +248,11 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-e2/script.json) · [post](../episodes/ep48-jatayu-last-words-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/qb4gkDuAcrk) · [IG](https://instagram.com/reel/scheduled-e2) | [EP48-jatayu-last-words-e2-v44.mp4](../videos/EP48-jatayu-last-words-e2-v44.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
+| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-v2-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-e2/script.json) · [post](../episodes/ep49-jatayu-funeral-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | santoor | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/JhomKMhBiCg) · [IG](https://instagram.com/reel/scheduled-e2) | [EP49-jatayu-funeral-e2-v44.mp4](../videos/EP49-jatayu-funeral-e2-v44.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
+| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-v2-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-e2/script.json) · [post](../episodes/ep50-kabandha-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Fri 25 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/yvehQki041o) · [IG](https://instagram.com/reel/scheduled-e2) | [EP50-kabandha-e2-v44.mp4](../videos/EP50-kabandha-e2-v44.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-hi/script.json) · [post](../episodes/ep50-kabandha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
@@ -260,6 +262,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-e2/script.json) · [post](../episodes/ep52-shabari-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/j9YcrBNrl0U) · [IG](https://instagram.com/reel/scheduled-e2) | [EP52-shabari-e2-v44.mp4](../videos/EP52-shabari-e2-v44.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-hi/script.json) · [post](../episodes/ep52-shabari-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-v2-hi/script.json) · [post](../episodes/ep52-shabari-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 27 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2r2XK3qpAGI) · [IG](https://instagram.com/reel/scheduled-e2) | [EP53-sugriva-pact-e2-v44.mp4](../videos/EP53-sugriva-pact-e2-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
@@ -2603,6 +2606,33 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 <details><summary><b>EP48 · Jatayu's Last Words</b> (rendered, music: sitar)</summary>
 
 
+**Hook:** दोनों पंख कटे, फिर भी ये पक्षी एक नाम बताने तक ज़िंदा रहा।
+
+> दोनों पंख कटे, फिर भी ये पक्षी एक नाम बताने तक ज़िंदा रहा।
+> राम और भाई लक्ष्मण सीता को खोज रहे थे।
+> जंगल में लाल धरती पर एक विशाल आकृति दिखी।
+> राम ने सोचा, कोई भेष बदले दानव है।
+> उन्होंने धनुष उठाया।
+> “तुम कौन हो?” उन्होंने पूछा।
+> वो जटायु थे, बूढ़े गिद्धराज।
+> उनके पंख कटे हुए थे।
+> राम को डर लगा, इसने सीता को चोट पहुँचाई।
+> पर जटायु ने फुसफुसाया, रावण।
+> लंका का दानव राजा उन्हें दक्षिण ले गया था।
+> “मैंने युद्ध किया, पर उसने मेरे पंख काट दिए।”
+> राम ने धनुष गिरा दिया।
+> वो झुके, और मरते पक्षी को थाम लिया।
+> पर उनकी साँस जा रही थी।
+> वो बस वही नाम कहने को रुके थे।
+> बूढ़े पक्षी ने राम की गोद में आँखें मूँद लीं।
+> राम ऐसे रोए, जैसे अपने पिता के लिए।
+> फिर उन्होंने वो किया, जो राजकुमार पक्षी के लिए नहीं करते।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
+<details><summary><b>EP48 · Jatayu's Last Words</b> (rendered, music: sitar)</summary>
+
+
 **Hook:** This bird stayed alive just long enough to say one name.
 
 > This bird stayed alive just long enough to say one name.
@@ -2633,6 +2663,31 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 **Hook:** एक राजकुमार ने पक्षी के लिए वो किया, जो बेटे पिता के लिए करते हैं।
 
 > एक राजकुमार ने पक्षी के लिए वो किया, जो बेटे पिता के लिए करते हैं।
+> वनवासी राजकुमार राम ने अभी-अभी सीता को खोया था।
+> राक्षस राजा रावण उन्हें हर ले गया था।
+> बूढ़े गिद्ध जटायु उन्हें बचाते हुए मर गए थे।
+> राम ने उन्हें गले लगाया, और बेटे की तरह रोए।
+> वो बोले, ये पक्षी मुझे पिता जितना प्रिय है।
+> राम ने अपने हाथों से चिता बनाई।
+> उन्होंने धीरे से महान पक्षी को उस पर लिटाया।
+> एक राजकुमार एक पक्षी के आगे झुका।
+> उन्होंने आग जलाई, और धुआँ सुनहरे आकाश में उठा।
+> फिर पक्षी की आत्मा के लिए जल अर्पित किया।
+> बेटा यही तो करता है।
+> जाओ, महान मित्र, ऊँचे लोकों में।
+> और लपटों से प्रकाश का एक पक्षी उठा।
+> राम ने आँसू पोंछे।
+> फिर वो और भाई लक्ष्मण दक्षिण की ओर मुड़े।
+> आगे घना जंगल था, जहाँ पेड़ उन्हें जकड़ने को लपकते थे।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
+<details><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (rendered, music: santoor)</summary>
+
+
+**Hook:** राम अपने पिता की चिता नहीं जला पाए, पर इस पक्षी की चिता उन्होंने खुद जलाई।
+
+> राम अपने पिता की चिता नहीं जला पाए, पर इस पक्षी की चिता उन्होंने खुद जलाई।
 > वनवासी राजकुमार राम ने अभी-अभी सीता को खोया था।
 > राक्षस राजा रावण उन्हें हर ले गया था।
 > बूढ़े गिद्ध जटायु उन्हें बचाते हुए मर गए थे।
@@ -2834,6 +2889,32 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 **Hook:** उन्होंने पूरी ज़िंदगी एक अतिथि की राह देखी। वो आए।
 
 > उन्होंने पूरी ज़िंदगी एक अतिथि की राह देखी। वो आए।
+> शबरी जंगल की एक बूढ़ी स्त्री थीं, ऋषि मतंग की शिष्या।
+> उनके गुरु बहुत पहले जा चुके थे।
+> जाने से पहले उन्होंने कहा था, राम आएँगे।
+> तो हर दिन वो रास्ता बुहारती थीं।
+> वो फल चुनतीं, और राह देखतीं।
+> साल बीते, और उनके बाल सफ़ेद हो गए।
+> एक सुबह पेड़ों के बीच से दो यात्री आए।
+> राम और लक्ष्मण, खोई हुई पत्नी को खोजते हुए।
+> शबरी की आँखें भर आईं।
+> उन्होंने झुककर टोकरी से बेर दिए।
+> कहते हैं, उन्होंने मीठा चुनने को हर बेर चखा।
+> राम ने खुशी से उन्हें खाया।
+> उन्होंने दिखाया, जहाँ गुरु प्रार्थना करते थे।
+> उनकी इच्छा पूरी हुई, और उन्होंने जाना चुना।
+> वो पवित्र अग्नि में उतरीं, और प्रकाश बनकर उठीं।
+> उन्होंने राम से कहा, पंपा सरोवर पर सुग्रीव को खोजो।
+> राम पहाड़ियों में छिपे एक राजा की ओर चले।
+> आगे की कहानी के लिए फ़ॉलो करें।
+
+</details>
+<details><summary><b>EP52 · The Woman Who Waited for Ram</b> (rendered, music: bansuri)</summary>
+
+
+**Hook:** इन्होंने हर बेर पहले खुद चखा, इसीलिए राम को सिर्फ़ मीठे मिले।
+
+> इन्होंने हर बेर पहले खुद चखा, इसीलिए राम को सिर्फ़ मीठे मिले।
 > शबरी जंगल की एक बूढ़ी स्त्री थीं, ऋषि मतंग की शिष्या।
 > उनके गुरु बहुत पहले जा चुके थे।
 > जाने से पहले उन्होंने कहा था, राम आएँगे।
