@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 07:24 AM IST (10:54 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 08:02 AM IST (11:32 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -1167,7 +1167,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > लक्ष्मण धनुष लिए जागते बैठे रहे।
 > गुह ने पूछा, आप सोते क्यों नहीं?
 > लक्ष्मण बोले, मेरे भैया ज़मीन पर सोते हैं।
-> गुह दोनों के लिए रो पड़े।
+> ये सुनकर गुह की आँखें भर आईं।
 > सुबह उन्होंने जटाएँ बाँध लीं।
 > नाव ने उन्हें गंगा पार कराई।
 > ये उसे भेजिए, जो आपके लिए जागता रहे।
@@ -1199,9 +1199,9 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 <details><summary><b>EP21 · Crossing the Yamuna on a Raft</b> (rendered, music: santoor)</summary>
 
 
-**Hook:** राम, सीता और लक्ष्मण ने खुद बनाए बेड़े पर नदी पार की।
+**Hook:** राम, सीता और लक्ष्मण ने अपने बनाए बेड़े से नदी को पार किया।
 
-> राम, सीता और लक्ष्मण ने खुद बनाए बेड़े पर नदी पार की।
+> राम, सीता और लक्ष्मण ने अपने बनाए बेड़े से नदी को पार किया।
 > दो नदियों के संगम पर ऋषि भरद्वाज ने आशीर्वाद दिया।
 > उन्होंने कहा, शांत चित्रकूट जाओ।
 > यमुना चौड़ी थी। कोई नाव नहीं।
