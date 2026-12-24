@@ -1,0 +1,359 @@
+{
+ "title": "Bal Kand, the opening (horizontal long video, sample)",
+ "title_hi": "वो वचन जिसने राम को छीन लिया",
+ "format": "wide",
+ "lang": "hi",
+ "no_fadein": true,
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "lead": 0.25,
+ "outro": 4.2,
+ "gap": 0.45,
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.4375,
+ "_tempo": "Pankaj 2026-12-24: 1.25x the joined Bal Kand video, which used 1.15",
+ "music": "kaggle",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -11,
+ "duck_db": 7,
+ "swell_db": 2,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "chapters": [
+  {
+   "after": -1,
+   "title": "एक वचन"
+  },
+  {
+   "after": 3,
+   "title": "अध्याय 1: रावण की भूल"
+  },
+  {
+   "after": 15,
+   "title": "अध्याय 2: सूना पालना"
+  },
+  {
+   "after": 24,
+   "title": "अध्याय 3: ऋषि की माँग"
+  }
+ ],
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda 15-16 (Ravan's boon leaves out humans; Vishnu will be born as a man; the being from the fire with the payasam)",
+  "Bala Kanda 18-21 (births; Vishwamitra asks for Ram, not yet sixteen; Dasharatha faints and offers his army and himself; Ravan is behind Maricha and Subahu)",
+  "Uttara Kanda 10 (Ravan offers a head every thousand years; calls humans blades of grass)",
+  "Dramatised, not in Valmiki: the empty golden cradle, some spoken lines"
+ ],
+ "lines": [
+  {
+   "text": "जो माँगोगे, वही दूँगा! राजा दशरथ ने बिना सोचे वचन दे दिया।",
+   "mood": "urgent",
+   "gap": 0.55
+  },
+  {
+   "text": "और ऋषि ने माँग लिया, उनका बेटा। राम।",
+   "mood": "grave",
+   "gap": 0.6,
+   "hush": 0.35
+  },
+  {
+   "text": "सामने थे ऐसे राक्षस, जिनसे बड़े-बड़े योद्धा काँपते थे। और राम सोलह साल के भी नहीं थे।",
+   "mood": "fear",
+   "gap": 0.4
+  },
+  {
+   "text": "पर उन राक्षसों को भेज कौन रहा था? ये जानने के लिए, बहुत पीछे चलना होगा।",
+   "mood": "wonder",
+   "gap": 2.5
+  },
+  {
+   "text": "घने जंगल में, धधकती आग के सामने, एक राक्षस तप कर रहा था। दस सिरों वाला रावण।",
+   "mood": "grave",
+   "gap": 0.4
+  },
+  {
+   "text": "हर हज़ार साल बाद, वो अपना एक सिर अग्नि को चढ़ा देता।",
+   "mood": "grave",
+   "gap": 0.35
+  },
+  {
+   "text": "एक। दो। पाँच। नौ सिर जा चुके थे।",
+   "mood": "urgent",
+   "gap": 0.4
+  },
+  {
+   "text": "जैसे ही वो दसवाँ सिर चढ़ाने लगा, आकाश फट पड़ा!",
+   "mood": "urgent",
+   "gap": 0.6,
+   "hush": 0.3
+  },
+  {
+   "text": "सामने स्वयं ब्रह्मा खड़े थे। माँगो रावण, क्या चाहिए?",
+   "mood": "wonder",
+   "gap": 0.45
+  },
+  {
+   "text": "मुझे कोई देवता न मार सके! कोई दानव नहीं! कोई यक्ष नहीं!",
+   "mood": "rage",
+   "gap": 0.45,
+   "pitch": -2.0
+  },
+  {
+   "text": "और मनुष्य?",
+   "mood": "wonder",
+   "gap": 0.7
+  },
+  {
+   "text": "मनुष्य? वो तो मेरे लिए घास के तिनके हैं!",
+   "mood": "rage",
+   "gap": 0.5,
+   "pitch": -2.0
+  },
+  {
+   "text": "यही थी, रावण की सबसे बड़ी भूल।",
+   "mood": "grave",
+   "gap": 0.6,
+   "hush": 0.4
+  },
+  {
+   "text": "वरदान मिलते ही उसने स्वर्ग पर धावा बोल दिया। देवता जान बचाकर भागे।",
+   "mood": "urgent",
+   "gap": 0.35
+  },
+  {
+   "text": "वे पहुँचे भगवान विष्णु के पास। प्रभु, अब हमें कौन बचाएगा?",
+   "mood": "fear",
+   "gap": 0.6
+  },
+  {
+   "text": "विष्णु मुस्कुराए। जिसे वो तिनका समझता है, मैं वही बनकर आऊँगा। मनुष्य।",
+   "mood": "tender",
+   "gap": 2.5,
+   "hush": 0.3
+  },
+  {
+   "text": "सरयू के किनारे बसी थी अयोध्या। राजा दशरथ के पास सब कुछ था। बस, एक चीज़ नहीं थी।",
+   "mood": "calm",
+   "gap": 0.5
+  },
+  {
+   "text": "महल में सोने का एक पालना रखा था। बरसों से, खाली।",
+   "mood": "grief",
+   "gap": 0.6,
+   "hush": 0.3
+  },
+  {
+   "text": "राजा रोज़ उसे देखते, और चुपचाप लौट जाते।",
+   "mood": "grief",
+   "gap": 0.6
+  },
+  {
+   "text": "आख़िर उन्होंने पुत्र के लिए महायज्ञ किया। मंत्र गूँजे। ज्वाला आसमान छूने लगी।",
+   "mood": "wonder",
+   "gap": 0.35
+  },
+  {
+   "text": "और अचानक, आग के भीतर से कोई बाहर आया!",
+   "mood": "urgent",
+   "gap": 0.55,
+   "hush": 0.3
+  },
+  {
+   "text": "उसके हाथ में सोने का कलश था। राजन, ये दिव्य खीर अपनी रानियों को दीजिए।",
+   "mood": "wonder",
+   "gap": 0.4
+  },
+  {
+   "text": "कौशल्या, कैकेयी, और सुमित्रा। तीनों ने वो खीर खाई।",
+   "mood": "tender",
+   "gap": 0.5
+  },
+  {
+   "text": "और फिर एक सुबह, उस सूने महल में, पहली किलकारी गूँजी।",
+   "mood": "wonder",
+   "gap": 0.6,
+   "hush": 0.3
+  },
+  {
+   "text": "राम। फिर भरत। फिर लक्ष्मण और शत्रुघ्न। जो पालना बरसों खाली था, उसमें अब चार राजकुमार थे।",
+   "mood": "tender",
+   "gap": 2.5
+  },
+  {
+   "text": "साल बीते। नन्हे हाथों ने धनुष उठा लिया। और दशरथ की तो पूरी दुनिया ही, राम बन गए।",
+   "mood": "calm",
+   "gap": 0.5
+  },
+  {
+   "text": "फिर एक दिन, महल के द्वार खुले। सामने थे महर्षि विश्वामित्र।",
+   "mood": "grave",
+   "gap": 0.45
+  },
+  {
+   "text": "राजा ने हाथ जोड़ लिए। जो माँगोगे, वही दूँगा।",
+   "mood": "calm",
+   "gap": 0.55
+  },
+  {
+   "text": "राक्षस मेरा यज्ञ नष्ट कर रहे हैं, राजन। मुझे राम चाहिए।",
+   "mood": "grave",
+   "gap": 0.8,
+   "hush": 0.3,
+   "pitch": -1.0
+  },
+  {
+   "text": "राजा के पैरों तले ज़मीन खिसक गई। वो तो अभी बच्चा है!",
+   "mood": "fear",
+   "gap": 0.35
+  },
+  {
+   "text": "मेरी पूरी सेना ले जाइए। मुझे ले चलिए। पर मेरे राम को नहीं!",
+   "mood": "grief",
+   "gap": 0.6
+  },
+  {
+   "text": "तब ऋषि ने वो नाम लिया, जिसे सुनकर पूरा दरबार जम गया। उन राक्षसों को भेजने वाला है, रावण।",
+   "mood": "grave",
+   "gap": 0.6,
+   "hush": 0.3
+  },
+  {
+   "text": "वही रावण, जो मनुष्य को तिनका समझता था। और सामने खड़ा था, सोलह साल से भी छोटा एक मनुष्य।",
+   "mood": "wonder",
+   "gap": 0.5
+  },
+  {
+   "text": "अब राजा के सामने दो ही रास्ते थे। वचन तोड़ दें। या अपने बेटे को, मौत के सामने भेज दें।",
+   "mood": "grief",
+   "gap": 0.4
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 1,
+   "mood": "tense",
+   "style": "cinematic"
+  },
+  {
+   "line": 4,
+   "mood": "tense",
+   "style": "sitar",
+   "early": 1.9
+  },
+  {
+   "line": 6,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 8,
+   "mood": "calm",
+   "style": "santoor"
+  },
+  {
+   "line": 9,
+   "mood": "tense",
+   "style": "cinematic"
+  },
+  {
+   "line": 12,
+   "mood": "tense",
+   "style": "sitar"
+  },
+  {
+   "line": 13,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 14,
+   "mood": "calm",
+   "style": "bansuri"
+  },
+  {
+   "line": 16,
+   "mood": "calm",
+   "style": "sitar",
+   "early": 1.9
+  },
+  {
+   "line": 17,
+   "mood": "calm",
+   "style": "piano"
+  },
+  {
+   "line": 19,
+   "mood": "epic",
+   "style": "santoor"
+  },
+  {
+   "line": 22,
+   "mood": "calm",
+   "style": "santoor"
+  },
+  {
+   "line": 23,
+   "mood": "calm",
+   "style": "bansuri"
+  },
+  {
+   "line": 26,
+   "mood": "tense",
+   "style": "cinematic"
+  },
+  {
+   "line": 29,
+   "mood": "tense",
+   "style": "piano"
+  },
+  {
+   "line": 31,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 33,
+   "mood": "tense",
+   "style": "piano"
+  }
+ ],
+ "ambience": [
+  {
+   "file": "crickets_loop",
+   "from_line": 4,
+   "to_line": 5,
+   "db": -28
+  },
+  {
+   "file": "sa3_campfire_loop",
+   "from_line": 4,
+   "to_line": 7,
+   "db": -26
+  },
+  {
+   "file": "sa3_night_loop",
+   "from_line": 17,
+   "to_line": 18,
+   "db": -30
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 19,
+   "to_line": 21,
+   "db": -24
+  },
+  {
+   "file": "sa3_crowd_loop",
+   "from_line": 26,
+   "to_line": 27,
+   "db": -32
+  }
+ ]
+}

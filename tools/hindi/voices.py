@@ -70,7 +70,8 @@ def gtts():
 
 
 # Chatterbox Multilingual (MIT): emotion = exaggeration; cfg_weight low so the reference accent doesn't leak in
-CB_MOOD = {'grave': (0.7, 0.3), 'urgent': (0.8, 0.35), 'wonder': (0.65, 0.3), 'calm': (0.45, 0.3)}
+CB_MOOD = {'grave': (0.7, 0.3), 'urgent': (0.8, 0.35), 'wonder': (0.65, 0.3), 'calm': (0.45, 0.3),
+           'tender': (0.55, 0.3), 'grief': (0.8, 0.3), 'fear': (0.85, 0.35), 'rage': (1.0, 0.4)}   # second row: long horizontal videos
 
 
 def cbmulti():

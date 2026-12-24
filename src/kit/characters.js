@@ -249,7 +249,7 @@ export function hero(c, o) {
 function tenHeads(t, k, o) {   // 9 extra crowned heads (4 left, 5 right) fanning out behind the main head
   const order = [-4, 5, -3, 4, -2, 3, -1, 2, 1];
   ctx.save(); ctx.globalAlpha = clamp(k * 1.5);
-  for (const i of order) {
+  for (const i of o.nHeads ? order.slice(10 - o.nHeads) : order) {   // nHeads 1..10: how many heads show (Ravan's offering)
     const d = Math.abs(i), sd = Math.sign(i), r = 60 * (1 - d * 0.05);
     head({ eyes: 'angry', mouth: i % 2 ? 'frown' : 'grin', brow: -1, look: sd * 0.6 }, RAVAN, sd * (d * 92 - (sd > 0 ? 46 : 0)) * k, -428 + d * 12 + Math.sin(t * 3 + i) * 3, r);
   }
