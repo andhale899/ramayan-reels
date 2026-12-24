@@ -340,8 +340,7 @@
     {
       "id": "ep42-golden-deer-hi",
       "slot": "2026-12-26T07:30:00Z",
-      "video": "hi/HI-EP42-golden-deer.mp4",
-      "ytClaim": "2026-12-24T14:54:34.137Z"
+      "video": "hi/HI-EP42-golden-deer.mp4"
     },
     {
       "id": "ep43-voice-in-forest-hi",
@@ -427,5 +426,6 @@
       }
     }
   ],
-  "thumbRetryAt": "2026-12-24T19:38:19.663Z"
+  "thumbRetryAt": "2026-12-24T19:38:19.663Z",
+  "ytBlockedUntil": "2026-12-24T20:48:43.500Z"
 }
