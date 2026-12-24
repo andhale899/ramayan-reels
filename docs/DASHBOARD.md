@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 05:40 AM IST (09:10 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 07:24 AM IST (10:54 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -42,7 +42,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details open><summary><b>EP47 · Ram Asks the Trees</b> (scheduled, music: piano)</summary>
+<details open><summary><b>EP47 · Ram Asks the Trees</b> (live, music: piano)</summary>
 
 ![](https://i.ytimg.com/vi/x45m5GirXfw/mqdefault.jpg)<br>
 **Hook:** Grief can make the strongest man talk to trees.
@@ -243,7 +243,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-e2/script.json) · [post](../episodes/ep46-empty-hut-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live ⏳ needs your OK | cinematic | Wed 23 Dec 08:00 PM IST<br>Wed 11:30 AM BA | [YT](https://youtube.com/shorts/rtogYW6cGu4) · [IG](https://instagram.com/reel/scheduled-e2) | [EP46-empty-hut-e2-v44.mp4](../videos/EP46-empty-hut-e2-v44.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut-hi/script.json) · [post](../episodes/ep46-empty-hut-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
 | 46 | [The Empty Hut](../episodes/ep46-empty-hut/script.json) · [post](../episodes/ep46-empty-hut/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP46-empty-hut.mp4](../videos/EP46-empty-hut.mp4) | - |
-| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-e2/script.json) · [post](../episodes/ep47-ram-asks-trees-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | piano | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/x45m5GirXfw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP47-ram-asks-trees-e2-v44.mp4](../videos/EP47-ram-asks-trees-e2-v44.mp4) | - |
+| 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-e2/script.json) · [post](../episodes/ep47-ram-asks-trees-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live ⏳ needs your OK | piano | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/x45m5GirXfw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP47-ram-asks-trees-e2-v44.mp4](../videos/EP47-ram-asks-trees-e2-v44.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-hi/script.json) · [post](../episodes/ep47-ram-asks-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-e2/script.json) · [post](../episodes/ep48-jatayu-last-words-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/qb4gkDuAcrk) · [IG](https://instagram.com/reel/scheduled-e2) | [EP48-jatayu-last-words-e2-v44.mp4](../videos/EP48-jatayu-last-words-e2-v44.mp4) | - |
@@ -273,7 +273,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 ## Calendar (next posts)
 
 - Wed 23 Dec 08:00 PM IST · EP46 The Empty Hut (live)
-- Thu 24 Dec 07:00 AM IST · EP47 Ram Asks the Trees (scheduled)
+- Thu 24 Dec 07:00 AM IST · EP47 Ram Asks the Trees (live)
 - Thu 24 Dec 08:00 PM IST · EP48 Jatayu's Last Words (scheduled)
 - Fri 25 Dec 07:00 AM IST · EP49 The Prince Who Gave a Bird a Funeral (scheduled)
 - Fri 25 Dec 08:00 PM IST · EP50 The Giant With No Head (scheduled)
@@ -1166,7 +1166,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > राम सिर्फ़ घास पर सो गए।
 > लक्ष्मण धनुष लिए जागते बैठे रहे।
 > गुह ने पूछा, आप सोते क्यों नहीं?
-> मेरे भैया ज़मीन पर सोते हैं।
+> लक्ष्मण बोले, मेरे भैया ज़मीन पर सोते हैं।
 > गुह दोनों के लिए रो पड़े।
 > सुबह उन्होंने जटाएँ बाँध लीं।
 > नाव ने उन्हें गंगा पार कराई।
@@ -1199,9 +1199,9 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 <details><summary><b>EP21 · Crossing the Yamuna on a Raft</b> (rendered, music: santoor)</summary>
 
 
-**Hook:** उन्होंने खुद बनाए बेड़े पर नदी पार की।
+**Hook:** राम, सीता और लक्ष्मण ने खुद बनाए बेड़े पर नदी पार की।
 
-> उन्होंने खुद बनाए बेड़े पर नदी पार की।
+> राम, सीता और लक्ष्मण ने खुद बनाए बेड़े पर नदी पार की।
 > दो नदियों के संगम पर ऋषि भरद्वाज ने आशीर्वाद दिया।
 > उन्होंने कहा, शांत चित्रकूट जाओ।
 > यमुना चौड़ी थी। कोई नाव नहीं।
@@ -1239,9 +1239,9 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 <details><summary><b>EP22 · Dasharatha's Curse</b> (rendered, music: piano)</summary>
 
 
-**Hook:** अँधेरे में आवाज़ पर तीर चला, और वो एक बालक निकला।
+**Hook:** अँधेरे में आवाज़ पर तीर चला, और एक बालक को जा लगा।
 
-> अँधेरे में आवाज़ पर तीर चला, और वो एक बालक निकला।
+> अँधेरे में आवाज़ पर तीर चला, और एक बालक को जा लगा।
 > मरते समय दशरथ ने आख़िर सब कह दिया।
 > बरसों पहले, वो रात में शिकार पर निकले थे।
 > नदी से गुड़-गुड़ की आवाज़ आई।
@@ -1250,7 +1250,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > एक ऋषिकुमार, घड़े में पानी भर रहा था।
 > उसके अंधे माता-पिता प्यासे इंतज़ार कर रहे थे।
 > दशरथ उनके लिए पानी लेकर गए।
-> पिता रोए, फिर उन्हें श्राप दिया।
+> बालक के पिता रोए, फिर दशरथ को श्राप दिया।
 > तुम भी बेटे के शोक में मरोगे।
 > आज वो श्राप सच हो गया था।
 > उस रात उन्होंने आख़िरी बार राम का नाम लिया। आगे की कहानी के लिए फ़ॉलो करें।
@@ -1279,9 +1279,9 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 <details><summary><b>EP23 · Bharat Returns</b> (rendered, music: sitar)</summary>
 
 
-**Hook:** वो राजा बनने घर लौटा, और अपनी ही माँ को श्राप दे बैठा।
+**Hook:** भरत घर लौटे, राजगद्दी तैयार थी, पर उन्होंने अपनी ही माँ को श्राप दे दिया।
 
-> वो राजा बनने घर लौटा, और अपनी ही माँ को श्राप दे बैठा।
+> भरत घर लौटे, राजगद्दी तैयार थी, पर उन्होंने अपनी ही माँ को श्राप दे दिया।
 > राजा नहीं रहे। भरत को किसी ने नहीं बताया।
 > घुड़सवार उन्हें कैकेय देश से बुलाने दौड़े।
 > भरत ने बुरे सपने देखे।
