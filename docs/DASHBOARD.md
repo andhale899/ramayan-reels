@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 08:31 AM IST (12:01 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 09:18 AM IST (12:48 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -3006,7 +3006,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > उन्होंने लक्ष्मण से पूछा, क्या तुम इन्हें पहचानते हो?
 > लक्ष्मण बोले, मैं केवल उनके नूपुर पहचानता हूँ। मैं रोज़ उनके चरण छूता था।
 > राम रो पड़े, पर अब उनके पास एक मित्र था, और एक सुराग।
-> रामायण के अगले रहस्य के लिए फ़ॉलो करें।
+> आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
 
 </details>
 <details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (rendered, music: bansuri)</summary>
