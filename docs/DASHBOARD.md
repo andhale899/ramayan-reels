@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 08:02 AM IST (11:32 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 08:31 AM IST (12:01 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -1170,7 +1170,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > ये सुनकर गुह की आँखें भर आईं।
 > सुबह उन्होंने जटाएँ बाँध लीं।
 > नाव ने उन्हें गंगा पार कराई।
-> ये उसे भेजिए, जो आपके लिए जागता रहे।
+> ये उसे भेजिए, जो आपके लिए रात भर जाग सके।
 > सुमंत्र खाली रथ लेकर घर लौटे।
 > अब राजा को क्या बताएँगे? आगे की कहानी के लिए फ़ॉलो करें।
 
@@ -1285,11 +1285,11 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > राजा नहीं रहे। भरत को किसी ने नहीं बताया।
 > घुड़सवार उन्हें कैकेय देश से बुलाने दौड़े।
 > भरत ने बुरे सपने देखे।
-> वो घर लौटे। पूरा नगर चुप था।
+> वो घर लौटे। पूरे नगर में सन्नाटा था।
 > न दीये, न संगीत, न राम।
 > कैकेयी मुस्कुराईं और सब बता दिया।
 > पिता चले गए। राम वनवास में हैं। राजगद्दी अब तुम्हारी है।
-> तुमने मेरे पिता को मार डाला!
+> तुमने मेरे पिता की जान ले ली!
 > ये राजमुकुट शापित है!
 > ये उसे भेजिए, जो आपके लिए राजगद्दी छोड़ दे।
 > भरत ने राजमुकुट ठुकरा दिया।
