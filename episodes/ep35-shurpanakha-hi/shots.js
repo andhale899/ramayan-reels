@@ -75,7 +75,7 @@ export function buildShots() {
     PL.panchavati(t, { mood: 'day' }); FX.vignette(0.4);
     hero(K.LAKSHMAN, { x: 540, y: 1520, s: 1.6, t, armR: ARM.hip, eyes: 'n', mouth: 'grin', look: 0.2 });
   });
-  shot(9, 'क्रोध', { zoom: 0.2, cam: [540, 800], hit: 'slam', shake: () => 4, note: 'sweet face turns angry, background reddens' }, (lt, d, t, w) => {
+  shot(9, 'गुस्से', { zoom: 0.2, cam: [540, 800], hit: 'slam', shake: () => 4, note: 'sweet face turns angry, background reddens' }, (lt, d, t, w) => {
     bgPink(t); FX.glow(540, 800, 600, '#FF5A1C', 0.5 * eo(seg(lt, 0, 1))); FX.vignette(0.5);
     hero(SHURP, { x: 540, y: 1520, s: 1.6, t, armR: ARM.hip, eyes: 'angry', mouth: 'frown', brow: -1, look: 0.1 });
   });

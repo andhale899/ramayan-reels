@@ -386,3 +386,6 @@ New hooks: EP48 "both wings cut, yet it lived until it gave one name"; EP49 "Ram
 
 ### 2026-12-23 23:30 UTC · EP3-style openings approved and queued
 Pankaj picked "Use all 3": EP48, 49, 52 now use the -v2 files in schedule/autopost-hi.json (YouTube Dec 27, same slots; Instagram takes the same `video` field). Compare from Dec 29: stayed-to-watch of EP48/49/52 against EP46/47/50/51 (old openings). Win = +10 points on average.
+
+### 2026-12-24 00:10 UTC · Story and voice check of everything not live yet (Pankaj's ask)
+Pankaj: EP52's line did not make sense, and every voice must be checked against the story before upload. Read all queued scripts and transcribed all 37 waiting videos (Hindi EP25-52, English EP47-55). English: all fine. Hindi: unclear lines fixed and re-rendered in EP27, 30, 38, 39, 43, 48, 49, 50, 51, 52 (EP52 now "इसीलिए राम को मीठे फल मिले"). EP35 line 9 had about 2 s of made-up words after the sentence (a voice model slip the script check cannot see): re-rendered. Old YouTube copies of EP27 and EP30 set to Private (`ytPrev`), new ones upload in the same slots. Rule: docs/HINDI.md "Story and voice check".
