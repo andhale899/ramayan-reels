@@ -399,3 +399,6 @@ Pankaj: EP52's line did not make sense, and every voice must be checked against 
 | English YouTube | 920 | +35 | 48 | 5 |
 
 Hindi Instagram EP1 and EP4 still at 0, EP15 at 1 (cause unknown). No channel gained a follower.
+
+### 2026-12-24 03:50 UTC · Four-channel audit (docs/AUDIT_2026-12-24.md)
+Hindi YouTube audience (Studio, 28 days to Dec 22): India 91.5%, age 25-44 68%, male 67%, **TV 24% of watch time**, 100% new viewers, 35% stayed, avg 41% watched, 2,668 engaged of 7,779 views, ~1 subscriber per 1,000 views. Stay rate per Short runs 17% to 57% (EP3 best). Hindi Ramayan Shorts that reach crores are standalone secrets about Hanuman, Ravan, Jatayu. Plan and Dec 29 win rule are in the audit file.
