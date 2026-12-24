@@ -1,5 +1,5 @@
 // Reusable effects and graphics: sparkles, smoke, sound rings, pills, shock lines, end card.
-import { ctx, setCtx, C, TAU, clamp, lerp, rnd, eob, bigText, FACES } from '../core/lib.js';
+import { ctx, setCtx, RS, C, TAU, clamp, lerp, rnd, eob, bigText, FACES } from '../core/lib.js';
 
 export function sparkles(x, y, r, t, n = 14, col = '#FFE08A', a = 1) {
   ctx.save(); ctx.globalAlpha = a;
@@ -28,7 +28,7 @@ export function pill(text, x, y, size = 54, bg = '#D62839', fg = '#FFFFFF', sc =
   ctx.save(); ctx.font = `900 ${size}px Inter`;
   const w = ctx.measureText(text).width + size * 1.2, h = size * 1.6;
   { // never cover a face: if the pill would sit on one, lift it just above that head
-    const m = ctx.getTransform(), k = Math.hypot(m.a, m.b), p = m.transformPoint(new DOMPoint(x, y));
+    const m = ctx.getTransform(), k = Math.hypot(m.a, m.b) / RS, q = m.transformPoint(new DOMPoint(x, y)), p = { x: q.x / RS, y: q.y / RS };
     const hit = FACES.find((f) => Math.abs(f.x - p.x) < f.r + w * k / 2 && Math.abs(f.y - p.y) < f.r + h * k / 2);
     if (hit) y += (hit.y - hit.r - h * k * 0.6 - p.y) / k;
   }

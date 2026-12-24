@@ -1,6 +1,6 @@
 // Channel branding drawn on every frame: a small logo badge at the top (clear of Instagram's own buttons).
 // Name and handle come from script.json "brand" so a rename is one edit.
-import { ctx, TAU } from '../core/lib.js';
+import { ctx, TAU, WIDE } from '../core/lib.js';
 
 export function logo(x, y, s = 1) {   // round badge: saffron disc, gold ring, bow and arrow
   ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
@@ -15,6 +15,10 @@ export function logo(x, y, s = 1) {   // round badge: saffron disc, gold ring, b
 
 export function drawBrand(t, dur, script) {
   const b = (script && script.brand) || { name: 'RAMAYAN RETOLD' };
+  if (WIDE) {   // horizontal: a small quiet badge in the top left corner
+    ctx.save(); ctx.globalAlpha = Math.min(1, t / 0.6) * 0.75; logo(70, 66, 0.62); ctx.font = '900 24px Inter'; ctx.letterSpacing = '2px'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+    ctx.lineWidth = 6; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(20,10,14,0.7)'; ctx.strokeText(b.name, 114, 68); ctx.fillStyle = '#FFF4DC'; ctx.fillText(b.name, 114, 68); ctx.restore(); ctx.letterSpacing = '0px'; return;
+  }
   ctx.save(); ctx.globalAlpha = Math.min(1, t / 0.6) * 0.95;
   ctx.font = '900 34px Inter'; ctx.letterSpacing = '2px';
   const w = ctx.measureText(b.name).width + 110;

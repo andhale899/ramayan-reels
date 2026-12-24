@@ -2,13 +2,23 @@
 // Each script line has "caps": "WHAT IF *YOU | SWALLOW *GUM?"  ("|" = next caption, "*" = the yellow word).
 // Without "caps", the line is chunked automatically (2-3 words, the longest word goes yellow).
 // A chunk appears 0.05 s before its first word and stays until the next chunk (or shortly after the line ends).
-import { ctx, C, clamp, lerp, seg, eob, hitsFace } from './lib.js';
+import { ctx, C, W, WIDE, clamp, lerp, seg, eob, hitsFace } from './lib.js';
 import { T, lineWords } from './timing.js';
 
-export const CAP = { y: 1380, size: 92, maxW: 860 };
+export const CAP = WIDE ? { y: 1008, size: 58, maxW: 1500 } : { y: 1380, size: 92, maxW: 860 };
 let caps = [];
 
+function wideChunks(text) {   // horizontal: subtitle phrases, broken at punctuation, at most 6 words, the longest word yellow
+  const out = [];
+  for (const ph of text.toUpperCase().match(/[^,.?!\u0964]+[,.?!\u0964]*/g) || []) {
+    const ws = ph.trim().split(/\s+/).filter(Boolean), n = Math.ceil(ws.length / 6), k = Math.ceil(ws.length / n);
+    if (ws.length === 1 && out.length && out[out.length - 1].length < 4) { out[out.length - 1].push(ws[0]); continue; }
+    for (let i = 0; i < ws.length; i += k) out.push(ws.slice(i, i + k));
+  }
+  return out.map((c) => { const k = c.reduce((b, w, j) => (w.length > c[b].length ? j : b), 0); return c.map((w, j) => (j === k && c.length > 1 ? '*' + w : w)).join(' '); });
+}
 function autoChunks(text) {
+  if (WIDE) return wideChunks(text);
   const ws = text.toUpperCase().split(/\s+/).filter(Boolean), out = [];
   for (let i = 0; i < ws.length;) { const n = ws.length - i === 4 ? 2 : Math.min(3, ws.length - i); out.push(ws.slice(i, i + n)); i += n; }
   return out.map((c) => { const k = c.reduce((b, w, j) => (w.replace(/[^\p{L}\p{M}]/gu, '').length > c[b].replace(/[^\p{L}\p{M}]/gu, '').length ? j : b), 0); return c.map((w, j) => (j === k ? '*' + w : w)).join(' '); });
@@ -33,7 +43,7 @@ export function buildCaptions(script) {
   });
   caps.forEach((c, k) => {
     const next = caps[k + 1], lineEnd = T.lines[c.line].end;
-    c.e = next ? (next.s - lineEnd > 0.7 && next.line !== c.line ? lineEnd + 0.35 : next.s) : T.dur;
+    c.e = next ? (next.s - lineEnd > 0.7 && next.line !== c.line ? lineEnd + 0.35 : next.s) : WIDE ? lineEnd + 0.4 : T.dur;
   });
   return caps;
 }
@@ -56,14 +66,14 @@ export function drawCaption(t) {
   const sc = (lt < 0.2 ? lerp(0.65, 1, eob(seg(lt, 0, 0.2))) : 1) * fit;
   // keep faces clear: if the caption band would cover a face, use the first free spot (low, then high)
   const bw = Math.max(...lines.map(width)) * fit, bh = lines.length * size * fit;
-  if (c.y == null) c.y = [CAP.y, 1640, 1140, 1760].find((y) => !hitsFace(540 - bw / 2, y - bh / 2, 540 + bw / 2, y + bh / 2)) ?? CAP.y;
-  ctx.save(); ctx.translate(540, c.y); ctx.scale(sc, sc);
+  if (c.y == null) c.y = WIDE ? CAP.y : [CAP.y, 1640, 1140, 1760].find((y) => !hitsFace(540 - bw / 2, y - bh / 2, 540 + bw / 2, y + bh / 2)) ?? CAP.y;
+  ctx.save(); ctx.translate(W / 2, c.y); ctx.scale(sc, sc);
   ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.lineJoin = 'round';
   const lh = size, y0 = -(lines.length - 1) * lh / 2;
   lines.forEach((ln, li) => {
     let x = -width(ln) / 2; const y = y0 + li * lh;
     for (const w of ln) {
-      ctx.lineWidth = 30; ctx.strokeStyle = C.ink; ctx.strokeText(w.txt, x, y + 10); ctx.strokeText(w.txt, x, y);
+      ctx.lineWidth = WIDE ? 18.5 : 30; ctx.strokeStyle = C.ink; ctx.strokeText(w.txt, x, y + (WIDE ? 6 : 10)); ctx.strokeText(w.txt, x, y);
       ctx.fillStyle = w.hi ? C.yellow : C.white; ctx.fillText(w.txt, x, y); x += w.w + sp;
     }
   });

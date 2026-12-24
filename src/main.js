@@ -1,11 +1,12 @@
 // Boot: fonts → script + timing → captions → shots. Then draw(t) renders film time t (pure function of t).
 // window.OP is the API tools/capture.mjs drives: ready, bootError, duration(), draw(t), frame(t, q), cues(), shots().
-import { W, H, setCtx, ctx, clamp, eo, eio, FACES, hitsFace } from './core/lib.js';
+import { W, H, WIDE, RS, setCtx, ctx, clamp, eo, eio, FACES, hitsFace } from './core/lib.js';
 import { T, loadTiming } from './core/timing.js';
 import { buildCaptions, drawCaption, captionList } from './core/captions.js';
 import { drawBrand } from './kit/brand.js';
 
 const cv = document.getElementById('cv');
+cv.width = Math.round(W * RS); cv.height = Math.round(H * RS);
 setCtx(cv.getContext('2d'));
 const OP = (window.OP = { ready: false });
 
@@ -53,14 +54,14 @@ function scene(t, tf, cutLt) {   // draw the shot at time t with its own camera;
   const sh = S[i], end = i < S.length - 1 ? S[i + 1].at : T.dur, d = end - sh.at, lt = t - sh.at;
   // camera per shot: punch (cut punch-in, default 0.13) · zoom (push over the shot) · pan [dx0, dy0, dx1, dy1] (px, eased)
   // · shake(lt) -> px amplitude. Presets in shots via cam types: calm = small punch + slow pan, reveal = big punch + shake.
-  let punch = 1 + (sh.punch ?? 0.13) * (1 - eo(clamp(lt / 0.32)));
+  let punch = 1 + (sh.punch ?? (WIDE ? 0 : 0.13)) * (1 - eo(clamp(lt / 0.32)));
   if (RC.on) {
     const segLt = Math.min(lt, cutLt), beat = Math.floor(lt / 1.6);   // a cut in the re-cut also gets a punch
     if (segLt < lt && segLt < 0.32) punch = 1 + 0.13 * (1 - eo(clamp(segLt / 0.32)));
     else if (beat > 0) punch *= [1, 1.09, 1.03, 1.12][beat % 4] * (1 + 0.05 * (1 - eo(clamp((lt - beat * 1.6) / 0.25))));
   }
   const e = eio(clamp(lt / d)), drift = 1 + (sh.zoom ?? 0.06) * e;
-  const [cx, cy] = sh.cam || [540, 900];
+  const [cx, cy] = sh.cam || (WIDE ? [960, 520] : [540, 900]);
   const pn = sh.pan || [0, 0, 0, 0], px = pn[0] + (pn[2] - pn[0]) * e, py = pn[1] + (pn[3] - pn[1]) * e;
   const sa = sh.shake ? sh.shake(lt) : 0, sx = sa * Math.sin(t * 53) * Math.cos(t * 31), sy = sa * Math.sin(t * 47 + 1);
   ctx.save(); ctx.translate(cx - px + sx, cy - py + sy); ctx.scale(punch * drift, punch * drift); ctx.translate(-cx, -cy);
@@ -131,12 +132,31 @@ function drawEnding(t, dur) {
   }
 }
 
+// Horizontal videos: calm cuts (no white flash unless the shot asks: flash 0..1) and optional dissolves (shot "mix": seconds).
+let mixCv = null;
+function drawWide(t) {
+  const S = OP._shots; let i = S.length - 1; while (i > 0 && S[i].at > t) i--;
+  const sh = S[i], lt = t - sh.at, m = i > 0 && sh.mix ? clamp(lt / sh.mix) : 1;
+  if (m < 1) {   // hold the last picture of the shot before, fade it out over the new one
+    if (!mixCv) { mixCv = document.createElement('canvas'); mixCv.width = cv.width; mixCv.height = cv.height; }
+    if (mixCv.dataset.i !== String(i)) { scene(sh.at - 1e-3, sh.at - 1e-3, null); mixCv.getContext('2d').drawImage(cv, 0, 0); mixCv.dataset.i = String(i); ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); FACES.length = 0; }
+  }
+  scene(t, t, null);
+  ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
+  if (m < 1) { ctx.globalAlpha = 1 - eio(m); ctx.drawImage(mixCv, 0, 0, W, H); ctx.globalAlpha = 1; }
+  if (sh.flash && lt < 0.2) { ctx.fillStyle = '#FFFFFF'; ctx.globalAlpha = sh.flash * (1 - lt / 0.2); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  const fade = Math.min(OP.script.no_fadein ? 1 : clamp(t / 0.25), clamp((T.dur - t) / 0.6));
+  if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  drawCaption(t); drawBrand(t, T.dur, OP.script);
+}
+
 function draw(tf) {
   let t = tf, cutLt = null;
   if (RC.on) { tf = clamp(tf, 0, RC.dur - 1e-4); const m = srcTime(tf); t = m.t; cutLt = m.cut; }
   t = clamp(t, 0, T.dur - 1e-4);
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.letterSpacing = '0px'; FACES.length = 0;
+  ctx.setTransform(RS, 0, 0, RS, 0, 0); ctx.globalAlpha = 1; ctx.letterSpacing = '0px'; FACES.length = 0;
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
+  if (WIDE) { drawWide(t); return; }
   let i, lt;
   if (OPEN.on(tf)) ({ i, lt } = drawOpening(t, tf));
   else ({ i, lt } = scene(t, tf, cutLt));

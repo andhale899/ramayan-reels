@@ -1,13 +1,17 @@
 // Inside Out engine: canvas, palette, math and drawing primitives.
 // Every drawing function in the kit uses the shared `ctx` exported here (set once by main.js).
-export const W = 1080, H = 1920, FPS = 30;
+// Horizontal videos: script.json "format": "wide" -> capture.mjs opens the page with ?wide=1 (1920x1080 stage, sets in kit/wide.js).
+// ?scale=0.44 renders the same picture on a smaller canvas (fast low-resolution samples).
+const Q = new URLSearchParams(typeof location === 'undefined' ? '' : location.search);
+export const WIDE = Q.has('wide'), RS = +(Q.get('scale') || 1);
+export const W = WIDE ? 1920 : 1080, H = WIDE ? 1080 : 1920, FPS = 30;
 export let ctx = null;
 // Faces drawn this frame, in screen pixels: {x, y, r}. Characters register their heads; captions and pills
 // move out of the way so text never covers a face (Pankaj, 2026-12-06). main.js clears it every frame.
 export const FACES = [];
 export function addFace(x, y, r) {
   const m = ctx.getTransform(), p = m.transformPoint(new DOMPoint(x, y));
-  FACES.push({ x: p.x, y: p.y, r: r * Math.hypot(m.a, m.b) });
+  FACES.push({ x: p.x / RS, y: p.y / RS, r: r * Math.hypot(m.a, m.b) / RS });
 }
 export function hitsFace(x0, y0, x1, y1, pad = 10) {
   return FACES.some((f) => f.x + f.r + pad > x0 && f.x - f.r - pad < x1 && f.y + f.r + pad > y0 && f.y - f.r - pad < y1);

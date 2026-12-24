@@ -233,15 +233,18 @@ def music_score(moods):
         f = P / (f'data/music_{sty}_{md}.mp3' if sty else f'data/music_{md}.mp3')
         if script.get('music') == 'kaggle' and f.exists():
             a = load_audio(f).mean(1); a = np.tile(a, int(np.ceil(N / len(a)))) if len(a) < N else a; y = a[:N].copy()  # loop a short track; layers[md] = y / (np.abs(y).max() + 1e-9)
+    for m in moods:   # a mood may name its own style, so one long video can change instruments: {"line": 4, "mood": "tense", "style": "cinematic"}
+        if m.get('style'):
+            a = load_audio(P / f"data/music_{m['style']}_{m['mood']}.mp3").mean(1); y = np.tile(a, int(np.ceil(N / len(a))))[:N].copy(); layers[m['mood'] + '@' + m['style']] = np.tanh(y / (np.sqrt(np.mean(y ** 2)) + 1e-9) * 0.2)   # same loudness for every track, so no scene goes silent
     LJ = json.loads((P / 'data/lines.json').read_text())['lines']
-    starts = [(max(0.0, LJ[m['line']]['start'] - 0.1), m['mood']) for m in moods]
+    starts = [(max(0.0, LJ[m['line']]['start'] - 0.1 - float(m.get('early', 0))), m['mood'] + ('@' + m['style'] if m.get('style') else '')) for m in moods]
     out = np.zeros(N); xf = int(float(script.get('music_xfade', 0.35)) * SR)
     for k, (st, md) in enumerate(starts):
         a = int(st * SR); b = int(starts[k + 1][0] * SR) if k + 1 < len(starts) else N
         g = np.zeros(N); g[a:b] = 1
         if k > 0: g[a:a + xf] = np.linspace(0, 1, min(xf, N - a))[:len(g[a:a + xf])]
         if k + 1 < len(starts): e = min(N, b + xf); g[b:e] = np.linspace(1, 0, e - b)
-        out += layers[md] * g * {'calm': 0.8, 'tense': 0.9, 'epic': 1.0}[md]
+        out += layers[md] * g * {'calm': 0.8, 'tense': 0.9, 'epic': 1.0}[md.split('@')[0]]
         if md == 'epic' and k > 0 and script.get('music_boom', True):   # big boom on arrival
             tt_ = tt(1.6); boom = np.sin(2 * np.pi * np.cumsum(40 + 50 * np.exp(-tt_ * 8)) / SR) * np.exp(-tt_ * 2.5); place(out, boom, st + 0.1, 1.2)
     out = lp(out, 7000); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.2 * SR); fade[:fi] *= np.linspace(0, 1, fi)
