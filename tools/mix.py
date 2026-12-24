@@ -4,7 +4,8 @@ No samples, no AI audio, no downloads.
   python3 tools/mix.py [project=.]          → data/mix.wav (48 kHz stereo)
 
 Reads data/cues.json (node tools/capture.mjs cues), data/narration.wav if it exists (voice.py or words.py --audio),
-and script.json "music": "bed" (the procedural score, default) · "none" · "audio/your-track.mp3" (your own royalty-free
+and script.json "music": "kaggle" (recorded tracks, the default when the script has "moods"; "music_style" picks
+bansuri / cinematic / piano / santoor / sitar, default cinematic) · "score" (synth version) · "bed" (procedural score) · "none" · "audio/your-track.mp3" (your own royalty-free
 track, any format ffmpeg reads). The music ducks under the voice.
 
 Sound rules (STYLE.md): every effect is soft and rounded, nothing above ~5 kHz, no ticks / hats / glitches / beeps.
@@ -186,10 +187,22 @@ def music_raga():
     return x / (np.abs(x).max() + 1e-9) * fade
 
 
+MASTER_TRACKS = Path(__file__).resolve().parent.parent / 'episodes/ep02-ravan-boon/data'
+def recorded_track(style, mood):
+    """data/music_<style>_<mood>.mp3 from the episode, else the master copy. Looped to length, and brought to the same
+    loudness as every other track, so no scene goes silent. A missing track stops the mix: never fall back to synth silently."""
+    name = f'music_{style}_{mood}.mp3'
+    f = next((d / name for d in (P / 'data', MASTER_TRACKS) if (d / name).exists()), None)
+    if f is None: raise SystemExit(f'recorded music not found: {name} (in {P / "data"} or {MASTER_TRACKS})')
+    a = load_audio(f).mean(1); y = np.tile(a, int(np.ceil(N / len(a))))[:N]
+    print('recorded music:', f.name)
+    return np.tanh(y / (np.sqrt(np.mean(y ** 2)) + 1e-9) * 0.2)
+
+
 def music_score(moods):
     """Score that follows the story: script.json "moods": [{"line": 0, "mood": "calm"}, {"line": 2, "mood": "tense"}, ...]
     calm = tanpura + bansuri-like flute · tense = low drone, komal (minor) pulses, slow heartbeat drum · epic = dhol-style drums,
-    bright drone, fast tabla. Layers crossfade at each line start. All synthesized here (no licence issues)."""
+    bright drone, fast tabla. Layers crossfade at each line start. Synthesized here for "score"; "kaggle" plays the recorded tracks instead."""
     t = np.arange(N) / SR; sa = 146.83
     def pluck(f, d, dec):
         tt_ = tt(d); return sum(np.sin(2 * np.pi * f * h * tt_ + h) / h ** 1.1 for h in range(1, 8)) * np.exp(-tt_ * dec) * np.minimum(1, tt_ / 0.01)
@@ -228,14 +241,11 @@ def music_score(moods):
         if k % 4 in (0, 3): place(epic, dhol, k * beat / 2, 0.9)
         else: place(epic, na, k * beat / 2, 0.3)
     layers = {'calm': calm / (np.abs(calm).max() + 1e-9), 'tense': tense / (np.abs(tense).max() + 1e-9), 'epic': epic / (np.abs(epic).max() + 1e-9)}
-    for md in layers:   # real recorded-sounding tracks from the Kaggle job (ACE-Step) replace the synth layers when present
-        sty = os.environ.get('MUSIC_STYLE') or script.get('music_style')   # e.g. devotional -> data/music_devotional_calm.mp3
-        f = P / (f'data/music_{sty}_{md}.mp3' if sty else f'data/music_{md}.mp3')
-        if script.get('music') == 'kaggle' and f.exists():
-            a = load_audio(f).mean(1); a = np.tile(a, int(np.ceil(N / len(a)))) if len(a) < N else a; y = a[:N].copy()  # loop a short track; layers[md] = y / (np.abs(y).max() + 1e-9)
+    if script.get('music', 'kaggle') == 'kaggle':   # recorded tracks replace the synth layers (default; Pankaj picked this sound 2026-12-24)
+        sty = os.environ.get('MUSIC_STYLE') or script.get('music_style') or 'cinematic'
+        for md in {m['mood'] for m in moods if not m.get('style')}: layers[md] = recorded_track(sty, md)
     for m in moods:   # a mood may name its own style, so one long video can change instruments: {"line": 4, "mood": "tense", "style": "cinematic"}
-        if m.get('style'):
-            a = load_audio(P / f"data/music_{m['style']}_{m['mood']}.mp3").mean(1); y = np.tile(a, int(np.ceil(N / len(a))))[:N].copy(); layers[m['mood'] + '@' + m['style']] = np.tanh(y / (np.sqrt(np.mean(y ** 2)) + 1e-9) * 0.2)   # same loudness for every track, so no scene goes silent
+        if m.get('style'): layers[m['mood'] + '@' + m['style']] = recorded_track(m['style'], m['mood'])
     LJ = json.loads((P / 'data/lines.json').read_text())['lines']
     starts = [(max(0.0, LJ[m['line']]['start'] - 0.1 - float(m.get('early', 0))), m['mood'] + ('@' + m['style'] if m.get('style') else '')) for m in moods]
     out = np.zeros(N); xf = int(float(script.get('music_xfade', 0.35)) * SR)
@@ -304,7 +314,7 @@ if vf.exists():
     mix += voice
 stem_voice = mix.copy()
 # music
-mus = script.get('music', 'bed')
+mus = script.get('music', 'kaggle' if script.get('moods') else 'bed')
 if mus and mus != 'none':
     m = music_score(script['moods']) if mus in ('score', 'kaggle') else music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_raga() if mus == 'raga' else None
     if m is None:

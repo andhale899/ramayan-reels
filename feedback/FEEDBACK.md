@@ -408,3 +408,6 @@ Hindi YouTube audience (Studio, 28 days to Dec 22): India 91.5%, age 25-44 68%, 
 
 ### 2026-12-24 · Pankaj on the horizontal sample (first 2.5 minutes)
 "This is good". Full version made in the same style (8:06, ten chapters), waiting for his review.
+
+### 2026-12-24 · Pankaj on EP46 A (synth music) vs B (recorded cinematic music)
+Picked B: "Yeah, lock that in." Recorded music is now the default for new renders; queued videos are unchanged.
