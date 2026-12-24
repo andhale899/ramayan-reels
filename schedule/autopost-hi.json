@@ -228,7 +228,8 @@
       "video": "hi/HI-EP27-sandals.mp4",
       "ytPrev": [
         "J4_Rw3wNzsU"
-      ]
+      ],
+      "ytClaim": "2026-12-24T14:07:47.897Z"
     },
     {
       "id": "ep28-anasuya-gift-hi",
@@ -386,6 +387,5 @@
       "lane": "famous-moment"
     }
   ],
-  "thumbRetryAt": "2026-12-24T19:38:19.663Z",
-  "ytBlockedUntil": "2026-12-24T13:53:06.235Z"
+  "thumbRetryAt": "2026-12-24T19:38:19.663Z"
 }
