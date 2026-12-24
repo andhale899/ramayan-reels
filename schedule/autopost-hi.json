@@ -225,7 +225,8 @@
       "video": "hi/HI-EP27-sandals.mp4",
       "ytPrev": [
         "J4_Rw3wNzsU"
-      ]
+      ],
+      "ytClaim": "2026-12-24T01:46:42.687Z"
     },
     {
       "id": "ep28-anasuya-gift-hi",
@@ -362,6 +363,5 @@
       "video": "hi/HI-EP52-shabari-v2.mp4"
     }
   ],
-  "thumbRetryAt": "2026-12-24T19:38:19.663Z",
-  "ytBlockedUntil": "2026-12-24T01:38:19.663Z"
+  "thumbRetryAt": "2026-12-24T19:38:19.663Z"
 }
