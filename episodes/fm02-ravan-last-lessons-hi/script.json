@@ -1,0 +1,206 @@
+{
+ "title": "Ravan's Last Lessons to Lakshman",
+ "title_hi": "मरते हुए रावण ने लक्ष्मण को क्या सिखाया?",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Popular retelling, NOT in Valmiki: Ram sends Lakshman to learn from the dying Ravan; the three lessons are folk tradition (a related scene, Ravan teaching statecraft to Ram, is in the Bengali Krittivasi Ramayan)",
+  "Valmiki, Yuddha Kanda 108-111: Ram kills Ravan with an arrow. Vibhishan revealing the secret of his death is also later tradition"
+ ],
+ "lines": [
+  {
+   "text": "राम ने रावण को तीर मारा, फिर अपने भाई को उसी से सीखने भेजा।",
+   "mood": "wonder",
+   "en": "Ram shot Ravan with an arrow, then sent his own brother to learn from him."
+  },
+  {
+   "text": "कहते हैं, रावण बहुत बड़ा विद्वान था।",
+   "mood": "calm",
+   "en": "They say Ravan was a very great scholar."
+  },
+  {
+   "text": "लक्ष्मण उसके सिर के पास खड़े हुए। रावण चुप रहा।",
+   "mood": "grave",
+   "en": "Lakshman stood by his head. Ravan stayed silent."
+  },
+  {
+   "text": "राम बोले, ज्ञान चाहिए, तो गुरु के चरणों में बैठो।",
+   "mood": "calm",
+   "en": "Ram said: if you want knowledge, sit at the teacher's feet."
+  },
+  {
+   "text": "लक्ष्मण पैरों के पास बैठे, तब रावण बोला।",
+   "mood": "wonder",
+   "en": "Lakshman sat by his feet, and then Ravan spoke."
+  },
+  {
+   "text": "पहली सीख। अच्छा काम तुरंत करो, बुरा काम टालते रहो।",
+   "mood": "grave",
+   "en": "First lesson. Do good at once, keep putting off bad deeds."
+  },
+  {
+   "text": "दूसरी सीख। दुश्मन को कभी छोटा मत समझो।",
+   "mood": "grave",
+   "en": "Second lesson. Never think an enemy small."
+  },
+  {
+   "text": "मैंने वानरों को कमज़ोर समझा, और लंका हार गया।",
+   "mood": "urgent",
+   "en": "I thought the monkeys weak, and I lost Lanka."
+  },
+  {
+   "text": "तीसरी सीख। अपना राज़ किसी को मत बताओ।",
+   "mood": "grave",
+   "en": "Third lesson. Tell no one your secret."
+  },
+  {
+   "text": "मेरी मौत का राज़ मेरे भाई ने राम को बता दिया।",
+   "mood": "urgent",
+   "en": "My own brother told Ram the secret of my death."
+  },
+  {
+   "text": "कौन सी सीख सबसे सच्ची लगी? बताइए, और चैनल को सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Which lesson felt truest? Tell us, and subscribe to the channel."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 5,
+   "mood": "tense"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "sitar",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 4,
+   "db": -30
+  },
+  {
+   "file": "sa3_campfire_loop",
+   "from_line": 5,
+   "to_line": 9,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 10,
+   "to_line": 10,
+   "db": -33,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "तीर",
+   "line": 0,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -22
+  },
+  {
+   "word": "भेजा",
+   "line": 0,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -28,
+   "dur": 1.5
+  },
+  {
+   "word": "खड़े",
+   "line": 2,
+   "dt": -0.1,
+   "file": "footsteps_gravel",
+   "db": -26,
+   "dur": 1.5
+  },
+  {
+   "word": "बैठे",
+   "line": 4,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -26
+  },
+  {
+   "word": "बोला",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_heartbeat",
+   "db": -25
+  },
+  {
+   "word": "पहली",
+   "line": 5,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -27
+  },
+  {
+   "word": "दूसरी",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -27
+  },
+  {
+   "word": "वानरों",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_monkeys_call",
+   "db": -28
+  },
+  {
+   "word": "तीसरी",
+   "line": 8,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -27
+  },
+  {
+   "word": "मौत",
+   "line": 9,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -26
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "famous-moment",
+ "test": "famous-moment samples 2026-12-24 (docs/AUDIT_2026-12-24.md)",
+ "en_id": "fm02-ravan-last-lessons-hi",
+ "no_fadein": true
+}

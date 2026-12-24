@@ -51,3 +51,8 @@ accounts (YouTube @ramayanretoldhindi, Instagram @ramayan.retold.hindi), catchin
    `items: <episode id>=<video under videos/>`). It writes what was heard next to the script. Look at every LOOK row, and check
    for doubled or dropped words. Whisper mishears names and Hindi vowels, so judge the sense, not the letters.
 3. Wrong or unclear? Fix the line, render again, check again. Only then put the video in `schedule/autopost*.json`.
+
+## Famous-moment lane (samples 2026-12-24)
+Standalone Hindi-first Shorts `episodes/fmNN-<slug>-hi/` (brief: docs/FAMOUS_MOMENT_BRIEF.md; same `hindi-render` Action ->
+`videos/hi/HI-fmNN-<slug>-hi.mp4`). About 105-113 words = ~45 s. script.json `"no_fadein": true` makes frame 0 the picture;
+`en_id` is its own id (there is no English original yet). Spoken subscribe line at the end.

@@ -1,0 +1,174 @@
+{
+ "title": "The Squirrel and the Bridge",
+ "title_hi": "गिलहरी की पीठ पर धारियाँ क्यों होती हैं?",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Popular retelling, NOT in Valmiki: the squirrel that helped build the bridge (South Indian tradition, e.g. the Telugu Ranganatha Ramayanam)",
+  "Valmiki, Yuddha Kanda 22: the vanaras build the bridge to Lanka with rocks and trees under Nala"
+ ],
+ "lines": [
+  {
+   "text": "एक गिलहरी ने राम की मदद की, इसीलिए उसकी पीठ पर ये धारियाँ हैं।",
+   "mood": "wonder",
+   "en": "A squirrel helped Ram, and that is why it has these stripes on its back."
+  },
+  {
+   "text": "राम की सेना लंका तक समुद्र पर पुल बना रही थी।",
+   "mood": "calm",
+   "en": "Ram's army was building a bridge over the sea to Lanka."
+  },
+  {
+   "text": "वानर बड़े-बड़े पत्थर पानी में डाल रहे थे।",
+   "mood": "urgent",
+   "en": "The monkeys were dropping huge rocks into the water."
+  },
+  {
+   "text": "वहीं एक नन्ही गिलहरी रेत में लोटती,",
+   "mood": "calm",
+   "en": "There, a tiny squirrel would roll in the sand,"
+  },
+  {
+   "text": "और पुल पर जाकर वो रेत झाड़ देती।",
+   "mood": "calm",
+   "en": "then go to the bridge and shake that sand off."
+  },
+  {
+   "text": "एक वानर हँसा, इतनी सी रेत से क्या होगा?",
+   "mood": "urgent",
+   "en": "A monkey laughed: what will so little sand do?"
+  },
+  {
+   "text": "गिलहरी बोली, जितना मुझसे होगा, उतना करूँगी।",
+   "mood": "wonder",
+   "en": "The squirrel said: I will do as much as I can."
+  },
+  {
+   "text": "राम ने सुना, और उसे प्यार से हथेली पर उठा लिया।",
+   "mood": "wonder",
+   "en": "Ram heard, and lovingly lifted it onto his palm."
+  },
+  {
+   "text": "फिर उसकी पीठ पर अपनी उँगलियाँ फेरीं।",
+   "mood": "wonder",
+   "en": "Then he ran his fingers along its back."
+  },
+  {
+   "text": "कहते हैं, वही निशान आज भी गिलहरी की पीठ पर हैं।",
+   "mood": "calm",
+   "en": "They say those very marks are still on the squirrel's back today."
+  },
+  {
+   "text": "कोई मदद छोटी नहीं होती। ऐसी कथाओं के लिए चैनल को सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "No help is small. Subscribe to the channel for stories like this."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "epic"
+  },
+  {
+   "line": 5,
+   "mood": "tense"
+  },
+  {
+   "line": 6,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "santoor",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "stream_water_loop",
+   "from_line": 0,
+   "to_line": 10,
+   "db": -32,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "पीठ",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -27
+  },
+  {
+   "word": "पुल",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_climb_rock",
+   "db": -27
+  },
+  {
+   "word": "पत्थर",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_leap_land",
+   "db": -24
+  },
+  {
+   "word": "लोटती",
+   "line": 3,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -26
+  },
+  {
+   "word": "झाड़",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_cloth_swish",
+   "db": -27
+  },
+  {
+   "word": "हँसा",
+   "line": 5,
+   "dt": -0.1,
+   "file": "monkey_chatter",
+   "db": -24
+  },
+  {
+   "word": "उठा",
+   "line": 7,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27
+  },
+  {
+   "word": "उँगलियाँ",
+   "line": 8,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -24
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "famous-moment",
+ "test": "famous-moment samples 2026-12-24 (docs/AUDIT_2026-12-24.md)",
+ "en_id": "fm03-squirrel-bridge-hi",
+ "no_fadein": true
+}
