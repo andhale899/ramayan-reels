@@ -1,5 +1,5 @@
 {
- "duration": 152.38,
+ "duration": 486.131,
  "cues": [
   {
    "t": 0.02,
@@ -574,16 +574,1243 @@
    "dur": 3
   },
   {
-   "t": 148.93,
+   "t": 154.914,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -18,
+   "dur": 2.4
+  },
+  {
+   "t": 157.636,
+   "type": "sfx",
+   "file": "sa3_mountain_wind_loop",
+   "db": -26,
+   "dur": 3
+  },
+  {
+   "t": 159.408,
+   "type": "sfx",
+   "file": "footsteps_gravel",
+   "db": -21,
+   "dur": 2
+  },
+  {
+   "t": 162.967,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -17,
+   "dur": 2
+  },
+  {
+   "t": 163.067,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -14
+  },
+  {
+   "t": 164.947,
+   "type": "sfx",
+   "file": "stream_water_loop",
+   "db": -25,
+   "dur": 8
+  },
+  {
+   "t": 165.747,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -18
+  },
+  {
+   "t": 167.81,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -15
+  },
+  {
+   "t": 168.181,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -14
+  },
+  {
+   "t": 168.833,
+   "type": "sfx",
+   "file": "footsteps_leaves",
+   "db": -21,
+   "dur": 2.6
+  },
+  {
+   "t": 172.635,
+   "type": "sfx",
+   "file": "wind_mountain_loop",
+   "db": -20,
+   "dur": 6
+  },
+  {
+   "t": 177.424,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -12
+  },
+  {
+   "t": 177.924,
+   "type": "sfx",
+   "file": "sa3_demon_roar",
+   "db": -21,
+   "dur": 2
+  },
+  {
+   "t": 179.322,
+   "type": "sfx",
+   "file": "sa3_anklet_bells",
+   "db": -23,
+   "dur": 2
+  },
+  {
+   "t": 181.016,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -13
+  },
+  {
+   "t": 181.316,
+   "type": "sfx",
+   "file": "sa3_demon_roar",
+   "db": -18,
+   "dur": 1.8
+  },
+  {
+   "t": 183.916,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -15,
+   "dur": 2.4
+  },
+  {
+   "t": 190.94,
+   "type": "sfx",
+   "file": "sa3_demon_roar",
+   "db": -9,
+   "dur": 2.4
+  },
+  {
+   "t": 191.04,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -11
+  },
+  {
+   "t": 192.301,
+   "type": "sfx",
+   "file": "sa3_climb_rock",
+   "db": -14,
+   "dur": 1.6
+  },
+  {
+   "t": 193.782,
+   "type": "sfx",
+   "file": "bow_twang",
+   "db": -14
+  },
+  {
+   "t": 193.982,
+   "type": "sfx",
+   "file": "sa3_branch_snap",
+   "db": -17
+  },
+  {
+   "t": 194.232,
+   "type": "sfx",
+   "file": "bow_twang",
+   "db": -14
+  },
+  {
+   "t": 194.432,
+   "type": "sfx",
+   "file": "sa3_branch_snap",
+   "db": -17
+  },
+  {
+   "t": 194.682,
+   "type": "sfx",
+   "file": "bow_twang",
+   "db": -14
+  },
+  {
+   "t": 194.882,
+   "type": "sfx",
+   "file": "sa3_branch_snap",
+   "db": -17
+  },
+  {
+   "t": 195.182,
+   "type": "sfx",
+   "file": "bow_twang",
+   "db": -14
+  },
+  {
+   "t": 195.382,
+   "type": "sfx",
+   "file": "sa3_branch_snap",
+   "db": -17
+  },
+  {
+   "t": 196.268,
+   "type": "sfx",
+   "file": "sa3_mountain_wind_loop",
+   "db": -15,
+   "dur": 6
+  },
+  {
+   "t": 196.668,
+   "type": "sfx",
+   "file": "sa3_whoosh_air",
+   "db": -13
+  },
+  {
+   "t": 199.195,
+   "type": "sfx",
+   "file": "footsteps_gravel",
+   "db": -14,
+   "dur": 1.6
+  },
+  {
+   "t": 200.685,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -9,
+   "dur": 3
+  },
+  {
+   "t": 201.885,
+   "type": "sfx",
+   "file": "arrow_nock",
+   "db": -15
+  },
+  {
+   "t": 203.177,
+   "type": "sfx",
+   "file": "bow_twang",
+   "db": -8
+  },
+  {
+   "t": 203.477,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -13
+  },
+  {
+   "t": 204.477,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -9
+  },
+  {
+   "t": 205.622,
+   "type": "sfx",
+   "file": "birds_forest_loop",
+   "db": -14,
+   "dur": 4.5
+  },
+  {
+   "t": 205.622,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -18
+  },
+  {
+   "t": 208.869,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -17,
+   "dur": 2
+  },
+  {
+   "t": 208.969,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -14
+  },
+  {
+   "t": 210.849,
+   "type": "sfx",
+   "file": "sa3_night_loop",
+   "db": -26,
+   "dur": 9
+  },
+  {
+   "t": 214.357,
+   "type": "sfx",
+   "file": "sa3_riser_soft",
+   "db": -15
+  },
+  {
+   "t": 217.026,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -13
+  },
+  {
+   "t": 217.026,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -20
+  },
+  {
+   "t": 217.456,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -12
+  },
+  {
+   "t": 217.456,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -20
+  },
+  {
+   "t": 217.886,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -11
+  },
+  {
+   "t": 217.886,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -20
+  },
+  {
+   "t": 219.092,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -13
+  },
+  {
+   "t": 220.603,
+   "type": "sfx",
+   "file": "sa3_armor_bow",
+   "db": -17
+  },
+  {
+   "t": 222.709,
+   "type": "sfx",
+   "file": "sa3_whoosh_air",
+   "db": -14
+  },
+  {
+   "t": 223.953,
+   "type": "sfx",
+   "file": "sa3_whoosh_air",
+   "db": -13
+  },
+  {
+   "t": 224.803,
+   "type": "sfx",
+   "file": "jewel_clink",
+   "db": -14
+  },
+  {
+   "t": 226.278,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -20,
+   "dur": 2
+  },
+  {
+   "t": 226.278,
+   "type": "sfx",
+   "file": "fire_crackle_loop",
+   "db": -26,
+   "dur": 12
+  },
+  {
+   "t": 233.2,
+   "type": "sfx",
+   "file": "crickets_loop",
+   "db": -20,
+   "dur": 3
+  },
+  {
+   "t": 235.664,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -14
+  },
+  {
+   "t": 236.164,
+   "type": "sfx",
+   "file": "sa3_riser_soft",
+   "db": -11
+  },
+  {
+   "t": 236.551,
+   "type": "sfx",
+   "file": "sa3_rain_thunder_loop",
+   "db": -13,
+   "dur": 3
+  },
+  {
+   "t": 237.748,
+   "type": "sfx",
+   "file": "sa3_demon_roar",
+   "db": -9,
+   "dur": 3
+  },
+  {
+   "t": 237.748,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -10
+  },
+  {
+   "t": 241.883,
+   "type": "sfx",
+   "file": "bow_handle",
+   "db": -14
+  },
+  {
+   "t": 242.303,
+   "type": "sfx",
+   "file": "bow_twang",
+   "db": -8
+  },
+  {
+   "t": 243.773,
+   "type": "sfx",
+   "file": "sa3_whoosh_air",
+   "db": -9
+  },
+  {
+   "t": 245.073,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -10
+  },
+  {
+   "t": 245.073,
+   "type": "sfx",
+   "file": "stream_water_loop",
+   "db": -13,
+   "dur": 2
+  },
+  {
+   "t": 246.14,
+   "type": "sfx",
+   "file": "bow_twang",
+   "db": -9
+  },
+  {
+   "t": 246.49,
+   "type": "sfx",
+   "file": "fire_whoosh",
+   "db": -8
+  },
+  {
+   "t": 248.835,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -15,
+   "dur": 2
+  },
+  {
+   "t": 250.639,
+   "type": "sfx",
+   "file": "sa3_rain_thunder_loop",
+   "db": -21,
+   "dur": 5
+  },
+  {
+   "t": 251.039,
+   "type": "sfx",
+   "file": "stream_water_loop",
+   "db": -18,
+   "dur": 3
+  },
+  {
+   "t": 254.38,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -12
+  },
+  {
+   "t": 256.202,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -13
+  },
+  {
+   "t": 257.058,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -10
+  },
+  {
+   "t": 257.758,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -17,
+   "dur": 2
+  },
+  {
+   "t": 257.858,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -14
+  },
+  {
+   "t": 259.738,
+   "type": "sfx",
+   "file": "stream_water_loop",
+   "db": -20,
+   "dur": 9
+  },
+  {
+   "t": 259.738,
+   "type": "sfx",
+   "file": "birds_forest_loop",
+   "db": -25,
+   "dur": 5
+  },
+  {
+   "t": 265.794,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -16
+  },
+  {
+   "t": 271.053,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -13
+  },
+  {
+   "t": 272.461,
+   "type": "sfx",
+   "file": "fire_whoosh",
+   "db": -7
+  },
+  {
+   "t": 272.461,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -10
+  },
+  {
+   "t": 273.831,
+   "type": "sfx",
+   "file": "wind_mountain_loop",
+   "db": -20,
+   "dur": 5
+  },
+  {
+   "t": 275.873,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -13
+  },
+  {
+   "t": 277.401,
+   "type": "sfx",
+   "file": "sa3_mountain_wind_loop",
+   "db": -19,
+   "dur": 6
+  },
+  {
+   "t": 280.846,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -15
+  },
+  {
+   "t": 281.753,
+   "type": "sfx",
+   "file": "sa3_rain_thunder_loop",
+   "db": -10,
+   "dur": 5
+  },
+  {
+   "t": 281.753,
+   "type": "sfx",
+   "file": "stream_water_loop",
+   "db": -10,
+   "dur": 5
+  },
+  {
+   "t": 284.967,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -10
+  },
+  {
+   "t": 285.167,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -13,
+   "dur": 2
+  },
+  {
+   "t": 286.02,
+   "type": "sfx",
+   "file": "stream_water_loop",
+   "db": -9,
+   "dur": 4
+  },
+  {
+   "t": 286.42,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -7
+  },
+  {
+   "t": 287.258,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -12
+  },
+  {
+   "t": 289.031,
+   "type": "sfx",
+   "file": "sa3_horses_chariot",
+   "db": -20,
+   "dur": 3
+  },
+  {
+   "t": 289.031,
+   "type": "sfx",
+   "file": "stream_water_loop",
+   "db": -16,
+   "dur": 6
+  },
+  {
+   "t": 291.445,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -11
+  },
+  {
+   "t": 292.41,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -13
+  },
+  {
+   "t": 296.189,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -15
+  },
+  {
+   "t": 298.662,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -17,
+   "dur": 2
+  },
+  {
+   "t": 298.762,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -14
+  },
+  {
+   "t": 300.642,
+   "type": "sfx",
+   "file": "wind_mountain_loop",
+   "db": -18,
+   "dur": 9
+  },
+  {
+   "t": 309.878,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -17
+  },
+  {
+   "t": 310.717,
+   "type": "sfx",
+   "file": "sa3_riser_soft",
+   "db": -17
+  },
+  {
+   "t": 312.407,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -12
+  },
+  {
+   "t": 314.349,
+   "type": "sfx",
+   "file": "sa3_rain_thunder_loop",
+   "db": -12,
+   "dur": 4
+  },
+  {
+   "t": 315.149,
+   "type": "sfx",
+   "file": "sa3_whoosh_air",
+   "db": -13
+  },
+  {
+   "t": 319,
+   "type": "sfx",
+   "file": "wind_mountain_loop",
+   "db": -17,
+   "dur": 8
+  },
+  {
+   "t": 324.978,
+   "type": "sfx",
+   "file": "sa3_staff_tap",
+   "db": -16
+  },
+  {
+   "t": 325.778,
+   "type": "sfx",
+   "file": "sa3_staff_tap",
+   "db": -15
+  },
+  {
+   "t": 329.247,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -9
+  },
+  {
+   "t": 329.247,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -11
+  },
+  {
+   "t": 332.743,
+   "type": "sfx",
+   "file": "sa3_cloth_swish",
+   "db": -17
+  },
+  {
+   "t": 334.428,
+   "type": "sfx",
+   "file": "birds_forest_loop",
+   "db": -18,
+   "dur": 5
+  },
+  {
+   "t": 337.795,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -17,
+   "dur": 2
+  },
+  {
+   "t": 337.895,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -14
+  },
+  {
+   "t": 339.775,
+   "type": "sfx",
+   "file": "sa3_climb_rock",
+   "db": -15,
+   "dur": 4
+  },
+  {
+   "t": 342.296,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -11
+  },
+  {
+   "t": 343.673,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -10
+  },
+  {
+   "t": 343.673,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -14
+  },
+  {
+   "t": 345.199,
+   "type": "sfx",
+   "file": "sa3_anklet_bells",
+   "db": -20,
+   "dur": 1.6
+  },
+  {
+   "t": 349.249,
+   "type": "sfx",
+   "file": "birds_forest_loop",
+   "db": -22,
+   "dur": 4
+  },
+  {
+   "t": 351.373,
+   "type": "sfx",
+   "file": "sa3_staff_tap",
+   "db": -10
+  },
+  {
+   "t": 352.197,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -12
+  },
+  {
+   "t": 355.026,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -10
+  },
+  {
+   "t": 359.917,
+   "type": "sfx",
+   "file": "sa3_hand_grip",
+   "db": -14
+  },
+  {
+   "t": 361.317,
+   "type": "sfx",
+   "file": "sa3_leap_land",
+   "db": -13
+  },
+  {
+   "t": 363.375,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -14
+  },
+  {
+   "t": 368.521,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -11,
+   "dur": 3
+  },
+  {
+   "t": 368.921,
    "type": "sfx",
    "file": "sa3_staff_tap",
    "db": -20
   },
   {
-   "t": 150.13,
+   "t": 369.621,
+   "type": "sfx",
+   "file": "sa3_staff_tap",
+   "db": -20
+  },
+  {
+   "t": 371.048,
+   "type": "sfx",
+   "file": "sa3_riser_soft",
+   "db": -10
+  },
+  {
+   "t": 371.948,
    "type": "sfx",
    "file": "sa3_boom_deep",
    "db": -11
+  },
+  {
+   "t": 374.503,
+   "type": "sfx",
+   "file": "bow_handle",
+   "db": -9
+  },
+  {
+   "t": 375.003,
+   "type": "sfx",
+   "file": "sa3_riser_soft",
+   "db": -9
+  },
+  {
+   "t": 376.983,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -4
+  },
+  {
+   "t": 376.983,
+   "type": "sfx",
+   "file": "sa3_branch_snap",
+   "db": -5
+  },
+  {
+   "t": 376.983,
+   "type": "sfx",
+   "file": "sa3_rain_thunder_loop",
+   "db": -9,
+   "dur": 3
+  },
+  {
+   "t": 378.401,
+   "type": "sfx",
+   "file": "sa3_leap_land",
+   "db": -9
+  },
+  {
+   "t": 378.801,
+   "type": "sfx",
+   "file": "sa3_leap_land",
+   "db": -11
+  },
+  {
+   "t": 381.609,
+   "type": "sfx",
+   "file": "sa3_anklet_bells",
+   "db": -18,
+   "dur": 1.4
+  },
+  {
+   "t": 382.996,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -14
+  },
+  {
+   "t": 383.296,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -14,
+   "dur": 2
+  },
+  {
+   "t": 384.787,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -15,
+   "dur": 2
+  },
+  {
+   "t": 388.311,
+   "type": "sfx",
+   "file": "sa3_horses_chariot",
+   "db": -12,
+   "dur": 3.4
+  },
+  {
+   "t": 393.971,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -16,
+   "dur": 2
+  },
+  {
+   "t": 393.971,
+   "type": "sfx",
+   "file": "sa3_crowd_loop",
+   "db": -25,
+   "dur": 9
+  },
+  {
+   "t": 396,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -15
+  },
+  {
+   "t": 396.866,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -14.5
+  },
+  {
+   "t": 398.009,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -14
+  },
+  {
+   "t": 398.954,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -13.5
+  },
+  {
+   "t": 405.07,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -17,
+   "dur": 2
+  },
+  {
+   "t": 405.17,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -14
+  },
+  {
+   "t": 407.55,
+   "type": "sfx",
+   "file": "sa3_mountain_wind_loop",
+   "db": -9,
+   "dur": 7
+  },
+  {
+   "t": 409.111,
+   "type": "sfx",
+   "file": "sa3_rain_thunder_loop",
+   "db": -12,
+   "dur": 4
+  },
+  {
+   "t": 411.24,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -10
+  },
+  {
+   "t": 412.09,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -10
+  },
+  {
+   "t": 412.94,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -10
+  },
+  {
+   "t": 414.795,
+   "type": "sfx",
+   "file": "sa3_sword_draw",
+   "db": -8
+  },
+  {
+   "t": 414.795,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -8
+  },
+  {
+   "t": 415.723,
+   "type": "sfx",
+   "file": "sa3_jewels_spill",
+   "db": -12
+  },
+  {
+   "t": 415.973,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -10
+  },
+  {
+   "t": 419.572,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -11
+  },
+  {
+   "t": 421.753,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -13
+  },
+  {
+   "t": 428.555,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -14,
+   "dur": 3
+  },
+  {
+   "t": 429.355,
+   "type": "sfx",
+   "file": "hand_clasp",
+   "db": -10
+  },
+  {
+   "t": 431.205,
+   "type": "sfx",
+   "file": "sa3_staff_tap",
+   "db": -12
+  },
+  {
+   "t": 432.629,
+   "type": "sfx",
+   "file": "bow_handle",
+   "db": -9
+  },
+  {
+   "t": 433.129,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -10
+  },
+  {
+   "t": 435.958,
+   "type": "sfx",
+   "file": "sa3_mountain_wind_loop",
+   "db": -19,
+   "dur": 3
+  },
+  {
+   "t": 438.038,
+   "type": "sfx",
+   "file": "sa3_riser_soft",
+   "db": -13
+  },
+  {
+   "t": 440.969,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -8
+  },
+  {
+   "t": 440.969,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -9
+  },
+  {
+   "t": 440.969,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -12
+  },
+  {
+   "t": 442.293,
+   "type": "sfx",
+   "file": "sa3_armor_bow",
+   "db": -14
+  },
+  {
+   "t": 444.931,
+   "type": "sfx",
+   "file": "sa3_eagle_cry",
+   "db": -18
+  },
+  {
+   "t": 444.931,
+   "type": "sfx",
+   "file": "sa3_mountain_wind_loop",
+   "db": -20,
+   "dur": 4
+  },
+  {
+   "t": 447.099,
+   "type": "sfx",
+   "file": "sa3_conch",
+   "db": -17,
+   "dur": 2
+  },
+  {
+   "t": 447.199,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -14
+  },
+  {
+   "t": 449.079,
+   "type": "sfx",
+   "file": "sa3_crowd_loop",
+   "db": -23,
+   "dur": 5
+  },
+  {
+   "t": 449.079,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -17
+  },
+  {
+   "t": 454.167,
+   "type": "sfx",
+   "file": "stream_water_loop",
+   "db": -22,
+   "dur": 10
+  },
+  {
+   "t": 454.167,
+   "type": "sfx",
+   "file": "birds_forest_loop",
+   "db": -22,
+   "dur": 5
+  },
+  {
+   "t": 460.872,
+   "type": "sfx",
+   "file": "bow_twang",
+   "db": -11
+  },
+  {
+   "t": 461.272,
+   "type": "sfx",
+   "file": "sa3_eagle_cry",
+   "db": -13
+  },
+  {
+   "t": 462.739,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -11
+  },
+  {
+   "t": 463.361,
+   "type": "sfx",
+   "file": "sa3_temple_bell",
+   "db": -11
+  },
+  {
+   "t": 464.513,
+   "type": "sfx",
+   "file": "sa3_cloth_unwrap",
+   "db": -18
+  },
+  {
+   "t": 467.169,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -14
+  },
+  {
+   "t": 468.871,
+   "type": "sfx",
+   "file": "sa3_mountain_wind_loop",
+   "db": -14,
+   "dur": 5
+  },
+  {
+   "t": 471.179,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -11,
+   "dur": 3
+  },
+  {
+   "t": 473.597,
+   "type": "sfx",
+   "file": "sa3_shimmer",
+   "db": -13
+  },
+  {
+   "t": 478.658,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -11
+  },
+  {
+   "t": 480.426,
+   "type": "sfx",
+   "file": "sa3_taiko_hit",
+   "db": -8
+  },
+  {
+   "t": 480.526,
+   "type": "sfx",
+   "file": "sa3_heartbeat",
+   "db": -10,
+   "dur": 3
+  },
+  {
+   "t": 482.231,
+   "type": "sfx",
+   "file": "sa3_boom_deep",
+   "db": -9
   }
  ]
 }

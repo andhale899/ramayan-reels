@@ -96,7 +96,7 @@ def cbmulti():
         ref = refs[key]
         if not ref.exists(): print('skip', key, 'no ref', ref); continue
         for i, text, mood in todo(key):
-            torch.manual_seed(5353 + i); t = time.time(); ex, cfg = CB_MOOD.get(mood, CB_MOOD['calm'])
+            torch.manual_seed(int(os.environ.get('SEED', 5353)) + i); t = time.time(); ex, cfg = CB_MOOD.get(mood, CB_MOOD['calm'])
             w = m.generate(text, language_id='hi', audio_prompt_path=str(ref), exaggeration=ex, cfg_weight=cfg)
             save(key, i, w.squeeze(0).numpy(), m.sr)
             print(key, i, f'{time.time() - t:.0f}s', flush=True)

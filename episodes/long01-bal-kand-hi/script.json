@@ -1,5 +1,5 @@
 {
- "title": "Bal Kand, the opening (horizontal long video, sample)",
+ "title": "Bal Kand (horizontal long video)",
  "title_hi": "वो वचन जिसने राम को छीन लिया",
  "format": "wide",
  "lang": "hi",
@@ -9,7 +9,7 @@
   "handle": "@ramayan.retold.hindi"
  },
  "lead": 0.25,
- "outro": 4.2,
+ "outro": 5.5,
  "gap": 0.45,
  "engine": "lines",
  "voice_dir": "data/voices/cbmulti_omegaref",
@@ -38,13 +38,48 @@
   {
    "after": 24,
    "title": "अध्याय 3: ऋषि की माँग"
+  },
+  {
+   "after": 36,
+   "title": "अध्याय 4: ताड़का का वन"
+  },
+  {
+   "after": 48,
+   "title": "अध्याय 5: छठी रात"
+  },
+  {
+   "after": 60,
+   "title": "अध्याय 6: स्वर्ग से गिरी नदी"
+  },
+  {
+   "after": 69,
+   "title": "अध्याय 7: अदृश्य स्त्री"
+  },
+  {
+   "after": 78,
+   "title": "अध्याय 8: शिव का धनुष"
+  },
+  {
+   "after": 93,
+   "title": "अध्याय 9: फरसे वाला योद्धा"
+  },
+  {
+   "after": 102,
+   "title": "अध्याय 10: पहली कविता"
   }
  ],
  "sources": [
   "Valmiki Ramayana, Bala Kanda 15-16 (Ravan's boon leaves out humans; Vishnu will be born as a man; the being from the fire with the payasam)",
   "Bala Kanda 18-21 (births; Vishwamitra asks for Ram, not yet sixteen; Dasharatha faints and offers his army and himself; Ravan is behind Maricha and Subahu)",
   "Uttara Kanda 10 (Ravan offers a head every thousand years; calls humans blades of grass)",
-  "Dramatised, not in Valmiki: the empty golden cradle, some spoken lines"
+  "Bala Kanda 21-30 (Vashishtha persuades the king; bala and atibala; Tataka; the living weapons and their recall; six nights; Maricha thrown into the sea, Subahu killed)",
+  "Bala Kanda 38-44 (Sagara's sons, Bhagiratha, Shiva holds Ganga)",
+  "Bala Kanda 48-49 (Ahalya unseen in ashes, not stone; Ram touches her feet)",
+  "Bala Kanda 66-73 (Sita from the furrow, Shiva's bow, four weddings)",
+  "Bala Kanda 74-76 (Parashurama and Vishnu's bow)",
+  "Bala Kanda 2 (the first shloka)",
+  "Ayodhya Kanda 9 (the two old boons; Manthara reminds Kaikeyi)",
+  "Dramatised, not in Valmiki: the empty golden cradle, the kiss, the bird singing again, Sita's first look, Ram taking his father's hand, some spoken lines"
  ],
  "lines": [
   {
@@ -227,7 +262,402 @@
   {
    "text": "अब राजा के सामने दो ही रास्ते थे। वचन तोड़ दें। या अपने बेटे को, मौत के सामने भेज दें।",
    "mood": "grief",
+   "gap": 0.7
+  },
+  {
+   "text": "दरबार में सन्नाटा छा गया। तब गुरु वशिष्ठ धीरे से बोले। राजन, जाने दीजिए। ऋषि इसकी ढाल बनेंगे।",
+   "mood": "calm",
+   "gap": 0.6
+  },
+  {
+   "text": "काँपते हाथों से पिता ने बेटे का माथा चूमा। और राम को जाने दिया।",
+   "mood": "grief",
+   "gap": 0.5,
+   "hush": 0.3
+  },
+  {
+   "text": "भाई को अकेला कैसे जाने देते लक्ष्मण? वो भी साथ चल पड़े।",
+   "mood": "tender",
+   "gap": 2.5
+  },
+  {
+   "text": "सरयू के किनारे, ऋषि ने दोनों को दो गुप्त मंत्र दिए। बला और अतिबला।",
+   "mood": "wonder",
    "gap": 0.4
+  },
+  {
+   "text": "उस दिन से, न भूख उन्हें छू सकी, न थकान।",
+   "mood": "wonder",
+   "gap": 0.6
+  },
+  {
+   "text": "फिर आया एक ऐसा जंगल, जहाँ एक भी पक्षी नहीं गाता था।",
+   "mood": "fear",
+   "gap": 0.6,
+   "hush": 0.4
+  },
+  {
+   "text": "ये वन ताड़का का है। हज़ार हाथियों का बल है उसमें।",
+   "mood": "grave",
+   "gap": 0.45,
+   "pitch": -1.0
+  },
+  {
+   "text": "कभी वो एक सुंदर यक्षिणी थी। एक श्राप ने उसे राक्षसी बना दिया।",
+   "mood": "grief",
+   "gap": 0.5
+  },
+  {
+   "text": "राम, इसे मारो! पर राम का हाथ रुक गया। वो एक स्त्री थी।",
+   "mood": "urgent",
+   "gap": 0.5
+  },
+  {
+   "text": "ऋषि बोले, जो निर्दोषों की रक्षा करे, वही धर्म है।",
+   "mood": "grave",
+   "gap": 0.5
+  },
+  {
+   "text": "तभी जंगल दहाड़ उठा! चट्टानें बरसने लगीं!",
+   "mood": "urgent",
+   "gap": 0.35
+  },
+  {
+   "text": "राम ने हर चट्टान को हवा में ही चूर कर दिया।",
+   "mood": "urgent",
+   "gap": 0.45
+  },
+  {
+   "text": "ताड़का धूल में ग़ायब हो गई। अब राम उसे देख नहीं सकते थे। सिर्फ़ सुन सकते थे।",
+   "mood": "fear",
+   "gap": 0.6
+  },
+  {
+   "text": "उन्होंने आँखें बंद कीं। साँस रोकी। और तीर छोड़ दिया।",
+   "mood": "grave",
+   "gap": 1.2,
+   "hush": 0.4
+  },
+  {
+   "text": "जंगल शांत हो गया। और बरसों बाद, वहाँ एक पक्षी गाया।",
+   "mood": "tender",
+   "gap": 2.5
+  },
+  {
+   "text": "उस रात ऋषि ने राम को वो सौंपा, जो उन्होंने जीवन भर छिपाकर रखा था। दिव्य अस्त्र।",
+   "mood": "wonder",
+   "gap": 0.45
+  },
+  {
+   "text": "अँधेरे से वो एक-एक करके उठे। चक्र। वज्र। ब्रह्मास्त्र।",
+   "mood": "wonder",
+   "gap": 0.45
+  },
+  {
+   "text": "और एक किशोर के सामने, सब झुक गए। हम आपके हैं, राम।",
+   "mood": "wonder",
+   "gap": 0.6
+  },
+  {
+   "text": "ऋषि बोले, अस्त्र छोड़ना सब जानते हैं। उसे लौटा लेना, सिर्फ़ महावीर जानता है।",
+   "mood": "grave",
+   "gap": 0.6
+  },
+  {
+   "text": "फिर शुरू हुआ वो यज्ञ, जिसे राक्षस हर बार नष्ट कर देते थे। छह दिन। छह रातें। दोनों भाई एक पल नहीं सोए।",
+   "mood": "calm",
+   "gap": 0.5
+  },
+  {
+   "text": "पाँच रातें बीत गईं। कुछ नहीं हुआ।",
+   "mood": "fear",
+   "gap": 0.8,
+   "hush": 0.4
+  },
+  {
+   "text": "छठी रात, आसमान लाल हो गया।",
+   "mood": "grave",
+   "gap": 0.5
+  },
+  {
+   "text": "मारीच और सुबाहु! और उनके पीछे, राक्षसों की पूरी सेना!",
+   "mood": "urgent",
+   "gap": 0.4
+  },
+  {
+   "text": "राम का पहला बाण मारीच को लगा, और उसे समुद्र के पार फेंक दिया!",
+   "mood": "urgent",
+   "gap": 0.4
+  },
+  {
+   "text": "दूसरे बाण से सुबाहु राख हो गया। यज्ञ बच गया।",
+   "mood": "urgent",
+   "gap": 0.8
+  },
+  {
+   "text": "पर मारीच मरा नहीं था। राम ने उसे जीवित छोड़ दिया था।",
+   "mood": "grave",
+   "gap": 0.5,
+   "hush": 0.3
+  },
+  {
+   "text": "याद रखना ये नाम। एक दिन वो लौटेगा। सोने का हिरण बनकर।",
+   "mood": "grave",
+   "gap": 2.5
+  },
+  {
+   "text": "ऋषि उन्हें मिथिला की ओर ले चले। रास्ते में एक विशाल नदी मिली। राम ने पूछा, ये कहाँ से आई?",
+   "mood": "calm",
+   "gap": 0.45
+  },
+  {
+   "text": "स्वर्ग से, ऋषि मुस्कुराए। और इसे तुम्हारे ही पूर्वज लाए थे।",
+   "mood": "wonder",
+   "gap": 0.5
+  },
+  {
+   "text": "तुम्हारे वंश के साठ हज़ार राजकुमार, एक ऋषि के क्रोध से राख हो गए थे।",
+   "mood": "grave",
+   "gap": 0.45
+  },
+  {
+   "text": "उनकी आत्माएँ भटकती रहीं। उन्हें सिर्फ़ गंगा मुक्त कर सकती थी।",
+   "mood": "grief",
+   "gap": 0.5
+  },
+  {
+   "text": "तो राजा भगीरथ ने सब कुछ छोड़ दिया, और हज़ार साल तप किया।",
+   "mood": "calm",
+   "gap": 0.5
+  },
+  {
+   "text": "गंगा मान गई। पर उसका वेग इतना भयानक था, कि पूरी धरती टूट जाती!",
+   "mood": "urgent",
+   "gap": 0.45
+  },
+  {
+   "text": "तब शिव आगे आए। और पूरी नदी को, अपनी जटाओं में बाँध लिया!",
+   "mood": "wonder",
+   "gap": 0.7
+  },
+  {
+   "text": "फिर एक धारा छोड़ी। वो भगीरथ के पीछे-पीछे चली। और साठ हज़ार आत्माएँ मुक्त हो गईं।",
+   "mood": "tender",
+   "gap": 0.5
+  },
+  {
+   "text": "राम देर तक नदी को देखते रहे। उनके वंश ने एक वचन के लिए, स्वर्ग से नदी उतार दी थी।",
+   "mood": "tender",
+   "gap": 2.5
+  },
+  {
+   "text": "मिथिला से ठीक पहले, एक सूना आश्रम मिला। न कोई फूल। न कोई आवाज़। सिर्फ़ राख।",
+   "mood": "fear",
+   "gap": 0.5
+  },
+  {
+   "text": "यहाँ एक स्त्री रहती है, ऋषि बोले। पर उसे कोई देख नहीं सकता। अहल्या।",
+   "mood": "grave",
+   "gap": 0.5
+  },
+  {
+   "text": "इंद्र उसके पति का रूप धरकर आया था। और पति ने क्रोध में श्राप दे दिया।",
+   "mood": "grave",
+   "gap": 0.4
+  },
+  {
+   "text": "अदृश्य रहो! राख में पड़ी रहो! जब तक यहाँ राम न आएँ!",
+   "mood": "rage",
+   "gap": 0.6,
+   "pitch": -1.0
+  },
+  {
+   "text": "हज़ारों साल बीत गए। न किसी ने उसे देखा। न किसी ने पुकारा। वो बस, इंतज़ार करती रही।",
+   "mood": "grief",
+   "gap": 0.7,
+   "hush": 0.3
+  },
+  {
+   "text": "फिर एक दिन, किसी के क़दमों की आहट हुई।",
+   "mood": "wonder",
+   "gap": 0.6,
+   "hush": 0.3
+  },
+  {
+   "text": "राम ने भीतर पैर रखा। और राख चमक उठी!",
+   "mood": "wonder",
+   "gap": 0.6
+  },
+  {
+   "text": "अहल्या सामने खड़ी थी। और राम ने झुककर, उसके पैर छू लिए।",
+   "mood": "tender",
+   "gap": 0.5
+  },
+  {
+   "text": "जिसे पूरी दुनिया ने भुला दिया था, उसे राम ने सम्मान लौटा दिया।",
+   "mood": "tender",
+   "gap": 2.5
+  },
+  {
+   "text": "मिथिला में एक धनुष था, जिसे खींचकर लाने में पाँच हज़ार लोग लगते थे। स्वयं शिव का धनुष।",
+   "mood": "wonder",
+   "gap": 0.5
+  },
+  {
+   "text": "और वहीं थी एक राजकुमारी, जो धरती से जन्मी थी।",
+   "mood": "tender",
+   "gap": 0.45
+  },
+  {
+   "text": "राजा जनक खेत जोत रहे थे। अचानक हल रुका। और मिट्टी में, एक नन्ही बच्ची मुस्कुरा रही थी। सीता।",
+   "mood": "tender",
+   "gap": 0.6
+  },
+  {
+   "text": "जनक ने वचन दिया था। जो ये धनुष चढ़ाएगा, सीता का विवाह उसी से होगा।",
+   "mood": "grave",
+   "gap": 0.45
+  },
+  {
+   "text": "एक के बाद एक राजा आए। ज़ोर लगाया। पसीना बहाया। पर धनुष हिला तक नहीं।",
+   "mood": "urgent",
+   "gap": 0.5
+  },
+  {
+   "text": "तब ऋषि ने धीरे से कहा। बेटा राम, इस धनुष को देखो।",
+   "mood": "calm",
+   "gap": 0.5
+  },
+  {
+   "text": "हज़ारों आँखें, एक किशोर पर टिक गईं।",
+   "mood": "fear",
+   "gap": 0.6,
+   "hush": 0.3
+  },
+  {
+   "text": "राम ने उसे एक हाथ से उठा लिया। जैसे कोई खिलौना हो।",
+   "mood": "wonder",
+   "gap": 0.5
+  },
+  {
+   "text": "डोरी चढ़ाई। उसे कान तक खींचा। और धनुष, बीच से टूट गया!",
+   "mood": "urgent",
+   "gap": 0.4
+  },
+  {
+   "text": "धरती काँप उठी! लोग ज़मीन पर गिर पड़े!",
+   "mood": "urgent",
+   "gap": 0.9
+  },
+  {
+   "text": "और उस सन्नाटे में, सीता ने पहली बार राम को देखा।",
+   "mood": "tender",
+   "gap": 0.7,
+   "hush": 0.3
+  },
+  {
+   "text": "जनक रो पड़े। मेरा वचन पूरा हुआ।",
+   "mood": "grief",
+   "gap": 0.5
+  },
+  {
+   "text": "ख़बर अयोध्या पहुँची, और दशरथ दौड़े चले आए। वही पिता, जो बेटे को भेजने से काँप रहे थे।",
+   "mood": "tender",
+   "gap": 0.45
+  },
+  {
+   "text": "चार भाई। चार बहनें। एक मंडप। राम और सीता। लक्ष्मण और उर्मिला। भरत और मांडवी। शत्रुघ्न और श्रुतकीर्ति।",
+   "mood": "tender",
+   "gap": 0.5
+  },
+  {
+   "text": "लगा, जैसे अब सब कुछ ठीक हो गया है।",
+   "mood": "calm",
+   "gap": 2.5
+  },
+  {
+   "text": "पर घर लौटते समय, अचानक आँधी आ गई। दिन में ही रात हो गई।",
+   "mood": "fear",
+   "gap": 0.5
+  },
+  {
+   "text": "और धूल के बीच से, एक आदमी निकला। कंधे पर फरसा। आँखों में आग। परशुराम।",
+   "mood": "grave",
+   "gap": 0.5
+  },
+  {
+   "text": "वही, जिसने इक्कीस बार, धरती से योद्धा राजाओं को मिटा दिया था।",
+   "mood": "grave",
+   "gap": 0.5
+  },
+  {
+   "text": "तुमने शिव का धनुष तोड़ा है, राम? अब ये विष्णु का धनुष चढ़ाकर दिखाओ!",
+   "mood": "rage",
+   "gap": 0.5,
+   "pitch": -1.5
+  },
+  {
+   "text": "दशरथ हाथ जोड़कर गिड़गिड़ाए। मेरे बेटे को छोड़ दीजिए!",
+   "mood": "grief",
+   "gap": 0.6
+  },
+  {
+   "text": "पर इस बार, राम ने पिता का हाथ थाम लिया। और ख़ुद आगे बढ़े।",
+   "mood": "tender",
+   "gap": 0.6
+  },
+  {
+   "text": "एक ही पल में धनुष चढ़ गया। बाण सीधा परशुराम की ओर। बताइए, इसे कहाँ छोड़ूँ?",
+   "mood": "grave",
+   "gap": 0.7
+  },
+  {
+   "text": "परशुराम ने उन आँखों में झाँका। वहाँ कोई लड़का नहीं था। वहाँ स्वयं विष्णु थे।",
+   "mood": "wonder",
+   "gap": 0.6,
+   "hush": 0.3
+  },
+  {
+   "text": "उनका क्रोध पिघल गया। महायोद्धा ने सिर झुकाया, और चुपचाप पहाड़ों में लौट गया।",
+   "mood": "calm",
+   "gap": 2.5
+  },
+  {
+   "text": "अयोध्या में दीये जल उठे। जिस महल में कभी सूना पालना था, वहाँ अब हँसी गूँजती थी।",
+   "mood": "tender",
+   "gap": 0.6
+  },
+  {
+   "text": "ये कथा सबसे पहले, ऋषि वाल्मीकि ने गाई। और वो जन्मी थी, एक दुख से।",
+   "mood": "calm",
+   "gap": 0.5
+  },
+  {
+   "text": "एक शिकारी के तीर ने, प्रेम में डूबे पक्षियों का जोड़ा तोड़ दिया। ऋषि का दर्द, संसार की पहली कविता बन गया।",
+   "mood": "grief",
+   "gap": 0.6
+  },
+  {
+   "text": "उसी सुर में उन्होंने लिखी, रामायण। चौबीस हज़ार श्लोक।",
+   "mood": "wonder",
+   "gap": 0.6
+  },
+  {
+   "text": "और उस कथा का सबसे दर्दनाक मोड़, अभी बाकी था।",
+   "mood": "grave",
+   "gap": 0.6,
+   "hush": 0.3
+  },
+  {
+   "text": "क्योंकि राजा दशरथ, बरसों पहले, एक और वचन दे चुके थे। और उसे भूल चुके थे।",
+   "mood": "fear",
+   "gap": 0.6
+  },
+  {
+   "text": "पर महल की एक दासी को, सब याद था।",
+   "mood": "grave",
+   "gap": 0.4,
+   "hush": 0.4
   }
  ],
  "moods": [
@@ -322,6 +752,183 @@
    "line": 33,
    "mood": "tense",
    "style": "piano"
+  },
+  {
+   "line": 34,
+   "mood": "calm",
+   "style": "piano"
+  },
+  {
+   "line": 37,
+   "mood": "calm",
+   "style": "bansuri",
+   "early": 1.9
+  },
+  {
+   "line": 39,
+   "mood": "tense",
+   "style": "sitar"
+  },
+  {
+   "line": 44,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 46,
+   "mood": "tense",
+   "style": "cinematic"
+  },
+  {
+   "line": 48,
+   "mood": "calm",
+   "style": "bansuri"
+  },
+  {
+   "line": 49,
+   "mood": "tense",
+   "style": "santoor",
+   "early": 1.9
+  },
+  {
+   "line": 50,
+   "mood": "epic",
+   "style": "santoor"
+  },
+  {
+   "line": 53,
+   "mood": "calm",
+   "style": "sitar"
+  },
+  {
+   "line": 54,
+   "mood": "tense",
+   "style": "sitar"
+  },
+  {
+   "line": 56,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 59,
+   "mood": "tense",
+   "style": "piano"
+  },
+  {
+   "line": 61,
+   "mood": "calm",
+   "style": "bansuri",
+   "early": 1.9
+  },
+  {
+   "line": 63,
+   "mood": "tense",
+   "style": "sitar"
+  },
+  {
+   "line": 65,
+   "mood": "calm",
+   "style": "santoor"
+  },
+  {
+   "line": 66,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 68,
+   "mood": "calm",
+   "style": "bansuri"
+  },
+  {
+   "line": 70,
+   "mood": "tense",
+   "style": "piano",
+   "early": 1.9
+  },
+  {
+   "line": 76,
+   "mood": "calm",
+   "style": "santoor"
+  },
+  {
+   "line": 79,
+   "mood": "epic",
+   "style": "santoor",
+   "early": 1.9
+  },
+  {
+   "line": 80,
+   "mood": "calm",
+   "style": "bansuri"
+  },
+  {
+   "line": 82,
+   "mood": "tense",
+   "style": "sitar"
+  },
+  {
+   "line": 86,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 89,
+   "mood": "calm",
+   "style": "bansuri"
+  },
+  {
+   "line": 91,
+   "mood": "calm",
+   "style": "santoor"
+  },
+  {
+   "line": 94,
+   "mood": "tense",
+   "style": "cinematic",
+   "early": 1.9
+  },
+  {
+   "line": 97,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 98,
+   "mood": "tense",
+   "style": "piano"
+  },
+  {
+   "line": 100,
+   "mood": "epic",
+   "style": "cinematic"
+  },
+  {
+   "line": 101,
+   "mood": "calm",
+   "style": "santoor"
+  },
+  {
+   "line": 103,
+   "mood": "calm",
+   "style": "bansuri",
+   "early": 1.9
+  },
+  {
+   "line": 105,
+   "mood": "tense",
+   "style": "piano"
+  },
+  {
+   "line": 107,
+   "mood": "tense",
+   "style": "sitar"
+  },
+  {
+   "line": 109,
+   "mood": "epic",
+   "style": "cinematic"
   }
  ],
  "ambience": [
@@ -354,6 +961,42 @@
    "from_line": 26,
    "to_line": 27,
    "db": -32
+  },
+  {
+   "file": "sa3_jungle_day_loop",
+   "from_line": 43,
+   "to_line": 45,
+   "db": -32
+  },
+  {
+   "file": "sa3_night_loop",
+   "from_line": 49,
+   "to_line": 55,
+   "db": -32
+  },
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 65,
+   "to_line": 67,
+   "db": -30
+  },
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 94,
+   "to_line": 101,
+   "db": -29
+  },
+  {
+   "file": "sa3_rain_thunder_loop",
+   "from_line": 95,
+   "to_line": 98,
+   "db": -31
+  },
+  {
+   "file": "sa3_night_loop",
+   "from_line": 108,
+   "to_line": 109,
+   "db": -30
   }
  ]
 }

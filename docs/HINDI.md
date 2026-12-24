@@ -58,11 +58,13 @@ Standalone Hindi-first Shorts `episodes/fmNN-<slug>-hi/` (brief: docs/FAMOUS_MOM
 `en_id` is its own id (there is no English original yet). Spoken subscribe line at the end.
 
 ## Horizontal long videos (sample 2026-12-24)
-First one: `episodes/long01-bal-kand-hi` (opening of Bal Kand, three chapters). It is drawn new for 16:9, not cropped from the Shorts.
+First one: `episodes/long01-bal-kand-hi` (all of Bal Kand, ten chapters). It is drawn new for 16:9, not cropped from the Shorts.
 - `script.json`: `"format": "wide"` turns on 1920x1080 (`?wide=1`: calm cuts, one-line subtitles at the bottom, small badge). `tempo` 1.4375 = the Shorts pace 1.15 x 1.25 (Pankaj: 125% of the joined video). `chapters` holds the YouTube chapter names and first lines. A line may carry `mood` and `pitch` (semitones). A `moods` entry may carry `style` (loads `data/music_<style>_<mood>.mp3`) and `early` (seconds before the line).
 - Places, props and acting helpers for wide shots: `src/kit/wide.js`. Shot options: `flash`, `mix` (dissolve seconds), `cam` default is the centre.
 - Script rule: one connected story. Open on the most tense moment, go back to explain it, end each chapter on an open question. No "follow for the next part" inside the video.
 - Order: `tools/hindi/voices.py cbmulti <ep>` (about 45 s a line on CPU) > transcribe every raw line and compare > `tools/voice.py` > `tools/words.py` > `EP=.. SCALE=0.44 node tools/capture.mjs check` > `cues` > `tools/mix.py` > `capture.mjs video`.
 - Low-resolution test render: `SCALE=0.4448 FPS=24`. Leave both out for the full 1920x1080 render.
 - Music files are gitignored: this episode uses `music_{cinematic,santoor,bansuri,...}_*.mp3` copied from `episodes/ep02-ravan-boon/data/`.
-- Sample chapters (152 s): 0:00 एक वचन · 0:17 रावण की भूल · 1:01 सूना पालना · 1:41 ऋषि की माँग. File: project files `reels/hindi/long/SAMPLE-horizontal-bal-kand-opening.mp4` (854x480). The full version still needs EP1's first-poem part and EP5-12.
+- Full version (same episode folder): 110 lines, cold open + 10 chapters. `shots.js` holds the opening to chapter 3, `shots2.js` the rest, new places and props are in `src/kit/wide2.js` (river, Himalaya, ashram, Janaka's hall, wedding canopy, storm, living weapons, Shiva's bow). The threads that tie the chapters: a promise and its price, mercy that comes back (Maricha), and father and son changing places.
+- Voice memory: each `voices.py cbmulti` process needs about 6 GB; run two side by side with `ONLY=` splits. `tools/estimate.py <ep> --wps 3.0` gives timing for drawing before the voice exists.
+- Sample (152 s, first 3 chapters, 854x480): project files `reels/hindi/long/SAMPLE-horizontal-bal-kand-opening.mp4`.
