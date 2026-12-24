@@ -408,3 +408,13 @@ Hindi YouTube audience (Studio, 28 days to Dec 22): India 91.5%, age 25-44 68%, 
 
 ### 2026-12-24 · Pankaj on the horizontal sample (first 2.5 minutes)
 "This is good". Full version made in the same style (8:06, ten chapters), waiting for his review.
+
+### 2026-12-24 14:30 UTC · Numbers check, all four channels (public counts)
+| Channel | Views | Since 03:25 UTC | Videos | Followers |
+|---|---|---|---|---|
+| Hindi YouTube | ~12,025 | +882 | 30 (+5) | 11 |
+| English Instagram | 8,698 | +14 | 48 | 1 |
+| Hindi Instagram | 2,575 | +119 | 20 (+1) | 1 |
+| English YouTube | 969 | +49 | 48 | 5 |
+
+Hindi YouTube counts over 1,000 are rounded by YouTube, so its total is approximate. Hindi Instagram EP1 and EP4 still at 0, EP15 at 1. No follower change.
