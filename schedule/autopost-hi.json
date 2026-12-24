@@ -320,6 +320,13 @@
       "video": "hi/HI-EP43-voice-in-forest.mp4"
     },
     {
+      "id": "fm01-hanuman-forgot-hi",
+      "slot": "2026-12-26T12:00:00Z",
+      "video": "hi/HI-fm01-hanuman-forgot-hi.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "famous-moment"
+    },
+    {
       "id": "ep44-false-sage-hi",
       "slot": "2026-12-26T13:30:00Z",
       "video": "hi/HI-EP44-false-sage.mp4"
@@ -355,6 +362,13 @@
       "video": "hi/HI-EP50-kabandha.mp4"
     },
     {
+      "id": "fm02-ravan-last-lessons-hi",
+      "slot": "2026-12-27T12:00:00Z",
+      "video": "hi/HI-fm02-ravan-last-lessons-hi.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "famous-moment"
+    },
+    {
       "id": "ep51-kabandha-freed-hi",
       "slot": "2026-12-27T13:30:00Z",
       "video": "hi/HI-EP51-kabandha-freed.mp4"
@@ -363,6 +377,13 @@
       "id": "ep52-shabari-hi",
       "slot": "2026-12-27T15:30:00Z",
       "video": "hi/HI-EP52-shabari-v2.mp4"
+    },
+    {
+      "id": "fm03-squirrel-bridge-hi",
+      "slot": "2026-12-28T12:00:00Z",
+      "video": "hi/HI-fm03-squirrel-bridge-hi.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "famous-moment"
     }
   ],
   "thumbRetryAt": "2026-12-24T19:38:19.663Z",
