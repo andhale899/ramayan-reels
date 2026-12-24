@@ -70,3 +70,6 @@ On Dec 20 we found 10 English episodes (EP36-39, EP48-53) uploaded to YouTube tw
 5. The workflows' final "Save state" step now retries the push 5 times.
 
 Agents: never clear `yt`, `ytClaim` or move ids around in the queue files by hand without checking Studio first. To replace a video on purpose, keep the old id in `ytPrev` and set the old video Private or delete it in Studio.
+
+## Big files (long videos, 2026-12-24)
+GitHub refuses files over 100 MB, and main should stay small. So a long video is split (`split -b 90M -d -a 2 X.mp4 X.mp4.part`) into `videos/parts/` on a side branch that is never merged. The queue entry gets `"big": {"branch", "sha256"}`; the Action joins the parts, checks the sha256 and uploads. Delete the parts from the branch once `yt` has an id. Other entry fields: `first: true` = upload ahead of the slot order (the slot itself is unchanged), `cover` = path of the cover jpg. `post.md` keeps the heading "YouTube Shorts title" because the parser looks for it.

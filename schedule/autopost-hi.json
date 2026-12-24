@@ -392,6 +392,31 @@
       "video": "hi/HI-fm03-squirrel-bridge-hi.mp4",
       "ig": "skip (YouTube only)",
       "lane": "famous-moment"
+    },
+    {
+      "id": "long01-bal-kand-hi",
+      "slot": "2026-12-27T14:30:00Z",
+      "video": "hi/HI-LONG-bal-kand-horizontal.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "long",
+      "first": true,
+      "cover": "thumbs/hi/HI-LONG01.jpg",
+      "big": {
+        "branch": "claude/project-thread-if3pzl",
+        "sha256": "b0ca80fe3e1bc2e5eef697a5bd022f2f205da1d9445b8f193f909083d468f173"
+      }
+    },
+    {
+      "id": "long01v-bal-kand-ep01-12-hi",
+      "slot": "2027-01-03T13:30:00Z",
+      "video": "hi/HI-LONG-bal-kand-ep01-12-v2.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "long",
+      "cover": "thumbs/hi/HI-LONG01V.jpg",
+      "big": {
+        "branch": "claude/project-thread-if3pzl",
+        "sha256": "306aa5aede4dabaec2373f7dc5776b8efd11f0d994047af70cd33ee5bd8fe162"
+      }
     }
   ],
   "thumbRetryAt": "2026-12-24T19:38:19.663Z"
