@@ -101,9 +101,9 @@ export function buildShots() {
     hero(K.RAM, { x: 330, y: feet(1.0, 1380), s: 1.0, t, noQuiver: true, eyes: 'sad', mouth: 'smile' });
     hero(SUGRIVA, { x: 760, y: feet(1.0, 1380), s: 1.0, t, eyes: 'n', mouth: 'smile', look: -0.3 });
   });
-  shot(16, 'फ़ॉलो', { punch: 0, zoom: 0.08, note: 'calm end card: fire at dusk, slow fade' }, (lt, d, t, w) => {
+  shot(16, 'सब्सक्राइब', { punch: 0, zoom: 0.08, note: 'calm end card: fire at dusk, slow fade' }, (lt, d, t, w) => {
     PL.sky(t, { mood: 'storm', scroll: 0 }); FX.vignette(0.5); fire(540, 1250, t, 0.7);
-    FX.pill('अगले रहस्य के लिए फ़ॉलो करें', 540, 1100, 44, '#8E1E2E', '#FFFFFF', eo(seg(lt, w + 0.3, w + 0.9))); endFade(lt, d);
+    FX.pill('आगे की कहानी के लिए सब्सक्राइब करें', 540, 1100, 44, '#8E1E2E', '#FFFFFF', eo(seg(lt, w + 0.3, w + 0.9))); endFade(lt, d);
   });
   // ---- sample SFX (assets/sfx via tools/mix.py cue type "sfx"; db is relative to the voice). Ambience beds are in script.json "ambience".
   const sfx = (t, file, o = {}) => cue(t, 'sfx', { file, ...o });

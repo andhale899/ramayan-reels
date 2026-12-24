@@ -25,7 +25,11 @@ accounts (YouTube @ramayanretoldhindi, Instagram @ramayan.retold.hindi), catchin
    वाल्मीकि, नारद, ब्रह्मा, विष्णु, शिव, विश्वामित्र, वशिष्ठ, अयोध्या, लंका, मिथिला, जनक, अगस्त्य, शूर्पणखा, मारीच.
 2. SAME number of lines, same order and meaning per line (line indices drive shots, music moods, ambience, sfx).
    Keep it as short as the English or shorter: the reel must stay <= ~70 s (check_hi: estimate <= 80 s).
-   Last line: calm soft CTA, e.g. "आगे की कहानी के लिए फ़ॉलो करें।" (no "Part N", no loud sting).
+   Last line, **EP53 onwards (audit 2026-12-24): a spoken subscribe line**, calm: "आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।"
+   and the end pill "आगे की कहानी के लिए सब्सक्राइब करें" (anchor the last shot on 'सब्सक्राइब'). check_hi.py fails without it.
+   EP53 to do before rendering: it estimates 77 s real, so shorten lines (each changed line: delete its old
+   `data/voices/cbmulti_omegaref/NN.wav`, voices.py skips existing files), and write its `post.md`.
+   EP1-52 keep their old "फ़ॉलो करें" line, no re-render. No "Part N", no loud sting.
 3. Every line gets `"mood"`: grave | urgent | wonder | calm. EP1-25 have no `ambience`/`sfx` yet: add them as in
    `tools/rerender/README.md` step 2 (1-2 beds, 8-14 word-anchored sfx, only real actions/objects). EP26-52 already
    have them: just change each sfx `word` to the Hindi word in that line.

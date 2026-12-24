@@ -27,6 +27,8 @@ def check(eid):
     LW = [words_of(l['text']) for l in S['lines']]
     for i, l in enumerate(S['lines']):
         if re.search(r'[A-Za-z]', l['text']): errs.append(f'line {i} still has Latin letters: {l["text"][:60]}')
+    if (m := re.match(r'ep(\d+)', eid)) and int(m[1]) >= 53 and 'सब्सक्राइब' not in S['lines'][-1]['text']:
+        errs.append('last line has no spoken subscribe line (docs/HINDI.md, EP53 onwards)')
     if not S.get('title_hi'): errs.append('title_hi empty')
     for c in S.get('sfx', []):
         if c['line'] >= len(LW) or not has(LW[c['line']], c.get('word', '')): errs.append(f"sfx word not in line {c['line']}: {c.get('word')}")

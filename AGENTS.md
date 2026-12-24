@@ -43,7 +43,7 @@ Kaggle AI model credits $10/day and $100/month.
 - Confirm jobs actually run on the GPU (log torch.cuda.is_available()); the Kaggle panel should show GPU hours used.
 
 ## Posting and browser rules (Pankaj, 2026-12-07)
-- Posting times: **through Dec 25: 3 a day at 7 AM, 1 PM, 8 PM IST** (01:30Z, 07:30Z, 14:30Z; queue in `schedule/autopost.json` ends with EP52 on Dec 25 01:30Z). **From Dec 26: 1 a day at 8 PM IST (14:30Z)**, in episode order, Instagram + YouTube (Pankaj, 2026-12-13, audit fix 6). New queue entries after Dec 25 get one slot per day at `T14:30:00Z`. BA = IST minus 8 h 30 min.
+- Posting times: what is already queued stays (English EP46-55, 2 a day, through Dec 28 01:30Z; Hindi YouTube catch-up through Dec 27). **After that 1 a day at 8 PM IST (14:30Z = 11:30 AM Buenos Aires) on every channel; English is a dub of the Hindi episode.** Slot plan: `docs/SCHEDULE.md`, "From Dec 28". Hindi Instagram: 1 reel a day since Dec 24.
 - Always close unneeded Chrome tabs once a browser job is done.
 - Claude in Chrome caveat: closing tabs down to one (or moving them) can drop the whole tab group, losing any files picked in those tabs. Keep at least 2 tabs in the group while working; close the extra ones only at the very end. Recreate a lost group with tabs_context_mcp createIfEmpty.
 - YouTube upload dialog: don't press Escape inside it (it closes the dialog); click a heading to dismiss hashtag suggestions.
@@ -108,4 +108,4 @@ Project folder on his Windows laptop: `C:\Users\andha\Videos\ramayan-reels` (a c
 - Write scripts like `tools/soundlab/emotion_e3.py` (EP51-55; one line = "text | mood intensity [pause_after]"): 17-19 acted lines, short sentences, a spoken question or a name called out, intensity 0.7-1.0, few `calm` lines, no `tempo`, `gap` 0.5, `music_db` -17. **Aim for 130-135 words: 138-141 words gave 67-69 s, 146-148 words gave 74-77 s.**
 - New episode: add it to `NEW` in that script (it writes script.json and copies music), a Sonnet agent writes shots.js + post.md, add a cover entry, `thumbs/EPNN.jpg`, merge, then Action `render44` with the ids (about 1 h, all in parallel).
 - Before posting: `junkcheck.py`, transcribe the final mp4 against the script, look at `docs/voice-compare/v44/<id>.jpg`. Then add to `schedule/autopost.json` and dispatch `autopost` (YouTube); Instagram via `tools/ig-web`.
-- **Posting slots: EP46-55 go out 2 a day at 14:30Z and 01:30Z (11:30 AM and 10:30 PM Buenos Aires), through Dec 28 01:30Z.** Pankaj's Dec 13 pick was 1 a day from Dec 26 (14:30Z); he has not said it is replaced, and on Dec 23 he said "We'll see when we want to upload them." Check the pace with him before slotting EP56+.
+- **Posting slots: EP46-55 go out 2 a day through Dec 28 01:30Z, then English is 1 a day** as a dub of the Hindi episode (Pankaj, Dec 24, audit plan). Slots: `docs/SCHEDULE.md`, "From Dec 28". Write the Hindi script first, then dub it.

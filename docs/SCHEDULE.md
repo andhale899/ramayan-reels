@@ -39,3 +39,22 @@ EP5-12 use the v3 files (videos/EPNN-*-v3.mp4, music style per docs/MUSIC_LOG.md
 | 11 | ep11-bow-breaks | Fri Dec 11, 1 PM | 07:30Z |
 | 12 | ep12-parashurama | Fri Dec 11, 8 PM | 14:30Z |
 Note: YT EP5-10 were uploaded before the question rewrite, so their end question is the older wording.
+
+## From Dec 28: 1 a day (audit plan, Pankaj 2026-12-24)
+Hindi first; English is a dub of the Hindi episode (same pictures and story, English voice in the emotion format), IG + YT.
+All slots 14:30Z = 8 PM IST = 11:30 AM Buenos Aires. These are RESERVED slots, not queue entries: nothing goes into
+`schedule/autopost*.json` until the video exists and passed the story and voice check.
+
+| Date | Hindi YouTube (story lane) | English IG + YT |
+|---|---|---|
+| Mon Dec 28 | EP53 Sugriva pact | Dub of famous-moment sample 1 (EP55 already goes out this day at 01:30Z) |
+| Tue Dec 29 | EP54 One arrow, seven trees | Dub of famous-moment sample 2 |
+| Wed Dec 30 | EP55 Why Ram could not shoot | Dub of famous-moment sample 3 |
+| Thu Dec 31 | EP56 Vali vs Sugriva rematch, Tara's warning | EP56 dub |
+| Jan 1 onwards | EP57, EP58 ... one a day | The same episode's dub, same day |
+
+- English EP53-55 are already out by Dec 28, so English waits there for Hindi to catch up. The three samples fill those days
+  ONLY if Pankaj has approved them; otherwise leave the slot empty. Do not write English-only episodes to fill it.
+- If the Hindi episode is late, its English dub waits too. No doubling up afterwards.
+- Hindi Instagram runs on its own queue: 1 a day, EP21 on Dec 24 to EP52 about Jan 24, then EP53 onwards.
+- Hindi EP53 onwards ends with the spoken subscribe line (docs/HINDI.md). The famous-moment lane has its own slots.
