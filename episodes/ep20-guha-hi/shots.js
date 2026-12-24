@@ -66,7 +66,7 @@ export function buildShots() {
 
   // 1 HOOK
   { add({ id: 'S01', at: 0, punch: 0.0, zoom: 0.16, cam: [540, 760], note: 'HOOK: Guha face close-up, arms wide, offering, hook text',
-      draw(lt, d, t) { dawn(t); FX.vignette(0.35); K.hero(GUHA, { x: 540, y: 1530, s: 1.6, t, armR: ARM.bless, armL: [0.3, 2.2], eyes: 'norm', mouth: 'smile', look: 0.1 }); hookText('निषाद राजा ने', 'राम को दिया पूरा राज्य', eob(seg(lt, 0.05, 0.3)), 250); } });
+      draw(lt, d, t) { dawn(t); FX.vignette(0.35); K.hero(GUHA, { x: 540, y: 1530, s: 1.6, t, armR: ARM.bless, armL: [0.3, 2.2], eyes: 'norm', mouth: 'smile', look: 0.1 }); hookText('निषाद राजा ने', 'राम को दिया पूरा राज्य', eob(seg(lt, 0.05, 0.3)), 345); } });
     cue(0.05, 'whoosh', { gain: 0.5 }); cue(Wd('राज्य', 0) - 0.05, 'sparkle', { dur: 1.2, gain: 0.6 }); }
   // 2 name
   { const st = cut(1);

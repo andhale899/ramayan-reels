@@ -73,7 +73,7 @@ export function buildShots() {
 
   // 1 HOOK
   { add({ id: 'S01', at: 0, punch: 0.0, zoom: 0.16, cam: [540, 760], note: 'HOOK: Ram face close-up, determined, river behind, hook text',
-      draw(lt, d, t) { jade(t); FX.vignette(0.3); K.hero(K.RAM, { x: 540, y: 1530, s: 1.6, t, armR: ARM.down, eyes: '\x6e', mouth: 'smile', brow: -0.3, look: 0.2, noQuiver: true }); hookText('बेड़ा बनाया', 'और नदी पार की', eob(seg(lt, 0.05, 0.3)), 250); } });
+      draw(lt, d, t) { jade(t); FX.vignette(0.3); K.hero(K.RAM, { x: 540, y: 1530, s: 1.6, t, armR: ARM.down, eyes: '\x6e', mouth: 'smile', brow: -0.3, look: 0.2, noQuiver: true }); hookText('बेड़ा बनाया', 'और नदी पार की', eob(seg(lt, 0.05, 0.3)), 345); } });
     cue(0.05, 'whoosh', { gain: 0.5 }); cue(Wd('बेड़े', 0) - 0.05, 'plop'); }
   // 2 confluence
   { const st = cut(1);

@@ -50,7 +50,7 @@ export function buildShots() {
       draw(lt, d, t) {
         PL.ayodhya(t, {}); grey(0.55); FX.vignette(0.5);
         K.hero(BHARAT_W, { x: 540, y: 1520, s: 1.65, t, armR: ARM.chest, eyes: 'wide', mouth: lt > cu ? '\x6f' : 'flat', brow: 0.9, look: 0.1 });
-        FX.glowText('श्राप दिया', 540, 200, 100, '#F2F4F8', eob(seg(lt, 0.15, 0.4)), 0); FX.glowText('अपनी माँ को', 540, 310, 100, '#FFB3B3', eob(seg(lt, 0.25, 0.5)), 0);
+        FX.glowText('अपनी माँ को', 540, 330, 100, '#FFB3B3', eob(seg(lt, 0.15, 0.4)), 0); FX.glowText('श्राप दिया', 540, 445, 100, '#F2F4F8', eob(seg(lt, 0.25, 0.5)), 0);
       } });
     cue(0.1, 'whoosh', { gain: 0.5 }); cue(cu, 'thud', { gain: 0.8 });
   }
