@@ -94,7 +94,7 @@ export function buildShots() {
   }
   // 5 · silent city
   {
-    const st = cut(4), si = Wd('चुप', 4) - st;
+    const st = cut(4), si = Wd('सन्नाटा', 4) - st;
     add({ id: 'S05', at: st, punch: 0.1, pan: [-30, 0, 30, 0], zoom: 0.1, cam: [540, 840], note: 'Bharat small on the empty street, grey city, nobody around',
       draw(lt, d, t) {
         street(t); darkLamps(t);
@@ -140,7 +140,7 @@ export function buildShots() {
   }
   // 9 · horrified
   {
-    const st = cut(8), ki = Wd('मार', 8) - st;
+    const st = cut(8), ki = Wd('जान', 8) - st;
     add({ id: 'S09', at: st, punch: 0.25, zoom: 0.26, cam: [540, 760], shake: (lt) => (lt > ki ? 12 : 3), note: 'Bharat extreme close-up, horror turning to fury, shock lines',
       draw(lt, d, t) {
         PL.palaceChamber(t, {}); FX.flash('#3A0A10', 0.3); grey(0.2); FX.vignette(0.55);
