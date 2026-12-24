@@ -93,6 +93,7 @@ Project folder on his Windows laptop: `C:\Users\andha\Videos\ramayan-reels` (a c
 - Growth and monetization: `docs/GROWTH_PLAYBOOK.md`
 - What performs (pattern study, re-check after EP7-12): `docs/PERFORMANCE_STUDY.md`
 - Why reach is stuck + 3-day fix plan (2026-12-11): `docs/REACH_DIAGNOSIS.md`
+- **Latest audit + strategy (2026-12-24): `docs/AUDIT_2026-12-24.md`** (Hindi YouTube first, hold viewers and win subscribers, famous-moment samples, one long video test; next read Dec 29).
 - Why every reel stalls at ~150 views, other creators compared, top 3 causes + tests (2026-12-13): `docs/WHY_STALLED_2026-12-13.md`
 - Cheap IG stats: on instagram.com in Browser 2, JS `fetch("/api/v1/media/<numeric id>/info/", {headers: {"x-ig-app-id": "936619743392459"}})` returns play_count, like_count, comment_count as JSON for every reel in one call (no page loads).
 - Auto-poster (YouTube automated by the autopost Action): `docs/AUTOPOST.md`. **YouTube: post ONLY to the English channel UCX6-yo5ABbBrcWcnQAiCSTA. The same Google account has a Hindi channel; a token made with it picked uploads there (happened 2026-12-09, see AUTOPOST.md 'Wrong-channel incident'). The uploader now refuses the wrong channel.**
