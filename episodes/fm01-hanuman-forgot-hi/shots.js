@@ -147,7 +147,7 @@ export function buildShots() {
     FX.glow(540, lerp(900, 470, u), 260, '#FFC040', 0.9);
     nm(lt, w, 'बल भूल जाओगे', 540, 320, '#8E1E2E', 60);
   });
-  add(Wd('जब', 2) - 0.08, Wd('याद', 2), { zoom: 0.16, cam: [540, 850], hit: 'sparkle', note: 'his strength is sealed in a ball of light until someone reminds him' }, (lt, d, t, w) => {
+  add(Wd('किसी', 2) - 0.08, Wd('याद', 2), { zoom: 0.16, cam: [540, 850], hit: 'sparkle', note: 'his strength is sealed in a ball of light until someone reminds him' }, (lt, d, t, w) => {
     blueSky('#081C44', '#163A6E', '#2F5C8A', 1500);
     for (let i = 0; i < 40; i++) ell(rnd(i) * 1080, rnd(i + 5) * 1300, 3, 3, '#FFF1DE');
     FX.glow(540, 870, 560, '#FFC040', 0.6); ell(540, 870, 230, 230, 'rgba(255,208,64,0.9)'); ell(470, 800, 80, 80, '#FFF3B0');
