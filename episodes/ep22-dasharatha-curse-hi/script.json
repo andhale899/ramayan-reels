@@ -15,7 +15,7 @@
   ],
   "lines": [
     {
-      "text": "अँधेरे में आवाज़ पर तीर चला, और वो एक बालक निकला।",
+      "text": "अँधेरे में आवाज़ पर तीर चला, और एक बालक को जा लगा।",
       "en": "He shot at a sound in the dark, and it was a boy.",
       "mood": "urgent"
     },
@@ -60,7 +60,7 @@
       "mood": "calm"
     },
     {
-      "text": "पिता रोए, फिर उन्हें श्राप दिया।",
+      "text": "बालक के पिता रोए, फिर दशरथ को श्राप दिया।",
       "en": "The father wept, then cursed him.",
       "mood": "grave"
     },
