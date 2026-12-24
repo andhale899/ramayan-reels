@@ -4,7 +4,8 @@
 //   node tools/autopost/run.mjs test-ig <file>  -> publish a test Reel to Instagram (it goes public!)
 // Videos are committed in the repo under videos/ (the GitHub API blocks release uploads for agents).
 import fs from 'node:fs';
-import { execSync } from 'node:child_process';
+import { execSync, execFileSync } from 'node:child_process';
+import crypto from 'node:crypto';
 import { load, save, parsePost, HI, SCHEDULE } from './lib.mjs';
 import { ytUpload, ytThumb, YT_CHANNEL, ytTokenTag, YT_TOKEN_SECRET } from './youtube.mjs';
 import { igPublish } from './instagram.mjs';
@@ -29,7 +30,7 @@ function nextPacificMidnight() {
   for (let h = 0; h <= 26; h++) { const t = start + h * 3600e3; if (/^(24|0?0)$/.test(fmt.format(new Date(t)))) return new Date(t + 10 * 60e3); }
   return new Date(now + 8 * 3600e3);
 }
-s.episodes.sort((a, b) => Date.parse(a.slot) - Date.parse(b.slot));
+s.episodes.sort((a, b) => (b.first ? 1 : 0) - (a.first ? 1 : 0) || Date.parse(a.slot) - Date.parse(b.slot));   // first: true = upload before the rest
 // NO-DOUBLE-UPLOAD GUARD (2026-12-20, after 10 English episodes were found uploaded twice):
 // 1) Before each YouTube upload the run writes e.ytClaim and PUSHES the queue file. If that push fails, no upload.
 // 2) After the upload the id is saved and pushed at once. A claim with no id left in the repo means a run died or
@@ -48,6 +49,18 @@ function pushState(msg) {
   }
   return false;
 }
+// Long videos are too big for main (100 MB per file). They sit as videos/parts/<name>.partNN on a side branch until they are uploaded:
+// queue entry { "big": { "branch": "...", "sha256": "..." } }. Joined here just before the upload, never committed. (docs/AUTOPOST.md)
+function fetchBig(e, file) {
+  const git = (...a) => execFileSync('git', a, { maxBuffer: 200e6 });
+  git('fetch', '-q', '--depth', '1', 'origin', `refs/heads/${e.big.branch}`);
+  const tip = git('rev-parse', 'FETCH_HEAD').toString().trim(), base = `videos/parts/${e.video.split('/').pop()}.part`;
+  const parts = git('ls-tree', '-r', '--name-only', tip, 'videos/parts/').toString().split('\n').filter((x) => x.startsWith(base)).sort();
+  const buf = Buffer.concat(parts.map((x) => git('cat-file', 'blob', `${tip}:${x}`)));
+  const sum = crypto.createHash('sha256').update(buf).digest('hex');
+  if (sum !== e.big.sha256) throw new Error(`big file check failed: ${parts.length} parts, sha256 ${sum}`);
+  fs.writeFileSync(file, buf); console.log(e.id, 'joined', parts.length, 'parts', buf.length, 'bytes');
+}
 const ytDone = new Set(s.episodes.filter((x) => x.yt).map((x) => x.video));
 // Covers for videos not in the queue (EP1 was uploaded by hand): s.extraThumbs = { "EP01": "<yt id>" } -> set once, then marked done.
 // If YouTube refuses covers (403, channel not yet allowed custom thumbnails), all cover tries pause 24 h (s.thumbRetryAt).
@@ -59,7 +72,10 @@ for (const [ep, id] of Object.entries(s.extraThumbs || {})) {
 }
 for (const e of s.episodes) {
   const slot = Date.parse(e.slot); const file = `videos/${e.video}`;
-  if (!fs.existsSync(file)) continue;            // video not attached to the release yet
+  if (e.big && !e.yt && !e.ytClaim && !ytStop && ytUploads < 6 && !fs.existsSync(file)) {
+    try { fetchBig(e, file); } catch (x) { console.error(e.id, 'BIG FILE', x.message); failed++; continue; }
+  }
+  if (!fs.existsSync(file) && !(e.big && e.yt)) continue;            // video not attached to the release yet
   const post = parsePost(`episodes/${e.id}/post.md`);
   // YouTube: upload in slot order (private + publishAt = slot). A slot already missed (e.g. after a wrong-channel fix)
   // is uploaded PUBLIC right away, still in episode order, so the story never skips. Stop for the day on quota errors.
@@ -79,7 +95,7 @@ for (const e of s.episodes) {
       if (/quota|uploadLimitExceeded/i.test(x.message)) { ytStop = true; s.ytBlockedUntil = (/uploadLimit/i.test(x.message) ? new Date(now + 6 * 3600e3) : nextPacificMidnight()).toISOString(); console.log('YouTube paused until', s.ytBlockedUntil); } else failed++; }
   }
   // YouTube cover: thumbs/EPNN.jpg (2026-12-09, cover style B). 403 = retried daily (see thumbRetryAt); other errors recorded, not retried.
-  const thumb = HI ? `thumbs/hi/${e.video.slice(3, 10)}.jpg` : `thumbs/${e.video.slice(0, 4)}.jpg`;   // Hindi: thumbs/hi/HI-EPNN.jpg
+  const thumb = e.cover ? e.cover : HI ? `thumbs/hi/${e.video.slice(3, 10)}.jpg` : `thumbs/${e.video.slice(0, 4)}.jpg`;   // Hindi: thumbs/hi/HI-EPNN.jpg
   if (e.yt && !e.thumb && !e.thumbErr && !ytStop && thumbOk && fs.existsSync(thumb)) {
     try { e.thumb = await ytThumb(e.yt, thumb); console.log(e.id, 'YT thumbnail set'); } catch (x) { console.error(e.id, 'YT thumb', x.message); if (/ 403 /.test(x.message)) thumbFail(x); else e.thumbErr = x.message.slice(0, 200); }
   }
