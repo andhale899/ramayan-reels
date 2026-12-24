@@ -1,10 +1,11 @@
-// HORIZONTAL long video, Hindi (sample = the opening): the king's promise -> Ravan's mistake -> the empty cradle -> "give me Ram".
+// HORIZONTAL long video, Hindi full Bal Kand; this file = opening to chapter 3: the king's promise -> Ravan's mistake -> the empty cradle -> "give me Ram".
 // Sets and props: src/kit/wide.js. Keep faces and hands above y ~930 (subtitles at 1008).
 import { ctx, clamp, lerp, seg, eo, eio, eob, rnd, TAU } from '../../src/core/lib.js';
 import { L, Le, Wd, T } from '../../src/core/timing.js';
 import * as K from '../../src/kit/characters.js';
 import * as FX from '../../src/kit/fx.js';
 import * as S from '../../src/kit/wide.js';
+import { part2 } from './shots2.js';   // chapters 3 (end) to 10
 const { ARM } = K, { stand, talk, blink } = S;
 const mir = (a) => [-a[0], -a[1]];
 const bust = (s, headY = 430) => headY + 428 * s;      // body y that puts the head at headY (close-ups)
@@ -350,10 +351,6 @@ export function buildShots() {
   add(at('वचन', 33), 'break his word', fork(-1), { zoom: 0.05, cam: [700, 520] });
   add(at('या', 33), 'or send his son to face death', fork(1), { zoom: 0.08, cam: [1200, 520] });
   cue(at('वचन', 33), 'sa3_taiko_hit', -15); cue(at('या', 33), 'sa3_taiko_hit', -14); cue(at('मौत', 33), 'sa3_heartbeat', -11, { dur: 3 });
-  add(Le(33) + 0.75, 'Ram takes one step forward; next chapter tease', (lt, d, t) => {
-    S.court(t, { p: 100, throne: false, doors: false, dim: 0.62 }); S.beam(960, 300, 0.6, '#FFF1C8', 40); K.hero(BOY, { x: 960, y: stand(0.74 + lt * 0.02, 935), s: 0.74 + lt * 0.02, t, kid: 1, walk: lt < 1.3 ? lt * 4.8 : null, eyes: 'n', mouth: 'smile', wind: 0.5 }); S.motes(t, 50);
-    const k = eo(seg(lt, 1.2, 1.7)); S.dim(0.55 * k); ctx.save(); ctx.globalAlpha = k; ctx.font = '900 44px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#F2B632'; ctx.fillText('अगला अध्याय', 960, 420); ctx.restore(); if (k > 0) FX.glowText('ताड़का का वन', 960, 545, 130, '#FFD76A', 0.9 + 0.1 * k); S.shade(0.7);
-  }, { zoom: 0.08, cam: [960, 560], mix: 0.35 });
-  cue(Le(33) + 0.75, 'sa3_staff_tap', -20); cue(Le(33) + 1.95, 'sa3_boom_deep', -11);
+  part2({ add, cue, cut, at, says, chapter });
   return { shots, cues: CUES };
 }

@@ -405,3 +405,6 @@ Hindi YouTube audience (Studio, 28 days to Dec 22): India 91.5%, age 25-44 68%, 
 
 ### 2026-12-24 · Pankaj on the joined Bal Kand (EP1-12, 11:14)
 "It's little disconnected, but as a story, it looks good." Wants 125% of its speaking speed, story-wise sections, horizontal format, good props and movement, script and emotions, animation and music effects. "The script should be more engaging. People should stay to watch." Sample made: `episodes/long01-bal-kand-hi`, waiting for his review.
+
+### 2026-12-24 · Pankaj on the horizontal sample (first 2.5 minutes)
+"This is good". Full version made in the same style (8:06, ten chapters), waiting for his review.
