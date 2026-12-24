@@ -9,6 +9,8 @@ Pankaj, 2026-12-09: the old devotional tune (and the code "dum-dum-dum-dum" aler
 - To use a style on an episode: copy the 3 master tracks into episodes/<id>/data/, set script.json `"music": "kaggle"` and
   `"music_style": "<style>"`, then `python3 tools/mix.py episodes/<id>` and render.
 - Sound effects alarm, sparkle, tock are OFF by default (tools/mix.py SKIP / script.json `mix_skip`).
+- **2026-12-24 correction:** a bug in tools/mix.py muted the recorded tracks in Shorts mixed from 2026-12-09 on; they played synth music
+  whatever style the table says. So don't compare styles from those episodes. Fixed 2026-12-24; styles are real again for new renders.
 - Compare: when logging stats in feedback/FEEDBACK.md, note the style. Look at avg % viewed, likes, shares per style.
 
 | episode | style | why | slot (UTC) |

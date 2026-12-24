@@ -21,7 +21,7 @@ Repo made PUBLIC 2026-12-11 (Pankaj) so GitHub Actions minutes are free. Never c
 | auto-fallback | If Kaggle's GPU queue stays stuck ~100 min, `kaggle-audio` now starts `cpu-voice` for that episode by itself and ends green (warning, no failure email). `dashboard` retries its push up to 5 times when other Actions push to main at the same moment. | nothing to do |
 | voice (quick local fallback) | Kokoro on CPU | `python tools/voice.py episodes/<id> && python tools/words.py episodes/<id>` |
 | check + sound cues | headless Chrome | `EP=<id> node tools/capture.mjs check` then `EP=<id> node tools/capture.mjs cues` |
-| mix | numpy | `python tools/mix.py episodes/<id>` (music "kaggle" = ACE-Step tracks crossfaded by `moods`; "score" = built-in synth) |
+| mix | numpy | `python tools/mix.py episodes/<id>` (music "kaggle" = recorded ACE-Step tracks crossfaded by `moods`, **the default sound since 2026-12-24**, style from `music_style`; the log must say `recorded music: ...`; "score" = built-in synth, not used) |
 | QA | contact sheet, look at every frame | `EP=<id> node tools/capture.mjs sheet review/all.jpg 0.5 10` |
 | render | 1080x1920 30 fps MP4 | `EP=<id> node tools/capture.mjs video episodes/<id>/renders/<name>.mp4` |
 
