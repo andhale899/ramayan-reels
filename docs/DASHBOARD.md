@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 05:05 AM IST (08:35 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 05:40 AM IST (09:10 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -1890,7 +1890,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > राम मुस्कुराए। मेरी तो पत्नी है, सीता।
 > मेरे भाई लक्ष्मण से पूछो, वे अकेले हैं।
 > लक्ष्मण हँसे। मैं तो बस राम का सेवक हूँ।
-> शूर्पणखा का मीठा चेहरा क्रोध से भर गया।
+> शूर्पणखा का मीठा चेहरा गुस्से से लाल हो गया।
 > उसका असली रूप सामने आया।
 > वह सीता को मारने झपटी।
 > राम चिल्लाए, लक्ष्मण, रोको उसे!
@@ -2059,7 +2059,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > उसका रथ टूटा, और वह गदा लिए पैदल लड़ा।
 > राम ने इंद्र का दिया एक दहकता बाण निकाला।
 > उन्होंने छोड़ा, और खर गिर पड़ा।
-> सूरज एक शांत मैदान पर उगा।
+> सूरज अब शांत मैदान पर चमक रहा था।
 > ऋषि बाहर आए और उन्हें आशीर्वाद दिया।
 > सीता दौड़कर राम से लिपट गईं।
 > पर एक राक्षस, अकंपन, बच निकला था।
