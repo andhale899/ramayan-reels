@@ -1,0 +1,199 @@
+{
+ "title": "Why Hanuman Forgot His Strength",
+ "title_hi": "हनुमान अपनी ताक़त क्यों भूल गए?",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda, sarga 36 (young Hanuman breaks the sages' ritual vessels; they curse him to forget his strength until reminded)",
+  "Kishkindha Kanda, sargas 64-67 (the vanaras stop at the sea, 100 yojanas; Jambavan reminds Hanuman of his birth and his childhood leap at the sun; Hanuman grows huge); Sundara Kanda, sarga 1 (the leap)"
+ ],
+ "lines": [
+  {
+   "text": "बचपन की एक शरारत की वजह से हनुमान अपनी ताक़त भूल गए।",
+   "mood": "wonder",
+   "en": "Because of one childhood prank, Hanuman forgot his strength."
+  },
+  {
+   "text": "वो खेल-खेल में ऋषियों के यज्ञ के बर्तन तोड़ देते थे।",
+   "mood": "calm",
+   "en": "In play, he used to break the sages' ritual pots."
+  },
+  {
+   "text": "ऋषियों ने शाप दिया, तुम अपना बल भूल जाओगे, जब तक कोई याद न दिलाए।",
+   "mood": "grave",
+   "en": "The sages cursed him: you will forget your strength until someone reminds you."
+  },
+  {
+   "text": "बरसों बाद, सीता को खोजती वानर सेना समुद्र पर रुक गई।",
+   "mood": "urgent",
+   "en": "Years later, the monkey army searching for Sita was stopped by the sea."
+  },
+  {
+   "text": "लंका सौ योजन दूर थी। इतनी लंबी छलाँग कौन लगाता?",
+   "mood": "urgent",
+   "en": "Lanka was a hundred yojanas away. Who could leap that far?"
+  },
+  {
+   "text": "तब बूढ़े जाम्बवान बोले, हनुमान, तुम पवन के पुत्र हो।",
+   "mood": "wonder",
+   "en": "Then old Jambavan said: Hanuman, you are the son of the Wind."
+  },
+  {
+   "text": "बचपन में तुम सूरज को फल समझकर आसमान में उछले थे!",
+   "mood": "wonder",
+   "en": "As a child you took the sun for a fruit and leapt into the sky!"
+  },
+  {
+   "text": "हनुमान को सब याद आ गया, और उनका शरीर पहाड़ जैसा बढ़ गया।",
+   "mood": "urgent",
+   "en": "Hanuman remembered everything, and his body grew like a mountain."
+  },
+  {
+   "text": "उन्होंने छलाँग लगाई, और समुद्र के ऊपर उड़ चले।",
+   "mood": "urgent",
+   "en": "He leapt, and flew over the sea."
+  },
+  {
+   "text": "रामायण के ऐसे और रहस्यों के लिए चैनल को सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Subscribe to the channel for more such secrets of the Ramayan."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "calm"
+  },
+  {
+   "line": 7,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "birds_forest_loop",
+   "from_line": 0,
+   "to_line": 2,
+   "db": -31
+  },
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 3,
+   "to_line": 8,
+   "db": -29
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 9,
+   "to_line": 9,
+   "db": -33,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "शरारत",
+   "line": 0,
+   "dt": -0.1,
+   "file": "monkey_chatter",
+   "db": -27
+  },
+  {
+   "word": "तोड़",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_branch_snap",
+   "db": -25
+  },
+  {
+   "word": "शाप",
+   "line": 2,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -26
+  },
+  {
+   "word": "सेना",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_monkeys_call",
+   "db": -28
+  },
+  {
+   "word": "छलाँग",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -28
+  },
+  {
+   "word": "जाम्बवान",
+   "line": 5,
+   "dt": -0.1,
+   "file": "sa3_staff_tap",
+   "db": -25
+  },
+  {
+   "word": "उछले",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -25
+  },
+  {
+   "word": "पहाड़",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -23
+  },
+  {
+   "word": "छलाँग",
+   "line": 8,
+   "dt": -0.1,
+   "file": "sa3_leap_land",
+   "db": -23
+  },
+  {
+   "word": "उड़",
+   "line": 8,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -23
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "famous-moment",
+ "test": "famous-moment samples 2026-12-24 (docs/AUDIT_2026-12-24.md)",
+ "en_id": "fm01-hanuman-forgot-hi",
+ "no_fadein": true
+}

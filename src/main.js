@@ -150,7 +150,7 @@ function draw(tf) {
     drawCaption(t); drawBrand(t - OPEN.until, T.dur, OP.script); return;
   }
   // fade to black at the end (re-cut: no fade-in, the first frame is the picture)
-  const fade = RC.on ? clamp((RC.dur - tf) / 0.35) : Math.min(clamp(t / 0.25), clamp((T.dur - t) / 0.35));
+  const fade = RC.on ? clamp((RC.dur - tf) / 0.35) : Math.min(OP.script.no_fadein ? 1 : clamp(t / 0.25), clamp((T.dur - t) / 0.35));   // no_fadein: frame 0 is the picture (famous-moment lane)
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
   if (!(RC.on && OP.script.recut.hookY != null && tf < 2.2)) drawCaption(t);   // a low hook replaces the caption
   if (RC.on) { const asking = RC.askAt != null && tf >= RC.askAt && tf < RC.askAt + 3.6; if (tf > 2.2 && !asking) drawBrand(tf - 2.2, RC.dur, OP.script); drawRecutOverlays(tf); }
