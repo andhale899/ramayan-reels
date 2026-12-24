@@ -10,7 +10,7 @@ keep uploading every 2 hours". Since Dec 23 a scheduled task runs this
 runbook; since Dec 24 it runs once a day (11:37 AM Buenos Aires = 8:07 PM IST) until EP52 is posted (about Jan 24).
 When the Schedule switch appears in step 6, schedule the rest at the `slot` times instead and stop the task.
 
-Queue: `schedule/autopost-hi.json`. The next episode = the first entry (story order) with no `ig`.
+Queue: `schedule/autopost-hi.json`. The next episode = the first entry (story order) with no `ig`. Entries with `ig: "skip (YouTube only)"` (`fmNN` samples) are never posted here and don't count as the last post.
 Video `videos/<video>`, cover `thumbs/hi/HI-EPNN.jpg`, caption = "## Instagram caption" of `episodes/<id>/post.md`.
 
 Steps (Claude in Chrome, Windows browser deviceId 312054d4-30c7-4327-a354-b0da3fb25696: go by deviceId, the "Browser N" names swap; never the Mac, no GitHub login needed: repo is public)
