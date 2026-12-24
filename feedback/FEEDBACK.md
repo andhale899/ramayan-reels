@@ -389,3 +389,13 @@ Pankaj picked "Use all 3": EP48, 49, 52 now use the -v2 files in schedule/autopo
 
 ### 2026-12-24 00:10 UTC · Story and voice check of everything not live yet (Pankaj's ask)
 Pankaj: EP52's line did not make sense, and every voice must be checked against the story before upload. Read all queued scripts and transcribed all 37 waiting videos (Hindi EP25-52, English EP47-55). English: all fine. Hindi: unclear lines fixed and re-rendered in EP27, 30, 38, 39, 43, 48, 49, 50, 51, 52 (EP52 now "इसीलिए राम को मीठे फल मिले"). EP35 line 9 had about 2 s of made-up words after the sentence (a voice model slip the script check cannot see): re-rendered. Old YouTube copies of EP27 and EP30 set to Private (`ytPrev`), new ones upload in the same slots. Rule: docs/HINDI.md "Story and voice check".
+
+### 2026-12-24 03:25 UTC · Numbers check, all four channels (public counts)
+| Channel | Views | Since Dec 23 16:45 UTC | Videos | Followers |
+|---|---|---|---|---|
+| Hindi YouTube | ~11,143 | +1,118 | 25 | 11 |
+| English Instagram | 8,684 | +124 | 48 | 1 |
+| Hindi Instagram | 2,456 | +124 | 19 | 1 |
+| English YouTube | 920 | +35 | 48 | 5 |
+
+Hindi Instagram EP1 and EP4 still at 0, EP15 at 1 (cause unknown). No channel gained a follower.
