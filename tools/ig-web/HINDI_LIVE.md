@@ -1,13 +1,13 @@
-# Hindi Instagram: post the next episode LIVE (3 a day)
+# Hindi Instagram: post the next episode LIVE (1 a day)
 
-> Resumed Dec 23 at **3 a day** (Pankaj's pick) after the Dec 22 lock, which came while posting every 2 hours.
+> **1 a day since Dec 24** (audit plan, Pankaj tapped "Run the full plan"); a missed day is not made up. Resumed Dec 23 at 3 a day after the Dec 22 lock, which came while posting every 2 hours.
 > **If a post fails ("couldn't be shared") or a lock/recovery page appears: do not retry or touch that page.** Pause the
 > scheduled task, put a STOP note here, record it, and tell Pankaj.
 
 Why: @ramayan.retold.hindi is a new Creator account. Instagram web shows NO "Schedule" switch for it yet
 (checked Dec 20 twice, Dec 23) and instagram.com/scheduled_content/ is 404. Pankaj (Dec 20): "if it doesn't allow,
 keep uploading every 2 hours". Since Dec 23 a scheduled task runs this
-runbook 3 times a day (11:37 AM, 3:37 PM, 10:37 PM Buenos Aires) until EP52 is posted.
+runbook; since Dec 24 it runs once a day (11:37 AM Buenos Aires = 8:07 PM IST) until EP52 is posted (about Jan 24).
 When the Schedule switch appears in step 6, schedule the rest at the `slot` times instead and stop the task.
 
 Queue: `schedule/autopost-hi.json`. The next episode = the first entry (story order) with no `ig`.
