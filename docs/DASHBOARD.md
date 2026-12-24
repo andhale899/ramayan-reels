@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 09:18 AM IST (12:48 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 08:02 PM IST (11:32 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -69,7 +69,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details open><summary><b>EP48 · Jatayu's Last Words</b> (scheduled, music: sitar)</summary>
+<details open><summary><b>EP48 · Jatayu's Last Words</b> (live, music: sitar)</summary>
 
 ![](https://i.ytimg.com/vi/qb4gkDuAcrk/mqdefault.jpg)<br>
 **Hook:** This bird stayed alive just long enough to say one name.
@@ -246,7 +246,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-e2/script.json) · [post](../episodes/ep47-ram-asks-trees-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live ⏳ needs your OK | piano | Thu 24 Dec 07:00 AM IST<br>Wed 10:30 PM BA | [YT](https://youtube.com/shorts/x45m5GirXfw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP47-ram-asks-trees-e2-v44.mp4](../videos/EP47-ram-asks-trees-e2-v44.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees-hi/script.json) · [post](../episodes/ep47-ram-asks-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
 | 47 | [Ram Asks the Trees](../episodes/ep47-ram-asks-trees/script.json) · [post](../episodes/ep47-ram-asks-trees/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP47-ram-asks-trees.mp4](../videos/EP47-ram-asks-trees.mp4) | - |
-| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-e2/script.json) · [post](../episodes/ep48-jatayu-last-words-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/qb4gkDuAcrk) · [IG](https://instagram.com/reel/scheduled-e2) | [EP48-jatayu-last-words-e2-v44.mp4](../videos/EP48-jatayu-last-words-e2-v44.mp4) | - |
+| 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-e2/script.json) · [post](../episodes/ep48-jatayu-last-words-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live ⏳ needs your OK | sitar | Thu 24 Dec 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/qb4gkDuAcrk) · [IG](https://instagram.com/reel/scheduled-e2) | [EP48-jatayu-last-words-e2-v44.mp4](../videos/EP48-jatayu-last-words-e2-v44.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-v2-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
@@ -272,9 +272,8 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Wed 23 Dec 08:00 PM IST · EP46 The Empty Hut (live)
 - Thu 24 Dec 07:00 AM IST · EP47 Ram Asks the Trees (live)
-- Thu 24 Dec 08:00 PM IST · EP48 Jatayu's Last Words (scheduled)
+- Thu 24 Dec 08:00 PM IST · EP48 Jatayu's Last Words (live)
 - Fri 25 Dec 07:00 AM IST · EP49 The Prince Who Gave a Bird a Funeral (scheduled)
 - Fri 25 Dec 08:00 PM IST · EP50 The Giant With No Head (scheduled)
 - Sat 26 Dec 07:00 AM IST · EP51 The Monster Who Showed Ram the Way (scheduled)
