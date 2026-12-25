@@ -75,6 +75,23 @@ Result: see "Sample result" at the end of this file.
 - 2.5D with Claude + Blender: https://pasqualepillitteri.it/en/news/31182/how-to-make-25d-animated-videos-claude-blender
 - 3D models for consistent AI characters: https://goremy.ai/blog/articles/3d-to-ai-video-pipeline-artlist-models-cozy-clay
 
-## Sample result
+## Sample result (2026-12-25)
 
-(pending: filled in when the first Kaggle run finishes)
+It works. File for Pankaj: project files `reels/samples-3d/SAMPLE-3D-real-ram-archer.mp4` (and `SAMPLE-3D-real-side-by-side.mp4`).
+Repo copies: `lab/anim3d/shots/ram-archer/out/strong-v2-key.mp4` (576x1024, 4 s), `key.jpg` (the first picture).
+
+What the three tries showed:
+
+| Try | What changed | Result |
+|---|---|---|
+| 1 | clay clip + text prompt only | Pose, bow move and camera followed exactly; the person became real, but the set stayed grey and only the half-size pass fit in memory (288x512). |
+| 2a | an open image model (FLUX.2 klein 4B) repaints clay frame 0 as a realistic still | Excellent stills in about 1 minute each, same pose and framing as the clay frame. 4 options made, option 0 picked. |
+| 2b | clay clip + that still as first frame + tiled full-size pass | Realistic 576x1024 clip: dawn sea, rocks, saffron dhoti, the draw and release, the camera push-in, with wave sound. |
+
+So the recipe is: **clay clip (motion) + one realistic first picture (look) -> video**. The picture is the key; text alone is not enough.
+
+Flaws seen in the sample: a faint vertical seam in the sky in the second half (from tiling the full-size pass), the drawing hand is mushy at the release, and the face is "a handsome man", not yet a fixed Ram.
+
+Cost on the free Kaggle T4 for one 4 s shot: about 70 minutes (20 min first pass, 42 min full-size pass, the rest downloads and loading), plus about 10 minutes for the first pictures. A 30 s scene (7 shots) is roughly 8 GPU hours, a quarter of the weekly free quota. A stronger GPU (24 GB) would do the same shot in a few minutes.
+
+How to re-run: edit `lab/anim3d/shots/<shot>/shot.json` (`only_keyframes: true` makes only the first pictures; copy the picked one to `key.jpg`, keep it small because Kaggle refuses kernel sources over about 1 MB; then `only_keyframes: false`) and start the Action `kaggle-video` with the shot id.
