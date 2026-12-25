@@ -1,0 +1,29 @@
+[{"stream_name":"stdout","time":0.982194568,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g | head -2; df -h / /kaggle/working /kaggle/tmp /tmp 2\u003e/dev/null\n"}
+,{"stream_name":"stdout","time":1.053254542,"data":"  name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":1.053282518,"data":"  Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.053288578,"data":"  Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.053293031,"data":"                 total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.053308275,"data":"  Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":1.053312085,"data":"  Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":1.053322489,"data":"  overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.053326452,"data":"  /dev/loop2       20G  1.4M   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.053330581,"data":"  overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.053337223,"data":"  -\u003e exit 1 in 0s\n"}
+,{"stream_name":"stdout","time":1.0649489189999999,"data":"work dir /tmp/ltx, free 2684 GB\n"}
+,{"stream_name":"stdout","time":1.0649657160000001,"data":"$ pip install -q uv 'huggingface_hub[cli]' hf_transfer\n"}
+,{"stream_name":"stdout","time":7.035432906,"data":"  WARNING: huggingface-hub 1.33.0 does not provide the extra 'cli'\n"}
+,{"stream_name":"stdout","time":7.035464254,"data":"  -\u003e exit 0 in 6s\n"}
+,{"stream_name":"stdout","time":7.035469968,"data":"$ git clone --depth 1 https://github.com/Lightricks/LTX-2 /tmp/ltx/LTX-2\n"}
+,{"stream_name":"stdout","time":8.200454131,"data":"  Cloning into '/tmp/ltx/LTX-2'...\n"}
+,{"stream_name":"stdout","time":8.200515241,"data":"  -\u003e exit 0 in 1s\n"}
+,{"stream_name":"stdout","time":8.200524694,"data":"$ uv sync --frozen\n"}
+,{"stream_name":"stdout","time":8.215578958,"data":"  error: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"}
+,{"stream_name":"stdout","time":8.215596919,"data":"  -\u003e exit 1 in 0s\n"}
+,{"stream_name":"stderr","time":8.215781241,"data":"failed: uv sync --frozen\n"}
+,{"stream_name":"stderr","time":10.355765572,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10.355795101,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10.636359584000001,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10.636390798,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11.588731924,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12.680982556,"data":"[NbConvertApp] Writing 936252 bytes to __results__.html\n"}
+]

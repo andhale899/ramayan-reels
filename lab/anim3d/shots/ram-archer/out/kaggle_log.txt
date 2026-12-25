@@ -1,0 +1,21 @@
+$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g | head -2; df -h / /kaggle/working /kaggle/tmp /tmp 2>/dev/null
+  name, memory.total [MiB]
+  Tesla T4, 15360 MiB
+  Tesla T4, 15360 MiB
+                 total        used        free      shared  buff/cache   available
+  Mem:              31           1          25           0           4          30
+  Filesystem      Size  Used Avail Use% Mounted on
+  overlay         8.0T  5.6T  2.5T  70% /
+  /dev/loop2       20G  1.4M   20G   1% /kaggle/working
+  overlay         8.0T  5.6T  2.5T  70% /
+  -> exit 1 in 0s
+work dir /tmp/ltx, free 2684 GB
+$ pip install -q uv 'huggingface_hub[cli]' hf_transfer
+  WARNING: huggingface-hub 1.33.0 does not provide the extra 'cli'
+  -> exit 0 in 6s
+$ git clone --depth 1 https://github.com/Lightricks/LTX-2 /tmp/ltx/LTX-2
+  Cloning into '/tmp/ltx/LTX-2'...
+  -> exit 0 in 1s
+$ uv sync --frozen
+  error: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.
+  -> exit 1 in 0s
