@@ -1,80 +1,237 @@
-[{"stream_name":"stdout","time":0.963996289,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g | head -2; df -h / /kaggle/working /kaggle/tmp /tmp 2\u003e/dev/null\n"}
-,{"stream_name":"stdout","time":1.024345522,"data":"  name, memory.total [MiB]\n"}
-,{"stream_name":"stdout","time":1.024396022,"data":"  Tesla T4, 15360 MiB\n"}
-,{"stream_name":"stdout","time":1.02440136,"data":"  Tesla T4, 15360 MiB\n"}
-,{"stream_name":"stdout","time":1.024405623,"data":"                 total        used        free      shared  buff/cache   available\n"}
-,{"stream_name":"stdout","time":1.024409788,"data":"  Mem:              31           1          25           0           4          30\n"}
-,{"stream_name":"stdout","time":1.024414079,"data":"  Filesystem      Size  Used Avail Use% Mounted on\n"}
-,{"stream_name":"stdout","time":1.02441791,"data":"  overlay         8.0T  5.6T  2.5T  70% /\n"}
-,{"stream_name":"stdout","time":1.024421703,"data":"  /dev/loop2       20G  1.4M   20G   1% /kaggle/working\n"}
-,{"stream_name":"stdout","time":1.024425615,"data":"  overlay         8.0T  5.6T  2.5T  70% /\n"}
-,{"stream_name":"stdout","time":1.02446363,"data":"  -\u003e exit 1 in 0s\n"}
-,{"stream_name":"stdout","time":1.031338527,"data":"work dir /tmp/ltx, free 2684 GB\n"}
-,{"stream_name":"stdout","time":1.031398792,"data":"$ pip install -q uv huggingface_hub hf_transfer\n"}
-,{"stream_name":"stdout","time":6.596295002,"data":"  -\u003e exit 0 in 6s\n"}
-,{"stream_name":"stdout","time":6.599532589,"data":"$ ffmpeg -v error -y -i /tmp/ltx/clay.mp4 -frames:v 1 /tmp/ltx/clay0.png\n"}
-,{"stream_name":"stdout","time":7.289345813,"data":"  -\u003e exit 0 in 1s\n"}
-,{"stream_name":"stdout","time":7.289680069,"data":"$ uv venv -q --python 3.12 /tmp/ltx/kvenv\n"}
-,{"stream_name":"stdout","time":7.600080219,"data":"  -\u003e exit 0 in 0s\n"}
-,{"stream_name":"stdout","time":7.600106809,"data":"$ uv pip install -q --python /tmp/ltx/kvenv/bin/python torch torchvision transformers accelerate sentencepiece protobuf pillow git+https://github.com/huggingface/diffusers.git\n"}
-,{"stream_name":"stdout","time":66.575448715,"data":"  -\u003e exit 0 in 59s\n"}
-,{"stream_name":"stdout","time":66.575481096,"data":"$ /tmp/ltx/kvenv/bin/python /tmp/ltx/key.py\n"}
-,{"stream_name":"stdout","time":576.97950369,"data":"  \n"}
-,{"stream_name":"stdout","time":576.980046112,"data":"  Loading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":576.980063976,"data":"  Loading pipeline components...:  20%|██        | 1/5 [00:00\u003c00:00,  7.75it/s]The config attributes {'force_upcast': True} were passed to AutoencoderKLFlux2, but are not expected and will be ignored. Please verify your config.json configuration file.\n"}
-,{"stream_name":"stdout","time":576.980072183,"data":"  \n"}
-,{"stream_name":"stdout","time":576.980542554,"data":"  Loading pipeline components...:  40%|████      | 2/5 [00:00\u003c00:00,  4.89it/s]\n"}
-,{"stream_name":"stdout","time":576.980558051,"data":"  Loading pipeline components...:  60%|██████    | 3/5 [00:01\u003c00:00,  2.24it/s]\n"}
-,{"stream_name":"stdout","time":576.980564587,"data":"  Loading pipeline components...:  80%|████████  | 4/5 [00:01\u003c00:00,  1.82it/s]\n"}
-,{"stream_name":"stdout","time":576.980569748,"data":"  Loading pipeline components...: 100%|██████████| 5/5 [00:01\u003c00:00,  2.72it/s]\n"}
-,{"stream_name":"stdout","time":576.980575752,"data":"  \n"}
-,{"stream_name":"stdout","time":576.980593108,"data":"    0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":576.980598832,"data":"   25%|██▌       | 1/4 [00:31\u003c01:34, 31.62s/it]\n"}
-,{"stream_name":"stdout","time":576.980624743,"data":"   50%|█████     | 2/4 [00:47\u003c00:44, 22.36s/it]\n"}
-,{"stream_name":"stdout","time":576.980629915,"data":"   75%|███████▌  | 3/4 [01:03\u003c00:19, 19.66s/it]\n"}
-,{"stream_name":"stdout","time":576.980643428,"data":"  100%|██████████| 4/4 [01:20\u003c00:00, 18.59s/it]\n"}
-,{"stream_name":"stdout","time":576.980648411,"data":"  100%|██████████| 4/4 [01:20\u003c00:00, 20.22s/it]\n"}
-,{"stream_name":"stdout","time":576.980652976,"data":"  saved key 0 (576, 1024)\n"}
-,{"stream_name":"stdout","time":576.980656802,"data":"  \n"}
-,{"stream_name":"stdout","time":576.980668731,"data":"    0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":576.980680472,"data":"   25%|██▌       | 1/4 [00:11\u003c00:35, 11.88s/it]\n"}
-,{"stream_name":"stdout","time":576.980735558,"data":"   50%|█████     | 2/4 [00:30\u003c00:31, 15.77s/it]\n"}
-,{"stream_name":"stdout","time":576.98074336,"data":"   75%|███████▌  | 3/4 [00:48\u003c00:16, 16.70s/it]\n"}
-,{"stream_name":"stdout","time":576.980747709,"data":"  100%|██████████| 4/4 [01:05\u003c00:00, 16.92s/it]\n"}
-,{"stream_name":"stdout","time":576.980760774,"data":"  100%|██████████| 4/4 [01:05\u003c00:00, 16.36s/it]\n"}
-,{"stream_name":"stdout","time":576.980830606,"data":"  saved key 1 (576, 1024)\n"}
-,{"stream_name":"stdout","time":576.980845538,"data":"  \n"}
-,{"stream_name":"stdout","time":576.980850053,"data":"    0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":576.980854559,"data":"   25%|██▌       | 1/4 [00:11\u003c00:33, 11.04s/it]\n"}
-,{"stream_name":"stdout","time":576.980859183,"data":"   50%|█████     | 2/4 [00:29\u003c00:30, 15.31s/it]\n"}
-,{"stream_name":"stdout","time":576.980863412,"data":"   75%|███████▌  | 3/4 [00:47\u003c00:16, 16.68s/it]\n"}
-,{"stream_name":"stdout","time":576.980896193,"data":"  100%|██████████| 4/4 [01:05\u003c00:00, 17.01s/it]\n"}
-,{"stream_name":"stdout","time":576.980901896,"data":"  100%|██████████| 4/4 [01:05\u003c00:00, 16.29s/it]\n"}
-,{"stream_name":"stdout","time":576.980906088,"data":"  saved key 2 (576, 1024)\n"}
-,{"stream_name":"stdout","time":576.980909889,"data":"  \n"}
-,{"stream_name":"stdout","time":576.980915179,"data":"    0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stdout","time":576.980919155,"data":"   25%|██▌       | 1/4 [00:10\u003c00:30, 10.27s/it]\n"}
-,{"stream_name":"stdout","time":576.980977566,"data":"   50%|█████     | 2/4 [00:28\u003c00:29, 14.95s/it]\n"}
-,{"stream_name":"stdout","time":576.980987811,"data":"   75%|███████▌  | 3/4 [00:46\u003c00:16, 16.54s/it]\n"}
-,{"stream_name":"stdout","time":576.98099227,"data":"  100%|██████████| 4/4 [01:04\u003c00:00, 16.94s/it]\n"}
-,{"stream_name":"stdout","time":576.980995989,"data":"  100%|██████████| 4/4 [01:04\u003c00:00, 16.12s/it]\n"}
-,{"stream_name":"stdout","time":576.981002786,"data":"  saved key 3 (576, 1024)\n"}
-,{"stream_name":"stdout","time":576.982176127,"data":"  -\u003e exit 0 in 510s\n"}
-,{"stream_name":"stdout","time":576.982285141,"data":"keyframe: /kaggle/working/out/key_0.png\n"}
-,{"stream_name":"stdout","time":576.982296277,"data":"$ ls -la /kaggle/working/out\n"}
-,{"stream_name":"stdout","time":577.002518974,"data":"  total 4188\n"}
-,{"stream_name":"stdout","time":577.002556086,"data":"  drwxr-xr-x 2 root root    4096 Dec 25 07:08 .\n"}
-,{"stream_name":"stdout","time":577.002573361,"data":"  drwxr-xr-x 3 root root    4096 Dec 25 06:58 ..\n"}
-,{"stream_name":"stdout","time":577.002576243,"data":"  -rw-r--r-- 1 root root 1087629 Dec 25 07:03 key_0.png\n"}
-,{"stream_name":"stdout","time":577.002578514,"data":"  -rw-r--r-- 1 root root 1075290 Dec 25 07:05 key_1.png\n"}
-,{"stream_name":"stdout","time":577.00258068,"data":"  -rw-r--r-- 1 root root 1075104 Dec 25 07:06 key_2.png\n"}
-,{"stream_name":"stdout","time":577.002582823,"data":"  -rw-r--r-- 1 root root 1029477 Dec 25 07:08 key_3.png\n"}
-,{"stream_name":"stdout","time":577.002585073,"data":"  -rw-r--r-- 1 root root    3386 Dec 25 07:08 log.txt\n"}
-,{"stream_name":"stdout","time":577.002862931,"data":"  -\u003e exit 0 in 0s\n"}
-,{"stream_name":"stderr","time":579.293849707,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":579.29387727,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":579.540268045,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":579.540291625,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":580.472311179,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
-,{"stream_name":"stderr","time":581.449861392,"data":"[NbConvertApp] Writing 942141 bytes to __results__.html\n"}
+[{"stream_name":"stdout","time":1.196379285,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g | head -2; df -h / /kaggle/working /kaggle/tmp /tmp 2\u003e/dev/null\n"}
+,{"stream_name":"stdout","time":1.282095052,"data":"  name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":1.282116263,"data":"  Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.282121338,"data":"  Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.282125281,"data":"                 total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.282129447,"data":"  Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":1.282133502,"data":"  Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":1.282137571,"data":"  overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.282141464,"data":"  /dev/loop2       20G  2.0M   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.282145425,"data":"  overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.282149362,"data":"  -\u003e exit 1 in 0s\n"}
+,{"stream_name":"stdout","time":1.29824344,"data":"work dir /tmp/ltx, free 2684 GB\n"}
+,{"stream_name":"stdout","time":1.298259295,"data":"$ pip install -q uv huggingface_hub hf_transfer\n"}
+,{"stream_name":"stdout","time":7.638333827,"data":"  -\u003e exit 0 in 6s\n"}
+,{"stream_name":"stdout","time":7.642774927,"data":"keyframe: /tmp/ltx/key.jpg\n"}
+,{"stream_name":"stdout","time":7.642789442,"data":"$ git clone --depth 1 https://github.com/Lightricks/LTX-2 /tmp/ltx/LTX-2\n"}
+,{"stream_name":"stdout","time":9.206624208,"data":"  Cloning into '/tmp/ltx/LTX-2'...\n"}
+,{"stream_name":"stdout","time":9.206653466,"data":"  -\u003e exit 0 in 2s\n"}
+,{"stream_name":"stdout","time":9.206657706,"data":"$ uv venv -q --python 3.12 /tmp/ltx/venv\n"}
+,{"stream_name":"stdout","time":9.550050571,"data":"  -\u003e exit 0 in 0s\n"}
+,{"stream_name":"stdout","time":9.550079461,"data":"$ uv pip install -q --python /tmp/ltx/venv/bin/python --no-sources --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cu132 --extra-index-url https://download.pytorch.org/whl/test/cu132/ 'torch==2.13.0' -e packages/ltx-core -e packages/ltx-pipelines\n"}
+,{"stream_name":"stdout","time":52.705712643,"data":"  -\u003e exit 0 in 43s\n"}
+,{"stream_name":"stdout","time":52.705761183,"data":"$ /tmp/ltx/venv/bin/python -c \"import torch;print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))\"\n"}
+,{"stream_name":"stdout","time":59.064677256,"data":"  2.13.0+cu132 True Tesla T4\n"}
+,{"stream_name":"stdout","time":59.064700657,"data":"  -\u003e exit 0 in 6s\n"}
+,{"stream_name":"stdout","time":59.064901239,"data":"$ hf download Lightricks/LTX-2.3 ltx-2.3-22b-distilled-1.1.safetensors ltx-2.3-spatial-upscaler-x2-1.1.safetensors --local-dir /tmp/ltx/models/ltx\n"}
+,{"stream_name":"stdout","time":282.981557693,"data":"  \u001b[90mHint: A new version of huggingface_hub (2.8.0) is available! You are using version 1.33.0.\n"}
+,{"stream_name":"stdout","time":282.985731089,"data":"  To update, run: hf update\u001b[0m\n"}
+,{"stream_name":"stdout","time":282.985745734,"data":"  \u001b[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.\u001b[0m\n"}
+,{"stream_name":"stdout","time":282.985751511,"data":"  \u001b[32m✓ Downloaded\u001b[0m\n"}
+,{"stream_name":"stdout","time":282.985756682,"data":"    path: /tmp/ltx/models/ltx\n"}
+,{"stream_name":"stdout","time":282.985818716,"data":"  -\u003e exit 0 in 224s\n"}
+,{"stream_name":"stdout","time":282.985842483,"data":"$ hf download Lightricks/gemma-3-12b-it-qat-q4_0-unquantized --local-dir /tmp/ltx/models/gemma\n"}
+,{"stream_name":"stdout","time":398.934877761,"data":"  /usr/local/lib/python3.13/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for \n"}
+,{"stream_name":"stdout","time":398.936202634,"data":"    warnings.warn(\n"}
+,{"stream_name":"stdout","time":398.936221583,"data":"  Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":398.936227144,"data":"  \u001b[32m✓ Downloaded\u001b[0m\n"}
+,{"stream_name":"stdout","time":398.936232525,"data":"    path: /tmp/ltx/models/gemma\n"}
+,{"stream_name":"stdout","time":398.936237335,"data":"  -\u003e exit 0 in 116s\n"}
+,{"stream_name":"stdout","time":398.93624252,"data":"$ hf download fal/LTX-2.3-3DREAL-LoRA --include '*.safetensors' --local-dir /tmp/ltx/models/lora\n"}
+,{"stream_name":"stdout","time":402.736203425,"data":"  /usr/local/lib/python3.13/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for \n"}
+,{"stream_name":"stdout","time":402.736236886,"data":"    warnings.warn(\n"}
+,{"stream_name":"stdout","time":402.736243047,"data":"  \u001b[32m✓ Downloaded\u001b[0m\n"}
+,{"stream_name":"stdout","time":402.736254673,"data":"    path: /tmp/ltx/models/lora\n"}
+,{"stream_name":"stdout","time":402.736257702,"data":"  -\u003e exit 0 in 4s\n"}
+,{"stream_name":"stdout","time":402.736260668,"data":"$ du -sh /tmp/ltx/models/*; df -h /tmp/ltx | tail -1\n"}
+,{"stream_name":"stdout","time":405.926287055,"data":"  23G\t/tmp/ltx/models/gemma\n"}
+,{"stream_name":"stdout","time":405.926326629,"data":"  781M\t/tmp/ltx/models/lora\n"}
+,{"stream_name":"stdout","time":405.92633337,"data":"  44G\t/tmp/ltx/models/ltx\n"}
+,{"stream_name":"stdout","time":405.926338807,"data":"  overlay         8.0T  5.6T  2.4T  71% /\n"}
+,{"stream_name":"stdout","time":405.926453694,"data":"  -\u003e exit 0 in 3s\n"}
+,{"stream_name":"stdout","time":405.926582502,"data":"$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --help | head -120\n"}
+,{"stream_name":"stdout","time":429.772890095,"data":"                    [--num-generated-keyframes NUM_GENERATED_KEYFRAMES]\n"}
+,{"stream_name":"stdout","time":429.772923082,"data":"                    [--decode-with-keyframes] [--chunked]\n"}
+,{"stream_name":"stdout","time":429.772929563,"data":"                    [--chunk-pixel-frames CHUNK_PIXEL_FRAMES]\n"}
+,{"stream_name":"stdout","time":429.772934174,"data":"                    [--chunk-carry-frames CHUNK_CARRY_FRAMES]\n"}
+,{"stream_name":"stdout","time":429.772939381,"data":"                    [--chunk-blend-frames CHUNK_BLEND_FRAMES]\n"}
+,{"stream_name":"stdout","time":429.772944156,"data":"                    [--out-of-clip-guides {once,per-chunk}] --video-conditioning\n"}
+,{"stream_name":"stdout","time":429.772949638,"data":"                    PATH STRENGTH\n"}
+,{"stream_name":"stdout","time":429.77295493,"data":"                    [--conditioning-attention-mask MASK_PATH STRENGTH]\n"}
+,{"stream_name":"stdout","time":429.772974166,"data":"                    [--skip-stage-2] [--stage-2-ic-lora] [--tile]\n"}
+,{"stream_name":"stdout","time":429.772978755,"data":"                    [--tile-height TILE_HEIGHT] [--tile-width TILE_WIDTH]\n"}
+,{"stream_name":"stdout","time":429.772982581,"data":"                    [--audio-path AUDIO_PATH]\n"}
+,{"stream_name":"stdout","time":429.773065338,"data":"                    [--audio-start-time AUDIO_START_TIME]\n"}
+,{"stream_name":"stdout","time":429.773076198,"data":"                    [--refine-audio | --no-refine-audio]\n"}
+,{"stream_name":"stdout","time":429.773079708,"data":"  \n"}
+,{"stream_name":"stdout","time":429.77308284,"data":"  options:\n"}
+,{"stream_name":"stdout","time":429.773086088,"data":"    -h, --help            show this help message and exit\n"}
+,{"stream_name":"stdout","time":429.773109393,"data":"    --distilled-checkpoint-path DISTILLED_CHECKPOINT_PATH\n"}
+,{"stream_name":"stdout","time":429.773113828,"data":"                          Path to LTX-2 distilled monolith checkpoint\n"}
+,{"stream_name":"stdout","time":429.773127674,"data":"                          (.safetensors). Required in monolith mode; omit when\n"}
+,{"stream_name":"stdout","time":429.773132141,"data":"                          using split --transformer-path etc.\n"}
+,{"stream_name":"stdout","time":429.773135625,"data":"    --gemma-root GEMMA_ROOT\n"}
+,{"stream_name":"stdout","time":429.773139442,"data":"                          Path to the Gemma text encoder HF directory (monolith\n"}
+,{"stream_name":"stdout","time":429.773143542,"data":"                          mode). Omit when using --text-encoder-path (split\n"}
+,{"stream_name":"stdout","time":429.773192351,"data":"                          single-file TE).\n"}
+,{"stream_name":"stdout","time":429.773206759,"data":"    --transformer-path TRANSFORMER_PATH\n"}
+,{"stream_name":"stdout","time":429.773269633,"data":"                          Split layout: transformer safetensors (DiT +\n"}
+,{"stream_name":"stdout","time":429.77327593,"data":"                          connectors). Provide the subset of split flags this\n"}
+,{"stream_name":"stdout","time":429.773279416,"data":"                          pipeline needs; unused may be omitted.\n"}
+,{"stream_name":"stdout","time":429.773282805,"data":"    --text-encoder-path TEXT_ENCODER_PATH\n"}
+,{"stream_name":"stdout","time":429.773286097,"data":"                          Split layout: Gemma + text_embedding_projection\n"}
+,{"stream_name":"stdout","time":429.773289473,"data":"                          single-file safetensors.\n"}
+,{"stream_name":"stdout","time":429.77329282,"data":"    --video-vae-path VIDEO_VAE_PATH\n"}
+,{"stream_name":"stdout","time":429.773296026,"data":"                          Video VAE safetensors (encoder + decoder). Split: the\n"}
+,{"stream_name":"stdout","time":429.773299334,"data":"                          vae/ component. Monolith: optional override of the VAE\n"}
+,{"stream_name":"stdout","time":429.77331472,"data":"                          inside the fat checkpoint (e.g. a distilled DiffVAE).\n"}
+,{"stream_name":"stdout","time":429.773318985,"data":"                          Decoder kind is selected from file metadata.\n"}
+,{"stream_name":"stdout","time":429.773333955,"data":"    --audio-vae-path AUDIO_VAE_PATH\n"}
+,{"stream_name":"stdout","time":429.773337885,"data":"                          Split layout: audio VAE + vocoder safetensors.\n"}
+,{"stream_name":"stdout","time":429.773341219,"data":"    --duration-head-path DURATION_HEAD_PATH\n"}
+,{"stream_name":"stdout","time":429.773344497,"data":"                          Split layout: duration head safetensors (omit if\n"}
+,{"stream_name":"stdout","time":429.773374303,"data":"                          unused / unavailable).\n"}
+,{"stream_name":"stdout","time":429.773386947,"data":"    --prompt PROMPT       Text prompt describing the desired video content to be\n"}
+,{"stream_name":"stdout","time":429.773390577,"data":"                          generated by the model.\n"}
+,{"stream_name":"stdout","time":429.773399764,"data":"    --output-path OUTPUT_PATH\n"}
+,{"stream_name":"stdout","time":429.773412055,"data":"                          Path to the output video file (MP4 format).\n"}
+,{"stream_name":"stdout","time":429.773452505,"data":"    --seed SEED           Random seed for reproducible generation (default: 10).\n"}
+,{"stream_name":"stdout","time":429.77345824,"data":"    --lora PATH [STRENGTH ...]\n"}
+,{"stream_name":"stdout","time":429.773462128,"data":"                          LoRA (Low-Rank Adaptation) model: path to model file\n"}
+,{"stream_name":"stdout","time":429.773480111,"data":"                          and optional strength (default strength: 1.0). Can be\n"}
+,{"stream_name":"stdout","time":429.773486688,"data":"                          specified multiple times. Example: --lora\n"}
+,{"stream_name":"stdout","time":429.773492398,"data":"                          path/to/lora1.safetensors 0.8 --lora\n"}
+,{"stream_name":"stdout","time":429.773512892,"data":"                          path/to/lora2.safetensors\n"}
+,{"stream_name":"stdout","time":429.77351857,"data":"    --enhance-prompt\n"}
+,{"stream_name":"stdout","time":429.773550376,"data":"    --enhance-static-cache\n"}
+,{"stream_name":"stdout","time":429.773556819,"data":"                          Use HF static KV-cache for prompt enhancement (opt-\n"}
+,{"stream_name":"stdout","time":429.773564986,"data":"                          in). Helps multi-prompt enhance latency after warmup;\n"}
+,{"stream_name":"stdout","time":429.773569215,"data":"                          does not change encode.\n"}
+,{"stream_name":"stdout","time":429.773613493,"data":"    --prompt-enhancer-gemma-root PROMPT_ENHANCER_GEMMA_ROOT\n"}
+,{"stream_name":"stdout","time":429.773619844,"data":"                          Optional path to a generative Gemma instruct\n"}
+,{"stream_name":"stdout","time":429.773623724,"data":"                          checkpoint used only for prompt enhancement. Required\n"}
+,{"stream_name":"stdout","time":429.773629931,"data":"                          when --enhance-prompt is set and the encode TE\n"}
+,{"stream_name":"stdout","time":429.77363482,"data":"                          (--gemma-root or --text-encoder-path) is not gemma3\n"}
+,{"stream_name":"stdout","time":429.773667722,"data":"                          (e.g. gemma4_unified encode + gemma4 E2B-it enhance).\n"}
+,{"stream_name":"stdout","time":429.773685882,"data":"                          Ignored for gemma3 encode roots.\n"}
+,{"stream_name":"stdout","time":429.773691278,"data":"    --offload {OffloadMode.NONE,OffloadMode.CPU,OffloadMode.DISK}\n"}
+,{"stream_name":"stdout","time":429.773703555,"data":"                          Weight offloading strategy. 'none' keeps all weights\n"}
+,{"stream_name":"stdout","time":429.773709367,"data":"                          on GPU (default). 'cpu' pins weights in CPU RAM,\n"}
+,{"stream_name":"stdout","time":429.773724639,"data":"                          streams to GPU per layer. 'disk' reads weights from\n"}
+,{"stream_name":"stdout","time":429.773742698,"data":"                          disk on demand (lowest memory). Example: --offload cpu\n"}
+,{"stream_name":"stdout","time":429.773748287,"data":"    --max-batch-size N    Maximum batch size per transformer forward pass.\n"}
+,{"stream_name":"stdout","time":429.773822506,"data":"                          Guided denoisers batch up to 4 guidance passes into a\n"}
+,{"stream_name":"stdout","time":429.773827857,"data":"                          single call. Default 1 runs passes sequentially. Set\n"}
+,{"stream_name":"stdout","time":429.773831244,"data":"                          to 4 to batch all passes together, which reduces\n"}
+,{"stream_name":"stdout","time":429.773834571,"data":"                          layer-streaming PCIe transfers. Example: --max-batch-\n"}
+,{"stream_name":"stdout","time":429.773837892,"data":"                          size 4\n"}
+,{"stream_name":"stdout","time":429.773841182,"data":"    --quantization {fp8-cast,fp8-scaled-mm,nvfp4-cast,nvfp4-prequant}\n"}
+,{"stream_name":"stdout","time":429.773850931,"data":"                          Quantization policy: fp8-cast, fp8-scaled-mm,\n"}
+,{"stream_name":"stdout","time":429.773912738,"data":"                          nvfp4-cast, nvfp4-prequant. fp8-cast uses FP8 casting\n"}
+,{"stream_name":"stdout","time":429.773918496,"data":"                          with upcasting during inference. fp8-scaled-mm uses\n"}
+,{"stream_name":"stdout","time":429.773922635,"data":"                          FP8 scaled matrix multiplication; the layer set is\n"}
+,{"stream_name":"stdout","time":429.773925981,"data":"                          auto-discovered from the checkpoint's .weight_scale\n"}
+,{"stream_name":"stdout","time":429.773956544,"data":"                          tensors. nvfp4-cast online-quantizes BF16 Linear\n"}
+,{"stream_name":"stdout","time":429.773964815,"data":"                          weights to NVFP4 (Blackwell, ltx-kernels).\n"}
+,{"stream_name":"stdout","time":429.774002193,"data":"                          nvfp4-prequant loads a pre-quantized NVFP4 checkpoint\n"}
+,{"stream_name":"stdout","time":429.774007446,"data":"                          (pair with a BF16 VAE). Example: --quantization\n"}
+,{"stream_name":"stdout","time":429.774011687,"data":"                          fp8-cast, --quantization fp8-scaled-mm, or\n"}
+,{"stream_name":"stdout","time":429.774016339,"data":"                          --quantization nvfp4-prequant\n"}
+,{"stream_name":"stdout","time":429.774020373,"data":"    --compile [KEY=VALUE ...]\n"}
+,{"stream_name":"stdout","time":429.774026477,"data":"                          Enable torch.compile for transformer blocks. Pass\n"}
+,{"stream_name":"stdout","time":429.774030707,"data":"                          alone for defaults, or with KEY=VALUE overrides for\n"}
+,{"stream_name":"stdout","time":429.77403491,"data":"                          any CompilationConfig field. Keys: mode, backend,\n"}
+,{"stream_name":"stdout","time":429.774039848,"data":"                          fullgraph, dynamic, inductor_config, dynamo_config,\n"}
+,{"stream_name":"stdout","time":429.77404404,"data":"                          seq_dim_dynamic, recompile_perturbed_block, capture.\n"}
+,{"stream_name":"stdout","time":429.774115442,"data":"                          inductor_config/dynamo_config take JSON objects\n"}
+,{"stream_name":"stdout","time":429.774123158,"data":"                          (inline or a path to a .json file) that fully replace\n"}
+,{"stream_name":"stdout","time":429.774127239,"data":"                          the defaults. Examples: --compile or --compile\n"}
+,{"stream_name":"stdout","time":429.774131285,"data":"                          mode=reduce-overhead or --compile mode=reduce-overhead\n"}
+,{"stream_name":"stdout","time":429.774135247,"data":"                          fullgraph=true backend=eager or --compile\n"}
+,{"stream_name":"stdout","time":429.774156176,"data":"                          inductor_config='{\"max_autotune\": true}'\n"}
+,{"stream_name":"stdout","time":429.774169122,"data":"  nanobind: leaked 2 instances!\n"}
+,{"stream_name":"stdout","time":429.774172598,"data":"   - leaked instance 0x79282a9d40a8 of type \"OpenImageIO.OpenImageIO.TypeDesc\"\n"}
+,{"stream_name":"stdout","time":429.774176137,"data":"   - leaked instance 0x79282a9d46e8 of type \"OpenImageIO.OpenImageIO.TypeDesc\"\n"}
+,{"stream_name":"stdout","time":429.774188175,"data":"  nanobind: leaked 3 types!\n"}
+,{"stream_name":"stdout","time":429.774191578,"data":"   - leaked type \"OpenImageIO.OpenImageIO.TypeDesc\"\n"}
+,{"stream_name":"stdout","time":429.774194907,"data":"   - leaked type \"OpenImageIO.OpenImageIO.ImageSpec\"\n"}
+,{"stream_name":"stdout","time":429.774240929,"data":"   - leaked type \"BASETYPE\"\n"}
+,{"stream_name":"stdout","time":429.774246668,"data":"  nanobind: leaked 114 functions!\n"}
+,{"stream_name":"stdout","time":429.774250505,"data":"   - leaked function \"\"\n"}
+,{"stream_name":"stdout","time":429.774254292,"data":"   - leaked function \"to_xml\"\n"}
+,{"stream_name":"stdout","time":429.774276263,"data":"   - leaked function \"erase_attribute\"\n"}
+,{"stream_name":"stdout","time":429.774282696,"data":"   - leaked function \"__getitem__\"\n"}
+,{"stream_name":"stdout","time":429.774294948,"data":"   - leaked function \"equivalent\"\n"}
+,{"stream_name":"stdout","time":429.774299375,"data":"   - leaked function \"__setitem__\"\n"}
+,{"stream_name":"stdout","time":429.774343854,"data":"   - leaked function \"metadata_val\"\n"}
+,{"stream_name":"stdout","time":429.774369732,"data":"   - leaked function \"\"\n"}
+,{"stream_name":"stdout","time":429.774374501,"data":"   - leaked function \"elementtype\"\n"}
+,{"stream_name":"stdout","time":429.774378492,"data":"   - leaked function \"copy\"\n"}
+,{"stream_name":"stdout","time":429.774383197,"data":"   - ... skipped remainder\n"}
+,{"stream_name":"stdout","time":429.774415321,"data":"  nanobind: this is likely caused by a reference counting issue in the binding code.\n"}
+,{"stream_name":"stdout","time":429.774422127,"data":"  See https://nanobind.readthedocs.io/en/latest/refleaks.html\n"}
+,{"stream_name":"stdout","time":429.774448995,"data":"  -\u003e exit 0 in 24s\n"}
+,{"stream_name":"stdout","time":429.774682391,"data":"$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --distilled-checkpoint-path /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors --spatial-upsampler-path /tmp/ltx/models/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors --gemma-root /tmp/ltx/models/gemma --lora /tmp/ltx/models/lora/3DREAL-strong-v2.safetensors 1.0 --video-conditioning /tmp/ltx/clay.mp4 1.0 --prompt \"$(cat /tmp/ltx/prompt.txt)\" --height 1024 --width 576 --num-frames 97 --frame-rate 24 --seed 10 --quantization fp8-cast --offload disk --tile --tile-height 512 --tile-width 288 --stage-2-ic-lora --image /tmp/ltx/key.jpg 0 1.0 --output-path /kaggle/working/out/strong-v2-key.mp4\n"}
+,{"stream_name":"stdout","time":4594.009669936,"data":"  /tmp/ltx/venv/lib/python3.12/site-packages/colour/utilities/verbose.py:340: ColourUsageWarning: \"Matplotlib\" related API features are not available: \"No module named 'matplotlib'\".\n"}
+,{"stream_name":"stdout","time":4594.010307286,"data":"  See the installation guide for more information: https://www.colour-science.org/installation-guide/\n"}
+,{"stream_name":"stdout","time":4594.010322065,"data":"    warn(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":4594.010358826,"data":"  INFO:ltx_pipelines.utils.constants:Checkpoint declares model_version=2.3.0 (parsed as (2, 3, 0))\n"}
+,{"stream_name":"stdout","time":4594.010368418,"data":"  INFO:ltx_pipelines.utils.constants:Checkpoint declares model_version=2.3.0 (parsed as (2, 3, 0))\n"}
+,{"stream_name":"stdout","time":4594.01037408,"data":"  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Building text encoder from /tmp/ltx/models/gemma\n"}
+,{"stream_name":"stdout","time":4594.010387175,"data":"  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Text encoder done, building embeddings processor from ('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors',)\n"}
+,{"stream_name":"stdout","time":4594.01039168,"data":"  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Prompt encoding complete\n"}
+,{"stream_name":"stdout","time":4594.010395354,"data":"  INFO:ltx_pipelines.chunks.planner:Plan: 1 chunks\n"}
+,{"stream_name":"stdout","time":4594.010398905,"data":"  INFO:root:[IC-LoRA] Stage 1/2: 288x512, ic_lora=True, tiled=True\n"}
+,{"stream_name":"stdout","time":4594.010405536,"data":"  INFO:root:[IC-LoRA] Stage 2/2: 576x1024, ic_lora=True, tiled=True\n"}
+,{"stream_name":"stdout","time":4594.010410088,"data":"  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Building transformer (streaming) from (PosixPath('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors'),)\n"}
+,{"stream_name":"stdout","time":4594.010427466,"data":"  INFO:ltx_core.model.transformer.model:Building transformer with attention backends -- self: SDPA[CUDNN_ATTENTION\u003eFLASH_ATTENTION\u003eEFFICIENT_ATTENTION\u003eMATH], masked: SDPA[CUDNN_ATTENTION\u003eFLASH_ATTENTION\u003eEFFICIENT_ATTENTION\u003eMATH]\n"}
+,{"stream_name":"stdout","time":4594.010434769,"data":"  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Running denoising loop (8 steps, video latent (1, 128, 13, 16, 9), audio latent (1, 8, 101, 16) @ 24.0 fps)\n"}
+,{"stream_name":"stdout","time":4594.010439269,"data":"  \n"}
+,{"stream_name":"stdout","time":4594.01044322,"data":"    0%|          | 0/8 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":4594.010479412,"data":"   12%|█▎        | 1/8 [02:39\u003c18:33, 159.06s/it]\n"}
+,{"stream_name":"stdout","time":4594.01048753,"data":"   25%|██▌       | 2/8 [05:04\u003c15:07, 151.17s/it]\n"}
+,{"stream_name":"stdout","time":4594.01049219,"data":"   38%|███▊      | 3/8 [07:30\u003c12:22, 148.53s/it]\n"}
+,{"stream_name":"stdout","time":4594.01049713,"data":"   50%|█████     | 4/8 [09:55\u003c09:48, 147.13s/it]\n"}
+,{"stream_name":"stdout","time":4594.010502114,"data":"   62%|██████▎   | 5/8 [12:19\u003c07:18, 146.28s/it]\n"}
+,{"stream_name":"stdout","time":4594.010507006,"data":"   75%|███████▌  | 6/8 [14:44\u003c04:51, 145.73s/it]\n"}
+,{"stream_name":"stdout","time":4594.01051461,"data":"   88%|████████▊ | 7/8 [17:08\u003c02:25, 145.31s/it]\n"}
+,{"stream_name":"stdout","time":4594.010519578,"data":"  100%|██████████| 8/8 [19:33\u003c00:00, 145.03s/it]\n"}
+,{"stream_name":"stdout","time":4594.010524218,"data":"  100%|██████████| 8/8 [19:33\u003c00:00, 146.67s/it]\n"}
+,{"stream_name":"stdout","time":4594.0105306,"data":"  INFO:ltx_pipelines.utils.blocks.video_upsampler:Building video encoder + spatial upsampler from /tmp/ltx/models/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors\n"}
+,{"stream_name":"stdout","time":4594.010536554,"data":"  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Building transformer (streaming) from (PosixPath('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors'),)\n"}
+,{"stream_name":"stdout","time":4594.010596012,"data":"  INFO:ltx_core.model.transformer.model:Building transformer with attention backends -- self: SDPA[CUDNN_ATTENTION\u003eFLASH_ATTENTION\u003eEFFICIENT_ATTENTION\u003eMATH], masked: SDPA[CUDNN_ATTENTION\u003eFLASH_ATTENTION\u003eEFFICIENT_ATTENTION\u003eMATH]\n"}
+,{"stream_name":"stdout","time":4594.010611968,"data":"  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Running denoising loop (3 steps, video latent (1, 128, 13, 32, 18), audio latent (1, 8, 101, 16) @ 24.0 fps)\n"}
+,{"stream_name":"stdout","time":4594.01062665,"data":"  \n"}
+,{"stream_name":"stdout","time":4594.01063142,"data":"    0%|          | 0/3 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":4594.010635762,"data":"   33%|███▎      | 1/3 [14:12\u003c28:24, 852.32s/it]\n"}
+,{"stream_name":"stdout","time":4594.01064267,"data":"   67%|██████▋   | 2/3 [28:19\u003c14:09, 849.26s/it]\n"}
+,{"stream_name":"stdout","time":4594.01067778,"data":"  100%|██████████| 3/3 [42:24\u003c00:00, 847.55s/it]\n"}
+,{"stream_name":"stdout","time":4594.010685772,"data":"  100%|██████████| 3/3 [42:24\u003c00:00, 848.32s/it]\n"}
+,{"stream_name":"stdout","time":4594.010690461,"data":"  INFO:ltx_pipelines.utils.blocks.video_decoder:Building video decoder from /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors\n"}
+,{"stream_name":"stdout","time":4594.010695252,"data":"  INFO:ltx_pipelines.utils.blocks.audio_decoder:Building audio decoder + vocoder from /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors\n"}
+,{"stream_name":"stdout","time":4594.010699792,"data":"  \n"}
+,{"stream_name":"stdout","time":4594.010730966,"data":"  H.264 encode: 0it [00:00, ?it/s]\n"}
+,{"stream_name":"stdout","time":4594.010756326,"data":"  H.264 encode: 1it [00:00,  1.34it/s]\n"}
+,{"stream_name":"stdout","time":4594.010760689,"data":"  H.264 encode: 1it [00:00,  1.34it/s]\n"}
+,{"stream_name":"stdout","time":4594.010764704,"data":"  INFO:ltx_pipelines.utils.media_io.encode:Video saved to /kaggle/working/out/strong-v2-key.mp4\n"}
+,{"stream_name":"stdout","time":4594.012792249,"data":"  -\u003e exit 0 in 4164s\n"}
+,{"stream_name":"stdout","time":4594.01304604,"data":"RESULT strong-v2-key: ok in 69.4 min\n"}
+,{"stream_name":"stdout","time":4594.013055196,"data":"$ nvidia-smi --query-gpu=memory.used --format=csv,noheader; free -g | sed -n 2p\n"}
+,{"stream_name":"stdout","time":4594.131434675,"data":"  0 MiB\n"}
+,{"stream_name":"stdout","time":4594.131467646,"data":"  0 MiB\n"}
+,{"stream_name":"stdout","time":4594.131472487,"data":"  Mem:              31           1           4           0          25          30\n"}
+,{"stream_name":"stdout","time":4594.13147681,"data":"  -\u003e exit 0 in 0s\n"}
+,{"stream_name":"stdout","time":4594.131480758,"data":"$ ls -la /kaggle/working/out\n"}
+,{"stream_name":"stdout","time":4594.147336401,"data":"  total 2028\n"}
+,{"stream_name":"stdout","time":4594.14737225,"data":"  drwxr-xr-x 2 root root    4096 Dec 25 09:46 .\n"}
+,{"stream_name":"stdout","time":4594.147378562,"data":"  drwxr-xr-x 3 root root    4096 Dec 25 08:29 ..\n"}
+,{"stream_name":"stdout","time":4594.147382931,"data":"  -rw-r--r-- 1 root root   15357 Dec 25 09:46 log.txt\n"}
+,{"stream_name":"stdout","time":4594.147386743,"data":"  -rw-r--r-- 1 root root 2048571 Dec 25 09:46 strong-v2-key.mp4\n"}
+,{"stream_name":"stdout","time":4594.14739079,"data":"  -\u003e exit 0 in 0s\n"}
+,{"stream_name":"stderr","time":4596.827279885,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4596.827313104,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4597.167935894,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4597.167961938,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4599.248770901,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4600.346770393,"data":"[NbConvertApp] Writing 1252440 bytes to __results__.html\n"}
 ]

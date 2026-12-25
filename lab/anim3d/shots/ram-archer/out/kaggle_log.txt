@@ -6,68 +6,225 @@ $ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g | head -2; df -
   Mem:              31           1          25           0           4          30
   Filesystem      Size  Used Avail Use% Mounted on
   overlay         8.0T  5.6T  2.5T  70% /
-  /dev/loop2       20G  1.4M   20G   1% /kaggle/working
+  /dev/loop2       20G  2.0M   20G   1% /kaggle/working
   overlay         8.0T  5.6T  2.5T  70% /
   -> exit 1 in 0s
 work dir /tmp/ltx, free 2684 GB
 $ pip install -q uv huggingface_hub hf_transfer
   -> exit 0 in 6s
-$ ffmpeg -v error -y -i /tmp/ltx/clay.mp4 -frames:v 1 /tmp/ltx/clay0.png
-  -> exit 0 in 1s
-$ uv venv -q --python 3.12 /tmp/ltx/kvenv
+keyframe: /tmp/ltx/key.jpg
+$ git clone --depth 1 https://github.com/Lightricks/LTX-2 /tmp/ltx/LTX-2
+  Cloning into '/tmp/ltx/LTX-2'...
+  -> exit 0 in 2s
+$ uv venv -q --python 3.12 /tmp/ltx/venv
   -> exit 0 in 0s
-$ uv pip install -q --python /tmp/ltx/kvenv/bin/python torch torchvision transformers accelerate sentencepiece protobuf pillow git+https://github.com/huggingface/diffusers.git
-  -> exit 0 in 59s
-$ /tmp/ltx/kvenv/bin/python /tmp/ltx/key.py
+$ uv pip install -q --python /tmp/ltx/venv/bin/python --no-sources --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cu132 --extra-index-url https://download.pytorch.org/whl/test/cu132/ 'torch==2.13.0' -e packages/ltx-core -e packages/ltx-pipelines
+  -> exit 0 in 43s
+$ /tmp/ltx/venv/bin/python -c "import torch;print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
+  2.13.0+cu132 True Tesla T4
+  -> exit 0 in 6s
+$ hf download Lightricks/LTX-2.3 ltx-2.3-22b-distilled-1.1.safetensors ltx-2.3-spatial-upscaler-x2-1.1.safetensors --local-dir /tmp/ltx/models/ltx
+  [90mHint: A new version of huggingface_hub (2.8.0) is available! You are using version 1.33.0.
+  To update, run: hf update[0m
+  [90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
+  [32m✓ Downloaded[0m
+    path: /tmp/ltx/models/ltx
+  -> exit 0 in 224s
+$ hf download Lightricks/gemma-3-12b-it-qat-q4_0-unquantized --local-dir /tmp/ltx/models/gemma
+  /usr/local/lib/python3.13/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for 
+    warnings.warn(
+  Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  [32m✓ Downloaded[0m
+    path: /tmp/ltx/models/gemma
+  -> exit 0 in 116s
+$ hf download fal/LTX-2.3-3DREAL-LoRA --include '*.safetensors' --local-dir /tmp/ltx/models/lora
+  /usr/local/lib/python3.13/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for 
+    warnings.warn(
+  [32m✓ Downloaded[0m
+    path: /tmp/ltx/models/lora
+  -> exit 0 in 4s
+$ du -sh /tmp/ltx/models/*; df -h /tmp/ltx | tail -1
+  23G	/tmp/ltx/models/gemma
+  781M	/tmp/ltx/models/lora
+  44G	/tmp/ltx/models/ltx
+  overlay         8.0T  5.6T  2.4T  71% /
+  -> exit 0 in 3s
+$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --help | head -120
+                    [--num-generated-keyframes NUM_GENERATED_KEYFRAMES]
+                    [--decode-with-keyframes] [--chunked]
+                    [--chunk-pixel-frames CHUNK_PIXEL_FRAMES]
+                    [--chunk-carry-frames CHUNK_CARRY_FRAMES]
+                    [--chunk-blend-frames CHUNK_BLEND_FRAMES]
+                    [--out-of-clip-guides {once,per-chunk}] --video-conditioning
+                    PATH STRENGTH
+                    [--conditioning-attention-mask MASK_PATH STRENGTH]
+                    [--skip-stage-2] [--stage-2-ic-lora] [--tile]
+                    [--tile-height TILE_HEIGHT] [--tile-width TILE_WIDTH]
+                    [--audio-path AUDIO_PATH]
+                    [--audio-start-time AUDIO_START_TIME]
+                    [--refine-audio | --no-refine-audio]
   
-  Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
-  Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  7.75it/s]The config attributes {'force_upcast': True} were passed to AutoencoderKLFlux2, but are not expected and will be ignored. Please verify your config.json configuration file.
+  options:
+    -h, --help            show this help message and exit
+    --distilled-checkpoint-path DISTILLED_CHECKPOINT_PATH
+                          Path to LTX-2 distilled monolith checkpoint
+                          (.safetensors). Required in monolith mode; omit when
+                          using split --transformer-path etc.
+    --gemma-root GEMMA_ROOT
+                          Path to the Gemma text encoder HF directory (monolith
+                          mode). Omit when using --text-encoder-path (split
+                          single-file TE).
+    --transformer-path TRANSFORMER_PATH
+                          Split layout: transformer safetensors (DiT +
+                          connectors). Provide the subset of split flags this
+                          pipeline needs; unused may be omitted.
+    --text-encoder-path TEXT_ENCODER_PATH
+                          Split layout: Gemma + text_embedding_projection
+                          single-file safetensors.
+    --video-vae-path VIDEO_VAE_PATH
+                          Video VAE safetensors (encoder + decoder). Split: the
+                          vae/ component. Monolith: optional override of the VAE
+                          inside the fat checkpoint (e.g. a distilled DiffVAE).
+                          Decoder kind is selected from file metadata.
+    --audio-vae-path AUDIO_VAE_PATH
+                          Split layout: audio VAE + vocoder safetensors.
+    --duration-head-path DURATION_HEAD_PATH
+                          Split layout: duration head safetensors (omit if
+                          unused / unavailable).
+    --prompt PROMPT       Text prompt describing the desired video content to be
+                          generated by the model.
+    --output-path OUTPUT_PATH
+                          Path to the output video file (MP4 format).
+    --seed SEED           Random seed for reproducible generation (default: 10).
+    --lora PATH [STRENGTH ...]
+                          LoRA (Low-Rank Adaptation) model: path to model file
+                          and optional strength (default strength: 1.0). Can be
+                          specified multiple times. Example: --lora
+                          path/to/lora1.safetensors 0.8 --lora
+                          path/to/lora2.safetensors
+    --enhance-prompt
+    --enhance-static-cache
+                          Use HF static KV-cache for prompt enhancement (opt-
+                          in). Helps multi-prompt enhance latency after warmup;
+                          does not change encode.
+    --prompt-enhancer-gemma-root PROMPT_ENHANCER_GEMMA_ROOT
+                          Optional path to a generative Gemma instruct
+                          checkpoint used only for prompt enhancement. Required
+                          when --enhance-prompt is set and the encode TE
+                          (--gemma-root or --text-encoder-path) is not gemma3
+                          (e.g. gemma4_unified encode + gemma4 E2B-it enhance).
+                          Ignored for gemma3 encode roots.
+    --offload {OffloadMode.NONE,OffloadMode.CPU,OffloadMode.DISK}
+                          Weight offloading strategy. 'none' keeps all weights
+                          on GPU (default). 'cpu' pins weights in CPU RAM,
+                          streams to GPU per layer. 'disk' reads weights from
+                          disk on demand (lowest memory). Example: --offload cpu
+    --max-batch-size N    Maximum batch size per transformer forward pass.
+                          Guided denoisers batch up to 4 guidance passes into a
+                          single call. Default 1 runs passes sequentially. Set
+                          to 4 to batch all passes together, which reduces
+                          layer-streaming PCIe transfers. Example: --max-batch-
+                          size 4
+    --quantization {fp8-cast,fp8-scaled-mm,nvfp4-cast,nvfp4-prequant}
+                          Quantization policy: fp8-cast, fp8-scaled-mm,
+                          nvfp4-cast, nvfp4-prequant. fp8-cast uses FP8 casting
+                          with upcasting during inference. fp8-scaled-mm uses
+                          FP8 scaled matrix multiplication; the layer set is
+                          auto-discovered from the checkpoint's .weight_scale
+                          tensors. nvfp4-cast online-quantizes BF16 Linear
+                          weights to NVFP4 (Blackwell, ltx-kernels).
+                          nvfp4-prequant loads a pre-quantized NVFP4 checkpoint
+                          (pair with a BF16 VAE). Example: --quantization
+                          fp8-cast, --quantization fp8-scaled-mm, or
+                          --quantization nvfp4-prequant
+    --compile [KEY=VALUE ...]
+                          Enable torch.compile for transformer blocks. Pass
+                          alone for defaults, or with KEY=VALUE overrides for
+                          any CompilationConfig field. Keys: mode, backend,
+                          fullgraph, dynamic, inductor_config, dynamo_config,
+                          seq_dim_dynamic, recompile_perturbed_block, capture.
+                          inductor_config/dynamo_config take JSON objects
+                          (inline or a path to a .json file) that fully replace
+                          the defaults. Examples: --compile or --compile
+                          mode=reduce-overhead or --compile mode=reduce-overhead
+                          fullgraph=true backend=eager or --compile
+                          inductor_config='{"max_autotune": true}'
+  nanobind: leaked 2 instances!
+   - leaked instance 0x79282a9d40a8 of type "OpenImageIO.OpenImageIO.TypeDesc"
+   - leaked instance 0x79282a9d46e8 of type "OpenImageIO.OpenImageIO.TypeDesc"
+  nanobind: leaked 3 types!
+   - leaked type "OpenImageIO.OpenImageIO.TypeDesc"
+   - leaked type "OpenImageIO.OpenImageIO.ImageSpec"
+   - leaked type "BASETYPE"
+  nanobind: leaked 114 functions!
+   - leaked function ""
+   - leaked function "to_xml"
+   - leaked function "erase_attribute"
+   - leaked function "__getitem__"
+   - leaked function "equivalent"
+   - leaked function "__setitem__"
+   - leaked function "metadata_val"
+   - leaked function ""
+   - leaked function "elementtype"
+   - leaked function "copy"
+   - ... skipped remainder
+  nanobind: this is likely caused by a reference counting issue in the binding code.
+  See https://nanobind.readthedocs.io/en/latest/refleaks.html
+  -> exit 0 in 24s
+$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --distilled-checkpoint-path /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors --spatial-upsampler-path /tmp/ltx/models/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors --gemma-root /tmp/ltx/models/gemma --lora /tmp/ltx/models/lora/3DREAL-strong-v2.safetensors 1.0 --video-conditioning /tmp/ltx/clay.mp4 1.0 --prompt "$(cat /tmp/ltx/prompt.txt)" --height 1024 --width 576 --num-frames 97 --frame-rate 24 --seed 10 --quantization fp8-cast --offload disk --tile --tile-height 512 --tile-width 288 --stage-2-ic-lora --image /tmp/ltx/key.jpg 0 1.0 --output-path /kaggle/working/out/strong-v2-key.mp4
+  /tmp/ltx/venv/lib/python3.12/site-packages/colour/utilities/verbose.py:340: ColourUsageWarning: "Matplotlib" related API features are not available: "No module named 'matplotlib'".
+  See the installation guide for more information: https://www.colour-science.org/installation-guide/
+    warn(*args, **kwargs)
+  INFO:ltx_pipelines.utils.constants:Checkpoint declares model_version=2.3.0 (parsed as (2, 3, 0))
+  INFO:ltx_pipelines.utils.constants:Checkpoint declares model_version=2.3.0 (parsed as (2, 3, 0))
+  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Building text encoder from /tmp/ltx/models/gemma
+  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Text encoder done, building embeddings processor from ('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors',)
+  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Prompt encoding complete
+  INFO:ltx_pipelines.chunks.planner:Plan: 1 chunks
+  INFO:root:[IC-LoRA] Stage 1/2: 288x512, ic_lora=True, tiled=True
+  INFO:root:[IC-LoRA] Stage 2/2: 576x1024, ic_lora=True, tiled=True
+  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Building transformer (streaming) from (PosixPath('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors'),)
+  INFO:ltx_core.model.transformer.model:Building transformer with attention backends -- self: SDPA[CUDNN_ATTENTION>FLASH_ATTENTION>EFFICIENT_ATTENTION>MATH], masked: SDPA[CUDNN_ATTENTION>FLASH_ATTENTION>EFFICIENT_ATTENTION>MATH]
+  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Running denoising loop (8 steps, video latent (1, 128, 13, 16, 9), audio latent (1, 8, 101, 16) @ 24.0 fps)
   
-  Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  4.89it/s]
-  Loading pipeline components...:  60%|██████    | 3/5 [00:01<00:00,  2.24it/s]
-  Loading pipeline components...:  80%|████████  | 4/5 [00:01<00:00,  1.82it/s]
-  Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.72it/s]
+    0%|          | 0/8 [00:00<?, ?it/s]
+   12%|█▎        | 1/8 [02:39<18:33, 159.06s/it]
+   25%|██▌       | 2/8 [05:04<15:07, 151.17s/it]
+   38%|███▊      | 3/8 [07:30<12:22, 148.53s/it]
+   50%|█████     | 4/8 [09:55<09:48, 147.13s/it]
+   62%|██████▎   | 5/8 [12:19<07:18, 146.28s/it]
+   75%|███████▌  | 6/8 [14:44<04:51, 145.73s/it]
+   88%|████████▊ | 7/8 [17:08<02:25, 145.31s/it]
+  100%|██████████| 8/8 [19:33<00:00, 145.03s/it]
+  100%|██████████| 8/8 [19:33<00:00, 146.67s/it]
+  INFO:ltx_pipelines.utils.blocks.video_upsampler:Building video encoder + spatial upsampler from /tmp/ltx/models/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors
+  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Building transformer (streaming) from (PosixPath('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors'),)
+  INFO:ltx_core.model.transformer.model:Building transformer with attention backends -- self: SDPA[CUDNN_ATTENTION>FLASH_ATTENTION>EFFICIENT_ATTENTION>MATH], masked: SDPA[CUDNN_ATTENTION>FLASH_ATTENTION>EFFICIENT_ATTENTION>MATH]
+  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Running denoising loop (3 steps, video latent (1, 128, 13, 32, 18), audio latent (1, 8, 101, 16) @ 24.0 fps)
   
-    0%|          | 0/4 [00:00<?, ?it/s]
-   25%|██▌       | 1/4 [00:31<01:34, 31.62s/it]
-   50%|█████     | 2/4 [00:47<00:44, 22.36s/it]
-   75%|███████▌  | 3/4 [01:03<00:19, 19.66s/it]
-  100%|██████████| 4/4 [01:20<00:00, 18.59s/it]
-  100%|██████████| 4/4 [01:20<00:00, 20.22s/it]
-  saved key 0 (576, 1024)
+    0%|          | 0/3 [00:00<?, ?it/s]
+   33%|███▎      | 1/3 [14:12<28:24, 852.32s/it]
+   67%|██████▋   | 2/3 [28:19<14:09, 849.26s/it]
+  100%|██████████| 3/3 [42:24<00:00, 847.55s/it]
+  100%|██████████| 3/3 [42:24<00:00, 848.32s/it]
+  INFO:ltx_pipelines.utils.blocks.video_decoder:Building video decoder from /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors
+  INFO:ltx_pipelines.utils.blocks.audio_decoder:Building audio decoder + vocoder from /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors
   
-    0%|          | 0/4 [00:00<?, ?it/s]
-   25%|██▌       | 1/4 [00:11<00:35, 11.88s/it]
-   50%|█████     | 2/4 [00:30<00:31, 15.77s/it]
-   75%|███████▌  | 3/4 [00:48<00:16, 16.70s/it]
-  100%|██████████| 4/4 [01:05<00:00, 16.92s/it]
-  100%|██████████| 4/4 [01:05<00:00, 16.36s/it]
-  saved key 1 (576, 1024)
-  
-    0%|          | 0/4 [00:00<?, ?it/s]
-   25%|██▌       | 1/4 [00:11<00:33, 11.04s/it]
-   50%|█████     | 2/4 [00:29<00:30, 15.31s/it]
-   75%|███████▌  | 3/4 [00:47<00:16, 16.68s/it]
-  100%|██████████| 4/4 [01:05<00:00, 17.01s/it]
-  100%|██████████| 4/4 [01:05<00:00, 16.29s/it]
-  saved key 2 (576, 1024)
-  
-    0%|          | 0/4 [00:00<?, ?it/s]
-   25%|██▌       | 1/4 [00:10<00:30, 10.27s/it]
-   50%|█████     | 2/4 [00:28<00:29, 14.95s/it]
-   75%|███████▌  | 3/4 [00:46<00:16, 16.54s/it]
-  100%|██████████| 4/4 [01:04<00:00, 16.94s/it]
-  100%|██████████| 4/4 [01:04<00:00, 16.12s/it]
-  saved key 3 (576, 1024)
-  -> exit 0 in 510s
-keyframe: /kaggle/working/out/key_0.png
+  H.264 encode: 0it [00:00, ?it/s]
+  H.264 encode: 1it [00:00,  1.34it/s]
+  H.264 encode: 1it [00:00,  1.34it/s]
+  INFO:ltx_pipelines.utils.media_io.encode:Video saved to /kaggle/working/out/strong-v2-key.mp4
+  -> exit 0 in 4164s
+RESULT strong-v2-key: ok in 69.4 min
+$ nvidia-smi --query-gpu=memory.used --format=csv,noheader; free -g | sed -n 2p
+  0 MiB
+  0 MiB
+  Mem:              31           1           4           0          25          30
+  -> exit 0 in 0s
 $ ls -la /kaggle/working/out
-  total 4188
-  drwxr-xr-x 2 root root    4096 Dec 25 07:08 .
-  drwxr-xr-x 3 root root    4096 Dec 25 06:58 ..
-  -rw-r--r-- 1 root root 1087629 Dec 25 07:03 key_0.png
-  -rw-r--r-- 1 root root 1075290 Dec 25 07:05 key_1.png
-  -rw-r--r-- 1 root root 1075104 Dec 25 07:06 key_2.png
-  -rw-r--r-- 1 root root 1029477 Dec 25 07:08 key_3.png
-  -rw-r--r-- 1 root root    3386 Dec 25 07:08 log.txt
+  total 2028
+  drwxr-xr-x 2 root root    4096 Dec 25 09:46 .
+  drwxr-xr-x 3 root root    4096 Dec 25 08:29 ..
+  -rw-r--r-- 1 root root   15357 Dec 25 09:46 log.txt
+  -rw-r--r-- 1 root root 2048571 Dec 25 09:46 strong-v2-key.mp4
   -> exit 0 in 0s
