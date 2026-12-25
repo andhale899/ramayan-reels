@@ -2,7 +2,7 @@
 
 > **On hold until Dec 26 (UTC).** After the Dec 22 account lock, Pankaj chose (Dec 23) to resume image posts on Dec 26, 1 a day.
 > Before Dec 26: skip quietly, post nothing. From Dec 26: post normally and delete this note.
-> Both accounts were last logged in on Browser 1 (Dec 23), so if Browser 2 is logged out, check Browser 1. If the lock page shows, stop.
+> Use the deviceId in step 1: it was logged in to the Hindi account on Dec 25. If the lock page shows, stop.
 
 Pankaj (Dec 21): one Hindi image post a day on @ramayan.retold.hindi, all 5 styles mixed. IG web can't schedule on this account, so a daily
 scheduled task posts it live at 12:25Z (5:55 PM IST), clear of the reel task (14:37, 18:37 and 01:37 UTC, tools/ig-web/HINDI_LIVE.md).
@@ -13,7 +13,7 @@ Queue `schedule/posts-hi.json`: next = first entry with no `ig`. Caption = that 
 0. If an entry has `igAt` today (UTC) stop (no double post). If the queue is empty: write 7 new posts in posts-data-hi.js (same templates, 
    all 5 styles mixed: fact, character, verse, quiz, 3-slide carousel; topics from Hindi reels already out, Valmiki only, short Hindi text),
    render with `NODE_PATH=$(npm root -g) node tools/posts.mjs id,...`, look at one contact sheet, add them to the queue, PR + merge, then continue.
-1. Claude in Chrome, Browser 2 = deviceId 5c2480e2-642d-4988-8690-f70f3e31e327. Open instagram.com/ramayan.retold.hindi/ and check the
+1. Claude in Chrome, Windows browser deviceId 99b08336-301e-4b27-ba2c-122f3b3afc37 (new since Dec 25, was 5c2480e2). Open instagram.com/ramayan.retold.hindi/ and check the
    account (an `a[href="/accounts/edit/"]` link = own profile). NEVER post on @ramayan.retold.
 2. IG tab: listener that collects files: `window.__rrFiles=[];addEventListener('message',e=>{if(e.origin==='https://github.com'&&e.data?.rr)__rrFiles.push(e.data.file)})`
    plus the red RR button from `1-ig-listen.js` (open `https://github.com/andhale899/ramayan-reels/tree/main/promo/posts`). Small screenshot, real left_click [50,40].
