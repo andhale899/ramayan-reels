@@ -1,6 +1,6 @@
 {
- "width": 896,
- "height": 1600,
+ "width": 576,
+ "height": 1024,
  "inline": {
   "clay_draw": "clay_draw.jpg",
   "hero": "hero.jpg"
@@ -10,39 +10,6 @@
  "where": "a rocky sea cliff with dark wet boulders and tufts of grass, a vast ocean with rolling waves and sea mist behind, a distant headland, golden dawn sky with the rising sun and warm clouds",
  "stills": [
   {
-   "name": "s1_wide",
-   "refs": [
-    "hero"
-   ],
-   "seeds": [
-    11,
-    12
-   ],
-   "prompt": "A wide establishing shot from behind and to the side: {who}, standing tall and still at the edge of {where}. He holds a tall polished wooden longbow upright at his side in his left hand, resting, and looks out at the sea. His cloth and hair move in the wind. He is small in the frame, the huge sky and ocean fill the picture. {style}"
-  },
-  {
-   "name": "s2_face",
-   "refs": [
-    "hero"
-   ],
-   "seeds": [
-    21,
-    22
-   ],
-   "prompt": "A close-up portrait in three-quarter profile, head and shoulders only: {who}. His eyes are focused on something far away, calm and determined, brow slightly lowered. Strands of hair move in the wind. Background softly blurred: {where}. {style}"
-  },
-  {
-   "name": "s3_draw",
-   "refs": [
-    "clay_draw"
-   ],
-   "seeds": [
-    31,
-    32
-   ],
-   "prompt": "Turn this grey 3D blockout into a photorealistic cinematic film still. Keep exactly the same composition, pose, proportions and camera angle. The grey mannequin becomes a real young Indian man, a noble prince and warrior with a strong muscular build, dusky skin, a calm serene face in profile with a short trimmed beard, long dark hair tied in a topknot, bare chest with a saffron cloth draped over his left shoulder, gold armlets and bracelets, a saffron-orange cotton dhoti with natural folds, bare feet, a leather quiver of arrows on his back. He draws a tall polished wooden longbow at full draw: his left arm straight holding the bow, his right hand at his cheek holding the bowstring with three fingers, the arrow resting on the bow, the string a clean straight line from each bow tip to his fingers. The flat grey ground becomes a rocky sea cliff with grass tufts. The grey blocks become dark wet boulders. The background becomes a vast ocean with rolling waves and sea mist, a distant headland, golden dawn sky with the rising sun. {style}"
-  },
-  {
    "name": "s3_draw_hero",
    "refs": [
     "clay_draw",
@@ -50,9 +17,22 @@
    ],
    "seeds": [
     33,
-    34
+    34,
+    35
    ],
    "prompt": "The first picture is a grey 3D blockout that gives the exact pose, composition and camera angle. The second picture shows the man, his clothes and the location. Render the first picture as a photorealistic cinematic film still with the man, clothes, bow and location of the second picture, keeping the exact pose and framing of the first: he draws a tall polished wooden longbow at full draw, left arm straight holding the bow, right hand at his cheek holding the bowstring with three fingers, the arrow resting on the bow, the string a clean straight line from each bow tip to his fingers. {style}"
+  },
+  {
+   "name": "s3_edit",
+   "refs": [
+    "hero"
+   ],
+   "seeds": [
+    51,
+    52,
+    53
+   ],
+   "prompt": "Keep exactly the same man, the same face, the same clothes, the same longbow, the same place, the same light and the same camera framing as the reference picture. Change only his arms: he has now drawn the bow fully. His left arm stays straight, gripping the middle of the bow. His right hand is pulled back to his cheek, three fingers holding the bowstring, right elbow raised behind him. One single arrow lies on the bow, its nock on the string at his right hand and its steel arrowhead just past the bow, pointing right. The bowstring is one thin straight line from the top bow tip to his fingers and from his fingers to the bottom bow tip. {style}"
   },
   {
    "name": "s4_arrow",
@@ -60,10 +40,15 @@
     "hero"
    ],
    "seeds": [
-    41,
-    42
+    43,
+    44,
+    45,
+    46
    ],
-   "prompt": "No people in this picture. A single wooden arrow with feather fletching in sharp focus flies level from left to right, high above {where}. The arrow is in the upper middle of the frame, seen from the side, with a faint trail of sea spray behind it. Dramatic low sun, light glinting on the waves far below. {style}"
+   "prompt": "No people in this picture. The same sea, sky, sun and distant headland as the reference picture, seen from higher up over the open water. One single wooden arrow flies level from left to right in the upper middle of the frame, seen exactly from the side, in sharp focus. The arrow has a slim straight wooden shaft, one pointed steel arrowhead at its right front end, and three small feathers only at its left back end. Nothing else is in the air. A faint streak of motion blur trails behind the arrow. Dramatic low sun, light glinting on the waves far below. {style}"
   }
- ]
+ ],
+ "fallback_sizes": [],
+ "max_tokens": 4600,
+ "note": "2026-12-25: on the Kaggle T4 only 576x1024 fits, with at most about 4600 picture tokens (output + references). Run 3 gave s1, s2, s3_draw, s4_arrow; run 4 retries the draw pose with the hero as reference and the arrow with a stricter prompt."
 }
