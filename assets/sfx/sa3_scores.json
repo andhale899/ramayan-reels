@@ -318,5 +318,45 @@
   "seed": 1003,
   "seconds": 4.16,
   "prompt": "Huge army of men cheering and shouting in victory, open field"
+ },
+ "bicycle_bell": {
+  "clap": 0.191,
+  "rank": 3,
+  "sounds_most_like": "sword_draw",
+  "seed": 1003,
+  "seconds": 0.99,
+  "prompt": "Old bicycle bell, two quick rings"
+ },
+ "tea_pour": {
+  "clap": 0.352,
+  "rank": 1,
+  "sounds_most_like": "tea_pour",
+  "seed": 1001,
+  "seconds": 3.09,
+  "prompt": "Hot tea poured from a height into a small glass, close"
+ },
+ "tea_glasses": {
+  "clap": 0.254,
+  "rank": 1,
+  "sounds_most_like": "tea_glasses",
+  "seed": 1002,
+  "seconds": 0.25,
+  "prompt": "Small tea glasses clinking on a metal tray, close"
+ },
+ "cow_bells": {
+  "clap": 0.272,
+  "rank": 1,
+  "sounds_most_like": "cow_bells",
+  "seed": 1003,
+  "seconds": 4.87,
+  "prompt": "Cows walking slowly with soft wooden and brass cow bells, quiet village"
+ },
+ "rooster": {
+  "clap": 0.364,
+  "rank": 2,
+  "sounds_most_like": "monkeys_call",
+  "seed": 1000,
+  "seconds": 2.51,
+  "prompt": "Single rooster crowing in the distance, early morning village"
  }
 }
