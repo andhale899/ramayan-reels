@@ -67,7 +67,7 @@ jobs:
           mkdir -p kout && kaggle kernels output "${{ steps.push.outputs.ref }}" -p kout || true
           echo '----- kaggle log -----'; cat $(find kout -name log.txt | head -1) 2>/dev/null | tail -300; echo '----------------------'
           D="lab/anim3d/shots/${{ inputs.shot }}/out"; mkdir -p "$D"
-          find kout \( -name '*.mp4' -o -name 'key_*.png' \) -exec cp {} "$D/" \;
+          find kout \( -name '*.mp4' -o -name 'key_*.png' -o -name '*.jpg' \) -exec cp {} "$D/" \;
           P=$(find kout -name log.txt | head -1); [ -n "$P" ] && cp "$P" "$D/kaggle_log.txt"
           find kout -name '*.log' | head -1 | xargs -r -I{} cp {} "$D/kernel.log"
           git config user.name "kaggle-video bot"; git config user.email "actions@users.noreply.github.com"
