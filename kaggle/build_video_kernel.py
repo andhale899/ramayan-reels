@@ -2,7 +2,7 @@
 
   python kaggle/build_video_kernel.py <shot-id> <kaggle-username>  ->  build/kernel/{video_job.py, kernel-metadata.json}
 
-A shot lives in lab/anim3d/shots/<shot-id>/ (clay.mp4 = the plain 3D clip, shot.json = prompt, size, runs, optional key.png = realistic first frame).
+A shot lives in lab/anim3d/shots/<shot-id>/ (clay.mp4 = the plain 3D clip, shot.json = prompt, size, runs, optional key.jpg = realistic first frame).
 Both are inlined (base64) into the kernel source, like the audio job.
 """
 import argparse, base64, json
@@ -13,7 +13,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('shot'); ap.add_argument('user')
 a = ap.parse_args()
 S = R / 'lab/anim3d/shots' / a.shot
 b64 = lambda p: base64.b64encode(Path(p).read_bytes()).decode()
-src = (R / 'kaggle/video_job.py').read_text().replace('__SHOT_B64__', b64(S / 'shot.json')).replace('__CLAY_B64__', b64(S / 'clay.mp4')).replace('__KEY_B64__', b64(S / 'key.png') if (S / 'key.png').exists() else '')
+src = (R / 'kaggle/video_job.py').read_text().replace('__SHOT_B64__', b64(S / 'shot.json')).replace('__CLAY_B64__', b64(S / 'clay.mp4')).replace('__KEY_B64__', b64(S / 'key.jpg') if (S / 'key.jpg').exists() else '')
 out = R / 'build/kernel'; out.mkdir(parents=True, exist_ok=True)
 (out / 'video_job.py').write_text(src)
 slug = 'ramayan-video-' + a.shot.lower().replace('_', '-')
