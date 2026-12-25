@@ -159,3 +159,7 @@ Chatterbox sometimes adds 1-2 s of squeal, groan or mumble after a line's last w
 Whisper stretches the last word over the noise. It hit EP46, 47, 48, 51, 52 and the EP53 samples. `tools/voice.py` (engine cb) now
 cuts it from every take. For a finished narration run `tools/soundlab/junkcheck.py [--fix] episodes/<id>`, then words.py,
 capture cues, mix.py and render again. Always run junkcheck before posting a voice 44 episode.
+
+## Four-voice scene sample (2026-12-25, awaiting Pankaj's ears)
+Same Hindi dialogue, four people, four sound worlds, 2:05. Code and steps: `tools/soundlab/scenes/README.md`. ZONOS3-Mini has native Hindi voices and
+emotion steering and is about ten times faster on CPU than Chatterbox. 14 new `sa3_*` real-life effects (street, horns, rickshaw, tea, village, rain, thunder, army).
