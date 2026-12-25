@@ -109,3 +109,8 @@ Project folder on his Windows laptop: `C:\Users\andha\Videos\ramayan-reels` (a c
 - New episode: add it to `NEW` in that script (it writes script.json and copies music), a Sonnet agent writes shots.js + post.md, add a cover entry, `thumbs/EPNN.jpg`, merge, then Action `render44` with the ids (about 1 h, all in parallel).
 - Before posting: `junkcheck.py`, transcribe the final mp4 against the script, look at `docs/voice-compare/v44/<id>.jpg`. Then add to `schedule/autopost.json` and dispatch `autopost` (YouTube); Instagram via `tools/ig-web`.
 - **Posting slots: EP46-55 go out 2 a day through Dec 28 01:30Z, then English is 1 a day** as a dub of the Hindi episode (Pankaj, Dec 24, audit plan). Slots: `docs/SCHEDULE.md`, "From Dec 28". Write the Hindi script first, then dub it.
+
+## 3D realistic animation experiment (research 2026-12-25, NOT part of the episode pipeline)
+- Pankaj asked for a new method: 3D, real-life look, full control. Findings, sample result, costs and limits: `docs/ANIMATION_RESEARCH_2026-12-25.md`.
+- Recipe: Blender scene in code (`lab/anim3d/scene_*.py`, `pip install bpy`) -> plain "clay" clip -> realistic first picture (FLUX.2 klein 4B) -> LTX-2.3 + 3DREAL LoRA repaint. Kaggle job `kaggle/video_job.py`, Action `kaggle-video` (input: shot id under `lab/anim3d/shots/`). About 70 min of free T4 per 4 s shot.
+- Open: fixed faces across shots, and the rule "No AI images/video for characters" above still stands for real episodes until Pankaj changes it.
