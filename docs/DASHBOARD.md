@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 25 Dec 2026, 07:25 AM IST (10:55 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 25 Dec 2026, 09:30 PM IST (01:00 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -121,7 +121,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details open><summary><b>EP50 · The Giant With No Head</b> (scheduled, music: cinematic)</summary>
+<details open><summary><b>EP50 · The Giant With No Head</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/yvehQki041o/mqdefault.jpg)<br>
 **Hook:** This monster had no head. His mouth was in his stomach.
@@ -254,7 +254,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-v2-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
-| 50 | [The Giant With No Head](../episodes/ep50-kabandha-e2/script.json) · [post](../episodes/ep50-kabandha-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | cinematic | Fri 25 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/yvehQki041o) · [IG](https://instagram.com/reel/scheduled-e2) | [EP50-kabandha-e2-v44.mp4](../videos/EP50-kabandha-e2-v44.mp4) | - |
+| 50 | [The Giant With No Head](../episodes/ep50-kabandha-e2/script.json) · [post](../episodes/ep50-kabandha-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live ⏳ needs your OK | cinematic | Fri 25 Dec 08:00 PM IST<br>Fri 11:30 AM BA | [YT](https://youtube.com/shorts/yvehQki041o) · [IG](https://instagram.com/reel/scheduled-e2) | [EP50-kabandha-e2-v44.mp4](../videos/EP50-kabandha-e2-v44.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha-hi/script.json) · [post](../episodes/ep50-kabandha-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 50 | [The Giant With No Head](../episodes/ep50-kabandha/script.json) · [post](../episodes/ep50-kabandha/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP50-kabandha.mp4](../videos/EP50-kabandha.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-e2/script.json) · [post](../episodes/ep51-kabandha-freed-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Sat 26 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/oSCO4eg2Sr4) · [IG](https://instagram.com/reel/scheduled-e2) | [EP51-kabandha-freed-e2-v44.mp4](../videos/EP51-kabandha-freed-e2-v44.mp4) | - |
@@ -272,9 +272,8 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Thu 24 Dec 08:00 PM IST · EP48 Jatayu's Last Words (live)
 - Fri 25 Dec 07:00 AM IST · EP49 The Prince Who Gave a Bird a Funeral (live)
-- Fri 25 Dec 08:00 PM IST · EP50 The Giant With No Head (scheduled)
+- Fri 25 Dec 08:00 PM IST · EP50 The Giant With No Head (live)
 - Sat 26 Dec 07:00 AM IST · EP51 The Monster Who Showed Ram the Way (scheduled)
 - Sat 26 Dec 08:00 PM IST · EP52 The Woman Who Waited for Ram (scheduled)
 - Sun 27 Dec 07:00 AM IST · EP53 The Monkey Who Carried Two Princes (scheduled)
