@@ -15,3 +15,11 @@ Work folder is `/tmp/snd` (takes in `/tmp/snd/z`, stills in `/tmp/snd/v`); run t
 
 Lessons: serial EQ on the voice (no blending with the raw copy), effects sit in the pauses, music ducks 6-7 dB under speech, a short hush before the key line,
 each person has a fixed place left to right, each scene has its own room reverb.
+
+## Version 2: stronger acting (2026-12-25)
+Pankaj on version 1: backgrounds and studio sound good, but not enough emotion, high tones and question tones. Measured: the son's question ended on a FALLING tone in 3 of 4 scenes.
+- Write to be acted: 12 short phrases (`cast2.py`), each with one feeling and a shape: `rise` question, `lift` excited, `call` shout, `fall` sad.
+- `record2.py street,village,storm,epic 0 9`: takes at three emotion strengths (full strength sometimes garbles or returns an empty clip, 0.55-0.7 is safer). One process only: two run out of 16 GB.
+- `pick2.py` ranks by melody first (`pm.py`: rise at the end, movement, loudness swing), then checks words. Read what was heard: rising endings can add a stray syllable.
+- `shape.py` (Praat, needs `praat-parselmouth`): widens the melody 1.2x and lifts question endings by at most 6 semitones, voice unchanged.
+- `mix2.py`: loudness contrast between phrases; everything else is the version 1 mix. Then `page2.js`, `vid2.py`, `chk2.py`.
