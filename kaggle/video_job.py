@@ -59,8 +59,8 @@ open(f"{WORK}/prompt.txt", "w").write(SHOT["prompt"])
 # ---- optional keyframe: an open image model (FLUX.2 klein 4B, Apache 2.0) repaints clay frame 0 as a realistic
 # still. LTX then uses it as the look of the first frame, so the whole clip takes its colours, clothes and set from it.
 KEY = None
-if KEY_B64:                                   # a keyframe already picked and saved in the shot folder (key.png)
-    KEY = f"{WORK}/key.png"
+if KEY_B64:                                   # a keyframe already picked and saved in the shot folder (key.jpg; kept small, Kaggle rejects kernel sources over about 1 MB)
+    KEY = f"{WORK}/key.jpg"
     open(KEY, "wb").write(base64.b64decode(KEY_B64))
 elif SHOT.get("keyframe_prompt"):
     try:
