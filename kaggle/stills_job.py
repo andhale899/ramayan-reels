@@ -44,7 +44,7 @@ for fn in ("enable_tiling", "enable_slicing"):
         say(f"vae {fn}: {e!r}")
 W, H = SHOT["width"], SHOT["height"]
 # The full size ran out of memory on the 15 GB T4 (2026-12-25), so each still steps down a size ladder until it fits.
-SIZES = [(W, H)] + [tuple(s) for s in SHOT.get("fallback_sizes", [[896, 1600], [720, 1280]])]
+SIZES = [(W, H)] + [tuple(s) for s in SHOT.get("fallback_sizes", [[720, 1280], [576, 1024]])]
 start = 0                                                     # once a size fails, later stills skip it
 for st in SHOT["stills"]:
     prompt = st["prompt"].replace("{who}", SHOT.get("who", "")).replace("{where}", SHOT.get("where", "")).replace("{style}", SHOT.get("style", ""))
@@ -56,9 +56,13 @@ for st in SHOT["stills"]:
                 kw = {}
                 if st.get("refs"):
                     kw["image"] = []
+                    # Attention memory grows with the square of the token count (output + every reference picture;
+                    # one token = 16x16 px). About 8000 tokens fit the 15 GB T4, 16000 needed 10.8 GB extra and failed.
+                    budget = max(SHOT.get("max_tokens", 8000) - (w // 16) * (h // 16), 800) / len(st["refs"])
                     for r in st["refs"]:
                         im = refs[r].copy()
-                        im.thumbnail((w, h))                  # reference pictures never larger than the output
+                        k = min(1.0, (budget * 256 / (im.width * im.height)) ** 0.5)
+                        im = im.resize((int(im.width * k) // 16 * 16, int(im.height * k) // 16 * 16), Image.LANCZOS)
                         kw["image"].append(im)
                 img = pipe(prompt=prompt, height=h, width=w, guidance_scale=1.0, num_inference_steps=st.get("steps", 4),
                            generator=torch.Generator(device="cuda").manual_seed(seed), **kw).images[0]
@@ -69,6 +73,10 @@ for st in SHOT["stills"]:
             if err is None:
                 break
             say(f"RESULT {st['name']}_{seed}: FAILED at {w}x{h} {err}")
+            try:
+                pipe.maybe_free_model_hooks()                 # a failed run leaves models on the GPU; move them off again
+            except Exception as e2:
+                say(f"free hooks: {e2!r}")
             gc.collect()
             torch.cuda.empty_cache()
             if "out of memory" in err.lower() and si + 1 < len(SIZES):
