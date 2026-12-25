@@ -161,5 +161,5 @@ cuts it from every take. For a finished narration run `tools/soundlab/junkcheck.
 capture cues, mix.py and render again. Always run junkcheck before posting a voice 44 episode.
 
 ## Four-voice scene sample (2026-12-25, awaiting Pankaj's ears)
-Same Hindi dialogue, four people, four sound worlds, 2:05. Code and steps: `tools/soundlab/scenes/README.md`. ZONOS3-Mini has native Hindi voices and
+Version 2 (stronger acting, question tones) replaced version 1 after his feedback the same day. Same Hindi dialogue, four people, four sound worlds, 2:05. Code and steps: `tools/soundlab/scenes/README.md`. ZONOS3-Mini has native Hindi voices and
 emotion steering and is about ten times faster on CPU than Chatterbox. 14 new `sa3_*` real-life effects (street, horns, rickshaw, tea, village, rain, thunder, army).
