@@ -1,0 +1,12 @@
+{
+  "scene": "lab/anim3d/scene_ram_archer.py",
+  "width": 576,
+  "height": 1024,
+  "frames": 97,
+  "fps": 24,
+  "prompt": "3DREAL. Make it photorealistic. A cinematic live-action epic film shot at golden dawn. A noble young Indian prince and warrior with a calm, serene face, dusky skin, long dark hair tied in a topknot, bare chest with a saffron cloth draped over one shoulder, gold armlets, a saffron-orange dhoti and a leather quiver of arrows on his back, stands in a wide archer's stance on a rocky sea cliff. He raises a tall wooden longbow, slowly draws the bowstring back to his cheek, holds his aim, then releases, and the arrow streaks away to the right. Behind him a vast ocean with rolling waves glows under the rising sun, with sea mist and large dark boulders. His cloth and hair move gently in the sea wind. The camera slowly pushes in toward him. Natural skin texture, warm rim light, shallow depth of field, 35mm film look, highly detailed, realistic. Sound of waves and wind, the creak of the bow and the snap of the string.",
+  "runs": [
+    {"name": "strong-v2", "lora": "3DREAL-strong-v2.safetensors", "seed": 10},
+    {"name": "light", "lora": "3DREAL-light.safetensors", "seed": 10}
+  ]
+}
