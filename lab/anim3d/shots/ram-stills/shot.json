@@ -1,20 +1,69 @@
 {
-  "width": 1088,
-  "height": 1920,
-  "inline": {"clay_draw": "clay_draw.jpg", "hero": "hero.jpg"},
-  "style": "Photorealistic cinematic film still, golden dawn light, warm rim light, natural skin texture with pores, 35mm film look, shallow depth of field, sharp focus on the subject, highly detailed. No glowing patches, no extra limbs, clean anatomy, five fingers on each hand.",
-  "who": "the same young Indian man as in the reference picture: a noble prince and warrior with a strong muscular build, dusky skin, a calm serene face with a short trimmed beard, long dark hair tied in a topknot, bare chest with a saffron cloth draped over his left shoulder, gold armlets and bracelets, a saffron-orange cotton dhoti, bare feet, a leather quiver of arrows on his back",
-  "where": "a rocky sea cliff with dark wet boulders and tufts of grass, a vast ocean with rolling waves and sea mist behind, a distant headland, golden dawn sky with the rising sun and warm clouds",
-  "stills": [
-    {"name": "s1_wide", "refs": ["hero"], "seeds": [11, 12],
-     "prompt": "A wide establishing shot from behind and to the side: {who}, standing tall and still at the edge of {where}. He holds a tall polished wooden longbow upright at his side in his left hand, resting, and looks out at the sea. His cloth and hair move in the wind. He is small in the frame, the huge sky and ocean fill the picture. {style}"},
-    {"name": "s2_face", "refs": ["hero"], "seeds": [21, 22],
-     "prompt": "A close-up portrait in three-quarter profile, head and shoulders only: {who}. His eyes are focused on something far away, calm and determined, brow slightly lowered. Strands of hair move in the wind. Background softly blurred: {where}. {style}"},
-    {"name": "s3_draw", "refs": ["clay_draw"], "seeds": [31, 32],
-     "prompt": "Turn this grey 3D blockout into a photorealistic cinematic film still. Keep exactly the same composition, pose, proportions and camera angle. The grey mannequin becomes a real young Indian man, a noble prince and warrior with a strong muscular build, dusky skin, a calm serene face in profile with a short trimmed beard, long dark hair tied in a topknot, bare chest with a saffron cloth draped over his left shoulder, gold armlets and bracelets, a saffron-orange cotton dhoti with natural folds, bare feet, a leather quiver of arrows on his back. He draws a tall polished wooden longbow at full draw: his left arm straight holding the bow, his right hand at his cheek holding the bowstring with three fingers, the arrow resting on the bow, the string a clean straight line from each bow tip to his fingers. The flat grey ground becomes a rocky sea cliff with grass tufts. The grey blocks become dark wet boulders. The background becomes a vast ocean with rolling waves and sea mist, a distant headland, golden dawn sky with the rising sun. {style}"},
-    {"name": "s3_draw_hero", "refs": ["clay_draw", "hero"], "seeds": [33, 34],
-     "prompt": "The first picture is a grey 3D blockout that gives the exact pose, composition and camera angle. The second picture shows the man, his clothes and the location. Render the first picture as a photorealistic cinematic film still with the man, clothes, bow and location of the second picture, keeping the exact pose and framing of the first: he draws a tall polished wooden longbow at full draw, left arm straight holding the bow, right hand at his cheek holding the bowstring with three fingers, the arrow resting on the bow, the string a clean straight line from each bow tip to his fingers. {style}"},
-    {"name": "s4_arrow", "refs": ["hero"], "seeds": [41, 42],
-     "prompt": "No people in this picture. A single wooden arrow with feather fletching in sharp focus flies level from left to right, high above {where}. The arrow is in the upper middle of the frame, seen from the side, with a faint trail of sea spray behind it. Dramatic low sun, light glinting on the waves far below. {style}"}
-  ]
+ "width": 896,
+ "height": 1600,
+ "inline": {
+  "clay_draw": "clay_draw.jpg",
+  "hero": "hero.jpg"
+ },
+ "style": "Photorealistic cinematic film still, golden dawn light, warm rim light, natural skin texture with pores, 35mm film look, shallow depth of field, sharp focus on the subject, highly detailed. No glowing patches, no extra limbs, clean anatomy, five fingers on each hand.",
+ "who": "the same young Indian man as in the reference picture: a noble prince and warrior with a strong muscular build, dusky skin, a calm serene face with a short trimmed beard, long dark hair tied in a topknot, bare chest with a saffron cloth draped over his left shoulder, gold armlets and bracelets, a saffron-orange cotton dhoti, bare feet, a leather quiver of arrows on his back",
+ "where": "a rocky sea cliff with dark wet boulders and tufts of grass, a vast ocean with rolling waves and sea mist behind, a distant headland, golden dawn sky with the rising sun and warm clouds",
+ "stills": [
+  {
+   "name": "s1_wide",
+   "refs": [
+    "hero"
+   ],
+   "seeds": [
+    11,
+    12
+   ],
+   "prompt": "A wide establishing shot from behind and to the side: {who}, standing tall and still at the edge of {where}. He holds a tall polished wooden longbow upright at his side in his left hand, resting, and looks out at the sea. His cloth and hair move in the wind. He is small in the frame, the huge sky and ocean fill the picture. {style}"
+  },
+  {
+   "name": "s2_face",
+   "refs": [
+    "hero"
+   ],
+   "seeds": [
+    21,
+    22
+   ],
+   "prompt": "A close-up portrait in three-quarter profile, head and shoulders only: {who}. His eyes are focused on something far away, calm and determined, brow slightly lowered. Strands of hair move in the wind. Background softly blurred: {where}. {style}"
+  },
+  {
+   "name": "s3_draw",
+   "refs": [
+    "clay_draw"
+   ],
+   "seeds": [
+    31,
+    32
+   ],
+   "prompt": "Turn this grey 3D blockout into a photorealistic cinematic film still. Keep exactly the same composition, pose, proportions and camera angle. The grey mannequin becomes a real young Indian man, a noble prince and warrior with a strong muscular build, dusky skin, a calm serene face in profile with a short trimmed beard, long dark hair tied in a topknot, bare chest with a saffron cloth draped over his left shoulder, gold armlets and bracelets, a saffron-orange cotton dhoti with natural folds, bare feet, a leather quiver of arrows on his back. He draws a tall polished wooden longbow at full draw: his left arm straight holding the bow, his right hand at his cheek holding the bowstring with three fingers, the arrow resting on the bow, the string a clean straight line from each bow tip to his fingers. The flat grey ground becomes a rocky sea cliff with grass tufts. The grey blocks become dark wet boulders. The background becomes a vast ocean with rolling waves and sea mist, a distant headland, golden dawn sky with the rising sun. {style}"
+  },
+  {
+   "name": "s3_draw_hero",
+   "refs": [
+    "clay_draw",
+    "hero"
+   ],
+   "seeds": [
+    33,
+    34
+   ],
+   "prompt": "The first picture is a grey 3D blockout that gives the exact pose, composition and camera angle. The second picture shows the man, his clothes and the location. Render the first picture as a photorealistic cinematic film still with the man, clothes, bow and location of the second picture, keeping the exact pose and framing of the first: he draws a tall polished wooden longbow at full draw, left arm straight holding the bow, right hand at his cheek holding the bowstring with three fingers, the arrow resting on the bow, the string a clean straight line from each bow tip to his fingers. {style}"
+  },
+  {
+   "name": "s4_arrow",
+   "refs": [
+    "hero"
+   ],
+   "seeds": [
+    41,
+    42
+   ],
+   "prompt": "No people in this picture. A single wooden arrow with feather fletching in sharp focus flies level from left to right, high above {where}. The arrow is in the upper middle of the frame, seen from the side, with a faint trail of sea spray behind it. Dramatic low sun, light glinting on the waves far below. {style}"
+  }
+ ]
 }
