@@ -1,0 +1,36 @@
+name: voice-lab
+# Test only: the four-voice Hindi dialogue (tools/soundlab/scenes3) in one or more free voice tools on CPU runners.
+# Commits the takes to docs/voice-compare/scenes3/<engine>/ on the branch it runs on.
+on:
+  workflow_dispatch:
+    inputs:
+      engines: { description: 'JSON list: ["vox","veena","svara"]', default: '["vox","veena"]' }
+      takes: { description: 'take range, from and to', default: '0 4' }
+permissions: { contents: write }
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { e: "${{ fromJSON(inputs.engines) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/soundlab }
+      - uses: astral-sh/setup-uv@v6
+      - name: Install
+        run: |
+          uv venv -q -p 3.12 /tmp/v; export VIRTUAL_ENV=/tmp/v
+          if [ "${{ matrix.e }}" = vox ]; then uv pip install -q --torch-backend cpu voxcpm soundfile scipy
+          else uv pip install -q --torch-backend cpu snac soundfile scipy transformers huggingface_hub
+            uv pip install -q llama-cpp-python --only-binary llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu; fi
+      - name: Record
+        env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+        run: |
+          O=docs/voice-compare/scenes3/${{ matrix.e }}
+          if [ "${{ matrix.e }}" = vox ]; then /tmp/v/bin/python tools/soundlab/scenes3/vox.py ${{ inputs.takes }} $O
+          else /tmp/v/bin/python tools/soundlab/scenes3/llm.py ${{ matrix.e }} ${{ inputs.takes }} $O; fi
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "voice-lab bot"; git config user.email "actions@users.noreply.github.com"
+          git add --sparse docs/voice-compare/scenes3 && git commit -qm "voice-lab: ${{ matrix.e }} takes" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && exit 0; sleep $((RANDOM % 9 + 3)); done; exit 1
