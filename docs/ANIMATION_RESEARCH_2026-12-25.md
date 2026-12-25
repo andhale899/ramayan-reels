@@ -95,3 +95,25 @@ Flaws seen in the sample: a faint vertical seam in the sky in the second half (f
 Cost on the free Kaggle T4 for one 4 s shot: about 70 minutes (20 min first pass, 42 min full-size pass, the rest downloads and loading), plus about 10 minutes for the first pictures. A 30 s scene (7 shots) is roughly 8 GPU hours, a quarter of the weekly free quota. A stronger GPU (24 GB) would do the same shot in a few minutes.
 
 How to re-run: edit `lab/anim3d/shots/<shot>/shot.json` (`only_keyframes: true` makes only the first pictures; copy the picked one to `key.jpg`, keep it small because Kaggle refuses kernel sources over about 1 MB; then `only_keyframes: false`) and start the Action `kaggle-video` with the shot id.
+
+## Audit of the sample (2026-12-25, after Pankaj called it "very bad")
+
+He is right. Looked at every 8th frame and every frame around the release. Faults, worst first:
+
+1. **Floating blob after the release.** The drawing hand turns into a flesh-coloured ball hanging behind his head for the last second. Cause: in the clay scene the hand is a sphere that flies back while the arm is hidden behind the body, and the AI painted exactly that.
+2. **Stiff, robotic motion.** Only the arms move. No weight shift, no breathing, no cloth or hair in the wind, no recoil. Cause: the hand-made mannequin animation; the AI copies motion, it does not add acting.
+3. **The arrow never flies.** It is on the string, then it is gone. The string ghosts and vanishes. The bow barely flexes and changes length.
+4. **The picture gets worse over time.** Frame 1 is sharp (it is the still). By the middle the sun is gone, the sky is washed out, skin looks waxy, and the far island changes shape and size.
+5. **Visible seam.** A vertical band in the sky from rendering the full-size pass in tiles on the small free GPU.
+6. **Face drifts** within 4 seconds, with a blank expression. It is "a man", not Ram.
+7. **Glowing orange patch** between the legs under the dhoti, in every frame (came from the first picture).
+8. Rocks morph as the camera moves in. Output is 576x1024 stretched to 1080x1920, so it is soft. Only 4 seconds, looped twice in the file sent.
+
+Not judged: the generated wave sound.
+
+Mistake in the hand-over: the reply called this "realistic" and named only two small flaws after looking at six small frames. Rule from now: audit at full size, every frame around any fast action, before showing a sample.
+
+What this means:
+- The **stills** (first pictures) are the strong part: sharp, correct pose, about 1 minute each, free.
+- **AI video of body action** on the free T4 is the weak part: 8-step distilled model, tiles, 70 minutes a shot, artefacts.
+- The crude block-out is as much to blame as the AI: real motion needs a real rigged human with motion-capture data (free: MPFB human + Mixamo/CMU mocap), not hand-keyed cylinders.
