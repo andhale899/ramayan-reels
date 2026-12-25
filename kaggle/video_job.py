@@ -49,10 +49,16 @@ WORK = f"{WORK}/ltx"
 os.makedirs(WORK, exist_ok=True)
 say(f"work dir {WORK}, free {free / 1e9:.0f} GB")
 
-sh("pip install -q uv 'huggingface_hub[cli]' hf_transfer")
+sh("pip install -q uv huggingface_hub hf_transfer")
 sh(f"git clone --depth 1 https://github.com/Lightricks/LTX-2 {WORK}/LTX-2")
-sh("uv sync --frozen", cwd=f"{WORK}/LTX-2", tail=15)
-sh("uv run python -c \"import torch;print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))\"", cwd=f"{WORK}/LTX-2")
+# The repo's `uv sync` needs a lockfile and a wheel index that are not always reachable, so install the two
+# packages into a plain venv with the torch build the repo is pinned to (2.13 + CUDA 13.2).
+PY = f"{WORK}/venv/bin/python"
+sh(f"uv venv -q --python 3.12 {WORK}/venv")
+sh(f"uv pip install -q --python {PY} --no-sources --index-strategy unsafe-best-match"
+   " --extra-index-url https://download.pytorch.org/whl/cu132 --extra-index-url https://download.pytorch.org/whl/test/cu132/"
+   " 'torch==2.13.0' -e packages/ltx-core -e packages/ltx-pipelines", cwd=f"{WORK}/LTX-2", tail=15)
+sh(f"{PY} -c \"import torch;print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))\"", cwd=f"{WORK}/LTX-2")
 
 M = f"{WORK}/models"
 env = dict(os.environ, HF_HUB_ENABLE_HF_TRANSFER="1", HF_HUB_DISABLE_PROGRESS_BARS="1")
@@ -70,7 +76,7 @@ open(f"{WORK}/prompt.txt", "w").write(SHOT["prompt"])
 def run(r, extra=""):
     out = f"{OUT}/{r['name']}.mp4"
     cmd = (
-        "uv run python -m ltx_pipelines.ic_lora"
+        f"{PY} -m ltx_pipelines.ic_lora"
         f" --distilled-checkpoint-path {M}/ltx/ltx-2.3-22b-distilled-1.1.safetensors"
         f" --spatial-upsampler-path {M}/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
         f" --gemma-root {M}/gemma"
@@ -86,7 +92,7 @@ def run(r, extra=""):
     return rc == 0 and os.path.exists(out)
 
 
-sh("uv run python -m ltx_pipelines.ic_lora --help | head -80", cwd=f"{WORK}/LTX-2", check=False, tail=80)
+sh(f"{PY} -m ltx_pipelines.ic_lora --help | head -120", cwd=f"{WORK}/LTX-2", check=False, tail=120)
 for r in SHOT["runs"]:
     t = time.time()
     ok = run(r)
