@@ -11,412 +11,63 @@ $ nvidia-smi --query-gpu=name,memory.total --format=csv; free -g | head -2; df -
   -> exit 1 in 0s
 work dir /tmp/ltx, free 2684 GB
 $ pip install -q uv huggingface_hub hf_transfer
-  -> exit 0 in 5s
-$ git clone --depth 1 https://github.com/Lightricks/LTX-2 /tmp/ltx/LTX-2
-  Cloning into '/tmp/ltx/LTX-2'...
+  -> exit 0 in 6s
+$ ffmpeg -v error -y -i /tmp/ltx/clay.mp4 -frames:v 1 /tmp/ltx/clay0.png
   -> exit 0 in 1s
-$ uv venv -q --python 3.12 /tmp/ltx/venv
+$ uv venv -q --python 3.12 /tmp/ltx/kvenv
   -> exit 0 in 0s
-$ uv pip install -q --python /tmp/ltx/venv/bin/python --no-sources --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cu132 --extra-index-url https://download.pytorch.org/whl/test/cu132/ 'torch==2.13.0' -e packages/ltx-core -e packages/ltx-pipelines
-  -> exit 0 in 41s
-$ /tmp/ltx/venv/bin/python -c "import torch;print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
-  2.13.0+cu132 True Tesla T4
-  -> exit 0 in 6s
-$ hf download Lightricks/LTX-2.3 ltx-2.3-22b-distilled-1.1.safetensors ltx-2.3-spatial-upscaler-x2-1.1.safetensors --local-dir /tmp/ltx/models/ltx
-  [90mHint: A new version of huggingface_hub (2.8.0) is available! You are using version 1.33.0.
-  To update, run: hf update[0m
-  [90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
-  [32m✓ Downloaded[0m
-    path: /tmp/ltx/models/ltx
-  -> exit 0 in 223s
-$ hf download Lightricks/gemma-3-12b-it-qat-q4_0-unquantized --local-dir /tmp/ltx/models/gemma
-  /usr/local/lib/python3.13/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for 
-    warnings.warn(
-  Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  [32m✓ Downloaded[0m
-    path: /tmp/ltx/models/gemma
-  -> exit 0 in 116s
-$ hf download fal/LTX-2.3-3DREAL-LoRA --include '*.safetensors' --local-dir /tmp/ltx/models/lora
-  /usr/local/lib/python3.13/dist-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for 
-    warnings.warn(
-  [32m✓ Downloaded[0m
-    path: /tmp/ltx/models/lora
-  -> exit 0 in 6s
-$ du -sh /tmp/ltx/models/*; df -h /tmp/ltx | tail -1
-  23G	/tmp/ltx/models/gemma
-  781M	/tmp/ltx/models/lora
-  44G	/tmp/ltx/models/ltx
-  overlay         8.0T  5.6T  2.4T  71% /
-  -> exit 0 in 0s
-$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --help | head -120
-                    [--num-generated-keyframes NUM_GENERATED_KEYFRAMES]
-                    [--decode-with-keyframes] [--chunked]
-                    [--chunk-pixel-frames CHUNK_PIXEL_FRAMES]
-                    [--chunk-carry-frames CHUNK_CARRY_FRAMES]
-                    [--chunk-blend-frames CHUNK_BLEND_FRAMES]
-                    [--out-of-clip-guides {once,per-chunk}] --video-conditioning
-                    PATH STRENGTH
-                    [--conditioning-attention-mask MASK_PATH STRENGTH]
-                    [--skip-stage-2] [--stage-2-ic-lora] [--tile]
-                    [--tile-height TILE_HEIGHT] [--tile-width TILE_WIDTH]
-                    [--audio-path AUDIO_PATH]
-                    [--audio-start-time AUDIO_START_TIME]
-                    [--refine-audio | --no-refine-audio]
+$ uv pip install -q --python /tmp/ltx/kvenv/bin/python torch torchvision transformers accelerate sentencepiece protobuf pillow git+https://github.com/huggingface/diffusers.git
+  -> exit 0 in 59s
+$ /tmp/ltx/kvenv/bin/python /tmp/ltx/key.py
   
-  options:
-    -h, --help            show this help message and exit
-    --distilled-checkpoint-path DISTILLED_CHECKPOINT_PATH
-                          Path to LTX-2 distilled monolith checkpoint
-                          (.safetensors). Required in monolith mode; omit when
-                          using split --transformer-path etc.
-    --gemma-root GEMMA_ROOT
-                          Path to the Gemma text encoder HF directory (monolith
-                          mode). Omit when using --text-encoder-path (split
-                          single-file TE).
-    --transformer-path TRANSFORMER_PATH
-                          Split layout: transformer safetensors (DiT +
-                          connectors). Provide the subset of split flags this
-                          pipeline needs; unused may be omitted.
-    --text-encoder-path TEXT_ENCODER_PATH
-                          Split layout: Gemma + text_embedding_projection
-                          single-file safetensors.
-    --video-vae-path VIDEO_VAE_PATH
-                          Video VAE safetensors (encoder + decoder). Split: the
-                          vae/ component. Monolith: optional override of the VAE
-                          inside the fat checkpoint (e.g. a distilled DiffVAE).
-                          Decoder kind is selected from file metadata.
-    --audio-vae-path AUDIO_VAE_PATH
-                          Split layout: audio VAE + vocoder safetensors.
-    --duration-head-path DURATION_HEAD_PATH
-                          Split layout: duration head safetensors (omit if
-                          unused / unavailable).
-    --prompt PROMPT       Text prompt describing the desired video content to be
-                          generated by the model.
-    --output-path OUTPUT_PATH
-                          Path to the output video file (MP4 format).
-    --seed SEED           Random seed for reproducible generation (default: 10).
-    --lora PATH [STRENGTH ...]
-                          LoRA (Low-Rank Adaptation) model: path to model file
-                          and optional strength (default strength: 1.0). Can be
-                          specified multiple times. Example: --lora
-                          path/to/lora1.safetensors 0.8 --lora
-                          path/to/lora2.safetensors
-    --enhance-prompt
-    --enhance-static-cache
-                          Use HF static KV-cache for prompt enhancement (opt-
-                          in). Helps multi-prompt enhance latency after warmup;
-                          does not change encode.
-    --prompt-enhancer-gemma-root PROMPT_ENHANCER_GEMMA_ROOT
-                          Optional path to a generative Gemma instruct
-                          checkpoint used only for prompt enhancement. Required
-                          when --enhance-prompt is set and the encode TE
-                          (--gemma-root or --text-encoder-path) is not gemma3
-                          (e.g. gemma4_unified encode + gemma4 E2B-it enhance).
-                          Ignored for gemma3 encode roots.
-    --offload {OffloadMode.NONE,OffloadMode.CPU,OffloadMode.DISK}
-                          Weight offloading strategy. 'none' keeps all weights
-                          on GPU (default). 'cpu' pins weights in CPU RAM,
-                          streams to GPU per layer. 'disk' reads weights from
-                          disk on demand (lowest memory). Example: --offload cpu
-    --max-batch-size N    Maximum batch size per transformer forward pass.
-                          Guided denoisers batch up to 4 guidance passes into a
-                          single call. Default 1 runs passes sequentially. Set
-                          to 4 to batch all passes together, which reduces
-                          layer-streaming PCIe transfers. Example: --max-batch-
-                          size 4
-    --quantization {fp8-cast,fp8-scaled-mm,nvfp4-cast,nvfp4-prequant}
-                          Quantization policy: fp8-cast, fp8-scaled-mm,
-                          nvfp4-cast, nvfp4-prequant. fp8-cast uses FP8 casting
-                          with upcasting during inference. fp8-scaled-mm uses
-                          FP8 scaled matrix multiplication; the layer set is
-                          auto-discovered from the checkpoint's .weight_scale
-                          tensors. nvfp4-cast online-quantizes BF16 Linear
-                          weights to NVFP4 (Blackwell, ltx-kernels).
-                          nvfp4-prequant loads a pre-quantized NVFP4 checkpoint
-                          (pair with a BF16 VAE). Example: --quantization
-                          fp8-cast, --quantization fp8-scaled-mm, or
-                          --quantization nvfp4-prequant
-    --compile [KEY=VALUE ...]
-                          Enable torch.compile for transformer blocks. Pass
-                          alone for defaults, or with KEY=VALUE overrides for
-                          any CompilationConfig field. Keys: mode, backend,
-                          fullgraph, dynamic, inductor_config, dynamo_config,
-                          seq_dim_dynamic, recompile_perturbed_block, capture.
-                          inductor_config/dynamo_config take JSON objects
-                          (inline or a path to a .json file) that fully replace
-                          the defaults. Examples: --compile or --compile
-                          mode=reduce-overhead or --compile mode=reduce-overhead
-                          fullgraph=true backend=eager or --compile
-                          inductor_config='{"max_autotune": true}'
-  nanobind: leaked 2 instances!
-   - leaked instance 0x7c5018b71888 of type "OpenImageIO.OpenImageIO.TypeDesc"
-   - leaked instance 0x7c5018b73c28 of type "OpenImageIO.OpenImageIO.TypeDesc"
-  nanobind: leaked 3 types!
-   - leaked type "OpenImageIO.OpenImageIO.TypeDesc"
-   - leaked type "OpenImageIO.OpenImageIO.ImageSpec"
-   - leaked type "BASETYPE"
-  nanobind: leaked 114 functions!
-   - leaked function ""
-   - leaked function "image_bytes"
-   - leaked function "numelements"
-   - leaked function ""
-   - leaked function ""
-   - leaked function "scanline_bytes"
-   - leaked function "erase_attribute"
-   - leaked function ""
-   - leaked function ""
-   - leaked function ""
-   - ... skipped remainder
-  nanobind: this is likely caused by a reference counting issue in the binding code.
-  See https://nanobind.readthedocs.io/en/latest/refleaks.html
-  -> exit 0 in 25s
-$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --distilled-checkpoint-path /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors --spatial-upsampler-path /tmp/ltx/models/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors --gemma-root /tmp/ltx/models/gemma --lora /tmp/ltx/models/lora/3DREAL-strong-v2.safetensors 1.0 --video-conditioning /tmp/ltx/clay.mp4 1.0 --prompt "$(cat /tmp/ltx/prompt.txt)" --height 1024 --width 576 --num-frames 97 --frame-rate 24 --seed 10 --quantization fp8-cast --offload disk  --output-path /kaggle/working/out/strong-v2.mp4
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/batch_split.py", line 81, in forward
-      return self._model(video=video, audio=audio, perturbations=perturbations)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/model.py", line 603, in forward
-      vx, ax = self.velocity_model(video, audio, perturbations)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/loader/streaming_model.py", line 85, in forward
-      return self.model(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/model.py", line 511, in forward
-      video_out, audio_out = self._process_transformer_blocks(
-                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/model.py", line 465, in _process_transformer_blocks
-      video, audio = block(video=video, audio=audio)
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1884, in _call_impl
-      return inner()
-             ^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1832, in inner
-      result = forward_call(*args, **kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/transformer.py", line 230, in forward
-      vx_msa_out = self.attn1(
-                   ^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/attention.py", line 574, in forward
-      out = self.attention_function(q, k, v, self.heads)  # (B, T, H*D)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/attention.py", line 92, in __call__
-      out = torch.nn.functional.scaled_dot_product_attention(
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.69 GiB. GPU 0 has a total capacity of 14.56 GiB of which 4.85 GiB is free. Including non-PyTorch memory, this process has 9.70 GiB memory in use. Of the allocated memory 9.40 GiB is allocated by PyTorch, and 150.37 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CO
+  Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+  Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  7.75it/s]The config attributes {'force_upcast': True} were passed to AutoencoderKLFlux2, but are not expected and will be ignored. Please verify your config.json configuration file.
   
-  The above exception was the direct cause of the following exception:
+  Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  4.89it/s]
+  Loading pipeline components...:  60%|██████    | 3/5 [00:01<00:00,  2.24it/s]
+  Loading pipeline components...:  80%|████████  | 4/5 [00:01<00:00,  1.82it/s]
+  Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.72it/s]
   
-  Traceback (most recent call last):
-    File "<frozen runpy>", line 198, in _run_module_as_main
-    File "<frozen runpy>", line 88, in _run_code
-    File "/tmp/ltx/LTX-2/packages/ltx-pipelines/src/ltx_pipelines/ic_lora.py", line 1129, in <module>
-      main()
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
-      return func(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-pipelines/src/ltx_pipelines/ic_lora.py", line 1097, in main
-      reraise_ic_lora_oom(exc, tile=args.tile)
-    File "/tmp/ltx/LTX-2/packages/ltx-pipelines/src/ltx_pipelines/ic_lora.py", line 270, in reraise_ic_lora_oom
-      raise type(exc)(f"{exc}\n\n{hint}") from exc
-  torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.69 GiB. GPU 0 has a total capacity of 14.56 GiB of which 4.85 GiB is free. Including non-PyTorch memory, this process has 9.70 GiB memory in use. Of the allocated memory 9.40 GiB is allocated by PyTorch, and 150.37 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CO
+    0%|          | 0/4 [00:00<?, ?it/s]
+   25%|██▌       | 1/4 [00:31<01:34, 31.62s/it]
+   50%|█████     | 2/4 [00:47<00:44, 22.36s/it]
+   75%|███████▌  | 3/4 [01:03<00:19, 19.66s/it]
+  100%|██████████| 4/4 [01:20<00:00, 18.59s/it]
+  100%|██████████| 4/4 [01:20<00:00, 20.22s/it]
+  saved key 0 (576, 1024)
   
-  GPU out of memory. For large --height/--width pass --tile, or --offload cpu.
-  -> exit 1 in 1353s
-strong-v2: full run failed, retrying at half size (stage 1 only)
-$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --distilled-checkpoint-path /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors --spatial-upsampler-path /tmp/ltx/models/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors --gemma-root /tmp/ltx/models/gemma --lora /tmp/ltx/models/lora/3DREAL-strong-v2.safetensors 1.0 --video-conditioning /tmp/ltx/clay.mp4 1.0 --prompt "$(cat /tmp/ltx/prompt.txt)" --height 1024 --width 576 --num-frames 97 --frame-rate 24 --seed 10 --quantization fp8-cast --offload disk --skip-stage-2 --output-path /kaggle/working/out/strong-v2-half.mp4
-  /tmp/ltx/venv/lib/python3.12/site-packages/colour/utilities/verbose.py:340: ColourUsageWarning: "Matplotlib" related API features are not available: "No module named 'matplotlib'".
-  See the installation guide for more information: https://www.colour-science.org/installation-guide/
-    warn(*args, **kwargs)
-  INFO:ltx_pipelines.utils.constants:Checkpoint declares model_version=2.3.0 (parsed as (2, 3, 0))
-  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Building text encoder from /tmp/ltx/models/gemma
-  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Text encoder done, building embeddings processor from ('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors',)
-  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Prompt encoding complete
-  INFO:ltx_pipelines.chunks.planner:Plan: 1 chunks
-  INFO:root:[IC-LoRA] Stage 1/1: 288x512, ic_lora=True, tiled=False
-  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Building transformer (streaming) from (PosixPath('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors'),)
-  INFO:ltx_core.model.transformer.model:Building transformer with attention backends -- self: SDPA[CUDNN_ATTENTION>FLASH_ATTENTION>EFFICIENT_ATTENTION>MATH], masked: SDPA[CUDNN_ATTENTION>FLASH_ATTENTION>EFFICIENT_ATTENTION>MATH]
-  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Running denoising loop (8 steps, video latent (1, 128, 13, 16, 9), audio latent (1, 8, 101, 16) @ 24.0 fps)
+    0%|          | 0/4 [00:00<?, ?it/s]
+   25%|██▌       | 1/4 [00:11<00:35, 11.88s/it]
+   50%|█████     | 2/4 [00:30<00:31, 15.77s/it]
+   75%|███████▌  | 3/4 [00:48<00:16, 16.70s/it]
+  100%|██████████| 4/4 [01:05<00:00, 16.92s/it]
+  100%|██████████| 4/4 [01:05<00:00, 16.36s/it]
+  saved key 1 (576, 1024)
   
-    0%|          | 0/8 [00:00<?, ?it/s]
-   12%|█▎        | 1/8 [02:21<16:33, 141.94s/it]
-   25%|██▌       | 2/8 [04:43<14:09, 141.56s/it]
-   38%|███▊      | 3/8 [07:04<11:47, 141.42s/it]
-   50%|█████     | 4/8 [09:25<09:25, 141.31s/it]
-   62%|██████▎   | 5/8 [11:46<07:03, 141.26s/it]
-   75%|███████▌  | 6/8 [14:07<04:42, 141.22s/it]
-   88%|████████▊ | 7/8 [16:28<02:21, 141.15s/it]
-  100%|██████████| 8/8 [18:50<00:00, 141.17s/it]
-  100%|██████████| 8/8 [18:50<00:00, 141.27s/it]
-  INFO:ltx_pipelines.utils.blocks.video_decoder:Building video decoder from /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors
-  INFO:ltx_pipelines.utils.blocks.audio_decoder:Building audio decoder + vocoder from /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors
+    0%|          | 0/4 [00:00<?, ?it/s]
+   25%|██▌       | 1/4 [00:11<00:33, 11.04s/it]
+   50%|█████     | 2/4 [00:29<00:30, 15.31s/it]
+   75%|███████▌  | 3/4 [00:47<00:16, 16.68s/it]
+  100%|██████████| 4/4 [01:05<00:00, 17.01s/it]
+  100%|██████████| 4/4 [01:05<00:00, 16.29s/it]
+  saved key 2 (576, 1024)
   
-  H.264 encode: 0it [00:00, ?it/s]
-  H.264 encode: 1it [00:00,  4.83it/s]
-  H.264 encode: 1it [00:00,  4.72it/s]
-  INFO:ltx_pipelines.utils.media_io.encode:Video saved to /kaggle/working/out/strong-v2-half.mp4
-  -> exit 0 in 1344s
-RESULT strong-v2-half: ok in 45.0 min
-$ nvidia-smi --query-gpu=memory.used --format=csv,noheader; free -g | sed -n 2p
-  0 MiB
-  0 MiB
-  Mem:              31           2           3           0          26          29
-  -> exit 0 in 0s
-$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --distilled-checkpoint-path /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors --spatial-upsampler-path /tmp/ltx/models/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors --gemma-root /tmp/ltx/models/gemma --lora /tmp/ltx/models/lora/3DREAL-light.safetensors 1.0 --video-conditioning /tmp/ltx/clay.mp4 1.0 --prompt "$(cat /tmp/ltx/prompt.txt)" --height 1024 --width 576 --num-frames 97 --frame-rate 24 --seed 10 --quantization fp8-cast --offload disk  --output-path /kaggle/working/out/light.mp4
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/batch_split.py", line 81, in forward
-      return self._model(video=video, audio=audio, perturbations=perturbations)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/model.py", line 603, in forward
-      vx, ax = self.velocity_model(video, audio, perturbations)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/loader/streaming_model.py", line 85, in forward
-      return self.model(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/model.py", line 511, in forward
-      video_out, audio_out = self._process_transformer_blocks(
-                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/model.py", line 465, in _process_transformer_blocks
-      video, audio = block(video=video, audio=audio)
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1884, in _call_impl
-      return inner()
-             ^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1832, in inner
-      result = forward_call(*args, **kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/transformer.py", line 230, in forward
-      vx_msa_out = self.attn1(
-                   ^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
-      return self._call_impl(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
-      return forward_call(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/attention.py", line 574, in forward
-      out = self.attention_function(q, k, v, self.heads)  # (B, T, H*D)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-core/src/ltx_core/model/transformer/attention.py", line 92, in __call__
-      out = torch.nn.functional.scaled_dot_product_attention(
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.69 GiB. GPU 0 has a total capacity of 14.56 GiB of which 4.85 GiB is free. Including non-PyTorch memory, this process has 9.70 GiB memory in use. Of the allocated memory 9.40 GiB is allocated by PyTorch, and 150.37 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CO
-  
-  The above exception was the direct cause of the following exception:
-  
-  Traceback (most recent call last):
-    File "<frozen runpy>", line 198, in _run_module_as_main
-    File "<frozen runpy>", line 88, in _run_code
-    File "/tmp/ltx/LTX-2/packages/ltx-pipelines/src/ltx_pipelines/ic_lora.py", line 1129, in <module>
-      main()
-    File "/tmp/ltx/venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
-      return func(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^^^^
-    File "/tmp/ltx/LTX-2/packages/ltx-pipelines/src/ltx_pipelines/ic_lora.py", line 1097, in main
-      reraise_ic_lora_oom(exc, tile=args.tile)
-    File "/tmp/ltx/LTX-2/packages/ltx-pipelines/src/ltx_pipelines/ic_lora.py", line 270, in reraise_ic_lora_oom
-      raise type(exc)(f"{exc}\n\n{hint}") from exc
-  torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.69 GiB. GPU 0 has a total capacity of 14.56 GiB of which 4.85 GiB is free. Including non-PyTorch memory, this process has 9.70 GiB memory in use. Of the allocated memory 9.40 GiB is allocated by PyTorch, and 150.37 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CO
-  
-  GPU out of memory. For large --height/--width pass --tile, or --offload cpu.
-  -> exit 1 in 1315s
-light: full run failed, retrying at half size (stage 1 only)
-$ /tmp/ltx/venv/bin/python -m ltx_pipelines.ic_lora --distilled-checkpoint-path /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors --spatial-upsampler-path /tmp/ltx/models/ltx/ltx-2.3-spatial-upscaler-x2-1.1.safetensors --gemma-root /tmp/ltx/models/gemma --lora /tmp/ltx/models/lora/3DREAL-light.safetensors 1.0 --video-conditioning /tmp/ltx/clay.mp4 1.0 --prompt "$(cat /tmp/ltx/prompt.txt)" --height 1024 --width 576 --num-frames 97 --frame-rate 24 --seed 10 --quantization fp8-cast --offload disk --skip-stage-2 --output-path /kaggle/working/out/light-half.mp4
-  /tmp/ltx/venv/lib/python3.12/site-packages/colour/utilities/verbose.py:340: ColourUsageWarning: "Matplotlib" related API features are not available: "No module named 'matplotlib'".
-  See the installation guide for more information: https://www.colour-science.org/installation-guide/
-    warn(*args, **kwargs)
-  INFO:ltx_pipelines.utils.constants:Checkpoint declares model_version=2.3.0 (parsed as (2, 3, 0))
-  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Building text encoder from /tmp/ltx/models/gemma
-  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Text encoder done, building embeddings processor from ('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors',)
-  INFO:ltx_pipelines.utils.blocks.prompt_encoder:Prompt encoding complete
-  INFO:ltx_pipelines.chunks.planner:Plan: 1 chunks
-  INFO:root:[IC-LoRA] Stage 1/1: 288x512, ic_lora=True, tiled=False
-  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Building transformer (streaming) from (PosixPath('/tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors'),)
-  INFO:ltx_core.model.transformer.model:Building transformer with attention backends -- self: SDPA[CUDNN_ATTENTION>FLASH_ATTENTION>EFFICIENT_ATTENTION>MATH], masked: SDPA[CUDNN_ATTENTION>FLASH_ATTENTION>EFFICIENT_ATTENTION>MATH]
-  INFO:ltx_pipelines.utils.blocks.diffusion_stage:Running denoising loop (8 steps, video latent (1, 128, 13, 16, 9), audio latent (1, 8, 101, 16) @ 24.0 fps)
-  
-    0%|          | 0/8 [00:00<?, ?it/s]
-   12%|█▎        | 1/8 [02:20<16:26, 140.88s/it]
-   25%|██▌       | 2/8 [04:41<14:03, 140.65s/it]
-   38%|███▊      | 3/8 [07:01<11:42, 140.49s/it]
-   50%|█████     | 4/8 [09:21<09:21, 140.41s/it]
-   62%|██████▎   | 5/8 [11:42<07:01, 140.43s/it]
-   75%|███████▌  | 6/8 [14:02<04:40, 140.40s/it]
-   88%|████████▊ | 7/8 [16:23<02:20, 140.38s/it]
-  100%|██████████| 8/8 [18:43<00:00, 140.34s/it]
-  100%|██████████| 8/8 [18:43<00:00, 140.42s/it]
-  INFO:ltx_pipelines.utils.blocks.video_decoder:Building video decoder from /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors
-  INFO:ltx_pipelines.utils.blocks.audio_decoder:Building audio decoder + vocoder from /tmp/ltx/models/ltx/ltx-2.3-22b-distilled-1.1.safetensors
-  
-  H.264 encode: 0it [00:00, ?it/s]
-  H.264 encode: 1it [00:00,  5.12it/s]
-  H.264 encode: 1it [00:00,  4.99it/s]
-  INFO:ltx_pipelines.utils.media_io.encode:Video saved to /kaggle/working/out/light-half.mp4
-  -> exit 0 in 1335s
-RESULT light-half: ok in 44.2 min
-$ nvidia-smi --query-gpu=memory.used --format=csv,noheader; free -g | sed -n 2p
-  0 MiB
-  0 MiB
-  Mem:              31           2           2           0          26          29
-  -> exit 0 in 0s
+    0%|          | 0/4 [00:00<?, ?it/s]
+   25%|██▌       | 1/4 [00:10<00:30, 10.27s/it]
+   50%|█████     | 2/4 [00:28<00:29, 14.95s/it]
+   75%|███████▌  | 3/4 [00:46<00:16, 16.54s/it]
+  100%|██████████| 4/4 [01:04<00:00, 16.94s/it]
+  100%|██████████| 4/4 [01:04<00:00, 16.12s/it]
+  saved key 3 (576, 1024)
+  -> exit 0 in 510s
+keyframe: /kaggle/working/out/key_0.png
 $ ls -la /kaggle/working/out
-  total 368
-  drwxr-xr-x 2 root root   4096 Dec 25 06:00 .
-  drwxr-xr-x 3 root root   4096 Dec 25 04:24 ..
-  -rw-r--r-- 1 root root 161944 Dec 25 06:00 light-half.mp4
-  -rw-r--r-- 1 root root  30429 Dec 25 06:01 log.txt
-  -rw-r--r-- 1 root root 171083 Dec 25 05:16 strong-v2-half.mp4
+  total 4188
+  drwxr-xr-x 2 root root    4096 Dec 25 07:08 .
+  drwxr-xr-x 3 root root    4096 Dec 25 06:58 ..
+  -rw-r--r-- 1 root root 1087629 Dec 25 07:03 key_0.png
+  -rw-r--r-- 1 root root 1075290 Dec 25 07:05 key_1.png
+  -rw-r--r-- 1 root root 1075104 Dec 25 07:06 key_2.png
+  -rw-r--r-- 1 root root 1029477 Dec 25 07:08 key_3.png
+  -rw-r--r-- 1 root root    3386 Dec 25 07:08 log.txt
   -> exit 0 in 0s
