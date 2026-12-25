@@ -25,5 +25,14 @@ jobs:
         if: always()
         run: |
           git config user.name "sfxgen bot"; git config user.email "actions@users.noreply.github.com"
-          git add assets/sfx; git diff --cached --quiet && exit 0; git commit -qm "SFX library: Stable Audio 3 takes"
-          git checkout -q -- .; for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 15 + 3)); done; exit 1
+          # several runs may finish together: lay only OUR new sounds and scores over the latest main, then push
+          mkdir -p /tmp/new && cp $(git ls-files -mo assets/sfx) /tmp/new/ || exit 0
+          python3 -c "import json,os; N=[x for x in os.environ['NAMES'].split(',') if x]; d=json.load(open('assets/sfx/sa3_scores.json')); json.dump({k:v for k,v in d.items() if not N or k in N}, open('/tmp/scores.json','w'))"
+          rm -f /tmp/new/sa3_scores.json
+          for i in 1 2 3 4 5 6; do
+            git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD && cp /tmp/new/* assets/sfx/
+            python3 -c "import json; p='assets/sfx/sa3_scores.json'; d=json.load(open(p)); d.update(json.load(open('/tmp/scores.json'))); json.dump(d, open(p,'w'), indent=1)"
+            git add assets/sfx; git diff --cached --quiet && exit 0; git commit -qm "SFX library: Stable Audio 3 takes"
+            git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 15 + 3))
+          done; exit 1
+        env: { NAMES: "${{ inputs.names }}" }
