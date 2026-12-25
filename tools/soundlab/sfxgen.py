@@ -44,6 +44,21 @@ LIB = {  # name: (seconds, prompt)   *_loop = bed, kept full length
     'night_loop': (20, 'Quiet night in the forest, crickets and a distant owl, steady ambience'),
     'rain_thunder_loop': (20, 'Heavy rain with rolling distant thunder, steady ambience'),
     'crowd_loop': (15, 'Large ancient crowd murmuring in an open courtyard, no clear words'),
+    # real-life scenes (four-voice Hindi sound sample, 2026-12-25)
+    'india_street_loop': (20, 'Busy Indian city street, motorcycles, auto rickshaws and cars passing, many horns honking, steady ambience'),
+    'car_horns': (3, 'Two short car horn honks on a city street'),
+    'scooter_horn': (2, 'Small scooter horn, high pitched double beep'),
+    'rickshaw_pass': (5, 'Auto rickshaw with a puttering two-stroke engine driving past from left to right'),
+    'bicycle_bell': (2, 'Old bicycle bell, two quick rings'),
+    'tea_pour': (4, 'Hot tea poured from a height into a small glass, close'),
+    'tea_glasses': (2, 'Small tea glasses clinking on a metal tray, close'),
+    'cow_bells': (5, 'Cows walking slowly with soft wooden and brass cow bells, quiet village'),
+    'rooster': (3, 'Single rooster crowing in the distance, early morning village'),
+    'rain_roof_loop': (20, 'Heavy night rain on a tin roof heard from inside a small house, steady ambience'),
+    'thunder_crack': (6, 'Single loud thunder crack close by, then a long rolling rumble'),
+    'door_creak': (3, 'Old wooden door slowly creaking open'),
+    'cart_wheel': (4, 'Heavy wooden cart wheel turning slowly, creaking wood on stone'),
+    'army_cheer': (5, 'Huge army of men cheering and shouting in victory, open field'),
 }
 
 
