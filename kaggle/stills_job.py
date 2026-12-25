@@ -36,17 +36,42 @@ from diffusers import Flux2KleinPipeline
 refs = {k: Image.open(io.BytesIO(base64.b64decode(v))).convert("RGB") for k, v in INLINE.items()}
 pipe = Flux2KleinPipeline.from_pretrained("black-forest-labs/FLUX.2-klein-4B", torch_dtype=torch.bfloat16)
 pipe.enable_model_cpu_offload()
+import gc
+for fn in ("enable_tiling", "enable_slicing"):
+    try:
+        getattr(pipe.vae, fn)()
+    except Exception as e:
+        say(f"vae {fn}: {e!r}")
 W, H = SHOT["width"], SHOT["height"]
+# The full size ran out of memory on the 15 GB T4 (2026-12-25), so each still steps down a size ladder until it fits.
+SIZES = [(W, H)] + [tuple(s) for s in SHOT.get("fallback_sizes", [[896, 1600], [720, 1280]])]
+start = 0                                                     # once a size fails, later stills skip it
 for st in SHOT["stills"]:
     prompt = st["prompt"].replace("{who}", SHOT.get("who", "")).replace("{where}", SHOT.get("where", "")).replace("{style}", SHOT.get("style", ""))
     for seed in st["seeds"]:
-        t = time.time()
-        try:
-            kw = dict(image=[refs[r] for r in st["refs"]]) if st.get("refs") else {}
-            img = pipe(prompt=prompt, height=H, width=W, guidance_scale=1.0, num_inference_steps=st.get("steps", 4),
-                       generator=torch.Generator(device="cuda").manual_seed(seed), **kw).images[0]
-            img.save(f"{OUT}/{st['name']}_{seed}.jpg", quality=95)
-            say(f"RESULT {st['name']}_{seed}: ok {img.size} in {time.time() - t:.0f}s")
-        except Exception as e:
-            say(f"RESULT {st['name']}_{seed}: FAILED {e!r}")
+        for si in range(start, len(SIZES)):
+            w, h = SIZES[si]
+            t, err = time.time(), None
+            try:
+                kw = {}
+                if st.get("refs"):
+                    kw["image"] = []
+                    for r in st["refs"]:
+                        im = refs[r].copy()
+                        im.thumbnail((w, h))                  # reference pictures never larger than the output
+                        kw["image"].append(im)
+                img = pipe(prompt=prompt, height=h, width=w, guidance_scale=1.0, num_inference_steps=st.get("steps", 4),
+                           generator=torch.Generator(device="cuda").manual_seed(seed), **kw).images[0]
+                img.save(f"{OUT}/{st['name']}_{seed}.jpg", quality=95)
+                say(f"RESULT {st['name']}_{seed}: ok {img.size} in {time.time() - t:.0f}s")
+            except Exception as e:
+                err = repr(e)[:300]
+            if err is None:
+                break
+            say(f"RESULT {st['name']}_{seed}: FAILED at {w}x{h} {err}")
+            gc.collect()
             torch.cuda.empty_cache()
+            if "out of memory" in err.lower() and si + 1 < len(SIZES):
+                start = si + 1
+            else:
+                break
