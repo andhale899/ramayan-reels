@@ -1,0 +1,104 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "fps": 30,
+ "shots": [
+  {
+   "image": "w12.png",
+   "depth": "w12_d.png",
+   "dur": 3.6,
+   "zoom": [
+    1.03,
+    1.1
+   ],
+   "pan": [
+    0,
+    0.005,
+    0.004,
+    -0.004
+   ],
+   "parallax": 12,
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "mist": 0.6,
+   "motes": 0.5,
+   "source": "out/s1_wide_12.jpg"
+  },
+  {
+   "image": "f21.png",
+   "depth": "f21_d.png",
+   "dur": 3.0,
+   "zoom": [
+    1.1,
+    1.04
+   ],
+   "pan": [
+    0.006,
+    0,
+    -0.004,
+    0
+   ],
+   "parallax": 14,
+   "par_dir": [
+    -1,
+    0.1
+   ],
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "mist": 0.3,
+   "motes": 0.6,
+   "source": "out/s2_face_21.jpg"
+  },
+  {
+   "image": "d35.png",
+   "depth": "d35_d.png",
+   "dur": 3.6,
+   "zoom": [
+    1.04,
+    1.13
+   ],
+   "pan": [
+    -0.004,
+    0,
+    0.006,
+    -0.004
+   ],
+   "parallax": 12,
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "mist": 0.5,
+   "motes": 0.5,
+   "source": "out/s3_draw_hero_35.jpg"
+  },
+  {
+   "image": "ar45.png",
+   "depth": "ar45_d.png",
+   "dur": 2.6,
+   "zoom": [
+    1.12,
+    1.12
+   ],
+   "pan": [
+    -0.045,
+    0,
+    0.045,
+    0
+   ],
+   "parallax": 6,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "mist": 0.5,
+   "motes": 0.3,
+   "source": "out/s4_arrow_45.jpg"
+  }
+ ],
+ "note": "Sample 2026-12-25. Each image is out/<name>.jpg upscaled 2x with lab/anim3d/upscale.py, depth from 'motion.py depth'. Paths are relative to a work folder holding those files."
+}
