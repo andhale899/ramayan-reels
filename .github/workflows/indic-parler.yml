@@ -5,6 +5,8 @@ permissions: { contents: write }
 # Manual only (2026-12-20): the voice tests are finished; push triggers fired on every new branch and emailed failures.
 on:
   workflow_dispatch:
+    inputs:
+      dialogue: { description: '1 = the four-voice dialogue (tools/soundlab/scenes3/parler.py)', default: '' }
 jobs:
   parler:
     runs-on: ubuntu-latest
@@ -17,7 +19,8 @@ jobs:
         env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
         run: |
           [ -n "$HF_TOKEN" ] || { echo "HF_TOKEN secret missing"; exit 1; }
-          if grep -q '^hindi' .github/indic-parler.run 2>/dev/null; then   # Hindi EP53 sample: one WAV per line
+          if [ -n "${{ inputs.dialogue }}" ]; then /tmp/v/bin/python tools/soundlab/scenes3/parler.py docs/voice-compare/scenes3/parler 4
+          elif grep -q '^hindi' .github/indic-parler.run 2>/dev/null; then   # Hindi EP53 sample: one WAV per line
             ONLY="$(sed -n 's/^hindi.*only=\([0-9,]*\).*/\1/p' .github/indic-parler.run)" /tmp/v/bin/python tools/hindi/voices.py indic_parler episodes/ep53-sugriva-pact-hi
           else
             cd tools/voicecmp && /tmp/v/bin/python indian.py indic_parler ../../docs/voice-compare/indian-clips
@@ -26,4 +29,4 @@ jobs:
         run: |
           git config user.name "voice-compare bot"; git config user.email "actions@users.noreply.github.com"
           git pull -q --rebase origin ${{ github.ref_name }} || true
-          git add -A docs/voice-compare/indian-clips || true; git add -f episodes/ep53-sugriva-pact-hi/data/voices/parler_* || true; git commit -m "indic-parler: clips" && git push origin HEAD:${{ github.ref_name }}
+          git add -A docs/voice-compare/scenes3 || true; git add -A docs/voice-compare/indian-clips || true; git add -f episodes/ep53-sugriva-pact-hi/data/voices/parler_* || true; git commit -m "indic-parler: clips" && git push origin HEAD:${{ github.ref_name }}
