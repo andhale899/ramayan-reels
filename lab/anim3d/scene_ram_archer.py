@@ -127,9 +127,11 @@ ball("sun_disc", (45, 600, 28), 22, M_SUN)
 # ---------------------------------------------------------------- Ram: a mannequin made of simple parts
 # He faces +X (aiming along the cliff), left side toward the camera, the sea behind him.
 HIP, CHEST, NECK = Vector((0, 0, 1.00)), Vector((0.02, 0, 1.38)), Vector((0.03, 0, 1.56))
-torso = seg("torso", 0.15, M_BODY, 0.19); place(torso, HIP - Vector((0, 0, 0.06)), NECK - Vector((0, 0, 0.04)))
-torso.scale.y = 0.72
-ball("pelvis", HIP, 0.17, M_BODY, (1, 0.8, 0.8))
+torso = seg("torso", 0.15, M_BODY, 0.20); place(torso, HIP - Vector((0, 0, 0.06)), NECK - Vector((0, 0, 0.04)))
+torso.scale.y = 1.15                                                    # broad male chest and shoulders (Y = shoulder line)
+for sy in (-0.2, 0.2):
+    ball(f"shoulder{sy}", (0.02, sy, 1.50), 0.075, M_BODY)
+ball("pelvis", HIP, 0.17, M_BODY, (0.9, 1.0, 0.8))
 neck = seg("neck", 0.055, M_BODY); place(neck, NECK - Vector((0, 0, 0.05)), NECK + Vector((0.01, 0, 0.09)))
 ball("head", (0.05, 0, 1.73), 0.115, M_BODY, (0.92, 0.85, 1.08))
 ball("topknot", (0.0, 0, 1.87), 0.06, M_BODY)                           # jata (hair knot)
@@ -150,7 +152,7 @@ for k in range(4):
     place(seg(f"q_arrow{k}", 0.008, M_PROP), (-0.20 + 0.015 * k, -0.06 + 0.012 * k, 1.60), (-0.215 + 0.02 * k, -0.085 + 0.015 * k, 1.78))
 
 # arms + bow
-SH_L, SH_R = Vector((0.06, -0.19, 1.50)), Vector((-0.02, 0.19, 1.50))    # left = camera side = bow arm
+SH_L, SH_R = Vector((0.06, -0.22, 1.50)), Vector((-0.02, 0.22, 1.50))    # left = camera side = bow arm
 UP, FORE = 0.30, 0.28
 upL, foL = seg("upper_L", 0.055, M_BODY, 0.045), seg("fore_L", 0.045, M_BODY, 0.035)
 upR, foR = seg("upper_R", 0.055, M_BODY, 0.045), seg("fore_R", 0.045, M_BODY, 0.035)
