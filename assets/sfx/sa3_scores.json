@@ -246,5 +246,29 @@
   "seed": 1002,
   "seconds": 15.0,
   "prompt": "Large ancient crowd murmuring in an open courtyard, no clear words"
+ },
+ "rain_roof_loop": {
+  "clap": 0.697,
+  "rank": 1,
+  "sounds_most_like": "rain_roof_loop",
+  "seed": 1001,
+  "seconds": 20.0,
+  "prompt": "Heavy night rain on a tin roof heard from inside a small house, steady ambience"
+ },
+ "thunder_crack": {
+  "clap": 0.659,
+  "rank": 1,
+  "sounds_most_like": "thunder_crack",
+  "seed": 1002,
+  "seconds": 4.88,
+  "prompt": "Single loud thunder crack close by, then a long rolling rumble"
+ },
+ "door_creak": {
+  "clap": 0.407,
+  "rank": 1,
+  "sounds_most_like": "door_creak",
+  "seed": 1002,
+  "seconds": 2.2,
+  "prompt": "Old wooden door slowly creaking open"
  }
 }
