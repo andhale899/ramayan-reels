@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Thu 24 Dec 2026, 08:02 PM IST (11:32 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 25 Dec 2026, 07:25 AM IST (10:55 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -96,7 +96,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details open><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (scheduled, music: santoor)</summary>
+<details open><summary><b>EP49 · The Prince Who Gave a Bird a Funeral</b> (live, music: santoor)</summary>
 
 ![](https://i.ytimg.com/vi/JhomKMhBiCg/mqdefault.jpg)<br>
 **Hook:** A king's son did for a bird what sons do for their fathers.
@@ -250,7 +250,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words-v2-hi/script.json) · [post](../episodes/ep48-jatayu-last-words-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
 | 48 | [Jatayu's Last Words](../episodes/ep48-jatayu-last-words/script.json) · [post](../episodes/ep48-jatayu-last-words/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP48-jatayu-last-words.mp4](../videos/EP48-jatayu-last-words.mp4) | - |
-| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-e2/script.json) · [post](../episodes/ep49-jatayu-funeral-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled ⏳ needs your OK | santoor | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/JhomKMhBiCg) · [IG](https://instagram.com/reel/scheduled-e2) | [EP49-jatayu-funeral-e2-v44.mp4](../videos/EP49-jatayu-funeral-e2-v44.mp4) | - |
+| 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-e2/script.json) · [post](../episodes/ep49-jatayu-funeral-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live ⏳ needs your OK | santoor | Fri 25 Dec 07:00 AM IST<br>Thu 10:30 PM BA | [YT](https://youtube.com/shorts/JhomKMhBiCg) · [IG](https://instagram.com/reel/scheduled-e2) | [EP49-jatayu-funeral-e2-v44.mp4](../videos/EP49-jatayu-funeral-e2-v44.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral-v2-hi/script.json) · [post](../episodes/ep49-jatayu-funeral-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
 | 49 | [The Prince Who Gave a Bird a Funeral](../episodes/ep49-jatayu-funeral/script.json) · [post](../episodes/ep49-jatayu-funeral/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | santoor | - | - · - | [EP49-jatayu-funeral.mp4](../videos/EP49-jatayu-funeral.mp4) | - |
@@ -272,9 +272,8 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Thu 24 Dec 07:00 AM IST · EP47 Ram Asks the Trees (live)
 - Thu 24 Dec 08:00 PM IST · EP48 Jatayu's Last Words (live)
-- Fri 25 Dec 07:00 AM IST · EP49 The Prince Who Gave a Bird a Funeral (scheduled)
+- Fri 25 Dec 07:00 AM IST · EP49 The Prince Who Gave a Bird a Funeral (live)
 - Fri 25 Dec 08:00 PM IST · EP50 The Giant With No Head (scheduled)
 - Sat 26 Dec 07:00 AM IST · EP51 The Monster Who Showed Ram the Way (scheduled)
 - Sat 26 Dec 08:00 PM IST · EP52 The Woman Who Waited for Ram (scheduled)
