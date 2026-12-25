@@ -117,3 +117,17 @@ What this means:
 - The **stills** (first pictures) are the strong part: sharp, correct pose, about 1 minute each, free.
 - **AI video of body action** on the free T4 is the weak part: 8-step distilled model, tiles, 70 minutes a shot, artefacts.
 - The crude block-out is as much to blame as the AI: real motion needs a real rigged human with motion-capture data (free: MPFB human + Mixamo/CMU mocap), not hand-keyed cylinders.
+
+## Remake: stills with gentle motion (Pankaj's pick after the audit, 2026-12-25)
+
+He chose "Stills with gentle motion" on the card. Result: `reels/samples-3d/SAMPLE-stills-gentle-motion-ram-archer.mp4` in project files (12.8 s, 1080x1920, 4 shots, hard cuts, no sound).
+
+How it is made:
+1. FLUX.2 klein 4B makes each picture on Kaggle (`kaggle/stills_job.py`, Action `kaggle-video` with shot `ram-stills`), always with the hero picture as reference so the man, clothes and place match. About 110 s per picture.
+2. `lab/anim3d/upscale.py` enlarges 576x1024 to 1152x2048 (Real-ESRGAN x2, CPU, 20 s).
+3. `lab/anim3d/motion.py depth` makes a depth map (Depth Anything V2 Small, CPU), then `motion.py render plan.json out.mp4` moves a slow camera through the picture with depth parallax, plus mist, light specks and grain. Plan: `lab/anim3d/shots/ram-stills/plan.json`. 2 minutes for 13 s on 4 cores.
+
+Limits found:
+- The T4 only fits 576x1024 with about 4600 picture tokens (output plus references). 720x1280 and larger ran out of memory, and after one failure the GPU must be freed (`pipe.maybe_free_model_hooks()`), or every later picture fails too.
+- Pictures need picking: of 18 made, 4 were used. Typical faults: two arrows, feathers on both ends of the arrow, a second bowstring, odd draw-hand fingers, a leather belt that the hero does not have. "Edit the hero picture" prompts for a new pose failed 3 of 3; "clay pose + hero look" worked 2 of 3.
+- Honest audit of the clip: sharp and stable, no morphing, hands and bow correct. But nothing in the scene itself moves (waves, cloth and the arrow are frozen; only the camera, mist and light move), the man in the draw shot looks a few years older than in the close-up, and there is no sound. It is a moving photo, not animation.

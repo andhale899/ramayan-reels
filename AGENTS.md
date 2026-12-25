@@ -113,4 +113,5 @@ Project folder on his Windows laptop: `C:\Users\andha\Videos\ramayan-reels` (a c
 ## 3D realistic animation experiment (research 2026-12-25, NOT part of the episode pipeline)
 - Pankaj asked for a new method: 3D, real-life look, full control. Findings, sample result, costs and limits: `docs/ANIMATION_RESEARCH_2026-12-25.md`.
 - Recipe: Blender scene in code (`lab/anim3d/scene_*.py`, `pip install bpy`) -> plain "clay" clip -> realistic first picture (FLUX.2 klein 4B) -> LTX-2.3 + 3DREAL LoRA repaint. Kaggle job `kaggle/video_job.py`, Action `kaggle-video` (input: shot id under `lab/anim3d/shots/`). About 70 min of free T4 per 4 s shot.
+- After Pankaj called the repainted sample "very bad" he picked stills with gentle motion: FLUX pictures (`kaggle/stills_job.py`, shot `ram-stills`, only 576x1024 fits the T4) -> `lab/anim3d/upscale.py` -> `lab/anim3d/motion.py` (depth parallax camera, mist, light). Audit every sample at full size before showing it.
 - Open: fixed faces across shots, and the rule "No AI images/video for characters" above still stands for real episodes until Pankaj changes it.
