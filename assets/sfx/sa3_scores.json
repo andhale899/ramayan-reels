@@ -270,5 +270,37 @@
   "seed": 1002,
   "seconds": 2.2,
   "prompt": "Old wooden door slowly creaking open"
+ },
+ "india_street_loop": {
+  "clap": 0.703,
+  "rank": 1,
+  "sounds_most_like": "india_street_loop",
+  "seed": 1003,
+  "seconds": 20.0,
+  "prompt": "Busy Indian city street, motorcycles, auto rickshaws and cars passing, many horns honking, steady ambience"
+ },
+ "car_horns": {
+  "clap": 0.723,
+  "rank": 1,
+  "sounds_most_like": "car_horns",
+  "seed": 1003,
+  "seconds": 2.37,
+  "prompt": "Two short car horn honks on a city street"
+ },
+ "scooter_horn": {
+  "clap": 0.561,
+  "rank": 1,
+  "sounds_most_like": "scooter_horn",
+  "seed": 1003,
+  "seconds": 0.56,
+  "prompt": "Small scooter horn, high pitched double beep"
+ },
+ "rickshaw_pass": {
+  "clap": 0.344,
+  "rank": 1,
+  "sounds_most_like": "rickshaw_pass",
+  "seed": 1001,
+  "seconds": 4.43,
+  "prompt": "Auto rickshaw with a puttering two-stroke engine driving past from left to right"
  }
 }
