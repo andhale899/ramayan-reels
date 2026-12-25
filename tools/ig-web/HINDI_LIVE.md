@@ -5,7 +5,7 @@
 > scheduled task, put a STOP note here, record it, and tell Pankaj.
 
 Why: @ramayan.retold.hindi is a new Creator account. Instagram web shows NO "Schedule" switch for it yet
-(checked Dec 20 twice, Dec 23) and instagram.com/scheduled_content/ is 404. Pankaj (Dec 20): "if it doesn't allow,
+(checked Dec 20 twice, Dec 23, Dec 24, Dec 25 22:20Z incl. Advanced Settings opened) and instagram.com/scheduled_content/ is 404. Pankaj (Dec 20): "if it doesn't allow,
 keep uploading every 2 hours". Since Dec 23 a scheduled task runs this
 runbook; since Dec 24 it runs once a day (11:37 AM Buenos Aires = 8:07 PM IST) until EP52 is posted (about Jan 24).
 When the Schedule switch appears in step 6, schedule the rest at the `slot` times instead and stop the task.
@@ -28,7 +28,7 @@ Steps (Claude in Chrome, Windows browser deviceId 99b08336-301e-4b27-ba2c-122f3b
 5. GitHub tab: `await window.__send('thumbs/hi/HI-EPNN.jpg','HI-EPNN.jpg','image/jpeg')`. IG tab: put `__rrFile` on
    `[role=dialog] input[type=file][accept*=jpeg]` (DataTransfer + change). Screenshot to see the cover, then real click "Next" (about [1115,108]).
 6. Caption: focus `[role=dialog] [contenteditable=true]`, dispatch a `paste` ClipboardEvent with DataTransfer text/plain.
-   Check `[role=dialog] [role=switch]` count: 1 = no schedule (AI label only) -> post live; 2+ = schedule exists (see top).
+   Check `[role=dialog] [role=switch]` count: 1 = no schedule (AI label only) -> post live; 2+ = schedule exists (see top). Count with Advanced Settings CLOSED (opening it adds 2 unrelated switches: hide likes, turn off commenting), and confirm the word "Schedule" is in the dialog.
 7. `find` "Share button in New reel dialog header" and left_click its ref. Wait ~60 s until the dialog says "Your reel has been shared."
 8. Open instagram.com/ramayan.retold.hindi/reels/, newest `a[href*="/reel/"]` = the new reel.
 9. In the repo: set `ig: "posted"`, `igUrl`, `igAt` (UTC ISO) on that entry, commit, push to a claude/ branch, PR, merge (squash).
