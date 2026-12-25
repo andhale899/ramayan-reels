@@ -302,5 +302,21 @@
   "seed": 1001,
   "seconds": 4.43,
   "prompt": "Auto rickshaw with a puttering two-stroke engine driving past from left to right"
+ },
+ "cart_wheel": {
+  "clap": 0.589,
+  "rank": 1,
+  "sounds_most_like": "cart_wheel",
+  "seed": 1000,
+  "seconds": 3.4,
+  "prompt": "Heavy wooden cart wheel turning slowly, creaking wood on stone"
+ },
+ "army_cheer": {
+  "clap": 0.501,
+  "rank": 1,
+  "sounds_most_like": "army_cheer",
+  "seed": 1003,
+  "seconds": 4.16,
+  "prompt": "Huge army of men cheering and shouting in victory, open field"
  }
 }
