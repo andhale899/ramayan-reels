@@ -13,7 +13,14 @@ ap = argparse.ArgumentParser(); ap.add_argument('shot'); ap.add_argument('user')
 a = ap.parse_args()
 S = R / 'lab/anim3d/shots' / a.shot
 b64 = lambda p: base64.b64encode(Path(p).read_bytes()).decode()
-src = (R / 'kaggle/video_job.py').read_text().replace('__SHOT_B64__', b64(S / 'shot.json')).replace('__CLAY_B64__', b64(S / 'clay.mp4')).replace('__KEY_B64__', b64(S / 'key.jpg') if (S / 'key.jpg').exists() else '')
+shot = json.loads((S / 'shot.json').read_text())
+if 'stills' in shot:   # stills job: shot.json lists the pictures to make; "inline" names small reference jpgs to carry along
+    inline = {k: b64(S / f) for k, f in shot.get('inline', {}).items()}
+    src = ((R / 'kaggle/stills_job.py').read_text().replace('__SHOT_B64__', b64(S / 'shot.json'))
+           .replace('__INLINE_B64__', base64.b64encode(json.dumps(inline).encode()).decode()))
+else:
+    src = ((R / 'kaggle/video_job.py').read_text().replace('__SHOT_B64__', b64(S / 'shot.json')).replace('__CLAY_B64__', b64(S / 'clay.mp4'))
+           .replace('__KEY_B64__', b64(S / 'key.jpg') if (S / 'key.jpg').exists() else ''))
 out = R / 'build/kernel'; out.mkdir(parents=True, exist_ok=True)
 (out / 'video_job.py').write_text(src)
 slug = 'ramayan-video-' + a.shot.lower().replace('_', '-')
