@@ -13,8 +13,7 @@ When the Schedule switch appears in step 6, schedule the rest at the `slot` time
 Queue: `schedule/autopost-hi.json`. The next episode = the first entry (story order) with no `ig`. Entries with `ig: "skip (YouTube only)"` (`fmNN` samples) are never posted here and don't count as the last post.
 Video `videos/<video>`, cover `thumbs/hi/HI-EPNN.jpg`, caption = "## Instagram caption" of `episodes/<id>/post.md`.
 
-Steps (Claude in Chrome, Windows browser deviceId 312054d4-30c7-4327-a354-b0da3fb25696: go by deviceId, the "Browser N" names swap; never the Mac, no GitHub login needed: repo is public)
-Note Dec 25: EP22 was posted from Windows deviceId 99b08336-301e-4b27-ba2c-122f3b3afc37 (312054d4 was not connected; 99b08336 was already logged in to @ramayan.retold.hindi).
+Steps (Claude in Chrome, Windows browser deviceId 99b08336-301e-4b27-ba2c-122f3b3afc37 (new since Dec 25, was 312054d4): go by deviceId, the "Browser N" names swap; never the Mac, no GitHub login needed: repo is public)
 0. Read `schedule/autopost-hi.json` on origin/main. If every entry has `ig`, stop. If the last `ig` is less than
    3 hours old (`igAt`), stop (no double post). Make the caption a JSON string (python json.dumps).
 1. Open/reuse an instagram.com tab. Check the account: links `a[href^="/ramayan.retold.hindi/"]` must exist.
