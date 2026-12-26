@@ -407,7 +407,8 @@
       "slot": "2026-12-27T12:00:00Z",
       "video": "hi/HI-fm02-ravan-last-lessons-hi.mp4",
       "ig": "skip (YouTube only)",
-      "lane": "famous-moment"
+      "lane": "famous-moment",
+      "ytClaim": "2026-12-26T09:05:22.964Z"
     },
     {
       "id": "ep51-kabandha-freed-hi",
@@ -439,6 +440,5 @@
       }
     }
   ],
-  "thumbRetryAt": "2026-12-25T23:21:13.798Z",
-  "ytBlockedUntil": "2026-12-26T04:14:12.445Z"
+  "thumbRetryAt": "2026-12-27T09:05:19.322Z"
 }
