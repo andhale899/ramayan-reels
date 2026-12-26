@@ -91,7 +91,7 @@ Project folder on his Windows laptop: `C:\Users\andha\Videos\ramayan-reels` (a c
 - Instagram: `docs/INSTAGRAM.md`
 - YouTube Shorts: `docs/YOUTUBE.md`
 - Growth and monetization: `docs/GROWTH_PLAYBOOK.md`
-- **How to write a script that holds viewers (5 steps, market research 2026-12-26): `docs/SCRIPT_METHOD.md`**, samples in `docs/SAMPLE_SCRIPTS_2026-12-26.md` (waiting for Pankaj's pick)
+- **How to write a script that holds viewers (5 steps, market research 2026-12-26): `docs/SCRIPT_METHOD.md`**, samples in `docs/SAMPLE_SCRIPTS_2026-12-26.md` (Pankaj picked no. 3, made as `episodes/fm04-ravan-fear-hi`, waiting for his review)
 - What performs (pattern study, re-check after EP7-12): `docs/PERFORMANCE_STUDY.md`
 - Why reach is stuck + 3-day fix plan (2026-12-11): `docs/REACH_DIAGNOSIS.md`
 - **Latest audit + strategy (2026-12-24): `docs/AUDIT_2026-12-24.md`** (Hindi YouTube first, hold viewers and win subscribers, famous-moment samples, one long video test; next read Dec 29).

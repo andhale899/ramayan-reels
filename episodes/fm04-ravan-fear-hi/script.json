@@ -1,0 +1,90 @@
+{
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "lang": "hi",
+ "title": "Ravan's Fear",
+ "title_hi": "रावण का डर",
+ "episode": null,
+ "en_id": "fm04-ravan-fear-hi",
+ "lane": "famous",
+ "sound": "drama (VoxCPM2), tools/soundlab/drama version 3 recipe",
+ "lead": 0.3,
+ "outro": 2.4,
+ "no_fadein": true,
+ "note": "Sample for Pankaj's review. Not scheduled.",
+ "sources": [
+  "Valmiki Ramayana, Sundara Kanda 20-22 (offers, the blade of grass, two months)",
+  "Valmiki Ramayana, Yuddha Kanda 13 (Ravan tells Mahaparshva of Brahma's curse)",
+  "Dramatized: Ravan stopping at the blade of grass; trays, cup, crown cracking"
+ ],
+ "lines": [
+  {
+   "text": "रावण ने देवताओं को हराया था। पर वो एक बात से डरता था।",
+   "who": "N",
+   "en": "Ravan had defeated the gods. But one thing frightened him.",
+   "caps": "रावण ने *देवताओं | को *हराया था। | पर वो | एक *बात से | *डरता था।"
+  },
+  {
+   "text": "उसी डर ने उसे सीता के सामने रोके रखा।",
+   "who": "N",
+   "en": "That fear is what held him back in front of Sita.",
+   "caps": "उसी *डर ने | उसे *सीता के | सामने *रोके रखा।"
+  },
+  {
+   "text": "वो सीता को उठा लाया। सोना, महल, ताज, सब सामने रखा।",
+   "who": "N",
+   "en": "He carried Sita off. Gold, a palace, a crown: he laid it all before her.",
+   "caps": "वो सीता को | उठा *लाया। | *सोना, | *महल, *ताज, | सब सामने *रखा।"
+  },
+  {
+   "text": "पर सीता ने एक तिनका उठाकर बीच में रख दिया।",
+   "who": "N",
+   "en": "But Sita picked up one blade of grass and put it between them.",
+   "caps": "पर *सीता ने | एक *तिनका उठाकर | *बीच में | रख दिया।"
+  },
+  {
+   "text": "अपनी रानियों के पास लौट जाओ। राम आ रहे हैं।",
+   "who": "T",
+   "en": "Go back to your queens. Ram is coming.",
+   "caps": "अपनी *रानियों के | पास *लौट जाओ। | *राम | आ रहे हैं।"
+  },
+  {
+   "text": "रावण ग़ुस्से से काँप उठा। फिर भी तिनके से आगे नहीं बढ़ा।",
+   "who": "N",
+   "en": "Ravan shook with anger. Even so, he did not step past the blade of grass.",
+   "caps": "रावण *ग़ुस्से से | *काँप उठा। | फिर भी | *तिनके से | आगे *नहीं बढ़ा।"
+  },
+  {
+   "text": "दो महीने देता हूँ। बस।",
+   "who": "V",
+   "en": "I give you two months. That is all.",
+   "caps": "दो *महीने | देता हूँ। | *बस।"
+  },
+  {
+   "text": "क्यों? वजह उसने बहुत बाद में, अकेले में बताई।",
+   "who": "N",
+   "en": "Why? He told the real reason much later, in private.",
+   "caps": "*क्यों? | वजह उसने | बहुत *बाद में, | *अकेले में बताई।"
+  },
+  {
+   "text": "ब्रह्मा का शाप है। किसी स्त्री को ज़बरदस्ती छुआ, तो मेरे सिर के सौ टुकड़े होंगे।",
+   "who": "V",
+   "en": "It is Brahma's curse. If I force myself on any woman, my head will break into a hundred pieces.",
+   "caps": "*ब्रह्मा का | *शाप है। | किसी *स्त्री को | *ज़बरदस्ती छुआ, | तो मेरे *सिर के | *सौ *टुकड़े होंगे।"
+  },
+  {
+   "text": "सीता ये नहीं जानती थीं। उनके पास बस तिनका था। फिर भी नहीं झुकीं।",
+   "who": "N",
+   "en": "Sita did not know this. All she had was a blade of grass. Even so, she did not bend.",
+   "caps": "सीता ये | *नहीं जानती थीं। | उनके पास | बस *तिनका था। | फिर भी | *नहीं झुकीं।"
+  },
+  {
+   "text": "पर वो राम से क्यों नहीं डरा? सब्सक्राइब करें।",
+   "who": "N",
+   "en": "But why was he not afraid of Ram? Subscribe.",
+   "caps": "पर वो *राम से | *क्यों नहीं डरा? | *सब्सक्राइब करें।"
+  }
+ ]
+}

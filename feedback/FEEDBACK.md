@@ -424,3 +424,6 @@ Hindi YouTube counts over 1,000 are rounded by YouTube, so its total is approxim
 
 ### 2026-12-26 · Pankaj on the drama sound scene, version 3
 "Voices are great. Audio is great. Everything is great except the script. Make them interesting: hook, then some change, reward." Also asked for market research. Result: `docs/SCRIPT_METHOD.md` (5 steps) and three sample scripts in `docs/SAMPLE_SCRIPTS_2026-12-26.md`, waiting for his pick. Nothing recorded or scheduled.
+
+### 2026-12-26 · Pankaj picked "Ravan's fear"
+First full Hindi Short with the 5-step script and the drama sound: `episodes/fm04-ravan-fear-hi` (50 s), project files `reels/hindi/famous-moments/HI-SAMPLE-4-ravan-fear.mp4`. For his review; not scheduled.
