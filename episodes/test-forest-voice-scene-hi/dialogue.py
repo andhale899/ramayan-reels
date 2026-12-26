@@ -1,0 +1,15 @@
+"""Ramayan test scene (Valmiki, Aranya Kanda 44-46): N narrator, R Maricha in Ram's voice, T Sita, L Lakshman, V Ravan as a holy man."""
+D=[('N',"मरते हुए राक्षस ने आख़िरी चाल चली। उसने राम की आवाज़ चुरा ली।","low, slow, mysterious storyteller, almost whispering, building suspense"),
+('R',"हा सीते! हा लक्ष्मण!","crying out in great pain, very loud, long desperate call for help across a forest"),
+('T',"सुना तुमने? ये उनकी आवाज़ है! वो संकट में हैं!","sudden panic, breathless, frightened, loud"),
+('T',"जाओ लक्ष्मण! अपने भाई को बचाओ!","begging desperately, crying, urgent, loud"),
+('L',"देवी, शांत हो जाइए। भैया को कोई नहीं हरा सकता।","calm, soft, respectful and reassuring"),
+('L',"ये उनकी आवाज़ नहीं है। ये किसी राक्षस की चाल है।","serious, firm, warning, low voice"),
+('T',"भाई संकट में है, और तुम यहाँ खड़े हो?","shocked and hurt, angry question with rising tone"),
+('T',"तुम उनके भाई नहीं, शत्रु हो!","furious, shouting, voice breaking with tears"),
+('L',"ऐसा मत कहिए, देवी। ठीक है, मैं जाता हूँ।","deeply hurt, quiet, voice trembling, holding back tears"),
+('L',"हे वन के देवताओ, इनकी रक्षा करना!","praying sadly, emotional, pleading"),
+('N',"अब कुटिया में सीता अकेली थीं। और तभी, द्वार पर कोई आया।","low, slow, tense storyteller, suspense"),
+('V',"भिक्षा दे दो, देवी!","very deep slow voice, falsely sweet, sinister"),
+('T',"आप कौन हैं?","soft, nervous, uncertain question with rising tone"),
+('N',"वो साधु नहीं था। वो रावण था!","dramatic storyteller, slow, then strong and chilling on the last words")]
