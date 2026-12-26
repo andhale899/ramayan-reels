@@ -23,3 +23,13 @@ Pankaj on version 1: "pretty great", but the voices must carry the emotion of th
 - **Sound plan** (`mix6.py`): every sound has a story reason and lasts only for its moment. No bed runs through the whole scene.
   Keep big hits off the key word: thunder over "रावण" hid it, so it now lands as the word ends.
 - Always check each line in the finished mix, not only the clean take.
+
+## Version 3 (Dec 26): felt but restrained
+Pankaj on version 2: "Too much emotion", shrill voice tone. So full-strength emotional references are too much; don't use `refs/emotion/` for shouting.
+
+- Ask for "natural film acting, low natural speaking pitch, not shouting" plus a quiet feeling (worried, hurt, controlled anger): `dlg7.py`.
+- Reference clips: restrained feeling (`refs/restrained/`) or the neutral clip. Both work; the neutral one won most lines.
+- Give the voice model "।" instead of "!" ("!" makes it shout). Captions keep "!".
+- Pitch guide (median): Sita 210-250 Hz (version 2 was 295-360), narrator 115-130 (was 233 on the last line), Lakshman 125-140, Ram's cry about 115.
+- `pick7.py` scores clear words first, then closeness to that pitch, then low vocal effort.
+- No bird sounds at all in this scene.
