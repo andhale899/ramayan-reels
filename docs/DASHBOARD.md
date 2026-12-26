@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sat 26 Dec 2026, 07:01 AM IST (10:31 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sat 26 Dec 2026, 09:12 PM IST (12:42 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -260,7 +260,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-e2/script.json) · [post](../episodes/ep51-kabandha-freed-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live | sitar | Sat 26 Dec 07:00 AM IST<br>Fri 10:30 PM BA | [YT](https://youtube.com/shorts/oSCO4eg2Sr4) · [IG](https://instagram.com/reel/scheduled-e2) | [EP51-kabandha-freed-e2-v44.mp4](../videos/EP51-kabandha-freed-e2-v44.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed-hi/script.json) · [post](../episodes/ep51-kabandha-freed-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
 | 51 | [The Monster Who Showed Ram the Way](../episodes/ep51-kabandha-freed/script.json) · [post](../episodes/ep51-kabandha-freed/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP51-kabandha-freed.mp4](../videos/EP51-kabandha-freed.mp4) | - |
-| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-e2/script.json) · [post](../episodes/ep52-shabari-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/j9YcrBNrl0U) · [IG](https://instagram.com/reel/scheduled-e2) | [EP52-shabari-e2-v44.mp4](../videos/EP52-shabari-e2-v44.mp4) | - |
+| 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-e2/script.json) · [post](../episodes/ep52-shabari-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sat 26 Dec 08:00 PM IST<br>Sat 11:30 AM BA | [YT](https://youtube.com/shorts/j9YcrBNrl0U) · [IG](https://instagram.com/reel/scheduled-e2) | [EP52-shabari-e2-v44.mp4](../videos/EP52-shabari-e2-v44.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-hi/script.json) · [post](../episodes/ep52-shabari-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-v2-hi/script.json) · [post](../episodes/ep52-shabari-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
@@ -272,9 +272,8 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Fri 25 Dec 08:00 PM IST · EP50 The Giant With No Head (live)
 - Sat 26 Dec 07:00 AM IST · EP51 The Monster Who Showed Ram the Way (live)
-- Sat 26 Dec 08:00 PM IST · EP52 The Woman Who Waited for Ram (scheduled)
+- Sat 26 Dec 08:00 PM IST · EP52 The Woman Who Waited for Ram (live)
 - Sun 27 Dec 07:00 AM IST · EP53 The Monkey Who Carried Two Princes (scheduled)
 - Sun 27 Dec 08:00 PM IST · EP54 One Arrow, Seven Trees (scheduled)
 - Mon 28 Dec 07:00 AM IST · EP55 The Day Ram Could Not Shoot (scheduled)
@@ -2853,7 +2852,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP52 · The Woman Who Waited for Ram</b> (scheduled, music: bansuri)</summary>
+<details><summary><b>EP52 · The Woman Who Waited for Ram</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/j9YcrBNrl0U/mqdefault.jpg)<br>
 **Hook:** She waited her whole life for one guest. And he came.
