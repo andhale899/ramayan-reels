@@ -10,3 +10,16 @@ Voices are invented with VoxCPM2 (`refs/`): N narrator and L Lakshman come from 
 4. `mix5.py <episode dir>` writes `data/mix.wav`, `lines.json`, `words.json`. It needs `../scenes` in `/tmp/snd`.
 5. `EP=<id> node tools/capture.mjs check`, `sheet`, `video` as usual (do not run voice.py, words.py or mix.py). `shots.js` has `talk()`: mouths move on the words.
 6. Transcribe the finished video and read it against the story.
+
+## Version 2 (Dec 26): real emotion and a sound plan
+Pankaj on version 1: "pretty great", but the voices must carry the emotion of their lines, and birdsong only where the scene needs it.
+
+- **Emotion:** a neutral reference clip keeps the acting neutral, whatever the note says. So first record an emotional clip of the same
+  character (`emo6.py`: panic, rage, fear, hurt, warning, agony, menace, dread; shock in `ext6.py`), then use THAT clip as the reference for
+  the lines with that feeling (`dlg6.py` = `dialogue.py`, 4th column; `rec6.py`). Clips: `refs/emotion/`. Sita's panic went from about 270 to 320-360 Hz.
+- `feel.py` measures acting (pitch height and movement, vocal effort above 1 kHz) and likeness to the character's base voice. `pick6.py` uses it.
+- Break the text the way fear or tears break it: "ये... ये उनकी आवाज़ है!", "ऐसा... ऐसा मत कहिए".
+- Don't level all lines to the same loudness: shouted lines +2 to +3 dB, quiet lines -1 to -2 dB.
+- **Sound plan** (`mix6.py`): every sound has a story reason and lasts only for its moment. No bed runs through the whole scene.
+  Keep big hits off the key word: thunder over "रावण" hid it, so it now lands as the word ends.
+- Always check each line in the finished mix, not only the clean take.
