@@ -33,3 +33,10 @@ Pankaj on version 2: "Too much emotion", shrill voice tone. So full-strength emo
 - Pitch guide (median): Sita 210-250 Hz (version 2 was 295-360), narrator 115-130 (was 233 on the last line), Lakshman 125-140, Ram's cry about 115.
 - `pick7.py` scores clear words first, then closeness to that pitch, then low vocal effort.
 - No bird sounds at all in this scene.
+
+## fm04 "Ravan's fear" (Dec 26): first full Short in this sound
+`episodes/fm04-ravan-fear-hi` (50 s, 5-step script). Same recipe as version 3, shorter tools: `dlg8.py` (lines + notes) > `rec8.py` (44 takes, ~11 min on 4 CPUs)
+> `pick8.py` (~3 min; no Chatterbox needed) > `mix8.py <episode dir>` > `capture.mjs check`, then `video` in 3 parallel parts (~40 s) joined with `data/mix.wav`.
+Work folder: `/tmp/v7/vox` (takes), `/tmp/v7/emo` = `refs/restrained`, `/tmp/v5/ref` = `refs/ref_*.flac`. To re-mix only, use `takes/` (chosen takes, pick.json, an.json; put them back under `/tmp/v7`).
+Pick 4 was changed by hand from take 2 to take 0: "राम" was garbled in take 2. Captions: `caps` with the exact words, split at sentence ends.
+Whisper on the whole film can skip a line (it dropped Ravan's secret): transcribe that part alone before worrying.
