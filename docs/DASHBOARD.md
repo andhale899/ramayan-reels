@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sun 27 Dec 2026, 07:25 AM IST (10:55 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sun 27 Dec 2026, 08:33 PM IST (12:03 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -267,14 +267,13 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sun 27 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2r2XK3qpAGI) · [IG](https://instagram.com/reel/scheduled-e2) | [EP53-sugriva-pact-e2-v44.mp4](../videos/EP53-sugriva-pact-e2-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
-| 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/sTWXSquM4Uw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | - |
+| 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/sTWXSquM4Uw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | - |
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Mon 28 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/muMumpnzJXU) · [IG](https://instagram.com/reel/scheduled-e2) | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | - |
 
 ## Calendar (next posts)
 
-- Sat 26 Dec 08:00 PM IST · EP52 The Woman Who Waited for Ram (live)
 - Sun 27 Dec 07:00 AM IST · EP53 The Monkey Who Carried Two Princes (live)
-- Sun 27 Dec 08:00 PM IST · EP54 One Arrow, Seven Trees (scheduled)
+- Sun 27 Dec 08:00 PM IST · EP54 One Arrow, Seven Trees (live)
 - Mon 28 Dec 07:00 AM IST · EP55 The Day Ram Could Not Shoot (scheduled)
 
 ## What works (music style vs stats)
@@ -3027,7 +3026,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP54 · One Arrow, Seven Trees</b> (scheduled, music: cinematic)</summary>
+<details><summary><b>EP54 · One Arrow, Seven Trees</b> (live, music: cinematic)</summary>
 
 ![](https://i.ytimg.com/vi/sTWXSquM4Uw/mqdefault.jpg)<br>
 **Hook:** One arrow. Seven giant trees. And a king who did not believe.
