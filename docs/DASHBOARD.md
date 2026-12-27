@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Sat 26 Dec 2026, 09:12 PM IST (12:42 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Sun 27 Dec 2026, 07:25 AM IST (10:55 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -264,7 +264,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-hi/script.json) · [post](../episodes/ep52-shabari-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari-v2-hi/script.json) · [post](../episodes/ep52-shabari-v2-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
 | 52 | [The Woman Who Waited for Ram](../episodes/ep52-shabari/script.json) · [post](../episodes/ep52-shabari/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP52-shabari.mp4](../videos/EP52-shabari.mp4) | - |
-| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | bansuri | Sun 27 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2r2XK3qpAGI) · [IG](https://instagram.com/reel/scheduled-e2) | [EP53-sugriva-pact-e2-v44.mp4](../videos/EP53-sugriva-pact-e2-v44.mp4) | - |
+| 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sun 27 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2r2XK3qpAGI) · [IG](https://instagram.com/reel/scheduled-e2) | [EP53-sugriva-pact-e2-v44.mp4](../videos/EP53-sugriva-pact-e2-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/sTWXSquM4Uw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | - |
@@ -272,9 +272,8 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Sat 26 Dec 07:00 AM IST · EP51 The Monster Who Showed Ram the Way (live)
 - Sat 26 Dec 08:00 PM IST · EP52 The Woman Who Waited for Ram (live)
-- Sun 27 Dec 07:00 AM IST · EP53 The Monkey Who Carried Two Princes (scheduled)
+- Sun 27 Dec 07:00 AM IST · EP53 The Monkey Who Carried Two Princes (live)
 - Sun 27 Dec 08:00 PM IST · EP54 One Arrow, Seven Trees (scheduled)
 - Mon 28 Dec 07:00 AM IST · EP55 The Day Ram Could Not Shoot (scheduled)
 
@@ -2956,7 +2955,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (scheduled, music: bansuri)</summary>
+<details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (live, music: bansuri)</summary>
 
 ![](https://i.ytimg.com/vi/2r2XK3qpAGI/mqdefault.jpg)<br>
 **Hook:** One monkey carried two armed princes up a mountain, on his shoulders!
