@@ -1,9 +1,5 @@
 # Hindi Instagram: post the next IMAGE post LIVE (1 a day)
 
-> **On hold until Dec 26 (UTC).** After the Dec 22 account lock, Pankaj chose (Dec 23) to resume image posts on Dec 26, 1 a day.
-> Before Dec 26: skip quietly, post nothing. From Dec 26: post normally and delete this note.
-> Use the deviceId in step 1: it was logged in to the Hindi account on Dec 25. If the lock page shows, stop.
-
 Pankaj (Dec 21): one Hindi image post a day on @ramayan.retold.hindi, all 5 styles mixed. IG web can't schedule on this account, so a daily
 scheduled task posts it live at 12:25Z (5:55 PM IST), clear of the reel task (14:37, 18:37 and 01:37 UTC, tools/ig-web/HINDI_LIVE.md).
 
@@ -17,7 +13,7 @@ Queue `schedule/posts-hi.json`: next = first entry with no `ig`. Caption = that 
    account (an `a[href="/accounts/edit/"]` link = own profile). NEVER post on @ramayan.retold.
 2. IG tab: listener that collects files: `window.__rrFiles=[];addEventListener('message',e=>{if(e.origin==='https://github.com'&&e.data?.rr)__rrFiles.push(e.data.file)})`
    plus the red RR button from `1-ig-listen.js` (open `https://github.com/andhale899/ramayan-reels/tree/main/promo/posts`). Small screenshot, real left_click [50,40].
-3. GitHub tab (call tabs_context first): define `send` as in HINDI_LIVE.md step 3 and send each slide in order, type `image/png`.
+3. GitHub tab (call tabs_context alone first, in its own turn; the call is refused otherwise): define `send` as in HINDI_LIVE.md step 3 and send each slide in order, type `image/png`.
 4. IG tab: click `svg[aria-label="Post"]` (Create). Put ALL `__rrFiles` on the input whose `accept` contains `video/mp4` (DataTransfer + change).
    **NEVER the `image/jpeg,image/png` input: it is the PROFILE PICTURE and changes it at once.** If that happens, send
    `assets/brand/profile-picture.png` and set it on that same input to restore, then check after a reload.
