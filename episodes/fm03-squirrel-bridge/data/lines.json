@@ -1,0 +1,73 @@
+{
+ "duration": 48.473,
+ "voice": "cb:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A squirrel helped Prince Ram, and got the stripes on its back!",
+   "start": 0.3,
+   "end": 4.015
+  },
+  {
+   "i": 1,
+   "text": "Ram's army was building a bridge across the sea to Lanka.",
+   "start": 4.815,
+   "end": 8.903
+  },
+  {
+   "i": 2,
+   "text": "Strong monkeys hurled giant rocks into the waves!",
+   "start": 9.403,
+   "end": 12.192
+  },
+  {
+   "i": 3,
+   "text": "But one tiny squirrel rolled in the sand,",
+   "start": 12.692,
+   "end": 15.482
+  },
+  {
+   "i": 4,
+   "text": "ran to the bridge, and shook it all off.",
+   "start": 15.982,
+   "end": 18.388
+  },
+  {
+   "i": 5,
+   "text": "A monkey laughed. Little one, what can a few grains do?",
+   "start": 19.088,
+   "end": 25.116
+  },
+  {
+   "i": 6,
+   "text": "Whatever I can, said the squirrel, I will do!",
+   "start": 25.616,
+   "end": 29.957
+  },
+  {
+   "i": 7,
+   "text": "Ram heard this, and gently lifted her into his palm.",
+   "start": 30.757,
+   "end": 34.263
+  },
+  {
+   "i": 8,
+   "text": "Then he stroked her back with his fingers.",
+   "start": 34.763,
+   "end": 37.129
+  },
+  {
+   "i": 9,
+   "text": "They say every squirrel still wears the marks of that touch.",
+   "start": 37.929,
+   "end": 42.035
+  },
+  {
+   "i": 10,
+   "text": "Follow for the next secret of the Ramayan.",
+   "start": 42.835,
+   "end": 45.673
+  }
+ ]
+}
