@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Mon 28 Dec 2026, 10:43 PM IST (02:13 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Mon 28 Dec 2026, 11:04 PM IST (02:34 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -267,6 +267,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-e2/script.json) · [post](../episodes/ep53-sugriva-pact-e2/post.md) | 🟢 🟢 🟢 🟢 🟢 live | bansuri | Sun 27 Dec 07:00 AM IST<br>Sat 10:30 PM BA | [YT](https://youtube.com/shorts/2r2XK3qpAGI) · [IG](https://instagram.com/reel/scheduled-e2) | [EP53-sugriva-pact-e2-v44.mp4](../videos/EP53-sugriva-pact-e2-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact-hi/script.json) · [post](../episodes/ep53-sugriva-pact-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | - |
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | ig_views 128 / likes 2 |
+| 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees-hi/script.json) · [post](../episodes/ep54-seven-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | - |
 | 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/sTWXSquM4Uw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | ig_views 150 / likes 2 |
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 28 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/muMumpnzJXU) · [IG](https://instagram.com/reel/scheduled-e2) | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | ig_views 1160 / likes 23 |
 
@@ -2979,24 +2980,20 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 <details><summary><b>EP53 · The Monkey Who Carried Two Princes</b> (rendered, music: bansuri)</summary>
 
 
-**Hook:** एक वानर ने दो धनुर्धारी राजकुमारों को अपने कंधों पर उठाया, और पहाड़ पर चढ़ गया।
+**Hook:** हनुमान जासूस पकड़ने आए थे, और दो राजकुमारों को कंधों पर उठाकर ले गए।
 
-> एक वानर ने दो धनुर्धारी राजकुमारों को अपने कंधों पर उठाया, और पहाड़ पर चढ़ गया।
-> ये थे हनुमान, एक निर्वासित वानर राजा के सेवक।
-> वो राजा, सुग्रीव, अपने भाई बाली से छिपकर पहाड़ी पर रहते थे।
-> राम अपनी खोई हुई पत्नी को खोज रहे थे।
-> हनुमान भिक्षु बनकर आए, राम की शांत वाणी सुनी, और समझ गए, ये गुप्तचर नहीं हैं।
-> उन्होंने दोनों भाइयों को कंधों पर बिठाया, और चढ़ने लगे।
-> चोटी पर सुग्रीव प्रतीक्षा में थे, डरे हुए, पर आशा से भरे।
-> हनुमान ने उनके बीच अग्नि जलाई।
-> राम और सुग्रीव ने अग्नि के सामने हाथ थामा।
-> तुम्हारा मित्र मेरा मित्र। तुम्हारा शत्रु मेरा शत्रु।
-> फिर सुग्रीव एक पोटली लाए।
-> उसमें गहने थे, जो एक स्त्री ने आकाश से गिराए थे।
-> राम उन्हें देखकर कुछ बोल न सके।
-> उन्होंने लक्ष्मण से पूछा, क्या तुम इन्हें पहचानते हो?
-> लक्ष्मण बोले, मैं केवल उनके नूपुर पहचानता हूँ। मैं रोज़ उनके चरण छूता था।
-> राम रो पड़े, पर अब उनके पास एक मित्र था, और एक सुराग।
+> हनुमान जासूस पकड़ने आए थे, और दो राजकुमारों को कंधों पर उठाकर ले गए।
+> वो साधु बनकर राम और लक्ष्मण के पास पहुँचे।
+> उन्हें राजा सुग्रीव ने भेजा था, जो अपने भाई बाली से छिपे थे।
+> पर राम तो अपनी पत्नी सीता को ढूँढ रहे थे।
+> उनकी बातें सुनकर हनुमान समझ गए, ये दुश्मन नहीं हैं।
+> इसलिए दोनों को कंधों पर बिठाकर वो पहाड़ पर सुग्रीव के पास ले गए।
+> वहाँ आग के सामने राम और सुग्रीव ने दोस्ती की कसम खाई।
+> तुम्हारा मित्र मेरा मित्र, तुम्हारा शत्रु मेरा शत्रु।
+> फिर सुग्रीव एक पोटली लाए। उसमें गहने थे, जो एक स्त्री ने आकाश से गिराए थे।
+> गहने देखते ही राम रो पड़े। वो सीता के थे।
+> लक्ष्मण बोले, मैं तो सिर्फ़ पायल पहचानता हूँ। मैं रोज़ उनके चरण छूता था।
+> अब राम के पास एक दोस्त था, और सीता का पहला सुराग।
 > आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
 
 </details>
@@ -3022,6 +3019,26 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Lakshman said, I only know her anklets. I bowed at her feet every day.
 > Ram wept, but now he had a friend, and a clue.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP54 · One Arrow, Seven Trees</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** राम ने एक ही तीर से सात विशाल पेड़ छेद दिए, सिर्फ़ एक दोस्त का शक मिटाने के लिए।
+
+> राम ने एक ही तीर से सात विशाल पेड़ छेद दिए, सिर्फ़ एक दोस्त का शक मिटाने के लिए।
+> वो दोस्त थे सुग्रीव, जिनका राज्य उनके भाई बाली ने छीन लिया था।
+> पर सुग्रीव को डर था, बाली को कोई नहीं हरा सकता।
+> बाली ने भैंसे जैसे राक्षस दुंदुभि को मारकर बहुत दूर फेंक दिया था।
+> उसका पहाड़ जैसा कंकाल अब भी वहीं पड़ा था।
+> राम ने पैर के अँगूठे से ही उसे दूर उछाल दिया।
+> पर सुग्रीव बोले, सूखी हड्डियाँ तो हल्की होती हैं।
+> ज़रा एक तीर से इस पेड़ को भेदकर दिखाइए।
+> तब राम ने धनुष खींचा, और तीर छोड़ दिया।
+> तीर सातों पेड़ और पहाड़ी को चीरकर वापस तरकश में लौट आया।
+> ये देखकर सुग्रीव राम के चरणों में गिर पड़े।
+> राम बोले, अब अपने भाई को लड़ने के लिए ललकारो।
+> आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
 
 </details>
 <details><summary><b>EP54 · One Arrow, Seven Trees</b> (live, music: cinematic)</summary>
