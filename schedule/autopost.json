@@ -639,6 +639,20 @@
       "sound": "v44-e2-2026-12-22",
       "yt": "muMumpnzJXU",
       "thumb": true
+    },
+    {
+      "id": "fm01-hanuman-forgot",
+      "slot": "2026-12-30T14:30:00Z",
+      "video": "fm01-hanuman-forgot-v44.mp4",
+      "lane": "famous-moment",
+      "sound": "v44-e2-2026-12-22"
+    },
+    {
+      "id": "fm02-ravan-last-lessons",
+      "slot": "2026-12-31T14:30:00Z",
+      "video": "fm02-ravan-last-lessons-v44.mp4",
+      "lane": "famous-moment",
+      "sound": "v44-e2-2026-12-22"
     }
   ],
   "extraThumbs": {
