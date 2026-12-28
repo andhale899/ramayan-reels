@@ -119,4 +119,8 @@ export const EPISODES = {
     hero: { c: 'RAVAN', o: { eyes: 'n', mouth: 'flat' } }, side: { c: 'LAKSHMAN', o: { eyes: 'n', mouth: 'flat' } } },
   fm03: { n: 103, words: ['WHY SQUIRRELS', 'HAVE STRIPES'], hi: 1, place: 'forest', mood: 'day', accent: '#8FD8FF', bg: ['#1A4A7A', '#06101E'],
     hero: { c: 'RAM', o: { eyes: 'n', mouth: 'smile' } }, side: { c: 'HANUMAN', o: { eyes: 'n', mouth: 'smile' } } },
+  fm05: { n: 105, words: ['HE SLEPT', 'SIX MONTHS'], hi: 1, place: 'lanka', mood: 'dark', accent: '#8FD8FF', bg: ['#3A2A6A', '#0A0614'],
+    hero: { c: 'KUMBHAKARNA', o: { eyes: 'closed', mouth: 'o' } }, side: { c: 'BRAHMA', o: { eyes: 'n', mouth: 'smile' } } },
+  fm06: { n: 106, words: ['WHY HANUMAN', 'WEARS SINDOOR'], hi: 1, place: 'ayodhya', mood: 'day', accent: '#FFB347', bg: ['#A83A14', '#200804'],
+    hero: { c: 'HANUMAN', o: { eyes: 'n', mouth: 'smile' } }, side: { c: 'SITA', o: { eyes: 'n', mouth: 'smile' } } },
 };

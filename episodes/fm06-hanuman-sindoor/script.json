@@ -1,0 +1,255 @@
+{
+ "title": "Why Hanuman Wears Sindoor",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunka",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Hanuman": "Hunumaan",
+  "Sugriva": "Soogreeva",
+  "Vali": "Vaalee",
+  "Hanuman's": "Hunumaan's",
+  "Sugriva's": "Soogreeva's",
+  "Vali's": "Vaalee's",
+  "Jambavan": "Jaambuvaan",
+  "sindoor": "sindoor"
+ },
+ "sources": [
+  "Folk tradition, NOT in Valmiki Ramayana (popular telling heard at Hanuman temples; explains the offering of sindoor to Hanuman)"
+ ],
+ "lines": [
+  {
+   "text": "Hanuman covered his whole body in red powder, and the royal court laughed!",
+   "mood": "wonder",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "One morning, he saw Sita put sindoor, a red powder, in her hair.",
+   "mood": "tender",
+   "intensity": 0.8
+  },
+  {
+   "text": "Mother, why do you wear that?",
+   "mood": "wonder",
+   "intensity": 0.8,
+   "pause_after": 0.6
+  },
+  {
+   "text": "Sita smiled. It gives my Ram a long life.",
+   "mood": "tender",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "Hanuman thought, if one pinch does that, what would my whole body do?",
+   "mood": "wonder",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "So he covered himself, from head to toe!",
+   "mood": "triumph",
+   "intensity": 0.9
+  },
+  {
+   "text": "He walked proudly into the court, and everybody laughed.",
+   "mood": "urgent",
+   "intensity": 0.8,
+   "pause_after": 0.7
+  },
+  {
+   "text": "But Ram did not laugh. Hanuman, what have you done?",
+   "mood": "grave",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "My lord, this is for your long life.",
+   "mood": "tender",
+   "intensity": 1.0,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Ram's eyes filled with tears, and he held Hanuman close.",
+   "mood": "grief",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "People say that is why Hanuman wears sindoor even today.",
+   "mood": "tender",
+   "intensity": 0.8,
+   "pause_after": 0.6
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 4,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "epic"
+  },
+  {
+   "line": 7,
+   "mood": "tense"
+  },
+  {
+   "line": 8,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "santoor",
+ "approved": true,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "sa3_crowd_loop",
+   "from_line": 0,
+   "to_line": 0,
+   "db": -31
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 1,
+   "to_line": 5,
+   "db": -32
+  },
+  {
+   "file": "sa3_crowd_loop",
+   "from_line": 6,
+   "to_line": 6,
+   "db": -30
+  },
+  {
+   "file": "sa3_night_loop",
+   "from_line": 10,
+   "to_line": 11,
+   "db": -34,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "covered",
+   "line": 0,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -25,
+   "pan": 0.25
+  },
+  {
+   "word": "sindoor",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_anklet_bells",
+   "db": -27,
+   "pan": -0.25
+  },
+  {
+   "word": "smiled",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "thought",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_riser_soft",
+   "db": -28,
+   "pan": -0.25
+  },
+  {
+   "word": "head",
+   "line": 5,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "court",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_door_creak",
+   "db": -27,
+   "pan": -0.25
+  },
+  {
+   "word": "not",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_heartbeat",
+   "db": -26,
+   "pan": 0.25
+  },
+  {
+   "word": "held",
+   "line": 9,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -26,
+   "pan": -0.25
+  },
+  {
+   "word": "today",
+   "line": 10,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -25,
+   "pan": 0.25
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ },
+ "lane": "famous-moment",
+ "no_fadein": true
+}

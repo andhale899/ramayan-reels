@@ -1,0 +1,201 @@
+{
+ "title": "Surasa's Mouth",
+ "title_hi": "हनुमान राक्षसी के मुँह में क्यों घुसे?",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Valmiki Ramayana, Sundara Kanda, sarga 1 (gods and sages ask Surasa, mother of the nagas, to test Hanuman; she takes a rakshasi's form and says he must enter her mouth; both keep growing; he shrinks to the size of a thumb, enters, comes out, and she blesses him)"
+ ],
+ "lines": [
+  {
+   "text": "हनुमान जी ख़ुद एक राक्षसी के मुँह में घुस गए, और यही उनकी जीत थी।",
+   "mood": "wonder",
+   "en": "Hanuman flew into a demoness's mouth himself, and that was his victory."
+  },
+  {
+   "text": "वो सीता माता की खोज में समुद्र के ऊपर उड़ रहे थे।",
+   "mood": "calm",
+   "en": "He was flying over the sea in search of Mother Sita."
+  },
+  {
+   "text": "तभी सुरसा रास्ता रोककर बोली, पहले मेरे मुँह में घुसो, फिर आगे जाओ!",
+   "mood": "urgent",
+   "en": "Then Surasa blocked his way: no one passes without entering my mouth!"
+  },
+  {
+   "text": "हनुमान ने अपना शरीर पहाड़ जैसा बड़ा कर लिया।",
+   "mood": "wonder",
+   "en": "Hanuman made his body as big as a mountain."
+  },
+  {
+   "text": "पर सुरसा ने अपना मुँह उससे भी बड़ा खोल दिया।",
+   "mood": "grave",
+   "en": "But Surasa opened her mouth even wider."
+  },
+  {
+   "text": "हनुमान और बड़े हुए, तो वो मुँह भी और बड़ा हो गया।",
+   "mood": "urgent",
+   "en": "Hanuman grew bigger still, and so did the mouth."
+  },
+  {
+   "text": "ताक़त काम नहीं आई, तो हनुमान ने बुद्धि लगाई।",
+   "mood": "grave",
+   "en": "Now strength was not working. So Hanuman used his wits."
+  },
+  {
+   "text": "वो अचानक अँगूठे जितने छोटे हो गए।",
+   "mood": "wonder",
+   "en": "Suddenly he became as small as a thumb."
+  },
+  {
+   "text": "पलक झपकते ही वो मुँह के अंदर गए, और बाहर आ गए।",
+   "mood": "urgent",
+   "en": "In the blink of an eye he went into the mouth, and came out again."
+  },
+  {
+   "text": "तब सुरसा मुस्कुराई। वो राक्षसी नहीं, नागों की माता थी, देवताओं की भेजी हुई एक परीक्षा।",
+   "mood": "wonder",
+   "en": "Then Surasa smiled. She was no demoness but the mother of serpents, sent by the gods to test him."
+  },
+  {
+   "text": "रामायण के ऐसे और रहस्यों के लिए चैनल को सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Subscribe to the channel for more such secrets of the Ramayan."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "epic"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 7,
+   "mood": "calm"
+  },
+  {
+   "line": 8,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 0,
+   "to_line": 9,
+   "db": -30
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 10,
+   "to_line": 10,
+   "db": -33,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "घुस",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -24
+  },
+  {
+   "word": "उड़",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -26
+  },
+  {
+   "word": "सुरसा",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_demon_roar",
+   "db": -25
+  },
+  {
+   "word": "पहाड़",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -24
+  },
+  {
+   "word": "खोल",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_demon_roar",
+   "db": -27
+  },
+  {
+   "word": "बड़ा",
+   "line": 5,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -25
+  },
+  {
+   "word": "छोटे",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -24
+  },
+  {
+   "word": "अंदर",
+   "line": 8,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -23
+  },
+  {
+   "word": "मुस्कुराई",
+   "line": 9,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -26
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "famous-moment",
+ "en_id": "fm07-surasa-mouth-hi",
+ "no_fadein": true
+}
