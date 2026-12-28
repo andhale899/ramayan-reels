@@ -1,0 +1,73 @@
+{
+ "duration": 55.162,
+ "voice": "cb:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Ram shot the demon king Ravan, then sent his own brother to learn from him!",
+   "start": 0.3,
+   "end": 4.957
+  },
+  {
+   "i": 1,
+   "text": "They say Ravan, the king who stole Ram's wife, was a great scholar.",
+   "start": 5.757,
+   "end": 10.942
+  },
+  {
+   "i": 2,
+   "text": "Lakshman stood by the dying king's head. Silence.",
+   "start": 11.442,
+   "end": 15.94
+  },
+  {
+   "i": 3,
+   "text": "Ram said, Lakshman, a student sits at his teacher's feet.",
+   "start": 16.74,
+   "end": 21.551
+  },
+  {
+   "i": 4,
+   "text": "So Lakshman sat by his feet, and Ravan spoke.",
+   "start": 22.051,
+   "end": 26.003
+  },
+  {
+   "i": 5,
+   "text": "First. Do good at once. Keep delaying what is wrong.",
+   "start": 26.803,
+   "end": 30.51
+  },
+  {
+   "i": 6,
+   "text": "Second. Never, ever think your enemy is small!",
+   "start": 31.21,
+   "end": 35.155
+  },
+  {
+   "i": 7,
+   "text": "I laughed at monkeys, and I lost my kingdom, Lanka.",
+   "start": 35.655,
+   "end": 39.697
+  },
+  {
+   "i": 8,
+   "text": "Third. Guard your secret. Tell nobody.",
+   "start": 40.497,
+   "end": 44.091
+  },
+  {
+   "i": 9,
+   "text": "My own brother told Ram how I could be killed!",
+   "start": 44.791,
+   "end": 48.724
+  },
+  {
+   "i": 10,
+   "text": "Follow for the next secret of the Ramayan.",
+   "start": 49.524,
+   "end": 52.362
+  }
+ ]
+}
