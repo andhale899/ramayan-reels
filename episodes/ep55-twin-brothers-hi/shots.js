@@ -175,7 +175,7 @@ export function buildShots() {
   });
   add(Wd('तो', 5) - 0.08, Wd('दोस्त', 5), { punch: 0.1, zoom: 0.14, cam: [540, 800], shake: () => 3, hit: 'thud', note: 'Ram pictures the arrow flying at his friend' }, (lt, d, t, w) => {
     rocks(t, { dusk: 1 }); FX.vignette(0.55);
-    hero(SUGRIVA, { x: 760, y: feet(1.0, 1300), s: 1.0, t, flip: true, eyes: 'wide', mouth: 'o', brow: 1, look: 0.6, armR: ARM.chest });
+    hero(SUGRIVA, { x: 760, y: feet(0.8, 1300), s: 0.8, t, flip: true, eyes: 'wide', mouth: 'o', brow: 1, look: 0.6, armR: ARM.chest });
     const x = lerp(80, 500, eo(seg(lt, 0, d))), y = 890;
     ctx.save(); ctx.globalAlpha = 0.6; ctx.strokeStyle = '#FFE08A'; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(-200, y); ctx.lineTo(x - 90, y); ctx.stroke(); ctx.restore();
     FX.glow(x, y, 150, '#FFE08A', 0.8); K.arrow(x, y, 0, 1.4, 1);

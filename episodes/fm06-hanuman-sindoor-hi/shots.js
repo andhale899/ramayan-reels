@@ -243,10 +243,10 @@ export function buildShots() {
   add(Wd('गले', 9) - 0.08, Wd('गले', 9), { punch: 0.08, zoom: 0.12, cam: [540, 880], hit: 'sparkle', note: 'Ram embraces Hanuman' }, (lt, d, t, w) => {
     court(t, false); FX.glow(540, 900, 700, '#FFD070', 0.65);
     const k = eio(seg(lt, 0, 0.6)), rx = lerp(300, 440, k), hx = lerp(790, 645, k);
+    FX.sparkles(540, 850, 470, t, 18, '#FFE08A', k);
     orange({ x: hx, y: feet(0.92, 1430), s: 0.92, t, armR: [-0.3, -0.3], armL: [-1.25, -0.9], eyes: 'closed', mouth: 'smile', look: -0.6, headTilt: -0.1 * k });
     hero(KING, { x: rx, y: feet(1.0, 1430), s: 1.0, t, armR: [0.5, 0.5], armL: [-0.3, -0.3], eyes: 'closed', mouth: 'smile', look: 0.6, headTilt: 0.1 * k });
     armAround([[rx + 90, 1430 - 790], [rx + 190, 1430 - 640], [hx + 60, 1430 - 670]], '#4E7FC0');
-    FX.sparkles(540, 850, 470, t, 18, '#FFE08A', k);
     word(lt, w, 'गले लगा लिया', 540, 340, 108);
   });
   // ---- line 10: the custom

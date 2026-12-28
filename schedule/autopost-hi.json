@@ -456,6 +456,26 @@
       "yt": "HIHq1BJ5uM8"
     },
     {
+      "id": "fm06-hanuman-sindoor-hi",
+      "slot": "2027-01-01T12:00:00Z",
+      "video": "hi/HI-fm06-hanuman-sindoor-hi.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "famous-moment"
+    },
+    {
+      "id": "ep55-twin-brothers-hi",
+      "slot": "2027-01-02T07:30:00Z",
+      "video": "hi/HI-EP55-twin-brothers.mp4",
+      "lane": "story"
+    },
+    {
+      "id": "fm07-surasa-mouth-hi",
+      "slot": "2027-01-03T12:00:00Z",
+      "video": "hi/HI-fm07-surasa-mouth-hi.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "famous-moment"
+    },
+    {
       "id": "long01v-bal-kand-ep01-12-hi",
       "slot": "2027-01-03T13:30:00Z",
       "video": "hi/HI-LONG-bal-kand-ep01-12-v2.mp4",
