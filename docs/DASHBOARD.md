@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Mon 28 Dec 2026, 11:04 PM IST (02:34 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Tue 29 Dec 2026, 04:39 AM IST (08:09 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -269,6 +269,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 53 | [The Monkey Who Carried Two Princes](../episodes/ep53-sugriva-pact/script.json) · [post](../episodes/ep53-sugriva-pact/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | bansuri | - | - · - | [EP53-sugriva-pact-v44.mp4](../videos/EP53-sugriva-pact-v44.mp4) | ig_views 128 / likes 2 |
 | 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees-hi/script.json) · [post](../episodes/ep54-seven-trees-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | - |
 | 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/sTWXSquM4Uw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | ig_views 150 / likes 2 |
+| 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers-hi/script.json) · [post](../episodes/ep55-twin-brothers-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | - |
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 28 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/muMumpnzJXU) · [IG](https://instagram.com/reel/scheduled-e2) | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | ig_views 1160 / likes 23 |
 
 ## Calendar (next posts)
@@ -3064,6 +3065,25 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Sugriva fell at his feet. Forgive me for doubting you.
 > Now, said Ram, call your brother out to fight.
 > Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP55 · The Day Ram Could Not Shoot</b> (rendered, music: cinematic)</summary>
+
+
+**Hook:** राम ने तीर चढ़ाया, पर चला नहीं पाए, क्योंकि दोस्त और दुश्मन बिल्कुल एक जैसे थे।
+
+> राम ने तीर चढ़ाया, पर चला नहीं पाए, क्योंकि दोस्त और दुश्मन बिल्कुल एक जैसे थे।
+> सामने उनके दोस्त सुग्रीव, अपने भाई बाली से लड़ रहे थे।
+> राम ने वचन दिया था कि वो बाली को मारकर सुग्रीव को बचाएँगे।
+> पर दोनों का चेहरा एक जैसा था, और आवाज़ भी।
+> सुग्रीव मार खाते हुए बार-बार राम को ढूँढ रहे थे।
+> राम ने सोचा, ज़रा सी ग़लती हुई, तो मेरा तीर मेरे दोस्त को लगेगा।
+> इसलिए उन्होंने धनुष नीचे कर लिया।
+> सुग्रीव जान बचाकर भागे, और राम से बोले, आपने वचन तोड़ दिया!
+> राम बोले, मित्र, मैं तुम्हें पहचान ही नहीं पाया।
+> तब लक्ष्मण ने फूलों की एक बेल सुग्रीव के गले में पहना दी।
+> अब राम से ग़लती नहीं होगी। सुग्रीव लौटे, और बाली को फिर ललकारा।
+> आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
 
 </details>
 <details><summary><b>EP55 · The Day Ram Could Not Shoot</b> (live, music: cinematic)</summary>
