@@ -1,0 +1,211 @@
+{
+ "title": "The Day Ram Could Not Shoot",
+ "title_hi": "राम तीर क्यों नहीं चला पाए?",
+ "episode": 55,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda, sargas 12-14 (Sugriva and Vali look alike, even in voice, so Ram holds his arrow; Sugriva flees and reproaches him; Lakshman ties a flowering gajapushpi creeper on Sugriva; the second challenge)"
+ ],
+ "lines": [
+  {
+   "text": "राम ने तीर चढ़ाया, पर चला नहीं पाए, क्योंकि दोस्त और दुश्मन बिल्कुल एक जैसे थे।",
+   "mood": "wonder",
+   "en": "Ram set his arrow but could not shoot, because friend and enemy looked exactly alike."
+  },
+  {
+   "text": "सामने उनके दोस्त सुग्रीव, अपने भाई बाली से लड़ रहे थे।",
+   "mood": "urgent",
+   "en": "Before him his friend Sugriva was fighting his own brother Vali."
+  },
+  {
+   "text": "राम ने वचन दिया था कि वो बाली को मारकर सुग्रीव को बचाएँगे।",
+   "mood": "grave",
+   "en": "Ram had promised to kill Vali and save Sugriva."
+  },
+  {
+   "text": "पर दोनों का चेहरा एक जैसा था, और आवाज़ भी।",
+   "mood": "wonder",
+   "en": "But both had the same face, and even the same voice."
+  },
+  {
+   "text": "सुग्रीव मार खाते हुए बार-बार राम को ढूँढ रहे थे।",
+   "mood": "urgent",
+   "en": "Taking blow after blow, Sugriva kept looking for Ram."
+  },
+  {
+   "text": "राम ने सोचा, ज़रा सी ग़लती हुई, तो मेरा तीर मेरे दोस्त को लगेगा।",
+   "mood": "grave",
+   "en": "Ram thought: one small mistake and my arrow will hit my friend."
+  },
+  {
+   "text": "इसलिए उन्होंने धनुष नीचे कर लिया।",
+   "mood": "calm",
+   "en": "So he lowered his bow."
+  },
+  {
+   "text": "सुग्रीव जान बचाकर भागे, और राम से बोले, आपने वचन तोड़ दिया!",
+   "mood": "urgent",
+   "en": "Sugriva fled for his life and said to Ram: you broke your promise!"
+  },
+  {
+   "text": "राम बोले, मित्र, मैं तुम्हें पहचान ही नहीं पाया।",
+   "mood": "calm",
+   "en": "Ram said: friend, I simply could not recognise you."
+  },
+  {
+   "text": "तब लक्ष्मण ने फूलों की एक बेल सुग्रीव के गले में पहना दी।",
+   "mood": "wonder",
+   "en": "Then Lakshman put a flowering vine around Sugriva's neck."
+  },
+  {
+   "text": "अब राम से ग़लती नहीं होगी। सुग्रीव लौटे, और बाली को फिर ललकारा।",
+   "mood": "urgent",
+   "en": "Now Ram would make no mistake. Sugriva went back and challenged Vali again."
+  },
+  {
+   "text": "आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "The next part of the story comes on this channel. Subscribe."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 1,
+   "mood": "epic"
+  },
+  {
+   "line": 2,
+   "mood": "calm"
+  },
+  {
+   "line": 3,
+   "mood": "tense"
+  },
+  {
+   "line": 4,
+   "mood": "epic"
+  },
+  {
+   "line": 5,
+   "mood": "tense"
+  },
+  {
+   "line": 6,
+   "mood": "calm"
+  },
+  {
+   "line": 7,
+   "mood": "tense"
+  },
+  {
+   "line": 8,
+   "mood": "calm"
+  },
+  {
+   "line": 10,
+   "mood": "epic"
+  },
+  {
+   "line": 11,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 7,
+   "db": -31
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 8,
+   "to_line": 11,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "तीर",
+   "line": 0,
+   "dt": -0.1,
+   "file": "arrow_nock",
+   "db": -24
+  },
+  {
+   "word": "लड़",
+   "line": 1,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -26
+  },
+  {
+   "word": "चेहरा",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_heartbeat",
+   "db": -27
+  },
+  {
+   "word": "मार",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_leap_land",
+   "db": -26
+  },
+  {
+   "word": "धनुष",
+   "line": 6,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -25
+  },
+  {
+   "word": "भागे",
+   "line": 7,
+   "dt": -0.1,
+   "file": "footsteps_leaves",
+   "db": -24
+  },
+  {
+   "word": "बेल",
+   "line": 9,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -26
+  },
+  {
+   "word": "ललकारा",
+   "line": 10,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -25
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "story",
+ "en_id": "ep55-twin-brothers-hi",
+ "no_fadein": true
+}

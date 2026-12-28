@@ -1,0 +1,210 @@
+{
+ "title": "Why Hanuman Wears Sindoor",
+ "title_hi": "हनुमान जी को सिंदूर क्यों चढ़ाते हैं?",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Folk tradition, NOT in Valmiki Ramayana (popular telling heard at Hanuman temples; explains the offering of sindoor to Hanuman)"
+ ],
+ "lines": [
+  {
+   "text": "हनुमान जी ने पूरे शरीर पर सिंदूर मल लिया, और सारा दरबार हँस पड़ा।",
+   "mood": "wonder",
+   "en": "Hanuman rubbed sindoor all over his body, and the whole court burst out laughing."
+  },
+  {
+   "text": "एक सुबह माता सीता माँग में सिंदूर भर रही थीं।",
+   "mood": "calm",
+   "en": "One morning Mother Sita was putting sindoor in the parting of her hair."
+  },
+  {
+   "text": "हनुमान ने पूछा, माता, आप ये क्यों लगाती हैं?",
+   "mood": "wonder",
+   "en": "Hanuman asked: Mother, why do you put on this sindoor?"
+  },
+  {
+   "text": "सीता मुस्कुराकर बोलीं, इससे राम की उम्र बढ़ती है।",
+   "mood": "calm",
+   "en": "Sita smiled and said: it makes my Ram's life long."
+  },
+  {
+   "text": "हनुमान ने सोचा, चुटकी भर से उम्र बढ़ती है, तो पूरे शरीर पर लगाने से कितनी!",
+   "mood": "wonder",
+   "en": "Hanuman thought: if a pinch adds years, how many will a whole body of it add!"
+  },
+  {
+   "text": "बस, उन्होंने सिर से पैर तक सिंदूर मल लिया।",
+   "mood": "urgent",
+   "en": "So he covered himself in sindoor from head to toe."
+  },
+  {
+   "text": "वो इसी रूप में दरबार पहुँचे, तो सब हँसने लगे।",
+   "mood": "calm",
+   "en": "He walked into the court like that, and everyone began to laugh."
+  },
+  {
+   "text": "पर राम नहीं हँसे। उन्होंने पूछा, हनुमान, ये क्या किया?",
+   "mood": "grave",
+   "en": "But Ram did not laugh. He asked: Hanuman, what have you done?"
+  },
+  {
+   "text": "हनुमान बोले, प्रभु, ये आपकी लंबी उम्र के लिए है।",
+   "mood": "calm",
+   "en": "Hanuman said: Lord, this is for your long life."
+  },
+  {
+   "text": "राम की आँखें भर आईं, और उन्होंने हनुमान को गले लगा लिया।",
+   "mood": "wonder",
+   "en": "Hearing this, Ram's eyes filled, and he embraced Hanuman."
+  },
+  {
+   "text": "कहते हैं, इसीलिए आज भी हनुमान जी को सिंदूर चढ़ाते हैं।",
+   "mood": "calm",
+   "en": "People say that is why sindoor is offered to Hanuman even today."
+  },
+  {
+   "text": "रामायण के ऐसे और रहस्यों के लिए चैनल को सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Subscribe to the channel for more such secrets of the Ramayan."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 4,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "epic"
+  },
+  {
+   "line": 7,
+   "mood": "tense"
+  },
+  {
+   "line": 8,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "santoor",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "sa3_crowd_loop",
+   "from_line": 0,
+   "to_line": 0,
+   "db": -31
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 1,
+   "to_line": 5,
+   "db": -32
+  },
+  {
+   "file": "sa3_crowd_loop",
+   "from_line": 6,
+   "to_line": 6,
+   "db": -30
+  },
+  {
+   "file": "sa3_night_loop",
+   "from_line": 10,
+   "to_line": 11,
+   "db": -34,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "मल",
+   "line": 0,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -25
+  },
+  {
+   "word": "सिंदूर",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_anklet_bells",
+   "db": -27
+  },
+  {
+   "word": "मुस्कुराकर",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -27
+  },
+  {
+   "word": "सोचा",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_riser_soft",
+   "db": -28
+  },
+  {
+   "word": "सिर",
+   "line": 5,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -27
+  },
+  {
+   "word": "दरबार",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_door_creak",
+   "db": -27
+  },
+  {
+   "word": "नहीं",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_heartbeat",
+   "db": -26
+  },
+  {
+   "word": "गले",
+   "line": 9,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -26
+  },
+  {
+   "word": "चढ़ाते",
+   "line": 10,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -25
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "famous-moment",
+ "en_id": "fm06-hanuman-sindoor-hi",
+ "no_fadein": true
+}
