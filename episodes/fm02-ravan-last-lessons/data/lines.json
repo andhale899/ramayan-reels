@@ -1,5 +1,5 @@
 {
- "duration": 55.162,
+ "duration": 54.882,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -49,25 +49,25 @@
    "i": 7,
    "text": "I laughed at monkeys, and I lost my kingdom, Lanka.",
    "start": 35.655,
-   "end": 39.697
+   "end": 39.417
   },
   {
    "i": 8,
    "text": "Third. Guard your secret. Tell nobody.",
-   "start": 40.497,
-   "end": 44.091
+   "start": 40.217,
+   "end": 43.811
   },
   {
    "i": 9,
    "text": "My own brother told Ram how I could be killed!",
-   "start": 44.791,
-   "end": 48.724
+   "start": 44.511,
+   "end": 48.443
   },
   {
    "i": 10,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 49.524,
-   "end": 52.362
+   "start": 49.243,
+   "end": 52.082
   }
  ]
 }
