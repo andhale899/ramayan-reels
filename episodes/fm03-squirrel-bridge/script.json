@@ -1,0 +1,211 @@
+{
+ "title": "The Squirrel and the Bridge",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunkaa",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Hanuman": "Hunumaan",
+  "Sugriva": "Soogreeva",
+  "Vali": "Vaalee",
+  "Hanuman's": "Hunumaan's",
+  "Sugriva's": "Soogreeva's",
+  "Vali's": "Vaalee's"
+ },
+ "sources": [
+  "Popular retelling, NOT in Valmiki: the squirrel that helped build the bridge (South Indian tradition, e.g. the Telugu Ranganatha Ramayanam)",
+  "Valmiki, Yuddha Kanda 22: the vanaras build the bridge to Lanka with rocks and trees under Nala"
+ ],
+ "lines": [
+  {
+   "text": "A squirrel helped Prince Ram, and got the stripes on its back!",
+   "mood": "wonder",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram's army was building a bridge across the sea to Lanka.",
+   "mood": "grave",
+   "intensity": 0.8
+  },
+  {
+   "text": "Strong monkeys hurled giant rocks into the waves!",
+   "mood": "urgent",
+   "intensity": 0.9
+  },
+  {
+   "text": "But one tiny squirrel rolled in the sand,",
+   "mood": "tender",
+   "intensity": 0.8
+  },
+  {
+   "text": "ran to the bridge, and shook it all off.",
+   "mood": "tender",
+   "intensity": 0.8,
+   "pause_after": 0.7
+  },
+  {
+   "text": "A monkey laughed. Little one, what can a few grains do?",
+   "mood": "urgent",
+   "intensity": 0.8
+  },
+  {
+   "text": "Whatever I can, said the squirrel, I will do!",
+   "mood": "triumph",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Ram heard this, and gently lifted her into his palm.",
+   "mood": "tender",
+   "intensity": 0.9
+  },
+  {
+   "text": "Then he stroked her back with his fingers.",
+   "mood": "whisper",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "They say every squirrel still wears the marks of that touch.",
+   "mood": "wonder",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "epic"
+  },
+  {
+   "line": 5,
+   "mood": "tense"
+  },
+  {
+   "line": 6,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "santoor",
+ "approved": true,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "stream_water_loop",
+   "from_line": 0,
+   "to_line": 10,
+   "db": -32,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "back",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "bridge",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_climb_rock",
+   "db": -27,
+   "pan": -0.25
+  },
+  {
+   "word": "rocks",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_leap_land",
+   "db": -24,
+   "pan": 0.25
+  },
+  {
+   "word": "rolled",
+   "line": 3,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -26,
+   "pan": -0.25
+  },
+  {
+   "word": "shook",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_cloth_swish",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "laughed",
+   "line": 5,
+   "dt": -0.1,
+   "file": "monkey_chatter",
+   "db": -24,
+   "pan": -0.25
+  },
+  {
+   "word": "lifted",
+   "line": 7,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "stroked",
+   "line": 8,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -24,
+   "pan": -0.25
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ },
+ "lane": "famous-moment",
+ "no_fadein": true
+}

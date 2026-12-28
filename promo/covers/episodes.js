@@ -113,4 +113,10 @@ export const EPISODES = {
     hero: { c: 'RAM', o: { eyes: 'angry', mouth: 'flat', armR: 'up' } }, side: { c: 'HANUMAN', o: { eyes: 'wide', mouth: 'o' } } },
   ep55: { n: 55, words: ['WHY RAM', 'COULD NOT SHOOT'], hi: 1, place: 'forest', mood: 'dusk', accent: '#FF8A3B', bg: ['#8A3A1A', '#1A0804'],
     hero: { c: 'RAM', o: { eyes: 'wide', mouth: 'o', brow: 0.6 } }, side: { c: 'LAKSHMAN', o: { eyes: 'n', mouth: 'flat', brow: 0.6 } } },
+  fm01: { n: 101, words: ['HANUMAN FORGOT', 'HIS STRENGTH'], hi: 1, place: 'forest', mood: 'day', accent: '#FFB347', bg: ['#7A4A1A', '#140A04'],
+    hero: { c: 'HANUMAN', o: { eyes: 'wide', mouth: 'o' } }, side: { c: 'SAGE', o: { eyes: 'angry', mouth: 'shout', brow: -1 } } },
+  fm02: { n: 102, words: ['RAVAN\'S 3', 'LAST LESSONS'], hi: 1, place: 'forest', mood: 'dusk', accent: '#FFD36B', bg: ['#6A1A2A', '#14040A'],
+    hero: { c: 'RAVAN', o: { eyes: 'n', mouth: 'flat' } }, side: { c: 'LAKSHMAN', o: { eyes: 'n', mouth: 'flat' } } },
+  fm03: { n: 103, words: ['WHY SQUIRRELS', 'HAVE STRIPES'], hi: 1, place: 'forest', mood: 'day', accent: '#8FD8FF', bg: ['#1A4A7A', '#06101E'],
+    hero: { c: 'RAM', o: { eyes: 'n', mouth: 'smile' } }, side: { c: 'HANUMAN', o: { eyes: 'n', mouth: 'smile' } } },
 };
