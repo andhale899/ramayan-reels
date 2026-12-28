@@ -434,6 +434,25 @@
       "yt": "uAOHvItyUjs"
     },
     {
+      "id": "ep53-sugriva-pact-hi",
+      "slot": "2026-12-29T07:30:00Z",
+      "video": "hi/HI-EP53-sugriva-pact.mp4",
+      "lane": "story"
+    },
+    {
+      "id": "fm05-kumbhakarna-sleep-hi",
+      "slot": "2026-12-30T12:00:00Z",
+      "video": "hi/HI-fm05-kumbhakarna-sleep-hi.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "famous-moment"
+    },
+    {
+      "id": "ep54-seven-trees-hi",
+      "slot": "2026-12-31T07:30:00Z",
+      "video": "hi/HI-EP54-seven-trees.mp4",
+      "lane": "story"
+    },
+    {
       "id": "long01v-bal-kand-ep01-12-hi",
       "slot": "2027-01-03T13:30:00Z",
       "video": "hi/HI-LONG-bal-kand-ep01-12-v2.mp4",
