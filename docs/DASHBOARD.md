@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Mon 28 Dec 2026, 08:26 AM IST (11:56 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Mon 28 Dec 2026, 08:17 PM IST (11:47 AM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -272,7 +272,6 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Sun 27 Dec 08:00 PM IST · EP54 One Arrow, Seven Trees (live)
 - Mon 28 Dec 07:00 AM IST · EP55 The Day Ram Could Not Shoot (live)
 
 ## What works (music style vs stats)
