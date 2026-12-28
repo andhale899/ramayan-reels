@@ -1,5 +1,5 @@
 {
- "duration": 51.808,
+ "duration": 51.347,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -31,37 +31,37 @@
    "i": 4,
    "text": "Lanka lay far across the water. Who could possibly jump that far?",
    "start": 20.956,
-   "end": 25.599
+   "end": 25.139
   },
   {
    "i": 5,
    "text": "Then old Jambavan, the wise bear, spoke. Hanuman! The Wind is your father!",
-   "start": 26.299,
-   "end": 32.815
+   "start": 25.839,
+   "end": 32.354
   },
   {
    "i": 6,
    "text": "As a child, you leapt at the sun, thinking it was fruit!",
-   "start": 33.615,
-   "end": 37.041
+   "start": 33.154,
+   "end": 36.581
   },
   {
    "i": 7,
    "text": "Hanuman remembered everything, and he grew as huge as a mountain!",
-   "start": 37.541,
-   "end": 41.959
+   "start": 37.081,
+   "end": 41.498
   },
   {
    "i": 8,
    "text": "He jumped, and flew across the roaring sea!",
-   "start": 42.759,
-   "end": 45.941
+   "start": 42.298,
+   "end": 45.481
   },
   {
    "i": 9,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 46.841,
-   "end": 49.008
+   "start": 46.381,
+   "end": 48.547
   }
  ]
 }
