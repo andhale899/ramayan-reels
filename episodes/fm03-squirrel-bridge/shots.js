@@ -372,8 +372,8 @@ export function buildShots() {
     const x = lerp(330, 560, seg(lt, 0, d));
     sandSpray(x - 180, 1280, t, 22, -1, 0.7);
     squirrel(x, 1280, 1.2, t, { stripes: 1, sand: 0.6, mouth: 'grin' });
-    FX.glowText('No help is', 540, 420, 120, '#FFC21A', pop(lt, Wd('for', 10) - cut(10)));
-    FX.glowText('too small', 540, 560, 120, '#FFC21A', pop(lt, Wd('the', 10) - cut(10)));
+    FX.glowText('No help is', 540, 420, 120, '#FFC21A', pop(lt, 0));
+    FX.glowText('too small', 540, 560, 120, '#FFC21A', pop(lt, 0.15));
   }, { note: 'squirrel brings more sand to the bridge: no help is small' });
   add(c10, (lt, d, t) => {
     seaScene(t, 760); bridge(760, { x0: 540, y0: 1550, w0: 380 });
