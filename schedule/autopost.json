@@ -657,6 +657,13 @@
       "sound": "v44-e2-2026-12-22",
       "yt": "tg_epCqMBVY",
       "thumb": true
+    },
+    {
+      "id": "fm03-squirrel-bridge",
+      "slot": "2027-01-01T14:30:00Z",
+      "video": "fm03-squirrel-bridge-v44.mp4",
+      "lane": "famous-moment",
+      "sound": "v44-e2-2026-12-22"
     }
   ],
   "extraThumbs": {
