@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "mood": "wonder",
+  "exaggeration": 0.81,
+  "take": 2,
+  "err": 0.0,
+  "ok": true,
+  "range": 12.99,
+  "pitch": 115.0,
+  "swing": 7.72,
+  "dur": 4.01
+ },
+ {
+  "i": 1,
+  "mood": "tender",
+  "exaggeration": 0.58,
+  "take": 0,
+  "err": 0.0,
+  "ok": true,
+  "range": 8.81,
+  "pitch": 92.59,
+  "swing": 7.92,
+  "dur": 4.7
+ },
+ {
+  "i": 2,
+  "mood": "grave",
+  "exaggeration": 0.66,
+  "take": 1,
+  "err": 0.0,
+  "ok": true,
+  "range": 10.92,
+  "pitch": 90.64,
+  "swing": 6.56,
+  "dur": 4.61
+ },
+ {
+  "i": 3,
+  "mood": "urgent",
+  "exaggeration": 0.83,
+  "take": 2,
+  "err": 0.0,
+  "ok": true,
+  "range": 10.85,
+  "pitch": 115.09,
+  "swing": 6.76,
+  "dur": 4.96
+ },
+ {
+  "i": 4,
+  "mood": "fear",
+  "exaggeration": 0.86,
+  "take": 2,
+  "err": 0.0,
+  "ok": true,
+  "range": 24.77,
+  "pitch": 104.93,
+  "swing": 8.51,
+  "dur": 4.7
+ },
+ {
+  "i": 5,
+  "mood": "wonder",
+  "exaggeration": 0.81,
+  "take": 0,
+  "err": 0.0,
+  "ok": true,
+  "range": 26.88,
+  "pitch": 132.87,
+  "swing": 6.63,
+  "dur": 6.58
+ },
+ {
+  "i": 6,
+  "mood": "triumph",
+  "exaggeration": 0.88,
+  "take": 0,
+  "err": 0.0,
+  "ok": true,
+  "range": 14.35,
+  "pitch": 106.93,
+  "swing": 7.5,
+  "dur": 3.48
+ },
+ {
+  "i": 7,
+  "mood": "triumph",
+  "exaggeration": 0.94,
+  "take": 1,
+  "err": 0.0,
+  "ok": true,
+  "range": 15.51,
+  "pitch": 118.79,
+  "swing": 7.37,
+  "dur": 4.47
+ },
+ {
+  "i": 8,
+  "mood": "triumph",
+  "exaggeration": 0.94,
+  "take": 1,
+  "err": 0.0,
+  "ok": true,
+  "range": 22.86,
+  "pitch": 117.31,
+  "swing": 8.11,
+  "dur": 3.24
+ },
+ {
+  "i": 9,
+  "mood": "calm",
+  "exaggeration": 0.5,
+  "take": 0,
+  "err": 0.0,
+  "ok": true,
+  "range": 7.7,
+  "pitch": 77.41,
+  "swing": 8.01,
+  "dur": 2.23
+ }
+]
