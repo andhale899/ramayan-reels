@@ -15,13 +15,13 @@
   "i": 1,
   "mood": "grave",
   "exaggeration": 0.63,
-  "take": 0,
+  "take": 1,
   "err": 0.0,
   "ok": true,
-  "range": 7.85,
-  "pitch": 88.76,
-  "swing": 6.9,
-  "dur": 4.14
+  "range": 7.73,
+  "pitch": 88.3,
+  "swing": 7.37,
+  "dur": 3.46
  },
  {
   "i": 2,
