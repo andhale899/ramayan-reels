@@ -646,14 +646,16 @@
       "video": "fm01-hanuman-forgot-v44.mp4",
       "lane": "famous-moment",
       "sound": "v44-e2-2026-12-22",
-      "yt": "OXazIZEVnAA"
+      "yt": "OXazIZEVnAA",
+      "thumb": true
     },
     {
       "id": "fm02-ravan-last-lessons",
       "slot": "2026-12-31T14:30:00Z",
       "video": "fm02-ravan-last-lessons-v44.mp4",
       "lane": "famous-moment",
-      "sound": "v44-e2-2026-12-22"
+      "sound": "v44-e2-2026-12-22",
+      "ytClaim": "2026-12-28T19:33:21.346Z"
     }
   ],
   "extraThumbs": {
