@@ -427,3 +427,18 @@ Hindi YouTube counts over 1,000 are rounded by YouTube, so its total is approxim
 
 ### 2026-12-26 · Pankaj picked "Ravan's fear"
 First full Hindi Short with the 5-step script and the drama sound: `episodes/fm04-ravan-fear-hi` (50 s), project files `reels/hindi/famous-moments/HI-SAMPLE-4-ravan-fear.mp4`. For his review; not scheduled.
+
+### 2026-12-28 16:15 UTC · Numbers check, all four channels
+| Channel | Views | Since Dec 24 14:30 UTC | Videos | Followers |
+|---|---|---|---|---|
+| Hindi YouTube | ~29,135 | +~17,100 | 55 Shorts + 1 long (14 views) | 23 (was 11) |
+| English Instagram | 11,269 | +2,571 | 56 reels | 1 |
+| Hindi Instagram | 2,888 | +313 | 23 reels | 1 |
+| English YouTube | 1,386 | +417 | 56 | 6 (was 5) |
+
+Hindi YouTube, 28 days (Studio): search 61.6% of views, Shorts feed 37.3%, 31.9% stayed to watch. Top: EP35 Shurpanakha ~2,900, EP27 sandals ~1,700.
+English Instagram: EP55 1,071 in ~15 h, EP51 703; the rest stay around 110-200.
+
+Famous moments (win = 50% stayed, or 3x same-day episodes): fm01 1,000 views, 54.4% stayed (4.5x the average of that day's EP39-45); fm02 707 views, 67.9% stayed (1.8x EP46-52). Both pass on stay rate. fm03 39 views after 4 h, too early.
+New openings (win = +10 points; live ~1 day, early): EP49 42.4%, EP52 27.3%, EP48 only 5 views (no reading). Old openings: EP46 35.6%, EP47 27.0%, EP50 32.5%, EP51 35.1% (average 32.6%). No clear win so far.
+Queue files: no English video after EP55 (Dec 28); Hindi YouTube has nothing between fm03 (Dec 28) and the vertical Bal Kand (Jan 3).
