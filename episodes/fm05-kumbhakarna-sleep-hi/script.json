@@ -1,0 +1,203 @@
+{
+ "title": "Why Did Kumbhakarna Sleep for Six Months?",
+ "title_hi": "कुंभकर्ण छह महीने क्यों सोता था?",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda, sarga 10 (the brothers' penance; Brahma offers boons; the frightened gods ask Saraswati to sit on Kumbhakarna's tongue and he asks for sleep)",
+  "Valmiki, Yuddha Kanda 61 (a different account: Brahma curses the ever-hungry giant to sleep; Ravan pleads; it becomes six months of sleep and one day awake)",
+  "Valmiki, Yuddha Kanda 60 (in the war he is woken with drums, conches, blows and elephants walking over him)",
+  "Folk tradition, NOT in Valmiki: he meant to ask for Indrasana (Indra's throne) but said Nidrasana (sleep)"
+ ],
+ "lines": [
+  {
+   "text": "रावण के भाई कुंभकर्ण की ज़बान फिसली, और वो छह महीने के लिए सो गया।",
+   "mood": "wonder",
+   "en": "A slip of the tongue, and Ravan's brother Kumbhakarna fell asleep for months."
+  },
+  {
+   "text": "उसने अपने भाइयों के साथ बरसों कठिन तप किया था।",
+   "mood": "calm",
+   "en": "Mountain-like Kumbhakarna had done hard penance with his brothers for years."
+  },
+  {
+   "text": "खुश होकर ब्रह्मा जी उसे वरदान देने आए।",
+   "mood": "calm",
+   "en": "Pleased by the penance, Brahma came to give him a boon."
+  },
+  {
+   "text": "पर देवता डर गए, क्योंकि वो हज़ारों जीव खा जाता था।",
+   "mood": "urgent",
+   "en": "But the gods were afraid, because he was very strong and ate far too much."
+  },
+  {
+   "text": "इसलिए देवी सरस्वती चुपके से उसकी जीभ पर जा बैठीं।",
+   "mood": "grave",
+   "en": "So the goddess Saraswati went and sat on his tongue."
+  },
+  {
+   "text": "कहते हैं, वो इंद्रासन माँगना चाहता था, यानी इंद्र की गद्दी। पर मुँह से निकला निद्रासन, यानी नींद।",
+   "mood": "wonder",
+   "en": "They say he wanted to ask for Indra's throne, but out came Nidrasana, meaning sleep."
+  },
+  {
+   "text": "रावण घबराकर बोला, इसे हमेशा के लिए मत सुलाइए।",
+   "mood": "urgent",
+   "en": "Alarmed, Ravan pleaded hard with Brahma."
+  },
+  {
+   "text": "तब ब्रह्मा जी बोले, ये छह महीने सोएगा, और एक दिन जागेगा।",
+   "mood": "grave",
+   "en": "Then it was settled: he would sleep six months and wake for only one day."
+  },
+  {
+   "text": "फिर युद्ध में उसे जगाने के लिए ढोल बजे, और उस पर हाथी चलाए गए।",
+   "mood": "urgent",
+   "en": "In the war, drums were beaten to wake him, and even elephants were walked over him."
+  },
+  {
+   "text": "रामायण के ऐसे और रहस्यों के लिए चैनल को सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Subscribe to the channel for more such secrets of the Ramayan."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "calm"
+  },
+  {
+   "line": 3,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "calm"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 8,
+   "mood": "epic"
+  },
+  {
+   "line": 9,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "sitar",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "sa3_night_loop",
+   "from_line": 0,
+   "to_line": 0,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 1,
+   "to_line": 5,
+   "db": -31
+  },
+  {
+   "file": "sa3_crowd_loop",
+   "from_line": 8,
+   "to_line": 8,
+   "db": -30
+  },
+  {
+   "file": "sa3_night_loop",
+   "from_line": 9,
+   "to_line": 9,
+   "db": -33,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "फिसली",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_heartbeat",
+   "db": -26
+  },
+  {
+   "word": "सो",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -27
+  },
+  {
+   "word": "तप",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -27
+  },
+  {
+   "word": "वरदान",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -26
+  },
+  {
+   "word": "डर",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_thunder_crack",
+   "db": -28
+  },
+  {
+   "word": "बैठीं",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -26
+  },
+  {
+   "word": "निद्रासन",
+   "line": 5,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -26
+  },
+  {
+   "word": "ढोल",
+   "line": 8,
+   "dt": -0.1,
+   "file": "sa3_taiko_hit",
+   "db": -23
+  },
+  {
+   "word": "हाथी",
+   "line": 8,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -24
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "famous-moment",
+ "en_id": "fm05-kumbhakarna-sleep-hi",
+ "no_fadein": true
+}

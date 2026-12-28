@@ -1,0 +1,212 @@
+{
+ "title": "One Arrow, Seven Trees",
+ "title_hi": "राम ने एक तीर से सात पेड़ क्यों छेदे?",
+ "episode": 54,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda, sargas 11-12 (Vali and the buffalo demon Dundubhi; Ram flicks the skeleton away with his toe; one arrow pierces seven sal trees and the hill and returns to the quiver)"
+ ],
+ "lines": [
+  {
+   "text": "राम ने एक ही तीर से सात विशाल पेड़ छेद दिए, सिर्फ़ एक दोस्त का शक मिटाने के लिए।",
+   "mood": "wonder",
+   "en": "Ram shot just one arrow, and seven giant trees were pierced together."
+  },
+  {
+   "text": "वो दोस्त थे सुग्रीव, जिनका राज्य उनके भाई बाली ने छीन लिया था।",
+   "mood": "calm",
+   "en": "This arrow was shot to remove the doubt of a friend named Sugriva."
+  },
+  {
+   "text": "पर सुग्रीव को डर था, बाली को कोई नहीं हरा सकता।",
+   "mood": "grave",
+   "en": "The monkey king Sugriva feared Ram could not defeat his mighty brother Vali."
+  },
+  {
+   "text": "बाली ने भैंसे जैसे राक्षस दुंदुभि को मारकर बहुत दूर फेंक दिया था।",
+   "mood": "urgent",
+   "en": "Because Vali had killed the buffalo-like demon Dundubhi and thrown him away."
+  },
+  {
+   "text": "उसका पहाड़ जैसा कंकाल अब भी वहीं पड़ा था।",
+   "mood": "grave",
+   "en": "The demon's mountain-like skeleton still lay there."
+  },
+  {
+   "text": "राम ने पैर के अँगूठे से ही उसे दूर उछाल दिया।",
+   "mood": "wonder",
+   "en": "Ram smiled, and with just his big toe tossed the skeleton far away."
+  },
+  {
+   "text": "पर सुग्रीव बोले, सूखी हड्डियाँ तो हल्की होती हैं।",
+   "mood": "grave",
+   "en": "But Sugriva said: dry bones are light."
+  },
+  {
+   "text": "ज़रा एक तीर से इस पेड़ को भेदकर दिखाइए।",
+   "mood": "urgent",
+   "en": "If you are truly strong, pierce one of these sal trees."
+  },
+  {
+   "text": "तब राम ने धनुष खींचा, और तीर छोड़ दिया।",
+   "mood": "urgent",
+   "en": "Then Ram drew his bow and let one arrow fly."
+  },
+  {
+   "text": "तीर सातों पेड़ और पहाड़ी को चीरकर वापस तरकश में लौट आया।",
+   "mood": "wonder",
+   "en": "The arrow tore through the trees and the hill, and returned to the quiver."
+  },
+  {
+   "text": "ये देखकर सुग्रीव राम के चरणों में गिर पड़े।",
+   "mood": "calm",
+   "en": "Seeing this, Sugriva fell at Ram's feet."
+  },
+  {
+   "text": "राम बोले, अब अपने भाई को लड़ने के लिए ललकारो।",
+   "mood": "grave",
+   "en": "Ram said: now go, and challenge your brother to fight."
+  },
+  {
+   "text": "आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "The next part of the story comes on this channel. Subscribe."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "epic"
+  },
+  {
+   "line": 6,
+   "mood": "calm"
+  },
+  {
+   "line": 8,
+   "mood": "tense"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "calm"
+  },
+  {
+   "line": 11,
+   "mood": "tense"
+  },
+  {
+   "line": 12,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 12,
+   "db": -31
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 1,
+   "to_line": 7,
+   "db": -32,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "तीर",
+   "line": 0,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -24
+  },
+  {
+   "word": "मारकर",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -28
+  },
+  {
+   "word": "उछाल",
+   "line": 5,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -25
+  },
+  {
+   "word": "धनुष",
+   "line": 8,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -25
+  },
+  {
+   "word": "खींचा",
+   "line": 8,
+   "dt": -0.1,
+   "file": "arrow_nock",
+   "db": -25
+  },
+  {
+   "word": "छोड़",
+   "line": 8,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -22
+  },
+  {
+   "word": "चीरकर",
+   "line": 9,
+   "dt": -0.1,
+   "file": "sa3_branch_snap",
+   "db": -25
+  },
+  {
+   "word": "गिर",
+   "line": 10,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "story",
+ "en_id": "ep54-seven-trees-hi",
+ "no_fadein": true
+}
