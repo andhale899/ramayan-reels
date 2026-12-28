@@ -442,3 +442,13 @@ English Instagram: EP55 1,071 in ~15 h, EP51 703; the rest stay around 110-200.
 Famous moments (win = 50% stayed, or 3x same-day episodes): fm01 1,000 views, 54.4% stayed (4.5x the average of that day's EP39-45); fm02 707 views, 67.9% stayed (1.8x EP46-52). Both pass on stay rate. fm03 39 views after 4 h, too early.
 New openings (win = +10 points; live ~1 day, early): EP49 42.4%, EP52 27.3%, EP48 only 5 views (no reading). Old openings: EP46 35.6%, EP47 27.0%, EP50 32.5%, EP51 35.1% (average 32.6%). No clear win so far.
 Queue files: no English video after EP55 (Dec 28); Hindi YouTube has nothing between fm03 (Dec 28) and the vertical Bal Kand (Jan 3).
+
+### 2026-12-28 17:40 UTC · Every video on all four channels, and the 10-day plan (docs/PLAN_2026-12-29.md)
+- Hindi YT stay rate by story type: famous secret (fm01-02) 61%, strange foe or creature (13 eps) 39%, exile and family drama EP13-28 24%. Views and stay rate do not correlate (0.02).
+- Views are mostly the search word "ramayan": EP35 77% search / 11.5% feed, EP27 84 / 15, EP49 93 / 7. Famous moments are feed-driven: fm01 66% feed, fm02 83%.
+- Unique viewers: fm01 509 and fm02 405 in 1-2 days, against EP35 616 (3.0K views), EP27 392, EP49 347.
+- Likes per 1,000 views: fm01 21, channel 9. Subscribers under 1 per 1,000.
+- Midday slots (05:30-09:30Z): median 1,064 views (15 Shorts) against 335 at other slots (35). Confounded by topic and late uploads: a hint only.
+- Comments from viewers: 2 in total ("Useless things" on Hindi fm02; a Hanuman/Wukong remark on English YT EP55).
+- English IG 11,361 views; breakouts EP55 1,160, EP4 1,130, EP36 1,119, EP51 703, EP41 548. Hindi IG 2,905.
+- Method: Studio "Advanced mode" gives the whole table in one page: /channel/<id>/analytics/tab-overview/period-lifetime/explore with dimension=VIDEO and t_metrics EXTERNAL_VIEWS, SHORTS_FEED_IMPRESSIONS_VTR (stayed), AVERAGE_WATCH_PERCENTAGE, SUBSCRIBERS_NET_CHANGE, RATINGS_LIKES, SHARINGS. Top 50 rows only.
