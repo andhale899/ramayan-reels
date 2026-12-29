@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Tue 29 Dec 2026, 04:39 AM IST (08:09 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Tue 29 Dec 2026, 07:51 AM IST (11:21 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -274,7 +274,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 
 ## Calendar (next posts)
 
-- Mon 28 Dec 07:00 AM IST · EP55 The Day Ram Could Not Shoot (live)
+- No slots scheduled.
 
 ## What works (music style vs stats)
 
