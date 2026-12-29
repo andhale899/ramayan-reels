@@ -1,5 +1,5 @@
 {
- "duration": 54.208,
+ "duration": 54.22,
  "voice": "cb:narrator_ref_qwen_indian.wav",
  "speed": 1.0,
  "lines": [
@@ -19,49 +19,49 @@
    "i": 2,
    "text": "Brahma, the creator, was pleased. Ask for any boon!",
    "start": 10.662,
-   "end": 15.469
+   "end": 15.151
   },
   {
    "i": 3,
    "text": "But the gods were terrified. This giant ate everything alive!",
-   "start": 16.169,
-   "end": 20.126
+   "start": 15.851,
+   "end": 19.808
   },
   {
    "i": 4,
    "text": "So the goddess Saraswati quietly sat down on his tongue.",
-   "start": 20.626,
-   "end": 25.044
+   "start": 20.308,
+   "end": 24.726
   },
   {
    "i": 5,
    "text": "They say he wanted Indrasana, the throne of heaven. But out came Nidrasana. Sleep!",
-   "start": 25.844,
-   "end": 32.449
+   "start": 25.526,
+   "end": 32.13
   },
   {
    "i": 6,
    "text": "No! cried Ravan. Do not make him sleep forever!",
-   "start": 33.349,
-   "end": 36.951
+   "start": 33.03,
+   "end": 36.633
   },
   {
    "i": 7,
    "text": "Then he will sleep for six months, said Brahma, and wake for one day.",
-   "start": 37.651,
-   "end": 43.0
+   "start": 37.333,
+   "end": 43.012
   },
   {
    "i": 8,
    "text": "When war came, it took drums and marching elephants just to wake him!",
-   "start": 43.8,
-   "end": 48.441
+   "start": 43.812,
+   "end": 48.453
   },
   {
    "i": 9,
    "text": "Follow for the next secret of the Ramayan.",
-   "start": 49.241,
-   "end": 51.408
+   "start": 49.253,
+   "end": 51.42
   }
  ]
 }

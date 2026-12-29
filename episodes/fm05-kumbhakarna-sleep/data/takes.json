@@ -30,10 +30,10 @@
   "take": 0,
   "err": 0.0,
   "ok": true,
-  "range": 22.87,
-  "pitch": 114.45,
-  "swing": 7.86,
-  "dur": 4.86
+  "range": 25.36,
+  "pitch": 131.45,
+  "swing": 8.52,
+  "dur": 4.55
  },
  {
   "i": 3,
@@ -87,13 +87,13 @@
   "i": 7,
   "mood": "grave",
   "exaggeration": 0.66,
-  "take": 2,
+  "take": 0,
   "err": 0.0,
   "ok": true,
-  "range": 10.47,
-  "pitch": 101.25,
-  "swing": 7.35,
-  "dur": 5.41
+  "range": 12.23,
+  "pitch": 94.24,
+  "swing": 8.8,
+  "dur": 5.73
  },
  {
   "i": 8,
