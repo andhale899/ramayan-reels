@@ -521,6 +521,13 @@
       "video": "hi/HI-EP57-valis-question.mp4",
       "lane": "story",
       "yt": "XAHmDZ0LyYo"
+    },
+    {
+      "id": "fm09-nandi-curse-hi",
+      "slot": "2027-01-07T12:00:00Z",
+      "video": "hi/HI-fm09-nandi-curse-hi.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "famous-moment"
     }
   ],
   "thumbRetryAt": "2027-01-02T01:54:45.768Z"

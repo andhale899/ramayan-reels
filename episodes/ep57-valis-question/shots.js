@@ -229,7 +229,7 @@ export function buildShots() {
   add(Wd('You', 7) - 0.08, Wd('right', 7), { zoom: 0.1, cam: [540, 880], note: 'folded hands to Ram, Ram blesses' }, (lt, d, t, w) => {
     woods(t); vali(320, 1230, 0.8, t, { join: true, lean: -0.3, eyes: 'n', mouth: 'smile' });
     ramStand(870, feet(0.8, 1230), 0.8, t, { armL: [-0.5, -2.2] });
-    word(lt, w, 'YOU ARE RIGHT', 540, 340, 118); FX.vignette(0.35);
+    word(lt, w, 'YOU ARE RIGHT', 440, 300, 96); FX.vignette(0.35);
   });
   // ---- line 8: Angad
   add(cut(8), Wd('worry', 8), { zoom: 0.08, cam: [540, 800], hit: 'tock', note: 'close: worried father' }, (lt, d, t, w) => {
@@ -250,7 +250,7 @@ export function buildShots() {
     vali(210, 1240, 0.58, t, { join: true, lean: -0.3, eyes: 'n', mouth: 'smile' });
     angad(620, 1240, t, { eyes: 'n', mouth: 'flat', look: -0.6 });
     hero(K.RAM, { x: 900, y: feet(0.9, 1240), s: 0.9, t, armL: [-0.66, 0], armR: [0.4, 1.9], eyes: 'n', mouth: talk(t), look: -0.6 });
-    word(lt, w, 'A PROMISE!', 540, 340, 140); FX.vignette(0.35);
+    word(lt, w, 'A PROMISE!', 360, 320, 104); FX.vignette(0.35);
   });
   add(Wd('your', 9) - 0.08, Wd("father's", 9), { zoom: 0.08, cam: [540, 800], note: 'close: Ram and Angad, his hand on the boy\'s shoulder' }, (lt, d, t, w) => {
     woods(t, { dark: 0.15 }); FX.glow(540, 800, 520, '#FFE08A', 0.4);
@@ -281,7 +281,7 @@ export function buildShots() {
     vali(330, 1240, 0.82, t, { neck: false, point: [1.15, 0.25], eyes: 'n', mouth: 'smile' });
     const s = 0.86, y = feet(s, 1240);
     hero(SUGRIVA, { x: 840, y, s, t, flip: true, eyes: 'sad', mouth: 'flat', brow: 0.8, look: 0.6, headTilt: 0.1, armR: ARM.down, armL: ARM.down, holdR: () => goldNeck() });
-    word(lt, w, 'HIS BROTHER', 490, 340, 118); FX.vignette(0.35);
+    word(lt, w, 'HIS BROTHER', 380, 310, 100); FX.vignette(0.35);
   });
   // ---- line 11: calm end card
   add(cut(11), Wd('secret', 11), { punch: 0, zoom: 0.06, note: 'calm end card: evening forest, slow fade' }, (lt, d, t, w) => {
