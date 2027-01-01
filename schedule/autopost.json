@@ -705,14 +705,16 @@
       "video": "fm07-surasa-mouth-v44.mp4",
       "lane": "famous-moment",
       "sound": "v44-e2-2026-12-22",
-      "yt": "9j3oUDg0GOA"
+      "yt": "9j3oUDg0GOA",
+      "thumb": true
     },
     {
       "id": "fm08-lakshman-sleep",
       "slot": "2027-01-06T14:30:00Z",
       "video": "fm08-lakshman-sleep-v44.mp4",
       "lane": "famous-moment",
-      "sound": "v44-e2-2026-12-22"
+      "sound": "v44-e2-2026-12-22",
+      "ytClaim": "2027-01-01T16:20:55.953Z"
     },
     {
       "id": "ep57-valis-question",
