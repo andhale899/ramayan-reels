@@ -1,0 +1,79 @@
+{
+ "duration": 62.642,
+ "voice": "cb:narrator_ref_qwen_indian.wav",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A dying king asked Ram a question that people still ask today.",
+   "start": 0.3,
+   "end": 5.627
+  },
+  {
+   "i": 1,
+   "text": "Vali lay on the ground, struck by Ram's arrow.",
+   "start": 6.427,
+   "end": 9.658
+  },
+  {
+   "i": 2,
+   "text": "I was fighting my brother, not you. Why did you hide, and shoot me?",
+   "start": 10.358,
+   "end": 15.308
+  },
+  {
+   "i": 3,
+   "text": "What did I ever do to you?",
+   "start": 16.108,
+   "end": 17.594
+  },
+  {
+   "i": 4,
+   "text": "Ram answered. You drove your younger brother from his home.",
+   "start": 18.594,
+   "end": 22.746
+  },
+  {
+   "i": 5,
+   "text": "And while he lived, you took his wife.",
+   "start": 23.446,
+   "end": 27.096
+  },
+  {
+   "i": 6,
+   "text": "She should have been like a daughter to you. That was wrong, and this is the price.",
+   "start": 27.896,
+   "end": 34.307
+  },
+  {
+   "i": 7,
+   "text": "Vali was silent. Then he joined his hands. You are right.",
+   "start": 35.307,
+   "end": 39.819
+  },
+  {
+   "i": 8,
+   "text": "Only one worry was left. His young son, Angad.",
+   "start": 40.719,
+   "end": 44.459
+  },
+  {
+   "i": 9,
+   "text": "Ram promised him, your son will always have a father's love.",
+   "start": 45.159,
+   "end": 50.006
+  },
+  {
+   "i": 10,
+   "text": "Then Vali gave his golden garland to the brother he had fought.",
+   "start": 50.806,
+   "end": 55.256
+  },
+  {
+   "i": 11,
+   "text": "Follow for the next secret of the Ramayan.",
+   "start": 56.156,
+   "end": 59.842
+  }
+ ]
+}
