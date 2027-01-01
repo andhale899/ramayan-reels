@@ -519,7 +519,8 @@
       "id": "ep57-valis-question-hi",
       "slot": "2027-01-06T07:30:00Z",
       "video": "hi/HI-EP57-valis-question.mp4",
-      "lane": "story"
+      "lane": "story",
+      "ytClaim": "2027-01-01T15:57:45.638Z"
     }
   ],
   "thumbRetryAt": "2027-01-02T01:54:45.768Z"
