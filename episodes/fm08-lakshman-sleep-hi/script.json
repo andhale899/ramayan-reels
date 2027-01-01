@@ -1,0 +1,216 @@
+{
+ "title": "Who Slept for Lakshman",
+ "title_hi": "लक्ष्मण चौदह साल क्यों नहीं सोए?",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Folk tradition, NOT in Valmiki Ramayana (popular telling, e.g. the Telugu \"Urmila Devi Nidra\" songs; the boon that only one who had not slept for fourteen years could kill Meghnad is from later retellings such as the Bengali Krittivasi Ramayan)"
+ ],
+ "lines": [
+  {
+   "text": "लक्ष्मण चौदह साल तक नहीं सोए, क्योंकि उनकी नींद कोई और सो रहा था।",
+   "mood": "wonder",
+   "en": "Lakshman did not sleep for fourteen years, because someone else slept for him!"
+  },
+  {
+   "text": "वनवास की पहली रात, लक्ष्मण धनुष लेकर राम और सीता का पहरा दे रहे थे।",
+   "mood": "calm",
+   "en": "The first night in the forest, he took his bow and guarded Ram and Sita."
+  },
+  {
+   "text": "तभी उनके सामने नींद की देवी आईं।",
+   "mood": "wonder",
+   "en": "Then the goddess of sleep came to him."
+  },
+  {
+   "text": "लक्ष्मण बोले, देवी, मुझे चौदह साल के लिए छोड़ दीजिए।",
+   "mood": "calm",
+   "en": "Please, leave me for fourteen years."
+  },
+  {
+   "text": "देवी बोलीं, तो तुम्हारे हिस्से की नींद किसी और को लेनी होगी।",
+   "mood": "grave",
+   "en": "Then someone else must take your sleep."
+  },
+  {
+   "text": "लक्ष्मण बोले, अयोध्या में मेरी पत्नी उर्मिला से पूछिए।",
+   "mood": "calm",
+   "en": "Ask my wife, he said. Ask Urmila."
+  },
+  {
+   "text": "देवी उर्मिला के पास गईं। उर्मिला ने एक पल भी नहीं सोचा।",
+   "mood": "wonder",
+   "en": "Far away in the palace, Urmila did not wait one moment."
+  },
+  {
+   "text": "वो बोलीं, उनकी सारी नींद मुझे दे दीजिए।",
+   "mood": "calm",
+   "en": "Give me all of his sleep."
+  },
+  {
+   "text": "कहते हैं, उर्मिला चौदह साल तक सोती रहीं, ताकि लक्ष्मण जागते रहें।",
+   "mood": "calm",
+   "en": "People say she slept for fourteen years, so that he could stay awake."
+  },
+  {
+   "text": "रावण के बेटे मेघनाद को वही मार सकता था, जो चौदह साल से न सोया हो।",
+   "mood": "urgent",
+   "en": "And Ravan's son, Meghnad, could only be beaten by a man who had not slept for fourteen years!"
+  },
+  {
+   "text": "इसलिए लक्ष्मण की वो जीत, उर्मिला की भी जीत थी।",
+   "mood": "wonder",
+   "en": "So Lakshman's greatest victory was Urmila's too."
+  },
+  {
+   "text": "रामायण के ऐसे और रहस्यों के लिए चैनल को सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Follow for the next secret of the Ramayan."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 3,
+   "mood": "calm"
+  },
+  {
+   "line": 4,
+   "mood": "tense"
+  },
+  {
+   "line": 6,
+   "mood": "calm"
+  },
+  {
+   "line": 8,
+   "mood": "tense"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "bansuri",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "sa3_night_loop",
+   "from_line": 0,
+   "to_line": 8,
+   "db": -33
+  },
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 9,
+   "to_line": 9,
+   "db": -32
+  },
+  {
+   "file": "sa3_night_loop",
+   "from_line": 10,
+   "to_line": 11,
+   "db": -34,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "नींद",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -26
+  },
+  {
+   "word": "धनुष",
+   "line": 1,
+   "dt": -0.1,
+   "file": "bow_handle",
+   "db": -26
+  },
+  {
+   "word": "देवी",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_shimmer",
+   "db": -25
+  },
+  {
+   "word": "छोड़",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_hand_grip",
+   "db": -28
+  },
+  {
+   "word": "नींद",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_riser_soft",
+   "db": -28
+  },
+  {
+   "word": "उर्मिला",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_anklet_bells",
+   "db": -27
+  },
+  {
+   "word": "सोती",
+   "line": 8,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -27
+  },
+  {
+   "word": "मेघनाद",
+   "line": 9,
+   "dt": -0.1,
+   "file": "sa3_thunder_crack",
+   "db": -27
+  },
+  {
+   "word": "जीत",
+   "line": 10,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -26
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "famous-moment",
+ "en_id": "fm08-lakshman-sleep",
+ "no_fadein": true
+}

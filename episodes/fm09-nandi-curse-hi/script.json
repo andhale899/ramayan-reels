@@ -1,0 +1,216 @@
+{
+ "title": "Nandi's Curse on Ravan",
+ "title_hi": "रावण को नंदी ने क्या शाप दिया?",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda, sarga 16 (Pushpak stops near Shiva's mountain; Nandi, with a monkey-like face, turns Ravan back; Ravan laughs; Nandi curses that monkeys as strong as he is will be born to destroy his clan; Ravan pays no heed); Sundara Kanda 54 (Hanuman burns Lanka)"
+ ],
+ "lines": [
+  {
+   "text": "रावण एक चेहरे पर हँसा था, और वही हँसी उसकी सोने की लंका को ले डूबी।",
+   "mood": "grave",
+   "en": "Ravan laughed at a face, and that laugh burned down his golden city."
+  },
+  {
+   "text": "कैलाश पर्वत के पास रावण का उड़ता हुआ विमान अचानक रुक गया।",
+   "mood": "wonder",
+   "en": "He was flying near Mount Kailash, when his sky chariot suddenly stopped!"
+  },
+  {
+   "text": "वहाँ शिव जी के सेवक नंदी पहरा दे रहे थे।",
+   "mood": "calm",
+   "en": "There stood Nandi, Lord Shiva's guard."
+  },
+  {
+   "text": "नंदी बोले, लौट जाओ। यहाँ से आगे कोई नहीं जा सकता।",
+   "mood": "grave",
+   "en": "Go back. No one may pass."
+  },
+  {
+   "text": "पर रावण उनका चेहरा देखकर ज़ोर से हँस पड़ा।",
+   "mood": "urgent",
+   "en": "But Ravan looked at him, and laughed out loud."
+  },
+  {
+   "text": "क्योंकि नंदी का चेहरा वानर जैसा दिख रहा था।",
+   "mood": "wonder",
+   "en": "Because Nandi had the face of a monkey."
+  },
+  {
+   "text": "नंदी ने शाप दिया, जिस चेहरे पर तुम हँसे हो, वही तुम्हारा अंत बनेगा।",
+   "mood": "grave",
+   "en": "You laugh at this face? This face will be your end!"
+  },
+  {
+   "text": "मेरे जैसे बलवान वानर जन्म लेंगे, और तुम्हारे कुल का नाश करेंगे।",
+   "mood": "grave",
+   "en": "Monkeys as strong as me will be born, and destroy your family."
+  },
+  {
+   "text": "पर रावण ने शाप की कोई परवाह नहीं की।",
+   "mood": "calm",
+   "en": "Ravan did not care."
+  },
+  {
+   "text": "सालों बाद एक वानर समुद्र लाँघकर आया, और रावण की सोने की लंका जल उठी।",
+   "mood": "urgent",
+   "en": "Years later, one monkey jumped across the sea, and Ravan's golden Lanka was on fire!"
+  },
+  {
+   "text": "वो वानर थे हनुमान।",
+   "mood": "wonder",
+   "en": "His name was Hanuman."
+  },
+  {
+   "text": "रामायण के ऐसे और रहस्यों के लिए चैनल को सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Follow for the next secret of the Ramayan."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 4,
+   "mood": "epic"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 8,
+   "mood": "calm"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "epic"
+  },
+  {
+   "line": 11,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 0,
+   "to_line": 8,
+   "db": -31
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 9,
+   "to_line": 10,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 11,
+   "to_line": 11,
+   "db": -33,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "हँसी",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_demon_roar",
+   "db": -27
+  },
+  {
+   "word": "रुक",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -25
+  },
+  {
+   "word": "नंदी",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_staff_tap",
+   "db": -25
+  },
+  {
+   "word": "लौट",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_staff_tap",
+   "db": -26
+  },
+  {
+   "word": "हँस",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_demon_roar",
+   "db": -27
+  },
+  {
+   "word": "अंत",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_thunder_crack",
+   "db": -26
+  },
+  {
+   "word": "वानर",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_monkeys_call",
+   "db": -27
+  },
+  {
+   "word": "समुद्र",
+   "line": 9,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -24
+  },
+  {
+   "word": "हनुमान",
+   "line": 10,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "famous-moment",
+ "en_id": "fm09-nandi-curse",
+ "no_fadein": true
+}

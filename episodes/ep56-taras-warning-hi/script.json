@@ -1,0 +1,210 @@
+{
+ "title": "Tara's Warning",
+ "title_hi": "बाली ने तारा की बात क्यों नहीं मानी?",
+ "episode": 56,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda, sargas 14-16 (Sugriva challenges Vali again; Tara warns that he has a strong ally and that Angad's scouts reported Ram; Vali trusts Ram's dharma and goes out; the fight; Ram's arrow)"
+ ],
+ "lines": [
+  {
+   "text": "बाली ने अपनी पत्नी की एक बात नहीं मानी, और वो उनकी आख़िरी लड़ाई बन गई।",
+   "mood": "grave",
+   "en": "A king ignored his wife's warning, and it became his last fight."
+  },
+  {
+   "text": "बाहर उनका छोटा भाई सुग्रीव उन्हें लड़ने के लिए ललकार रहा था।",
+   "mood": "urgent",
+   "en": "Outside, his brother Sugriva was roaring for a fight!"
+  },
+  {
+   "text": "बाली ग़ुस्से में उठे, पर उनकी पत्नी तारा ने रास्ता रोक लिया।",
+   "mood": "urgent",
+   "en": "King Vali jumped up. But his wife, Tara, stopped him."
+  },
+  {
+   "text": "तारा बोलीं, सुग्रीव अभी तो हारकर भागा था। वो इतनी जल्दी कैसे लौट आया?",
+   "mood": "wonder",
+   "en": "You beat him just now. Why is he back so soon?"
+  },
+  {
+   "text": "ज़रूर कोई उसके साथ है। मैंने सुना है, राम उसके मित्र बन गए हैं।",
+   "mood": "grave",
+   "en": "Someone is helping him. I hear it is Ram."
+  },
+  {
+   "text": "बाली बोले, राम धर्म जानते हैं। वो मुझ पर वार क्यों करेंगे?",
+   "mood": "calm",
+   "en": "Ram is a good man, said Vali. Why would he hurt me?"
+  },
+  {
+   "text": "और तारा का हाथ छुड़ाकर वो लड़ने निकल पड़े।",
+   "mood": "grave",
+   "en": "He let go of her hand, and walked out."
+  },
+  {
+   "text": "दोनों भाई भिड़ गए। मुक्के चले, पेड़ उखड़े, पत्थर उड़े।",
+   "mood": "urgent",
+   "en": "Fists! Trees! Rocks! The two brothers crashed together."
+  },
+  {
+   "text": "सुग्रीव फिर हारने लगे, पर इस बार उनके गले में फूलों की बेल थी।",
+   "mood": "wonder",
+   "en": "Sugriva was losing again. But this time, he wore a vine of flowers."
+  },
+  {
+   "text": "उसी बेल से राम ने अपने मित्र को पहचान लिया, और बाली पर तीर चला दिया।",
+   "mood": "urgent",
+   "en": "Now Ram knew his friend. And he let the arrow fly!"
+  },
+  {
+   "text": "बाली ज़मीन पर गिर पड़े। तारा की बात सच निकली।",
+   "mood": "grave",
+   "en": "Vali fell. Tara had been right."
+  },
+  {
+   "text": "आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Follow for the next secret of the Ramayan."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 2,
+   "mood": "calm"
+  },
+  {
+   "line": 3,
+   "mood": "tense"
+  },
+  {
+   "line": 5,
+   "mood": "calm"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 7,
+   "mood": "epic"
+  },
+  {
+   "line": 8,
+   "mood": "tense"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "sitar",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 6,
+   "db": -32
+  },
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 7,
+   "to_line": 11,
+   "db": -31,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "आख़िरी",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_heartbeat",
+   "db": -26
+  },
+  {
+   "word": "ललकार",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -26
+  },
+  {
+   "word": "रोक",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_anklet_bells",
+   "db": -27
+  },
+  {
+   "word": "लौट",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_riser_soft",
+   "db": -28
+  },
+  {
+   "word": "छुड़ाकर",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_cloth_swish",
+   "db": -26
+  },
+  {
+   "word": "भिड़",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_leap_land",
+   "db": -25
+  },
+  {
+   "word": "बेल",
+   "line": 8,
+   "dt": -0.1,
+   "file": "leaves_rustle",
+   "db": -27
+  },
+  {
+   "word": "तीर",
+   "line": 9,
+   "dt": -0.1,
+   "file": "bow_twang",
+   "db": -23
+  },
+  {
+   "word": "गिर",
+   "line": 10,
+   "dt": -0.1,
+   "file": "sa3_branch_snap",
+   "db": -28
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "story",
+ "en_id": "ep56-taras-warning",
+ "no_fadein": true
+}
