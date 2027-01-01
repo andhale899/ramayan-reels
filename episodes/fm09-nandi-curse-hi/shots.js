@@ -139,11 +139,11 @@ export function buildShots() {
     hero(RAVAN1, { x: 340, y: 1540 + b * 8, s: 1.15, t, ...laugh, headTilt: -0.22 + b * 0.03, armR: [1.75, 0.05], armL: [-0.6, 2.0], look: 0.7 });
     FX.glowText('हा हा हा!', 540, 330, 140, '#FF8A2A', 0.85 + 0.15 * eob(clamp(lt / 0.25)));
   });
-  add(Wd('वही', 0) - 0.08, Wd('लंका', 0), { punch: 0.18, zoom: 0.1, cam: [540, 850], hit: 'slam', note: 'flash forward: golden Lanka in flames' }, (lt, d, t, w) => {
+  add(Wd('उसी', 0) - 0.08, Wd('लंका', 0), { punch: 0.18, zoom: 0.1, cam: [540, 850], hit: 'slam', note: 'flash forward: golden Lanka in flames' }, (lt, d, t, w) => {
     burningLanka(t, 0.5 + 0.5 * eo(clamp(lt / 0.8))); FX.flash('#FFF3B0', 1 - clamp(lt / 0.3));
     word(lt, w, 'लंका जल उठी!', 540, 330, 120, '#FFB040');
   });
-  add(Wd('ले', 0) - 0.08, Wd('डूबी', 0), { zoom: 0.12, cam: [540, 880], hit: 'tock', shake: (lt) => 7, note: 'one face, close: the laugh turns to shock, his city burning behind' }, (lt, d, t, w) => {
+  add(Wd('जला', 0) - 0.08, Wd('दी', 0), { zoom: 0.12, cam: [540, 880], hit: 'tock', shake: (lt) => 7, note: 'one face, close: the laugh turns to shock, his city burning behind' }, (lt, d, t, w) => {
     burningLanka(t, 1);
     hero(RAVAN1, { x: 540, y: 1540, s: 1.15, t, eyes: 'wide', mouth: 'o', brow: 1, armR: [2.3, 1.2], armL: [-2.3, -1.2], look: 0 });
     word(lt, w, 'वही हँसी भारी पड़ी!', 540, 340, 92, '#FF8A5A');
@@ -256,7 +256,7 @@ export function buildShots() {
     hero(RAVAN1, { x: 500, y: 1520, s: 1.12, t, eyes: 'closed', mouth: 'smile', brow: 0.8, armR: [1.5 + Math.sin(t * 11) * 0.3, 1.6], armL: [-0.6, 2.0], look: -0.6, headTilt: -0.08 });
     word(lt, w, 'कोई परवाह नहीं', 540, 320, 104, '#FFD040');
   });
-  add(Wd('कोई', 8) - 0.08, Wd('परवाह', 8), { zoom: 0.06, cam: [540, 850], hit: 'whoosh', note: 'he flies off laughing; Nandi watches him go' }, (lt, d, t, w) => {
+  add(Wd('ध्यान', 8) - 0.08, Wd('नहीं', 8), { zoom: 0.06, cam: [540, 850], hit: 'whoosh', note: 'he flies off laughing; Nandi watches him go' }, (lt, d, t, w) => {
     kailash(t, { peakX: 760 });
     const u = eio(clamp(lt / Math.max(0.8, d)));
     pushpak(lerp(560, 150, u), lerp(900, 680, u), lerp(0.66, 0.42, u), t, { r: { ...laugh, look: -0.5 } });

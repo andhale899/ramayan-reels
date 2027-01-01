@@ -499,6 +499,25 @@
         "sha256": "306aa5aede4dabaec2373f7dc5776b8efd11f0d994047af70cd33ee5bd8fe162"
       },
       "yt": "KK_ogO_qXNQ"
+    },
+    {
+      "id": "ep56-taras-warning-hi",
+      "slot": "2027-01-04T07:30:00Z",
+      "video": "hi/HI-EP56-taras-warning.mp4",
+      "lane": "story"
+    },
+    {
+      "id": "fm08-lakshman-sleep-hi",
+      "slot": "2027-01-05T12:00:00Z",
+      "video": "hi/HI-fm08-lakshman-sleep-hi.mp4",
+      "ig": "skip (YouTube only)",
+      "lane": "famous-moment"
+    },
+    {
+      "id": "ep57-valis-question-hi",
+      "slot": "2027-01-06T07:30:00Z",
+      "video": "hi/HI-EP57-valis-question.mp4",
+      "lane": "story"
     }
   ],
   "thumbRetryAt": "2027-01-02T01:54:45.768Z"

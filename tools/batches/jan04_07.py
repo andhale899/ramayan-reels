@@ -72,7 +72,7 @@ S = {
   sfx=[('हँसी','laughed',0,'sa3_demon_roar',-27),('रुक','stopped',1,'sa3_boom_deep',-25),('नंदी','Nandi',2,'sa3_staff_tap',-25),('लौट','back',3,'sa3_staff_tap',-26),
        ('हँस','laughed',4,'sa3_demon_roar',-27),('अंत','end',6,'sa3_thunder_crack',-26),('वानर','Monkeys',7,'sa3_monkeys_call',-27),('समुद्र','sea',9,'sa3_whoosh_air',-24),('हनुमान','Hanuman',10,'fire_whoosh',-25)],
   rows=[
-  ('रावण एक चेहरे पर हँसा था, और वही हँसी उसकी सोने की लंका को ले डूबी।','grave','Ravan laughed at a face, and that laugh burned down his golden city. | grave .9 .8'),
+  ('रावण एक चेहरे पर हँसा था, और उसी हँसी ने उसकी सोने की लंका जला दी।','grave','Ravan laughed at a face, and that laugh burned down his golden city. | grave .9 .8'),
   ('कैलाश पर्वत के पास रावण का उड़ता हुआ विमान अचानक रुक गया।','wonder','He was flying near Mount Kailash, when his sky chariot suddenly stopped! | wonder .9 .7'),
   ('वहाँ शिव जी के सेवक नंदी पहरा दे रहे थे।','calm',"There stood Nandi, Lord Shiva's guard. | grave .8 .6"),
   ('नंदी बोले, लौट जाओ। यहाँ से आगे कोई नहीं जा सकता।','grave','Go back. No one may pass. | grave .9 .7'),
@@ -80,7 +80,7 @@ S = {
   ('क्योंकि नंदी का चेहरा वानर जैसा दिख रहा था।','wonder','Because Nandi had the face of a monkey. | whisper .8 .8'),
   ('नंदी ने शाप दिया, जिस चेहरे पर तुम हँसे हो, वही तुम्हारा अंत बनेगा।','grave','You laugh at this face? This face will be your end! | rage 1.0 .9'),
   ('मेरे जैसे बलवान वानर जन्म लेंगे, और तुम्हारे कुल का नाश करेंगे।','grave','Monkeys as strong as me will be born, and destroy your family. | rage .9 .9'),
-  ('पर रावण ने शाप की कोई परवाह नहीं की।','calm','Ravan did not care. | whisper .8 .9'),
+  ('पर रावण ने उस शाप पर ध्यान ही नहीं दिया।','calm','Ravan did not care. | whisper .8 .9'),
   ('सालों बाद एक वानर समुद्र लाँघकर आया, और रावण की सोने की लंका जल उठी।','urgent',"Years later, one monkey jumped across the sea, and Ravan's golden Lanka was on fire! | urgent 1.0 .8"),
   ('वो वानर थे हनुमान।','wonder','His name was Hanuman. | triumph 1.0 .9'),
   (SUB_FM,'calm',FOLLOW)]),
