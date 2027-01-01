@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 01 Jan 2027, 08:44 PM IST (12:14 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 01 Jan 2027, 09:17 PM IST (12:47 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -271,9 +271,9 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/sTWXSquM4Uw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | ig_views 150 / yt_views 108 / likes 2 |
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers-hi/script.json) · [post](../episodes/ep55-twin-brothers-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | - |
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 28 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/muMumpnzJXU) · [IG](https://instagram.com/reel/scheduled-e2) | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | ig_views 1160 / yt_views 29 / likes 23 |
-| 56 | [Tara's Warning](../episodes/ep56-taras-warning-hi/script.json) · [post](../episodes/ep56-taras-warning-hi/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 56 | [Tara's Warning](../episodes/ep56-taras-warning/script.json) · [post](../episodes/ep56-taras-warning/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
-| 57 | [Dying Vali's Question](../episodes/ep57-valis-question-hi/script.json) · [post](../episodes/ep57-valis-question-hi/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 56 | [Tara's Warning](../episodes/ep56-taras-warning-hi/script.json) · [post](../episodes/ep56-taras-warning-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP56-taras-warning-v44.mp4](../videos/EP56-taras-warning-v44.mp4) | - |
+| 56 | [Tara's Warning](../episodes/ep56-taras-warning/script.json) · [post](../episodes/ep56-taras-warning/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP56-taras-warning-v44.mp4](../videos/EP56-taras-warning-v44.mp4) | - |
+| 57 | [Dying Vali's Question](../episodes/ep57-valis-question-hi/script.json) · [post](../episodes/ep57-valis-question-hi/post.md) | 🟢 🟢 ⚪ ⚪ ⚪ voiced | piano | - | - · - | - | - |
 | 57 | [Dying Vali's Question](../episodes/ep57-valis-question/script.json) · [post](../episodes/ep57-valis-question/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
 
 ## Calendar (next posts)
@@ -3115,7 +3115,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP56 · Tara's Warning</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP56 · Tara's Warning</b> (rendered, music: sitar)</summary>
 
 
 **Hook:** बाली ने अपनी पत्नी की एक बात नहीं मानी, और वो उनकी आख़िरी लड़ाई बन गई।
@@ -3134,7 +3134,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
 
 </details>
-<details><summary><b>EP56 · Tara's Warning</b> (scripted, music: sitar)</summary>
+<details><summary><b>EP56 · Tara's Warning</b> (rendered, music: sitar)</summary>
 
 
 **Hook:** A king ignored his wife's warning, and it became his last fight.
@@ -3153,7 +3153,7 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > Follow for the next secret of the Ramayan.
 
 </details>
-<details><summary><b>EP57 · Dying Vali's Question</b> (scripted, music: piano)</summary>
+<details><summary><b>EP57 · Dying Vali's Question</b> (voiced, music: piano)</summary>
 
 
 **Hook:** मरते हुए बाली ने राम से एक ऐसा सवाल पूछा, जो लोग आज भी पूछते हैं।
