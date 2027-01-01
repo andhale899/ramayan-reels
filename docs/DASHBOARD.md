@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 01 Jan 2027, 09:47 PM IST (01:17 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 01 Jan 2027, 09:54 PM IST (01:24 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -10,8 +10,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - In the Instagram app, open EP4 and EP5 > View insights and send the average watch time and skip rate (web can't show it). Optional, helps the pattern study.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
-- EP56: YouTube not uploaded yet (slot Mon 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
-- EP57: YouTube not uploaded yet (slot Thu 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- Nothing automatic is waiting.
 
 ## Scripts to approve
 
@@ -273,14 +272,14 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers-hi/script.json) · [post](../episodes/ep55-twin-brothers-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | - |
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 28 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/muMumpnzJXU) · [IG](https://instagram.com/reel/scheduled-e2) | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | ig_views 1160 / yt_views 29 / likes 23 |
 | 56 | [Tara's Warning](../episodes/ep56-taras-warning-hi/script.json) · [post](../episodes/ep56-taras-warning-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP56-taras-warning-v44.mp4](../videos/EP56-taras-warning-v44.mp4) | - |
-| 56 | [Tara's Warning](../episodes/ep56-taras-warning/script.json) · [post](../episodes/ep56-taras-warning/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | Mon 04 Jan 08:00 PM IST<br>Mon 11:30 AM BA | YT pending · - | [EP56-taras-warning-v44.mp4](../videos/EP56-taras-warning-v44.mp4) | - |
+| 56 | [Tara's Warning](../episodes/ep56-taras-warning/script.json) · [post](../episodes/ep56-taras-warning/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | sitar | Mon 04 Jan 08:00 PM IST<br>Mon 11:30 AM BA | [YT](https://youtube.com/shorts/mhWlrVyVHDQ) · - | [EP56-taras-warning-v44.mp4](../videos/EP56-taras-warning-v44.mp4) | - |
 | 57 | [Dying Vali's Question](../episodes/ep57-valis-question-hi/script.json) · [post](../episodes/ep57-valis-question-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP57-valis-question-v44.mp4](../videos/EP57-valis-question-v44.mp4) | - |
-| 57 | [Dying Vali's Question](../episodes/ep57-valis-question/script.json) · [post](../episodes/ep57-valis-question/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | Thu 07 Jan 08:00 PM IST<br>Thu 11:30 AM BA | YT pending · - | [EP57-valis-question-v44.mp4](../videos/EP57-valis-question-v44.mp4) | - |
+| 57 | [Dying Vali's Question](../episodes/ep57-valis-question/script.json) · [post](../episodes/ep57-valis-question/post.md) | 🟢 🟢 🟢 🟢 ⚪ scheduled | piano | Thu 07 Jan 08:00 PM IST<br>Thu 11:30 AM BA | [YT](https://youtube.com/shorts/_6Zta2qji8k) · - | [EP57-valis-question-v44.mp4](../videos/EP57-valis-question-v44.mp4) | - |
 
 ## Calendar (next posts)
 
-- Mon 04 Jan 08:00 PM IST · EP56 Tara's Warning (rendered)
-- Thu 07 Jan 08:00 PM IST · EP57 Dying Vali's Question (rendered)
+- Mon 04 Jan 08:00 PM IST · EP56 Tara's Warning (scheduled)
+- Thu 07 Jan 08:00 PM IST · EP57 Dying Vali's Question (scheduled)
 
 ## What works (music style vs stats)
 
@@ -3136,9 +3135,9 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
 
 </details>
-<details><summary><b>EP56 · Tara's Warning</b> (rendered, music: sitar)</summary>
+<details><summary><b>EP56 · Tara's Warning</b> (scheduled, music: sitar)</summary>
 
-
+![](https://i.ytimg.com/vi/mhWlrVyVHDQ/mqdefault.jpg)<br>
 **Hook:** A king ignored his wife's warning, and it became his last fight.
 
 > A king ignored his wife's warning, and it became his last fight.
@@ -3174,9 +3173,9 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
 
 </details>
-<details><summary><b>EP57 · Dying Vali's Question</b> (rendered, music: piano)</summary>
+<details><summary><b>EP57 · Dying Vali's Question</b> (scheduled, music: piano)</summary>
 
-
+![](https://i.ytimg.com/vi/_6Zta2qji8k/mqdefault.jpg)<br>
 **Hook:** A dying king asked Ram a question that people still ask today.
 
 > A dying king asked Ram a question that people still ask today.
