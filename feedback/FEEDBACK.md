@@ -452,3 +452,20 @@ Queue files: no English video after EP55 (Dec 28); Hindi YouTube has nothing bet
 - Comments from viewers: 2 in total ("Useless things" on Hindi fm02; a Hanuman/Wukong remark on English YT EP55).
 - English IG 11,361 views; breakouts EP55 1,160, EP4 1,130, EP36 1,119, EP51 703, EP41 548. Hindi IG 2,905.
 - Method: Studio "Advanced mode" gives the whole table in one page: /channel/<id>/analytics/tab-overview/period-lifetime/explore with dimension=VIDEO and t_metrics EXTERNAL_VIEWS, SHORTS_FEED_IMPRESSIONS_VTR (stayed), AVERAGE_WATCH_PERCENTAGE, SUBSCRIBERS_NET_CHANGE, RATINGS_LIKES, SHARINGS. Top 50 rows only.
+
+### 2027-01-01 15:05 UTC · January 1 check: squirrel, EP53, Kumbhakarna (Hindi YouTube, public pages only)
+Pankaj's Chrome was offline, so **stayed to watch, traffic source and unique viewers are missing**, and Instagram was not checked.
+
+| Video | Lane | Live for | Views | Likes |
+|---|---|---|---|---|
+| fm03 squirrel | famous | 4.1 days | 95 | not shown |
+| EP53 Sugriva pact | story | 3.3 days | 799 | 10 |
+| fm05 Kumbhakarna | famous | 2.1 days | 60 | not shown |
+| EP54 seven trees | story | 1.3 days | 204 | 4 |
+| fm06 sindoor | famous | 3 hours | 40 | 2 |
+
+- On views, story is ahead: both newer famous videos are far below fm01 (1,062) and fm02 (754). fm01 added only 5 views since Dec 28 and fm02 80, while EP35 went from 2,769 to 5,633 and EP49 from 1,064 to about 1,300.
+- Not proof that famous moments fail: views did not track stay rate on Dec 28, big story counts came mostly from search, and the lanes use different slots (07:30Z story, 12:00Z famous).
+- Decision: **plan unchanged** for Jan 4-7. The plan's switch to two famous per story needs famous > 50% and story < 35% stayed, which cannot be read yet, and the views do not support it. Read stay rate for fm03, fm05, fm06, EP53, EP54 on Jan 4 or as soon as Chrome is online.
+- Channel totals: Hindi YouTube ~33,700 on 59 Shorts (was ~29,135 on 55), 25 subscribers (was 23); about 2,900 of the gain is EP35. English YouTube 1,550 on 59 (was 1,386 on 56), 7 subscribers (was 6). Long video not counted.
+- Method without Chrome: curl of /@handle/shorts from the sandbox works (48 Shorts, then a youtubei/v1/browse continuation for the rest); /shorts/<id> gives exact views. Counts over 1,000 in the list are rounded.
