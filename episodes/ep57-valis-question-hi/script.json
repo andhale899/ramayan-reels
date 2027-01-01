@@ -1,0 +1,206 @@
+{
+ "title": "Dying Vali's Question",
+ "title_hi": "मरते हुए बाली ने राम से क्या पूछा?",
+ "episode": 57,
+ "lead": 0.3,
+ "outro": 2.2,
+ "gap": 0.28,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold.hindi"
+ },
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda, sargas 17-18 and 22 (Vali asks why Ram struck him while he fought another; Ram answers that he had taken his younger brother's wife Ruma, who is like a daughter; Vali accepts with folded hands and worries for Angad; Ram promises to care for him; Vali gives his golden garland to Sugriva)"
+ ],
+ "lines": [
+  {
+   "text": "मरते हुए बाली ने राम से एक ऐसा सवाल पूछा, जो लोग आज भी पूछते हैं।",
+   "mood": "grave",
+   "en": "A dying king asked Ram a question that people still ask today."
+  },
+  {
+   "text": "राम के तीर से घायल होकर बाली ज़मीन पर पड़े थे।",
+   "mood": "grave",
+   "en": "Vali lay on the ground, struck by Ram's arrow."
+  },
+  {
+   "text": "उन्होंने पूछा, मैं तो अपने भाई से लड़ रहा था। आपने छिपकर तीर क्यों चलाया?",
+   "mood": "urgent",
+   "en": "I was fighting my brother, not you. Why did you hide, and shoot me?"
+  },
+  {
+   "text": "मैंने आपका क्या बिगाड़ा था?",
+   "mood": "wonder",
+   "en": "What did I ever do to you?"
+  },
+  {
+   "text": "राम बोले, तुमने अपने छोटे भाई सुग्रीव को घर से निकाल दिया।",
+   "mood": "grave",
+   "en": "Ram answered. You drove your younger brother from his home."
+  },
+  {
+   "text": "और उसके जीते जी, उसकी पत्नी को उससे छीन लिया।",
+   "mood": "grave",
+   "en": "And while he lived, you took his wife."
+  },
+  {
+   "text": "छोटे भाई की पत्नी बेटी जैसी होती है। ये अधर्म था, और ये उसी का दंड है।",
+   "mood": "grave",
+   "en": "She should have been like a daughter to you. That was wrong, and this is the price."
+  },
+  {
+   "text": "बाली चुप हो गए। फिर हाथ जोड़कर बोले, आप सही कह रहे हैं।",
+   "mood": "calm",
+   "en": "Vali was silent. Then he joined his hands. You are right."
+  },
+  {
+   "text": "अब उन्हें बस एक ही चिंता थी, अपने बेटे अंगद की।",
+   "mood": "calm",
+   "en": "Only one worry was left. His young son, Angad."
+  },
+  {
+   "text": "राम ने वचन दिया, अंगद को हमेशा पिता जैसा प्यार मिलेगा।",
+   "mood": "calm",
+   "en": "Ram promised him, your son will always have a father's love."
+  },
+  {
+   "text": "तब बाली ने अपनी सोने की माला उसी भाई को दे दी, जिससे वो लड़ रहे थे।",
+   "mood": "wonder",
+   "en": "Then Vali gave his golden garland to the brother he had fought."
+  },
+  {
+   "text": "आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।",
+   "mood": "calm",
+   "en": "Follow for the next secret of the Ramayan."
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "tense"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 4,
+   "mood": "epic"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 7,
+   "mood": "calm"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "piano",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -14,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "ambience": [
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 0,
+   "to_line": 6,
+   "db": -32
+  },
+  {
+   "file": "birds_forest_loop",
+   "from_line": 7,
+   "to_line": 11,
+   "db": -32,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "सवाल",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_heartbeat",
+   "db": -26
+  },
+  {
+   "word": "ज़मीन",
+   "line": 1,
+   "dt": -0.1,
+   "file": "cloth_rustle",
+   "db": -26
+  },
+  {
+   "word": "तीर",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_riser_soft",
+   "db": -28
+  },
+  {
+   "word": "घर",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_door_creak",
+   "db": -27
+  },
+  {
+   "word": "छीन",
+   "line": 5,
+   "dt": -0.1,
+   "file": "sa3_cloth_swish",
+   "db": -26
+  },
+  {
+   "word": "अधर्म",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -27
+  },
+  {
+   "word": "हाथ",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_hand_grip",
+   "db": -27
+  },
+  {
+   "word": "वचन",
+   "line": 9,
+   "dt": -0.1,
+   "file": "sa3_temple_bell",
+   "db": -26
+  },
+  {
+   "word": "माला",
+   "line": 10,
+   "dt": -0.1,
+   "file": "jewel_clink",
+   "db": -25
+  }
+ ],
+ "lang": "hi",
+ "engine": "lines",
+ "voice_dir": "data/voices/cbmulti_omegaref",
+ "tempo": 1.15,
+ "sound": "hi-cbmulti-2026-12-19",
+ "lane": "story",
+ "en_id": "ep57-valis-question",
+ "no_fadein": true
+}

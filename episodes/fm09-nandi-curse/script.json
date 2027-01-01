@@ -1,0 +1,277 @@
+{
+ "title": "Nandi's Curse on Ravan",
+ "episode": null,
+ "lead": 0.3,
+ "outro": 2.8,
+ "gap": 0.5,
+ "music": "kaggle",
+ "brand": {
+  "name": "RAMAYAN RETOLD",
+  "handle": "@ramayan.retold"
+ },
+ "pron": {
+  "Ram's": "Raam's",
+  "Ram": "Raam",
+  "Sita's": "Seeta's",
+  "Sita": "Seeta",
+  "Seeta": "Seeta",
+  "Lakshman's": "Lukshmun's",
+  "Lakshman": "Lukshmun",
+  "Ramayan": "Raamaayun",
+  "Maricha": "Maareecha",
+  "Ravan": "Raavun",
+  "Ravan's": "Raavun's",
+  "Lanka": "Lunka",
+  "Jatayu": "Jutaayu",
+  "Jatayu's": "Jutaayu's",
+  "Ha": "Haa",
+  "Panchavati": "Punchavatee",
+  "Hanuman": "Hunumaan",
+  "Sugriva": "Soogreeva",
+  "Vali": "Vaalee",
+  "Hanuman's": "Hunumaan's",
+  "Sugriva's": "Soogreeva's",
+  "Vali's": "Vaalee's",
+  "Jambavan": "Jaambuvaan",
+  "Kumbhakarna": "Koombhakarna",
+  "Saraswati": "Suruswutee",
+  "Indrasana": "Indraasun",
+  "Nidrasana": "Nidraasun",
+  "Brahma": "Brumha",
+  "Tara": "Taara",
+  "Angad": "Ungud",
+  "Urmila": "Oormila",
+  "Urmila's": "Oormila's",
+  "Meghnad": "Meghnaad",
+  "Nandi": "Nundee",
+  "Kailash": "Kylaash",
+  "Surasa": "Soorusa",
+  "Shiva": "Shiva",
+  "Shiva's": "Shiva's"
+ },
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda, sarga 16 (Pushpak stops near Shiva's mountain; Nandi, with a monkey-like face, turns Ravan back; Ravan laughs; Nandi curses that monkeys as strong as he is will be born to destroy his clan; Ravan pays no heed); Sundara Kanda 54 (Hanuman burns Lanka)"
+ ],
+ "lines": [
+  {
+   "text": "Ravan laughed at a face, and that laugh burned down his golden city.",
+   "mood": "grave",
+   "intensity": 0.9,
+   "pause_after": 0.8
+  },
+  {
+   "text": "He was flying near Mount Kailash, when his sky chariot suddenly stopped!",
+   "mood": "wonder",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "There stood Nandi, Lord Shiva's guard.",
+   "mood": "grave",
+   "intensity": 0.8,
+   "pause_after": 0.6
+  },
+  {
+   "text": "Go back. No one may pass.",
+   "mood": "grave",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "But Ravan looked at him, and laughed out loud.",
+   "mood": "urgent",
+   "intensity": 0.9,
+   "pause_after": 0.7
+  },
+  {
+   "text": "Because Nandi had the face of a monkey.",
+   "mood": "whisper",
+   "intensity": 0.8,
+   "pause_after": 0.8
+  },
+  {
+   "text": "You laugh at this face? This face will be your end!",
+   "mood": "rage",
+   "intensity": 1.0,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Monkeys as strong as me will be born, and destroy your family.",
+   "mood": "rage",
+   "intensity": 0.9,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Ravan did not care.",
+   "mood": "whisper",
+   "intensity": 0.8,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Years later, one monkey jumped across the sea, and Ravan's golden Lanka was on fire!",
+   "mood": "urgent",
+   "intensity": 1.0,
+   "pause_after": 0.8
+  },
+  {
+   "text": "His name was Hanuman.",
+   "mood": "triumph",
+   "intensity": 1.0,
+   "pause_after": 0.9
+  },
+  {
+   "text": "Follow for the next secret of the Ramayan.",
+   "mood": "calm"
+  }
+ ],
+ "moods": [
+  {
+   "line": 0,
+   "mood": "epic"
+  },
+  {
+   "line": 1,
+   "mood": "calm"
+  },
+  {
+   "line": 2,
+   "mood": "tense"
+  },
+  {
+   "line": 4,
+   "mood": "epic"
+  },
+  {
+   "line": 6,
+   "mood": "tense"
+  },
+  {
+   "line": 8,
+   "mood": "calm"
+  },
+  {
+   "line": 9,
+   "mood": "epic"
+  },
+  {
+   "line": 10,
+   "mood": "epic"
+  },
+  {
+   "line": 11,
+   "mood": "calm"
+  }
+ ],
+ "music_style": "cinematic",
+ "approved": true,
+ "engine": "cb",
+ "ref": "assets/voice/narrator_ref_qwen_indian.wav",
+ "music_xfade": 1.4,
+ "music_boom": false,
+ "music_db": -17,
+ "mix_skip": "alarm,sparkle,tock,pop,slam,whoosh,thud,boom,ding",
+ "sound": "v44-e2-2026-12-22",
+ "ambience": [
+  {
+   "file": "sa3_mountain_wind_loop",
+   "from_line": 0,
+   "to_line": 8,
+   "db": -31
+  },
+  {
+   "file": "fire_crackle_loop",
+   "from_line": 9,
+   "to_line": 10,
+   "db": -31
+  },
+  {
+   "file": "wind_mountain_loop",
+   "from_line": 11,
+   "to_line": 11,
+   "db": -33,
+   "fade": 2.0,
+   "tail": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "word": "laughed",
+   "line": 0,
+   "dt": -0.1,
+   "file": "sa3_demon_roar",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "stopped",
+   "line": 1,
+   "dt": -0.1,
+   "file": "sa3_boom_deep",
+   "db": -25,
+   "pan": -0.25
+  },
+  {
+   "word": "Nandi",
+   "line": 2,
+   "dt": -0.1,
+   "file": "sa3_staff_tap",
+   "db": -25,
+   "pan": 0.25
+  },
+  {
+   "word": "back",
+   "line": 3,
+   "dt": -0.1,
+   "file": "sa3_staff_tap",
+   "db": -26,
+   "pan": -0.25
+  },
+  {
+   "word": "laughed",
+   "line": 4,
+   "dt": -0.1,
+   "file": "sa3_demon_roar",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "end",
+   "line": 6,
+   "dt": -0.1,
+   "file": "sa3_thunder_crack",
+   "db": -26,
+   "pan": -0.25
+  },
+  {
+   "word": "Monkeys",
+   "line": 7,
+   "dt": -0.1,
+   "file": "sa3_monkeys_call",
+   "db": -27,
+   "pan": 0.25
+  },
+  {
+   "word": "sea",
+   "line": 9,
+   "dt": -0.1,
+   "file": "sa3_whoosh_air",
+   "db": -24,
+   "pan": -0.25
+  },
+  {
+   "word": "Hanuman",
+   "line": 10,
+   "dt": -0.1,
+   "file": "fire_whoosh",
+   "db": -25,
+   "pan": 0.25
+  }
+ ],
+ "cb": {
+  "takes": 3,
+  "calm_takes": 2,
+  "seed": 4400
+ },
+ "lane": "famous-moment",
+ "no_fadein": true
+}
