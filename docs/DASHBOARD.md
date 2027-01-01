@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 01 Jan 2027, 08:35 PM IST (12:05 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 01 Jan 2027, 08:44 PM IST (12:14 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -271,6 +271,10 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 54 | [One Arrow, Seven Trees](../episodes/ep54-seven-trees/script.json) · [post](../episodes/ep54-seven-trees/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Sun 27 Dec 08:00 PM IST<br>Sun 11:30 AM BA | [YT](https://youtube.com/shorts/sTWXSquM4Uw) · [IG](https://instagram.com/reel/scheduled-e2) | [EP54-seven-trees-v44.mp4](../videos/EP54-seven-trees-v44.mp4) | ig_views 150 / yt_views 108 / likes 2 |
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers-hi/script.json) · [post](../episodes/ep55-twin-brothers-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | cinematic | - | - · - | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | - |
 | 55 | [The Day Ram Could Not Shoot](../episodes/ep55-twin-brothers/script.json) · [post](../episodes/ep55-twin-brothers/post.md) | 🟢 🟢 🟢 🟢 🟢 live | cinematic | Mon 28 Dec 07:00 AM IST<br>Sun 10:30 PM BA | [YT](https://youtube.com/shorts/muMumpnzJXU) · [IG](https://instagram.com/reel/scheduled-e2) | [EP55-twin-brothers-v44.mp4](../videos/EP55-twin-brothers-v44.mp4) | ig_views 1160 / yt_views 29 / likes 23 |
+| 56 | [Tara's Warning](../episodes/ep56-taras-warning-hi/script.json) · [post](../episodes/ep56-taras-warning-hi/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 56 | [Tara's Warning](../episodes/ep56-taras-warning/script.json) · [post](../episodes/ep56-taras-warning/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | sitar | - | - · - | - | - |
+| 57 | [Dying Vali's Question](../episodes/ep57-valis-question-hi/script.json) · [post](../episodes/ep57-valis-question-hi/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
+| 57 | [Dying Vali's Question](../episodes/ep57-valis-question/script.json) · [post](../episodes/ep57-valis-question/post.md) | 🟢 ⚪ ⚪ ⚪ ⚪ scripted | piano | - | - · - | - | - |
 
 ## Calendar (next posts)
 
@@ -3108,6 +3112,82 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 > He tied it around Sugriva's neck.
 > Now, I will know you.
 > So Sugriva walked back to his brother's gate, and roared.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP56 · Tara's Warning</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** बाली ने अपनी पत्नी की एक बात नहीं मानी, और वो उनकी आख़िरी लड़ाई बन गई।
+
+> बाली ने अपनी पत्नी की एक बात नहीं मानी, और वो उनकी आख़िरी लड़ाई बन गई।
+> बाहर उनका छोटा भाई सुग्रीव उन्हें लड़ने के लिए ललकार रहा था।
+> बाली ग़ुस्से में उठे, पर उनकी पत्नी तारा ने रास्ता रोक लिया।
+> तारा बोलीं, सुग्रीव अभी तो हारकर भागा था। वो इतनी जल्दी कैसे लौट आया?
+> ज़रूर कोई उसके साथ है। मैंने सुना है, राम उसके मित्र बन गए हैं।
+> बाली बोले, राम धर्म जानते हैं। वो मुझ पर वार क्यों करेंगे?
+> और तारा का हाथ छुड़ाकर वो लड़ने निकल पड़े।
+> दोनों भाई भिड़ गए। मुक्के चले, पेड़ उखड़े, पत्थर उड़े।
+> सुग्रीव फिर हारने लगे, पर इस बार उनके गले में फूलों की बेल थी।
+> उसी बेल से राम ने अपने मित्र को पहचान लिया, और बाली पर तीर चला दिया।
+> बाली ज़मीन पर गिर पड़े। तारा की बात सच निकली।
+> आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
+
+</details>
+<details><summary><b>EP56 · Tara's Warning</b> (scripted, music: sitar)</summary>
+
+
+**Hook:** A king ignored his wife's warning, and it became his last fight.
+
+> A king ignored his wife's warning, and it became his last fight.
+> Outside, his brother Sugriva was roaring for a fight!
+> King Vali jumped up. But his wife, Tara, stopped him.
+> You beat him just now. Why is he back so soon?
+> Someone is helping him. I hear it is Ram.
+> Ram is a good man, said Vali. Why would he hurt me?
+> He let go of her hand, and walked out.
+> Fists! Trees! Rocks! The two brothers crashed together.
+> Sugriva was losing again. But this time, he wore a vine of flowers.
+> Now Ram knew his friend. And he let the arrow fly!
+> Vali fell. Tara had been right.
+> Follow for the next secret of the Ramayan.
+
+</details>
+<details><summary><b>EP57 · Dying Vali's Question</b> (scripted, music: piano)</summary>
+
+
+**Hook:** मरते हुए बाली ने राम से एक ऐसा सवाल पूछा, जो लोग आज भी पूछते हैं।
+
+> मरते हुए बाली ने राम से एक ऐसा सवाल पूछा, जो लोग आज भी पूछते हैं।
+> राम के तीर से घायल होकर बाली ज़मीन पर पड़े थे।
+> उन्होंने पूछा, मैं तो अपने भाई से लड़ रहा था। आपने छिपकर तीर क्यों चलाया?
+> मैंने आपका क्या बिगाड़ा था?
+> राम बोले, तुमने अपने छोटे भाई सुग्रीव को घर से निकाल दिया।
+> और उसके जीते जी, उसकी पत्नी को उससे छीन लिया।
+> छोटे भाई की पत्नी बेटी जैसी होती है। ये अधर्म था, और ये उसी का दंड है।
+> बाली चुप हो गए। फिर हाथ जोड़कर बोले, आप सही कह रहे हैं।
+> अब उन्हें बस एक ही चिंता थी, अपने बेटे अंगद की।
+> राम ने वचन दिया, अंगद को हमेशा पिता जैसा प्यार मिलेगा।
+> तब बाली ने अपनी सोने की माला उसी भाई को दे दी, जिससे वो लड़ रहे थे।
+> आगे की कहानी इसी चैनल पर आएगी, सब्सक्राइब करें।
+
+</details>
+<details><summary><b>EP57 · Dying Vali's Question</b> (scripted, music: piano)</summary>
+
+
+**Hook:** A dying king asked Ram a question that people still ask today.
+
+> A dying king asked Ram a question that people still ask today.
+> Vali lay on the ground, struck by Ram's arrow.
+> I was fighting my brother, not you. Why did you hide, and shoot me?
+> What did I ever do to you?
+> Ram answered. You drove your younger brother from his home.
+> And while he lived, you took his wife.
+> She should have been like a daughter to you. That was wrong, and this is the price.
+> Vali was silent. Then he joined his hands. You are right.
+> Only one worry was left. His young son, Angad.
+> Ram promised him, your son will always have a father's love.
+> Then Vali gave his golden garland to the brother he had fought.
 > Follow for the next secret of the Ramayan.
 
 </details>
