@@ -1,6 +1,6 @@
 # Ramayan Retold dashboard
 
-_Auto-built by `tools/dashboard.py` on Fri 01 Jan 2027, 09:24 PM IST (12:54 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
+_Auto-built by `tools/dashboard.py` on Fri 01 Jan 2027, 09:47 PM IST (01:17 PM Buenos Aires). Do not edit by hand: it is rebuilt when episodes, schedule or stats change._
 
 Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 
@@ -11,6 +11,7 @@ Status: 🟢 = done, in order: scripted, voiced, rendered, scheduled, live.
 - Pin EP1 and EP4 to the top of the Instagram grid (phone only), so new viewers can start the series.
 - (Dec 13, picked "phone check only") Instagram app > Settings > Account Status: send a screenshot of "Can your content be recommended?" (all green = no restriction).
 - EP56: YouTube not uploaded yet (slot Mon 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
+- EP57: YouTube not uploaded yet (slot Thu 08:00 PM IST). The autopost Action uploads it if the file is in videos/.
 
 ## Scripts to approve
 
@@ -274,11 +275,12 @@ Full transcripts below (one line = one spoken sentence). Reply in the project ch
 | 56 | [Tara's Warning](../episodes/ep56-taras-warning-hi/script.json) · [post](../episodes/ep56-taras-warning-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | - | - · - | [EP56-taras-warning-v44.mp4](../videos/EP56-taras-warning-v44.mp4) | - |
 | 56 | [Tara's Warning](../episodes/ep56-taras-warning/script.json) · [post](../episodes/ep56-taras-warning/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | sitar | Mon 04 Jan 08:00 PM IST<br>Mon 11:30 AM BA | YT pending · - | [EP56-taras-warning-v44.mp4](../videos/EP56-taras-warning-v44.mp4) | - |
 | 57 | [Dying Vali's Question](../episodes/ep57-valis-question-hi/script.json) · [post](../episodes/ep57-valis-question-hi/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP57-valis-question-v44.mp4](../videos/EP57-valis-question-v44.mp4) | - |
-| 57 | [Dying Vali's Question](../episodes/ep57-valis-question/script.json) · [post](../episodes/ep57-valis-question/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | - | - · - | [EP57-valis-question-v44.mp4](../videos/EP57-valis-question-v44.mp4) | - |
+| 57 | [Dying Vali's Question](../episodes/ep57-valis-question/script.json) · [post](../episodes/ep57-valis-question/post.md) | 🟢 🟢 🟢 ⚪ ⚪ rendered | piano | Thu 07 Jan 08:00 PM IST<br>Thu 11:30 AM BA | YT pending · - | [EP57-valis-question-v44.mp4](../videos/EP57-valis-question-v44.mp4) | - |
 
 ## Calendar (next posts)
 
 - Mon 04 Jan 08:00 PM IST · EP56 Tara's Warning (rendered)
+- Thu 07 Jan 08:00 PM IST · EP57 Dying Vali's Question (rendered)
 
 ## What works (music style vs stats)
 
