@@ -689,6 +689,20 @@
       "yt": "1N4PgwTA5kA",
       "ig": "scheduled",
       "thumb": true
+    },
+    {
+      "id": "ep56-taras-warning",
+      "slot": "2027-01-04T14:30:00Z",
+      "video": "EP56-taras-warning-v44.mp4",
+      "lane": "story",
+      "sound": "v44-e2-2026-12-22"
+    },
+    {
+      "id": "fm08-lakshman-sleep",
+      "slot": "2027-01-06T14:30:00Z",
+      "video": "fm08-lakshman-sleep-v44.mp4",
+      "lane": "famous-moment",
+      "sound": "v44-e2-2026-12-22"
     }
   ],
   "extraThumbs": {

@@ -219,7 +219,7 @@ export function buildShots() {
     rocks(t); FX.glow(720, 740, 460, '#FFF6D0', 0.55);
     wearer({ x: 300, y: feet(0.86, G), s: 0.86, t, armR: [1.25, 0.3], eyes: 'n', mouth: 'smile', look: 0.6 });
     archer(740, feet(0.92, G), 0.92, t, 0, { flip: true, mouth: 'smile', armL: [-1.25, -0.3] });
-    nm(lt, 0.05, 'राम', 940, 400, '#1E4E9A', 72); word(lt, w, 'मित्र!', 300, 340, 110); FX.vignette(0.35);
+    nm(lt, 0.05, 'राम', 905, 300, '#1E4E9A', 72); word(lt, w, 'मित्र!', 300, 340, 110); FX.vignette(0.35);
   });
   // ---- line 5: Vali trusts Ram's dharma
   add(cut(5), Wd('धर्म', 5), { zoom: 0.1, cam: [540, 760], note: 'Vali calm, hand on heart' }, (lt, d, t, w) => {
